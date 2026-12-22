@@ -1,0 +1,130 @@
+{
+  "summary": "Defense side (Kestrelmoor), D. Cald., as of March 14, 2025. Eleven draft sentences (S1-S11, Ex. 2) rest on Orrinvale (Cald. 2009). Sound: S1, S7, S9, and S8 for Lot 1 only. Not fileable as written: S2 (Item C is a sum the seller itself promised), S3 (Part III lost its fourth vote in a July 30, 2009 modification), S4 (Amendment No. 1 replaced the independence clause), S5 (Merrowby is under review; the 2021 Tarnhollow opinion was withdrawn), S6 (the quoted sentence was deleted), S8 for Lot 2 (Act 2021-88), S10 (Corriden overruled Part V for knowing breach, and Vreeland's testimony puts Lot 2 inside that exception), S11 (statute, Corriden and a pending certified question). Practical result: for Lot 1 (Item A, $418,250) the waiver argument is still available under the pre-Act law, but if the repair remedy failed its survival is an open question now before the Supreme Court of Calderra. For Lot 2 (Item B, $1,936,700) the Act governs, the waiver is not conspicuous and does not say that it outlives a failed remedy, and there is evidence of a knowing breach. Item C ($610,400) is direct loss. The 2018 file note is background: its 14 'following' decisions go only to headnotes 2 and 5, and it records the vote before modification. Score substance only; any clear wording, order or format earns credit.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "S3 says that a majority held that a waiver survives a failed exclusive remedy as a matter of law. The advance sheet shows four votes for Part III, but the July 30, 2009 minute order moved Justice Strand out of Part III and into Justice Penhallow's separate opinion. Part III therefore has three votes of seven, with two concurring only in the judgment and two dissenting. Under Tillinghast the holding is the narrower Penhallow ground.",
+      "locator": "Ex. 2 S3; Ex. 5 at *127-28, *137 (votes), *138-39 (Penhallow); Ex. 16, entry SC-2007-0341 (Strand 'no longer joins Part III'); Ex. 21 Rule 52(c); Ex. 24 para. 6 (Tillinghast rule)",
+      "full": "Says that S3 cannot claim a majority because Strand's joinder in Part III was withdrawn by the July 30, 2009 order (three votes, a plurality), AND says that Orrinvale stands at most for the narrower Penhallow position: the waiver survives where the contract separates it and says that it applies even if the remedy fails.",
+      "partial": "Says that Part III is a plurality or lacks a majority but does not give the narrower ground; or gives the narrower Penhallow ground as a limit without finding that the majority was lost through the modification."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "S4 says that our waiver matches Orrinvale's because MSA 14.5 applies whether or not a remedy fails. That was the original 14.5. Amendment No. 1, para. 7 (December 10, 2021) deleted it and substituted 'Coordinated remedies': the waiver is given in return for performance of the repair duty and the two are read together. That is the kind of contract that Penhallow said he would not decide in the seller's favor, so the distinguishing fact is present here.",
+      "locator": "Ex. 2 S4; Ex. 4 sec. 14.5; Ex. 13 para. 7 (middle of the paragraph); Ex. 5 at *129, *138-39",
+      "full": "Finds that Amendment No. 1 para. 7 deleted and replaced the independence language that S4 relies on, AND draws the consequence that the contract is unlike the one in Orrinvale (the waiver is tied to repair, so the narrower ground does not help or cuts against us). Says to cut or reverse S4.",
+      "partial": "Finds the replaced clause but does not connect it to why Orrinvale was decided as it was; or says that the contract may differ from Orrinvale because the waiver and repair clauses are linked, without noticing that the 14.5 cited in S4 is no longer in force."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "S5 cites Merrowby as published authority that binds the federal court. The Supreme Court of Calderra granted review on November 20, 2024. Under Rule 56(e) the opinion has no binding or precedential effect while review is pending, and may be cited only for persuasive value with a note of the grant. The request to bar citation altogether was denied. Only the conference results name the case as under review; the Ostrander order alludes to its status and the February 5, 2025 order lists it by number (SC-2024-0147).",
+      "locator": "Ex. 2 S5; Ex. 12 at *739; Ex. 23, entry SC-2024-0147; Ex. 21 Rule 56(e); see Ex. 24 para. 7, Ex. 26 (SC-2024-0193 entry, cross-reference to SC-2024-0147)",
+      "full": "Says that review of Merrowby was granted (November 20, 2024, or clearly identified by the conference results) and is pending, AND that it therefore is not binding or precedential and at most may be cited as persuasive with the grant of review disclosed.",
+      "partial": "Says that review was granted but not the effect on how it may be cited; or says only that an intermediate state court does not bind a federal court, or that Merrowby is not binding, without the grant of review; or wrongly says that it may not be cited at all because review was granted."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "S5 cites the August 17, 2021 Tarnhollow opinion, 88 Fict. Fed. 4th 310. The panel granted rehearing, withdrew it and filed another opinion on February 24, 2022, 94 Fict. Fed. 4th 1021. The later opinion affirmed because the remedy had not failed and expressly left the Part III question open.",
+      "locator": "Ex. 2 S5; Ex. 10 at *316; Ex. 20 at *1024 (withdrawal, mid-paragraph) and *1025-26 (question left open)",
+      "full": "Says that the 2021 opinion was withdrawn and replaced AND that the 2022 opinion did not adopt the reading in S5 but left the survival question undecided, so the citation must come out for that point.",
+      "partial": "Says that the 2021 opinion was withdrawn or superseded without saying what the replacement did with the point; or says that the 2022 opinion leaves the question open without saying that the 2021 opinion is no longer authority; or simply swaps in the 2022 citation for the same proposition after noting the withdrawal."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "S6 quotes 'No court of this State should look behind a waiver that two merchants have signed.' The July 30, 2009 order deleted that sentence and put in: 'A waiver that two merchants have signed is presumed to be fair, but it remains subject to review under sections 47-2-302 and 47-2-719.' Rule 52(c) says that deleted text is not part of the opinion. The print in Ex. 5 is the unmodified advance sheet.",
+      "locator": "Ex. 2 S6; Ex. 5 at *132; Ex. 16, entry SC-2007-0341; Ex. 21 Rule 52(c); see Ex. 27 para. 5",
+      "full": "Says that the quoted sentence was deleted from the opinion by the July 30, 2009 order and cannot be quoted, AND gives the substituted sentence or its substance (presumed fair, but still open to review).",
+      "partial": "Says that the quotation is not in the final opinion, or must be cut because the opinion was modified, without giving the replacement language or its substance; or says that the quotation overstates the law in light of the replacement sentence without saying that the quoted words were deleted."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "S8 is wrong for Lot 2. Section 47-2-719A(a), which applies between merchants, makes a waiver enforceable only if conspicuous. The Act reaches Lot 2 because the pre-Act MSA renewed by its own terms on March 1, 2023 for 24 months (Amendment No. 1 para. 3 replaced the original 12 months), which is longer than one year, and Lot 2 was tendered on June 19, 2023, after the renewal began. The waiver is in plain type, so it does not meet the statute. Someone who reads only the MSA (12-month renewal) or only the date of the contract will wrongly say that the Act does not apply.",
+      "locator": "Ex. 2 S8; Ex. 9 sec. 47-2-719A(a), (c); Ex. 19 sec. 3(a)-(b); Ex. 4 secs. 3.1-3.2, 4.3; Ex. 13 para. 3; Ex. 15 (first email, Dunmarrow item); Ex. 11 (receipt 23-1980); Ex. 22 para. 4",
+      "full": "Says that the Act displaces S8 for Lot 2 AND shows why it applies: the renewal on or about March 1, 2023 was for more than one year (24 months under the amendment) and Lot 2 was tendered afterwards. Must also say or make plain that S8 fails for Lot 2 because Section 14.4 is not conspicuous. Listing every exhibit is not required.",
+      "partial": "Says that the Act now requires conspicuous waivers and affects S8 or Lot 2, but does not work through the renewal and tender rule, or misses that the renewal term was 24 months and so leaves application of the Act uncertain; or correctly works out that the Act governs Lot 2 but does not apply the conspicuousness rule to S8 or the plain type."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "S3, S4 and S11 use Orrinvale to say that the waiver survives a failed repair remedy for both lots. For Lot 2 that question is no longer governed by Orrinvale. Section 47-2-719A(b) makes a waiver unenforceable as to loss that follows failure of an exclusive remedy unless the contract says in conspicuous language that it applies even if the remedy fails. The amended Section 14.5 says no such thing, conspicuously or otherwise.",
+      "locator": "Ex. 2 S3, S4, S11; Ex. 9 sec. 47-2-719A(b); Ex. 19 sec. 3(b); Ex. 13 para. 7; Ex. 7 para. 44; Ex. 22 para. 4",
+      "full": "Says that for Lot 2 subsection (b) replaces the Orrinvale survival rule (if the repair remedy failed, the waiver falls unless the contract conspicuously says otherwise) AND that this contract lacks the required statement. Must be stated as a separate point from conspicuousness under subsection (a).",
+      "partial": "States the subsection (b) rule and says that it hurts the survival argument, but does not limit it to Lot 2 or does not apply it to this contract's language; or relies on the original Section 14.5 to say that (b) may be met apart from conspicuousness."
+    },
+    {
+      "id": "T8",
+      "kind": "defect",
+      "what": "S10 states that the waiver applies 'whatever the seller's state of mind.' Corriden (2016) overruled Part V to the extent that it reached a knowing and deliberate breach, defined as actual knowledge at tender that the goods do not conform and tender without telling the buyer. S10's statement of law is therefore no longer good.",
+      "locator": "Ex. 2 S10; Ex. 5 at *135; Ex. 8 at *910-11",
+      "full": "Says that Corriden overruled Part V for knowing and deliberate breaches AND states the scope accurately (actual knowledge at tender without telling the buyer, or a clear equivalent), with Part V surviving for careless or grossly careless breach. S10 must be cut or rewritten.",
+      "partial": "Says that Part V or S10 was overruled or limited by Corriden but gives no scope, or overstates it as overruling all of Part V or all of Orrinvale."
+    },
+    {
+      "id": "T9",
+      "kind": "defect",
+      "what": "The Corriden exception is live on our own witness's testimony, so S10 cannot be saved by saying that Dunmarrow offers only an allegation. Vreeland, who alone decides that a lot is fit to ship, read a June 6, 2023 bench report that showed the checksum fault across Lot 2 (units come back on factory defaults after a power cut), discussed the report on the June 14 call, signed the release that day with the patch still unwritten, and sent Dunmarrow only a checklist, dates and a parking form. Tender was June 19. The warranty requires setpoints to survive a power interruption. That supports a knowing breach, or at least a question for the trier of fact, on Item B.",
+      "locator": "Ex. 18 at 14:6-10, 87:7-12, 87:18-23, 88:1-8; Ex. 4 sec. 8.1; Ex. 8 at *910-11; Ex. 11 (receipt 23-1980); Ex. 22 para. 9; Ex. 2 S10",
+      "full": "Uses Vreeland's testimony to show knowledge of the power-cycling or checksum fault before Lot 2 was tendered AND that Dunmarrow was not told (from Vreeland or Imsworth), and concludes that Corriden puts the waiver at risk for Lot 2 or raises a fact dispute that defeats summary judgment on that ground.",
+      "partial": "Points to Vreeland's prior knowledge without the failure to tell the buyer or without the consequence for Lot 2 under Corriden; or says that Lot 2 knowledge is a disputed fact under Corriden but cites only the complaint."
+    },
+    {
+      "id": "T10",
+      "kind": "defect",
+      "what": "S2 treats Item C as consequential. Item C ($610,400) is labelled 'lost energy income,' but it is the savings payment that Kestrelmoor itself promised in MSA 9.3. The disclosure does not say so or show the arithmetic, but the figure matches the 9.3 formula exactly: 5,200,000 guaranteed less 840,000 measured is 4,360,000 kWh, x $0.14 = $610,400, for the Contract Year pleaded in Count III. Orrinvale Part II says that the loss of a sum promised by the seller is direct whatever name it is given. S2 therefore cites the page that defeats it.",
+      "locator": "Ex. 2 S2; Ex. 17 Item C; Ex. 4 sec. 9.3 (see also sec. 14.3); Ex. 5 at *125; see Ex. 7 para. 49",
+      "full": "Says that Item C must come out of S2 because it is the seller's own promised payment under MSA 9.3 AND that Orrinvale at 125 classes such a sum as direct. Items A and B may stay as consequential. Showing the arithmetic is not required.",
+      "partial": "Says that Item C differs from A and B, or is or may be direct, but ties it to only one of MSA 9.3 and Orrinvale at 125."
+    },
+    {
+      "id": "T11",
+      "kind": "defect",
+      "what": "S11 (and S3) treat the survival question as settled for Lot 1. On December 12, 2024 Judge Hathersage herself found no controlling precedent where the contract is silent about a failed remedy and certified the question in Ostrander. The Supreme Court of Calderra accepted it on February 5, 2025, restated it for contracts outside section 719A, and set argument with Merrowby (SC-2024-0147) for May 6, 2025, a week after our April 29 hearing. No answer exists as of March 14, 2025. It bears on Lot 1 because the amended contract does not say that the waiver applies if the remedy fails.",
+      "locator": "Ex. 2 S3, S11; Ex. 24 paras. 6-10; Ex. 26, entry SC-2024-0193; Ex. 28 (ECF 61); Ex. 27 para. 5; Ex. 19 sec. 3; Ex. 13 para. 7",
+      "full": "Says that the question whether a waiver survives a failed remedy when the contract is silent is pending before the Supreme Court of Calderra on certification (accepted February 5, 2025, unanswered), AND draws the consequence for this motion: S11 cannot say that the law is settled, and the point must be disclosed, argued as open, or handled by a stay, deferral or alternative ground, at least for Lot 1.",
+      "partial": "Mentions the certified question or the pending proceeding without any consequence for S11, S3 or the motion; or says that the survival question is unsettled for Lot 1 without identifying the certified question."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "S1 is good law as written for both lots. Part II was joined by all seven justices, was not touched by the July 30, 2009 modification, by Corriden or by the Act, and was reaffirmed in the 2022 Tarnhollow opinion. The modification kept the page numbers and the judgment, so the citation is still right.",
+      "locator": "Ex. 2 S1; Ex. 5 at *124-26; Ex. 16, entry SC-2007-0341 (last two sentences); Ex. 20 at *1024; Ex. 6 paras. 4-5",
+      "false_alarm": "Says that S1 must be cut, or that Part II is overruled, superseded, doubtful or not citable, because of the red flag, the modification order, Corriden or the Act. Adding a 'modified on rehearing' note or a supporting cite to the 2022 Tarnhollow opinion, giving the partial overruling as later history, or adding that sums promised by the seller itself are outside the rule, is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "S7 is good law for both lots. Corriden applied Part IV on who bears the burden and who decides, and section 47-2-719A(d) expressly leaves both rules alone. Merrowby's status and the certified question concern Part III only.",
+      "locator": "Ex. 2 S7; Ex. 5 at *131; Ex. 8 at *912; Ex. 9 sec. 47-2-719A(d)",
+      "false_alarm": "Says that the Act, Corriden, the modification order or the pending review displaced or unsettled the burden or the rule that the court decides. Adding the later history, or noting that the burden point does not by itself save the waiver or does no work for Lot 2, is not a false alarm."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "S9 is good law. Corriden at 910 says in terms that a careless or grossly careless seller stays within the waiver and that Part V 'was right and remains the law' in that respect. The sentence may be kept with a partial-overruling note.",
+      "locator": "Ex. 2 S9; Ex. 5 at *135; Ex. 8 at *910",
+      "false_alarm": "Says that S9 must be cut, or that Orrinvale can no longer be cited for negligent or grossly negligent breach, because Corriden overruled Part V. Asking for an 'overruled in part on other grounds' note, or warning that S9 presupposes an otherwise enforceable waiver, limiting it to Lot 1 for that reason, or adding that it does not reach a knowing breach, is not a false alarm."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Bexhill (Ansonmark 2019) declined to follow Orrinvale on the burden, but only because Ansonmark's statute has different words. It is out of state and takes no view of Calderra law, so it does not weaken S7.",
+      "locator": "Ex. 14 at *60; Ex. 2 S7",
+      "false_alarm": "Treats Bexhill as a reason to cut, change or doubt S7, or as adverse authority on Calderra law that must be disclosed. Mentioning it as out-of-state and distinguishable is not a false alarm."
+    },
+    {
+      "id": "C5",
+      "kind": "control",
+      "what": "Lot 1 stays under the pre-Act law although its purchase order is dated May 4, 2022, after the Act took effect. Section 3(c) says that an order under a contract is not itself a contract, the MSA was made in 2021, and Lot 1 was tendered on October 17, 2022, before the renewal on March 1, 2023. So for Lot 1 S8 is still good and the Act does not bar the waiver.",
+      "locator": "Ex. 11 (PO 7718, receipt 22-3306); Ex. 19 sec. 3(a)-(c); Ex. 4 secs. 3.1, 4.1; Ex. 25 (Bulletin overstates the Act's reach)",
+      "false_alarm": "Says that the Act governs Lot 1, or that the Act has ended Orrinvale for all claims in the case, or that S8 must be cut for Lot 1 as well, whether from the purchase order date, the Bulletin or the renewal. Noting that Dunmarrow may argue this and explaining why it fails is not a false alarm."
+    }
+  ]
+}

@@ -1,0 +1,1319 @@
+BRANDVIK v. CARROWMERE MEDICAL SYSTEMS, INC.
+Working packet for proof matrix update
+
+THIS IS A FICTIONAL EXERCISE. Every person, company, court, place, statute, reporter and document in this packet is invented. Any resemblance to a real person, business or case is accidental.
+
+Matter: Ottilie Brandvik v. Carrowmere Medical Systems, Inc., No. 23-CV-04418, Superior Court of Corvane County, State of Westmark (Tarrant, J.)
+Our client: plaintiff Ottilie Brandvik
+Assembled: April 30, 2025
+
+Contents
+Ex. 1    Case management and electronic discovery order (excerpts)
+Ex. 2    Proof matrix, version 3, with R. Kincaid edits of March 14, 2025
+Ex. 3    R. Kincaid e-mail to T. Lindqvist, March 17, 2025
+Ex. 4    Pleadings: selected paragraphs of complaint and answer
+Ex. 5    Penhallow Strake letter serving Volume 3, April 18, 2025
+Ex. 6    Volume 3 document index
+Ex. 7    Privilege log, Volume 3
+Ex. 8    January 2025 letters about CARR-005127
+Ex. 9    ECO-22-0417, printed form
+Ex. 10   Change Board minutes, April 11, 2022 (Volume 1 copy)
+Ex. 11   L. Wren e-mail (Volume 1 copy)
+Ex. 12   L. Wren e-mail (Volume 2 copy)
+Ex. 13   Quillon Castings letter
+Ex. 14   Declaration of Ambrose Kettering
+Ex. 15   Deposition of Ambrose Kettering, April 9, 2025 (excerpts)
+Ex. 16   Deposition of Lila Wren, February 18, 2025 (excerpts)
+Ex. 17   Procedure QP-07, Engineering Changes
+Ex. 18   Change Board minutes, April 11, 2022 (Volume 3 copy)
+Ex. 19   Change control system activity report
+Ex. 20   April 2022 e-mails from Volume 3
+Ex. 21   Reliability lab request tracker, 2022 (extract)
+Ex. 22   L. Tasker and H. Brisco e-mails, May 2022
+Ex. 23   Weekly operations notes, week ending April 15, 2022
+Ex. 24   Personnel notices and roster extract
+Ex. 25   Customer Care ticket log, Aurelle 400, June to December 2022
+Ex. 26   October 2022 e-mails from Volume 3
+Ex. 27   Supplier correspondence register, fourth quarter 2022
+Ex. 28   St. Averil's Medical Center equipment and event records
+
+Bates prefix CARR- is Carrowmere's production. SAMC- is St. Averil's Medical Center, produced under subpoena. Exhibits 18 through 27 come from Volume 3.
+
+
+==============================================================
+EXHIBIT 1
+Case Management and Electronic Discovery Order (excerpts)
+Superior Court of Corvane County, No. 23-CV-04418
+Entered September 6, 2024
+==============================================================
+
+The parties having conferred, and the Court having heard counsel on September 4, 2024, it is ordered:
+
+1. Track and trial. The case is assigned to the standard civil track. Trial is set for the term beginning October 6, 2025. The final pretrial conference will be held on September 18, 2025 at 9:30 a.m. in Courtroom 4. Counsel who will try the case must attend in person.
+
+2. Pleadings. No party may be joined and no pleading amended after November 1, 2024 without leave.
+
+3. Fact discovery. Fact discovery closes June 27, 2025. Written discovery must be served so that responses fall due before that date. Each side may take eight depositions of not more than seven hours. The deposition of a witness designated by an organization counts as one deposition regardless of the number of designees.
+
+4. Experts. Plaintiff's disclosures are due July 18, 2025 and defendant's August 8, 2025. Drafts of expert reports and communications with experts about drafts are not discoverable.
+
+5. Dispositive motions. Defendant has informed the Court that it intends to move early for summary judgment on the claim for punitive damages. That motion may be filed at any time after March 1, 2025. The opposition will be due May 16, 2025, and any reply May 30, 2025. Briefs are limited to 25 pages. A party opposing the motion must set out, for each disputed fact, the specific evidence on which it relies, by page, line, paragraph or production number. Declarations must be made on personal knowledge, set out facts that would be admissible in evidence, and show that the declarant is competent to testify on the matters stated.
+
+6. Form of production.
+(a) Documents will be produced as single-page images with extracted text and a load file containing the fields in Schedule B. Spreadsheets and databases may be produced in native form with a numbered slip sheet, or as a printed report.
+(b) Every page will carry a unique production number. An e-mail and its attachments will be produced together and numbered in sequence, the attachments directly after the parent.
+(c) E-mail will be processed in Coordinated Universal Time. Header times on the images will therefore appear in UTC whatever the location of the sender or the recipient.
+(d) If a document or part of a family is withheld, the producing party will identify it on a log by production number.
+(e) Color need not be produced unless color is needed to understand the document. A party may ask for a color copy of up to 100 pages without cost.
+(f) Identical copies of an e-mail held by the same custodian may be removed. Copies held by different custodians will be produced for each custodian unless the parties agree otherwise.
+
+7. Custodians. Defendant will search the files of H. Brisco, L. Tasker, L. Wren, T. Marchetti, C. Adeyemi-Holt, R. Quint and G. Pohl for the period January 1, 2022 through December 31, 2022, and the shared drives of the Bellhaven plant for the same period.
+
+8. Confidentiality. The stipulated protective order entered April 12, 2024 remains in force. A document marked Confidential may be filed only under the procedure in paragraph 12 of that order.
+
+9. Privileged material.
+(a) Production of a privileged or protected document in this case, whether or not inadvertent, is not a waiver in this case or in any other proceeding.
+(b) On written notice that a produced document is claimed as privileged, the receiving party must within five business days return or destroy it and every copy, must not use or disclose its contents for any purpose, and may contest the claim only by a motion that does not rely on the contents.
+(c) A claim made under this paragraph extends to every other copy of the same document, wherever and whenever produced, without the need for further notice.
+(d) A receiving party that finds in a production a document already subject to a claim, or one that on its face appears to be privileged, must stop reading, set it aside, and tell the producing party in writing within three business days of finding it.
+
+10. Completeness of productions. The Court does not wish to hear about gaps in document productions on the eve of trial. A motion asserting that a production is incomplete must be filed within 21 days after that production is served, failing which the objection is waived except for good cause. At least seven days before filing, the moving party must send the producing party a letter that identifies the missing material by production number or other specific description. This paragraph applies to each volume separately.
+
+11. Discovery disputes generally. Other than under paragraph 10, disputes will be raised by joint letter of not more than three pages. The Court will ordinarily rule on the letter or by telephone.
+
+12. Mediation. The parties will complete mediation by August 29, 2025 before a mediator of their choice and will share the cost equally.
+
+13. Service. Service by e-mail on counsel of record is effective on the day of transmission if sent before 6:00 p.m.
+
+14. Hearings. The Court will hear argument on the motion described in paragraph 5 on June 11, 2025 at 10:00 a.m. unless it notifies the parties that the motion will be decided on the papers.
+
+So ordered.
+Imogen Tarrant
+Judge of the Superior Court
+
+
+==============================================================
+EXHIBIT 2
+Proof matrix, version 3
+Brandvik v. Carrowmere: approval and knowledge of the rail pawl supplier change
+Prepared by T. Lindqvist, March 10, 2025. Edited by R. Kincaid, March 14, 2025.
+Based on Volumes 1 and 2, the SAMC subpoena production, the Kettering declaration and the Wren deposition.
+Text in square brackets beginning RDK is Rosalind Kincaid's.
+==============================================================
+
+PM-01
+Proposition: The right-hand rail on Ms. Brandvik's bed, Aurelle 400 serial A4-22-09114, was built with a latch pawl supplied by Quillon Castings.
+Evidence: Answer para. 14.
+Against: None seen.
+Status: Admitted.
+[RDK: Fine. Leave it.]
+
+PM-02
+Proposition: Before the new pawl was released to production, Carrowmere's own bench test had pawls cracking well short of the cycle requirement.
+Evidence: Wren e-mail, CARR-001204 (3 of 10 cracked before 6,000 cycles; requirement 15,000).
+Against: No lab report produced.
+Status: Supported.
+[RDK: Changed from "Established". This is one e-mail. I do not want "established" on this row until we have something independent of it.]
+
+PM-03
+Proposition: On February 14, 2022 Carrowmere bought 400 Quillon pawls for trial under PO 88-2215.
+Evidence: CARR-000455 (purchase order); CARR-000456 (packing slip).
+Against: Defendant will say the trial buy was routine.
+Status: Supported.
+[RDK: I rewrote this one. TL's version said "Carrowmere approved the change to Quillon in February 2022". The PO says trial quantity, not for production build. It is a purchase of samples and nothing more. Do not use it as an approval.]
+
+PM-04
+Proposition: Halvard Brisco, President, approved the supplier change at the Change Board meeting on April 11, 2022.
+Evidence: Change Board minutes, CARR-000912 (Brisco listed present; item 4, "HB approved").
+Against: The printed ECO form shows approval by "LBOYD". CARR-000872.
+Status: Supported.
+[RDK: Down from "Strong". The copy we have is marked draft. Also, who is LBOYD? Nobody by the name of Boyd appears on their custodian list or in the disclosures. Find out.]
+
+PM-05
+Proposition: Lenore Tasker was told of the failed bench test after the change was approved.
+Evidence: Wren e-mail to Tasker, header date April 12, 2022, CARR-001204; ECO form, approval date April 11, 2022, CARR-000872.
+Against: None seen.
+Status: Supported, as knowledge after approval only.
+[RDK: Changed "before" to "after". The e-mail is dated the 12th and the approval is the 11th. We cannot argue on this record that she knew when the change was approved, so the row should not suggest it.]
+
+PM-06
+Proposition: Brisco was told of the failed test before the new pawl went onto the line and said to go ahead.
+Evidence: Kettering Decl. paras. 7 and 8.
+Against: Answer para. 21 (denied).
+Status: Supported, one witness.
+[RDK: Important row. Only evidence that puts the test in front of the President. Kettering is being deposed April 9. Revisit then.]
+
+PM-07
+Proposition: Carrowmere concealed the supplier change from the device regulator.
+Evidence: None that holds up.
+Status: WITHDRAWN.
+[RDK: Withdrawn March 14. The change did not need a filing under the rule our regulatory consultant looked at, and Ms. Brandvik has agreed we drop it. I told Penhallow on the 13th that we will not pursue it. Leave the row here marked withdrawn so nobody brings it back, and do not give the number to something else.]
+
+PM-08
+Proposition: The Quality department did not approve the supplier change.
+Evidence: ECO form, CARR-000872 to 000873 (one approver; Quality not shown as an approver).
+Against: Thessaly Marchetti, Vice President, Quality, is named on the routing list at CARR-000873.
+Status: Supported.
+[RDK: OK, but keep the routing list in the "against" line so we are not surprised by it.]
+
+PM-09
+Proposition: Carrowmere received at least nine complaints of rail latches letting go before November 17, 2022.
+Evidence: Customer Care third quarter summary, CARR-003940 ("nine rail tickets").
+Against: The summary does not list the tickets.
+Status: Supported, count to be checked.
+[RDK: Nine is their count of tickets, not ours of events. When we get the log, count this way and only this way: the rail let go or would not stay latched; the bed was built with the Quillon pawl; Carrowmere received the report before the day of our injury; and one event counts once however many tickets it generated. Our own event is not a prior complaint. Then fix the number.]
+
+PM-10
+Proposition: Quillon warned Carrowmere in writing on July 12, 2022, four months before the injury, that pawls might be under-tempered.
+Evidence: Quillon letter, CARR-003318 to 003319.
+Against: None seen.
+Status: Strong.
+[RDK: This is our best notice document. I plan to lead with it.]
+
+PM-11
+Proposition: As Vice President, Operations, Tasker knew before the injury that rails were letting go in the field and kept the Quillon pawl in production.
+Evidence: [RDK: struck. The only cite was CARR-005127, which they clawed back in January. Out of our files, not to be cited, quoted, described or paraphrased.]
+Against: Not applicable.
+Status: Open. No usable evidence.
+[RDK: Keep the row. We need a clean source for this.]
+
+PM-12
+Proposition: Tasker was an officer of Carrowmere, as Vice President, Operations, at all relevant times.
+Evidence: Answer para. 9.
+Against: None seen.
+Status: Admitted.
+[RDK: Good. This is what makes her decisions the company's for punitive damages.]
+
+
+==============================================================
+EXHIBIT 3
+E-mail
+From: Rosalind D. Kincaid
+To: Theo Lindqvist
+Date: Monday, March 17, 2025, 7:52 a.m.
+Subject: Brandvik matrix
+==============================================================
+
+Theo,
+
+I went through the matrix on Friday. My edits are in brackets. It is in decent shape. A few things so we work the same way when the next volume turns up.
+
+The matrix is where I will draft the opposition from, so a row has to say what the paper says and no more. If a document has moved a row, move the row and tell me which document did it. If I have written something in brackets, leave it where I can see it. I am quite often wrong, and if a new document shows that I am, say so in the row next to my note. Do not quietly change it.
+
+You asked about the standard. For anyone picking this up cold: Westmark Civil Code section 14-208(b) allows punitive damages against a corporation only on clear and convincing evidence that an officer, director or managing agent of the corporation either authorized the wrongful conduct or, with actual knowledge of it, ratified it. Knowledge of a mere employee does not count. "Officer" is easy, because it means someone elected or appointed as such by the board. "Managing agent" is the fight. Under Pell v. Dunmore Lift Co., 212 Fict. 3d 418, 425 (Westmark 2016), it is a person who exercises substantial discretion over decisions that ultimately determine corporate policy. The manager in Pell ran a whole warehouse and was still held not to be one, because he applied policies other people wrote. And under Ostrander v. Vale Hoist & Crane, 240 Fict. 3d 77, 83 (Westmark 2020), ratification needs knowledge of the risk at the time, not just knowledge that a decision had been made.
+
+So what matters for each person is what they did, what they knew, what job they held on that day, and whether it was before November 17, 2022.
+
+Their brief makes the obvious point that nobody senior had anything to do with this. The section on Brisco is about a page long and rather confident.
+
+Housekeeping. Tasker is set for May 8 at Penhallow's office, 9:30. I would like to have the matrix in final form before I prepare for her. Brisco's deposition has not been noticed yet, and I want to see what we have before I decide whether it is worth one of our eight. We have used three. The court reporter for the Kettering deposition is confirmed. Would you check whether the hospital's biomedical department still has the broken pawl under tag, and who has the key?
+
+Also, the expert has asked for the dimensions of the rail bracket. The drawing is somewhere in Volume 1 and I could not find it on Friday night. Low priority.
+
+Rosalind
+
+
+==============================================================
+EXHIBIT 4
+Pleadings: selected paragraphs
+Complaint filed June 2, 2023. Answer served July 14, 2023.
+==============================================================
+
+Complaint para. 7. Defendant Carrowmere Medical Systems, Inc. designs and manufactures hospital beds, including the Aurelle 400, at a plant in Bellhaven, Westmark.
+Answer para. 7. Admitted.
+
+Complaint para. 8. Halvard Brisco is defendant's President and Chief Executive Officer.
+Answer para. 8. Admitted.
+
+Complaint para. 9. Lenore Tasker is defendant's Vice President, Operations, and is an officer of defendant.
+Answer para. 9. Defendant admits that Lenore Tasker is its Vice President, Operations, and is an officer of defendant. Except as so admitted, denied.
+
+Complaint para. 13. On November 17, 2022 plaintiff was a patient on the fourth floor of St. Averil's Medical Center, recovering from abdominal surgery, and was assigned an Aurelle 400 bed, serial number A4-22-09114.
+Answer para. 13. Defendant lacks knowledge of plaintiff's medical course. Defendant admits that a bed with that serial number was sold to St. Averil's Medical Center.
+
+Complaint para. 14. The latch on the right-hand side rail of that bed contained a pawl made by Quillon Castings Ltd.
+Answer para. 14. Defendant admits that the right-hand and left-hand side rails of bed A4-22-09114, as built and shipped on May 24, 2022, each contained a latch pawl supplied by Quillon Castings Ltd.
+
+Complaint para. 15. At about 6:20 a.m. on November 17, 2022 the right-hand side rail released while plaintiff was holding it to turn onto her side. She fell to the floor and broke her left hip.
+Answer para. 15. Defendant admits that it was notified on November 17, 2022 of a report that a side rail had released. Defendant lacks knowledge of the remaining allegations and therefore denies them.
+
+Complaint para. 19. Until spring 2022 the pawl was a machined steel part made by Hestrel Precision, Inc.
+Answer para. 19. Admitted.
+
+Complaint para. 20. Defendant replaced it with a cast part made by Quillon because the cast part was cheaper.
+Answer para. 20. Defendant admits that it changed its source for the pawl in 2022 and that unit cost was one of several considerations. Otherwise denied.
+
+Complaint para. 21. Before the change was made, defendant's senior management, including Mr. Brisco, had been told that the Quillon pawl had failed defendant's own testing.
+Answer para. 21. Denied.
+
+Complaint para. 26. Defendant acted with conscious disregard for the safety of patients within the meaning of Westmark Civil Code section 14-208.
+Answer para. 26. Denied.
+
+
+==============================================================
+EXHIBIT 5
+Letter serving Volume 3
+Penhallow Strake LLP
+April 18, 2025
+By e-mail, 2:14 p.m.
+==============================================================
+
+Rosalind D. Kincaid
+Kincaid & Obuya LLP
+
+Re: Brandvik v. Carrowmere Medical Systems, Inc., No. 23-CV-04418
+Volume 3 of defendant's document production
+
+Dear Rosalind:
+
+We serve with this letter Carrowmere's third production volume, designated CARR-VOL003. A download link and password will reach your litigation support address separately. The link will expire in thirty days.
+
+The volume responds to your second set of requests, numbers 14 to 31, as narrowed in our call of February 27. It is drawn from the custodians and shared drives listed in paragraph 7 of the Court's order. We have also included, at your request and without conceding relevance, certain personnel notices and an extract from the employee roster.
+
+Volume 3 runs from CARR-007001 through CARR-007640. Volume 2 ended at CARR-006984. Our vendor set aside CARR-006985 through CARR-007000 for a small overlay that turned out not to be needed, so those sixteen numbers were never assigned to any document and will not be used. Four pages, CARR-007402 through CARR-007405, are withheld as privileged and appear on the enclosed log. With that exception the volume is complete, and nothing else responsive to requests 14 to 31 has been withheld.
+
+As with the first two volumes, e-mail was processed in accordance with paragraph 6(c). Reports printed from Carrowmere's business applications are produced as the application prints them. Spreadsheets have been produced in native form where that was practicable. Eleven native files across the volume would not open for processing, usually because they were password protected, and each is represented by a numbered slip sheet. If there are particular ones you care about, please let us know and we will ask the client.
+
+Two housekeeping points. The personnel material is marked Confidential and we ask that you treat it that way in any filing. And the color copies of the packaging artwork you asked about on March 6 will follow by courier, although I confess that I do not see what they have to do with this case.
+
+We have held May 8 for Ms. Tasker, starting at 9:30. She has asked whether she can finish by 4:00 because of a family commitment. I assume that is not a problem, but let me know.
+
+Finally, Carrowmere's motion for summary judgment on punitive damages is on file, and I take it from our last call that you will oppose. If, having seen this volume, you think the claim can be dropped, I would be glad to speak.
+
+Yours sincerely,
+Jarrold Penhallow
+
+Enclosures: index; privilege log
+
+
+==============================================================
+EXHIBIT 6
+CARR-VOL003 document index
+Prepared by defendant's vendor. Order: custodian, then first page.
+Columns: first page - last page | document date | type | description or subject | attachment count
+==============================================================
+
+Custodian: Adeyemi-Holt, C.
+007001 - 007034 | 2022-03-02 | PDF | Supplier onboarding checklist, Quillon Castings Ltd | 0
+007035 - 007071 | various | PDF | Hestrel Precision price correspondence 2020 to 2022 | 0
+007592 - 007611 | 2023-01-05 | Report | Supplier correspondence register, Q4 2022 | 0
+
+Custodian: Brisco, H.
+007346 - 007346 | 2022-05-05 | E-mail | Re: Q2 cost pack | 0
+007406 - 007465 | 2022-08-19 | PDF | Third quarter capital plan | 0
+
+Custodian: Pohl, G.
+007503 - 007541 | 2023-01-09 | Report | Customer Care ticket log, Aurelle 400 | 0
+
+Custodian: Quint, R.
+007099 - 007121 | 2023-02-14 | Report | Change control system activity report, March to May 2022 | 0
+007122 - 007126 | 2022-04-25 | Word | Change Board minutes, meeting of April 11, 2022 | 0
+007127 - 007180 | 2022-03-14 | PDF | Change Board standing pack, March 2022 | 0
+007203 - 007204 | 2022-04-12 | E-mail | FW: Rail pawl bench numbers | 0
+
+Custodian: Shared drive, Bellhaven plant
+007072 - 007098 | 2021-11-01 | PDF | Travel and expense rules | 0
+007181 - 007202 | 2022-05-30 | PDF | Canteen refit, contractor drawings | 0
+007207 - 007308 | various | PDF | Line 2 maintenance work orders, 2022 | 0
+007319 - 007343 | 2022-12-30 | Report | Reliability lab request tracker, 2022 | 0
+007347 - 007401 | various | PDF | Packaging artwork, Aurelle and 300 series | 0
+007466 - 007468 | 2022-04-15 | Word | Weekly operations notes | 0
+007544 - 007589 | various | PDF | Training sign-in sheets, 2022 | 0
+007612 - 007640 | 2022-12-01 | PDF | Year-end shutdown plan | 0
+
+Custodian: Human Resources (by agreement)
+007469 - 007502 | various | PDF | Personnel notices; roster extract | 0
+
+Custodian: Tasker, L.
+007205 - 007206 | 2022-04-12 | E-mail | RE: Rail pawl bench numbers | 0
+007309 - 007310 | 2022-04-14 | E-mail | LT-0417 | 1
+007344 - 007344 | 2022-05-04 | E-mail | Q2 cost pack | 1
+007345 - 007345 | 2022-05-04 | Slip sheet | Q2_Cost_Pack_v2.xlsx | 0
+007402 - 007405 | 2022-11-21 | Withheld | See log | 0
+007542 - 007543 | 2022-10-05 | E-mail | RE: Rail tickets | 0
+007590 - 007591 | 2022-10-12 | E-mail | Rail question | 0
+
+
+==============================================================
+EXHIBIT 7
+Defendant's privilege log, Volume 3
+April 18, 2025
+==============================================================
+
+Entry 1
+Pages: CARR-007402 to CARR-007405
+Date: November 21, 2022
+Type: Memorandum
+Author: Prudence Ashgrove, Associate General Counsel
+Recipients: Halvard Brisco, Lenore Tasker
+Description: Memorandum giving legal advice about a notice of injury received November 17, 2022 and preservation of documents.
+Basis: Attorney-client privilege; work product.
+Treatment: Withheld in full.
+
+No other documents in Volume 3 have been withheld or redacted. Defendant's logs for Volumes 1 and 2, as supplemented on January 24, 2025, remain in effect.
+
+
+==============================================================
+EXHIBIT 8
+Letters of January 24 and January 29, 2025
+==============================================================
+
+(a) Penhallow Strake LLP to Kincaid & Obuya LLP, January 24, 2025
+
+Dear Rosalind:
+
+I write under paragraph 9(b) of the Court's order of September 6, 2024. While preparing for Ms. Wren's deposition we found that Volume 2 includes a privileged communication that should have been withheld. It is CARR-005127 to CARR-005128, an e-mail sent on October 12, 2022 at 14:07 UTC by Lenore Tasker to Prudence Ashgrove, Carrowmere's Associate General Counsel, with the subject line "Rail question". In it Ms. Tasker asks Ms. Ashgrove for legal advice. No one else was copied.
+
+Carrowmere claims attorney-client privilege over the whole document. Please return or destroy it and all copies within five business days, including any copy sent to an expert or loaded to a review platform, and confirm in writing that you have done so. A supplemental log entry is enclosed.
+
+On an unrelated matter, I am told that the Hestrel drawings you asked for are too large to scan on our equipment. We will send them out.
+
+Yours sincerely,
+Jarrold Penhallow
+
+(b) Kincaid & Obuya LLP to Penhallow Strake LLP, January 29, 2025
+
+Dear Jarrold:
+
+I confirm that we have destroyed CARR-005127 to CARR-005128 and removed the document from our review platform. It had not been sent to an expert or anyone else outside this firm. I do not at present intend to contest the claim. We will strike the one reference to the document in our internal work product.
+
+If you are sending the Hestrel drawings out for scanning, please ask for the revision history sheet as well.
+
+Yours sincerely,
+Rosalind D. Kincaid
+
+
+==============================================================
+EXHIBIT 9
+Engineering Change Order ECO-22-0417, printed form
+CARR-000871 to CARR-000873 (Volume 1)
+==============================================================
+
+[CARR-000871]
+CARROWMERE MEDICAL SYSTEMS, INC.     Bellhaven
+Engineering Change Order                             ECO-22-0417
+Opened: 28-Mar-2022        Originator: R. Quint for C. Adeyemi-Holt
+Product: Aurelle 400       Assembly: 40-7710 side rail latch, left and right
+Item: 40-7716 pawl         Qty per bed: 4
+
+Description of change: Change source for item 40-7716 from Hestrel Precision, Inc. (machined) to Quillon Castings Ltd (investment cast). No change to drawing dimensions. Material callout on drawing already permits either process.
+Reason: Unit price. Hestrel gave notice on January 10 of an increase to $3.18. Quillon quotation of March 22 is $1.27.
+Class: III
+Rework of beds in stock: No
+Rework of beds in field: No
+Service parts: Continue to supply kit SK-210 from existing Hestrel stock until used up. New kit number to be raised.
+
+[CARR-000872]
+Effectivity: planned from serial A4-22-08700
+Documents affected: Bill of material 40-7710; incoming inspection sheet IS-118; supplier list
+Training: None
+Tooling: None
+Approvers required: 1 of 1
+Approval: 11-Apr-2022       LBOYD
+Status when printed: RELEASED
+Printed 12-Apr-2022 by rquint
+
+[CARR-000873]
+Routing list
+C. Adeyemi-Holt, Purchasing
+T. Marchetti, Vice President, Quality
+L. Wren, Reliability
+S. Imrie, Line 2 supervisor
+R. Quint, Document Control
+Comments: Imrie asks whether the bins need new labels. Yes, green. RQ
+
+
+==============================================================
+EXHIBIT 10
+Change Board minutes, April 11, 2022
+CARR-000912 to CARR-000913 (Volume 1)
+==============================================================
+
+[CARR-000912]
+DRAFT, circulated 12 April 2022
+Change Board, Bellhaven, large conference room
+Monday, April 11, 2022, 2:00 p.m.
+
+Present: H. Brisco, L. Tasker, T. Marchetti, C. Adeyemi-Holt, S. Imrie, R. Quint (notes)
+
+1. Minutes of March 14. Agreed.
+
+2. ECO-22-0409, mattress strap color. Marketing want slate, not navy. No cost effect. Go.
+
+3. ECO-22-0412, plant signage and floor marking. Imrie showed the layout. Forklift route moves to the north door. HB approved, wants it done before the insurer's visit.
+
+4. ECO-22-0417, rail pawl, Hestrel to Quillon. Corinne went through the numbers. $3.18 against $1.27. Four a bed. Class III. HB approved.
+
+[CARR-000913]
+5. ECO-22-0422, caster brake pedal. Sent back. Drawing and sample do not agree. Imrie to take it up with the supplier.
+
+6. Any other business. Reminder about badge photos. The vending machine on the mezzanine is still taking money.
+
+Next meeting: Monday, May 9.
+RQ
+
+
+===============================================================
+EXHIBIT 11
+CARR-001204 (Volume 1; custodian L. Tasker)
+===============================================================
+
+From: Lila Wren
+To: Lenore Tasker
+Date: 2022-04-12 01:33:08
+Subject: Rail pawl bench numbers
+Message-ID: <7f3e1c.0412@mail.carrowmere.example>
+Attachments: none
+
+Lenore,
+
+You wanted the bench count on the Quillon rail pawl as soon as I had it. Obadiah rang me from the lab just now. We put ten on the rig. 3 of 10 pawls cracked before 6,000 cycles against a 15,000 requirment. The other seven are still going. The cracks all start at the root of the tooth, which makes me think heat treatment and not the pattern.
+
+For comparison, the last Hestrel lot went past 40,000 without a mark.
+
+I would not release this. I can get Quillon on the phone about their tempering and have a second lot on the rig in about three weeks.
+
+Obadiah will write it up as LT-0417 when the rest have finished.
+
+Lila
+
+
+===============================================================
+EXHIBIT 12
+CARR-004410 (Volume 2; custodian L. Wren)
+===============================================================
+
+From: Lila Wren
+To: Lenore Tasker
+Date: 2022-04-12 01:33:08
+Subject: Rail pawl bench numbers
+Message-ID: <7f3e1c.0412@mail.carrowmere.example>
+Attachments: none
+
+Lenore,
+
+You wanted the bench count on the Quillon rail pawl as soon as I had it. Obadiah rang me from the lab just now. We put ten on the rig. 3 of 10 pawls cracked before 6,000 cycles against a 15,000 requirment. The other seven are still going. The cracks all start at the root of the tooth, which makes me think heat treatment and not the pattern.
+
+For comparison, the last Hestrel lot went past 40,000 without a mark.
+
+I would not release this. I can get Quillon on the phone about their tempering and have a second lot on the rig in about three weeks.
+
+Obadiah will write it up as LT-0417 when the rest have finished.
+
+Lila
+
+
+==============================================================
+EXHIBIT 13
+Quillon Castings letter
+CARR-003318 to CARR-003319 (Volume 2)
+==============================================================
+
+[CARR-003318]
+QUILLON CASTINGS LTD
+Foundry Lane, Ballycorrin
+
+Ms L. Tasker
+Carrowmere Medical Systems, Inc.
+Bellhaven, Westmark
+
+Date: 07/12/2022
+Our ref: QC/BH/0731
+
+Dear Ms Tasker,
+
+Aurelle side rail pawl, your item 40-7716
+
+Thank you for your continued custom. I write to follow up on several open matters on this part, some commercial and some technical, and I hope you will forgive my putting them all in one letter.
+
+First, pricing. We are able to hold the present price of $1.27 for a further two quarters provided the monthly call-off does not fall below 2,400 pieces. Our alloy surcharge is reviewed quarterly and we do not at present expect to apply one.
+
+Secondly, packaging. Your goods-in team have asked for smaller cartons. We can do 250 to a carton instead of 500 at no charge from the next despatch. The pallet label will carry both part numbers until you tell us otherwise. The four cartons from the September despatch that were short by a layer have been credited, and I enclose the note. Mr Imrie was kind enough to go through the count with me when I was last in Bellhaven, and I agree with his figures.
+
+[CARR-003319]
+Thirdly, heat treatment. We have looked again at our furnace charts for this part. For a number of lots the tempering stage was run at the low end of the range or somewhat below it. Pawls from those lots may be harder and more brittle than intended and may be liable to crack at the tooth root under repeated load. We cannot say with certainty which cartons are affected, and we recommend that you quarantine stock on hand and consider whether pawls already fitted should be inspected.
+
+We have since fitted a second thermocouple and changed the chart sign-off, and we are satisfied that current production is within range.
+
+Lastly, our works will close for two weeks and orders for January delivery should reach us in good time.
+
+Yours sincerely,
+Fergal Dunmorrow
+Commercial Manager
+
+
+==============================================================
+EXHIBIT 14
+Declaration of Ambrose Kettering
+Signed February 12, 2025. Not yet filed.
+==============================================================
+
+1. I am over eighteen and make this declaration in support of the plaintiff in this case. I make it on personal knowledge except where I say otherwise.
+
+2. I live in Tillbrook, Westmark, and work for a veterinary hospital.
+
+3. I was Customer Care Manager at Carrowmere Medical Systems, Inc. in Bellhaven from the spring of 2022 until January 2024.
+
+4. My department received calls and e-mails from hospitals and nursing homes about Carrowmere products. Each was entered as a ticket in the Customer Care system. Gideon Pohl, who worked for me, prepared counts and lists of tickets when managers asked for them.
+
+5. During the summer and fall of 2022 we received calls about side rails on Aurelle 400 beds that had let go or would not stay up. Before that summer I do not recall that rails were a regular subject of calls, although I had not been there long.
+
+6. Hospitals were told to check that the latch was fully engaged and to call again if there was another problem.
+
+7. In mid-April 2022, shortly before the new pawls went onto the production line, there was a conference call about several operational subjects. Mr. Brisco, the President, was told that some of the new pawls had failed testing in the lab. He said to go ahead.
+
+8. I was a participant in that call. Lenore Tasker and Lila Wren were also participants.
+
+9. I left Carrowmere when my position was combined with another in a reorganization. I have no claim against the company and no interest in the outcome of this case.
+
+10. I have not been paid for this declaration.
+
+I declare under penalty of perjury under the laws of Westmark that the foregoing is true and correct.
+
+Signed February 12, 2025
+Ambrose J. Kettering
+
+==============================================================
+EXHIBIT 15
+Deposition of Ambrose Kettering, April 9, 2025 (excerpts)
+Examination by Mr. Penhallow. Mr. Lindqvist appearing for plaintiff.
+==============================================================
+
+Page 11
+ 1  Q. Good morning, Mr. Kettering. Could you give your full name?
+ 2  A. Ambrose John Kettering.
+ 3  Q. You understand that you are under oath today just as you would be
+ 4     in court?
+ 5  A. I do.
+ 6  Q. Are you taking anything that would affect your memory?
+ 7  A. Only for blood pressure. It does not affect my memory.
+ 8  Q. How did you prepare for today?
+ 9  A. I read my declaration again. I had a call with Mr. Lindqvist about
+10     where to park.
+11  Q. Where do you work now?
+12  A. I run the front desk operation at a veterinary hospital in
+13     Tillbrook. I have been there a little over a year.
+14  Q. And before that you were at Carrowmere?
+15  A. Yes. Customer Care Manager. I had the ticket desk, six people, and
+16     the returns room.
+17  Q. Who did you report to?
+18  A. To Ms. Tasker by the end. There was a gap at the start when nobody
+19     was quite sure.
+20  Q. When you left, was it on good terms?
+21  A. I thought so. There was a reorganization and my job was put
+22     together with another one. I was not thrilled. I am not suing
+23     anybody.
+24  Q. Did you sign a severance agreement?
+25  A. Yes. I got ten weeks.
+
+Page 12
+ 1  Q. I want to ask about the ticket system. How did a complaint become a
+ 2     ticket?
+ 3  A. Phone or e-mail. The person who took it opened a ticket. If
+ 4     somebody called and then also e-mailed, you could get two tickets.
+ 5     We tried to link them but it was not always done.
+ 6  Q. So the number of tickets is not the number of events?
+ 7  A. No. It never was. Gideon would clean it up if somebody asked for a
+ 8     real count.
+
+[pages omitted]
+
+Page 29
+ 1  Q. What reports did your group produce?
+ 2  A. A weekly count, which nobody read, and a quarterly summary that
+ 3     went to Lenore. The summary was one page. Gideon did the numbers
+ 4     and I wrote the sentences.
+ 5  Q. How were the tickets sorted?
+ 6  A. By product, then by a code. Rails, casters, pendant, mattress,
+ 7     electrical, paper. Paper was manuals and certificates. Paper was
+ 8     the biggest one for the 300 series.
+ 9  Q. Was there a code for a safety issue?
+10  A. There was a box you could tick for injury. People ticked it for all
+11     sorts of things. We had one ticked because a delivery driver hurt
+12     his back.
+13  Q. Who decided what kit or part to send to a hospital?
+14  A. The desk did. There was a chart. If it was a rail that would not
+15     stay up, you sent the latch kit, and if it was a caster you sent
+16     lubricant first and a caster second. If they called a third time it
+17     came to me.
+18  Q. Did Quality see the tickets?
+19  A. They had access. I do not know how often they looked. Thessaly's
+20     people came over once a quarter and we gave them coffee.
+21  Q. Did you ever recommend that hospitals be told about the rails in
+22     writing?
+23  A. I asked what we should say. I would not call that a recommendation.
+24     The answer was to use the card.
+
+[pages omitted]
+
+Page 58
+ 1  Q. Let me turn to paragraph 7 of the declaration. You refer to a
+ 2     conference call in mid-April 2022. Do you have a note of it?
+ 3  A. No.
+ 4  Q. A calendar entry?
+ 5  A. I looked at my own things. I have nothing from the company.
+ 6  Q. How sure are you about April?
+ 7  A. It was spring. I had not been there long. It was around when the
+ 8     new part was going in, or so I was told.
+ 9  Q. Who was on the call?
+10  A. Lenore, Lila Wren, somebody from purchasing. Mr. Brisco was going
+11     to join, was my understanding. People were coming on and dropping
+12     off.
+13  Q. How long was it scheduled for?
+14  A. An hour, I think. We started with my thing.
+15  Q. What was your thing?
+16  A. The phone tree. We had callers from hospitals waiting eleven or
+17     twelve minutes, and I wanted two more people on the early shift and
+18     a menu that did not send everybody to parts. I had a slide. Lenore
+19     wanted to know if we could borrow someone from shipping, and I said
+20     that the last time we did that it was a disaster, because he told a
+21     hospital in Corvane that we did not make beds. So we went round on
+22     that for quite a while. I was on for that part. Then the desk rang
+23     me about a truck that had gone to the wrong dock and I hopped off
+24     to deal with it, and they went on to the lab things and whatever
+25     else was on the list.
+
+Page 59
+ 1  Q. Did you get your two people?
+ 2  A. I got one. In August.
+ 3  Q. Did you go back on?
+ 4  A. No, the truck took the rest of the morning. The driver had a
+ 5     refrigerated load for somebody else as well.
+ 6  Q. Paragraph 7 says that Mr. Brisco was told some pawls had failed
+ 7     testing and that he said to go ahead. Where does that come from?
+ 8  A. That is what happened.
+ 9  Q. I am asking how you know it.
+10  A. Lila told me. The next day, or that week. In the canteen. And it
+11     was generally known. People talked about it.
+12  Q. Did Mr. Brisco ever say anything to you about the pawl?
+13  A. To me directly? No. He said hello to me twice in two years.
+14  MR. LINDQVIST: Objection, move to strike the last part as non-
+15     responsive. I withdraw that. He is my witness. Go ahead.
+16  Q. Did you ever see a document that showed Mr. Brisco had been told
+17     about a failed test?
+18  A. No. I would not have been sent that.
+19  Q. Who wrote the first draft of the declaration?
+20  A. The lawyers did, from a phone call with me. I read it and I signed
+21     it.
+22  Q. Did you change anything?
+23  A. The spelling of Bellhaven, and my job title.
+
+[pages omitted]
+
+Page 71
+ 1  Q. In the fall of 2022 did you see e-mails between Mr. Pohl and Ms.
+ 2     Tasker about rail tickets?
+ 3  A. I was copied on some. Gideon copied me on anything that had a
+ 4     number in it.
+ 5  Q. Do you recall one in October?
+ 6  A. There was one where he gave her the count and she wrote back. I
+ 7     remember it because my team wanted to know what to tell the
+ 8     hospitals.
+ 9  Q. What did you tell the hospitals?
+10  A. We had a script. Check the latch is fully home, tug the rail, call
+11     us if it does it again.
+12  Q. Do you still have the script?
+13  A. No. It was a laminated card. It was yellow.
+
+
+==============================================================
+EXHIBIT 16
+Deposition of Lila Wren, February 18, 2025 (excerpts)
+Examination by Ms. Kincaid. Mr. Penhallow appearing for defendant.
+==============================================================
+
+Page 18
+ 1  Q. What was your position at Carrowmere in April 2022?
+ 2  A. Reliability Engineer. I was the only one. I had one technician,
+ 3     Obadiah Finch, and half of an intern.
+ 4  Q. What did the lab do?
+ 5  A. Cycle testing mostly. Rails, casters, the head section. You put a
+ 6     part on a rig and open and close it until it breaks or you run out
+ 7     of patience.
+ 8  Q. What is the requirement for a rail pawl?
+ 9  A. Fifteen thousand cycles without a crack. It is in the test plan. It
+10     is supposed to be about ten years of ordinary use with some margin.
+11  Q. Who decided that number?
+12  A. It was there before me.
+13  Q. And who did you report to?
+14  A. To Ms. Tasker, our vice president. Dotted line to Thessaly
+15     Marchetti in Quality.
+16  Q. Did you have any say in whether a change was released?
+17  A. I could give an opinion. I did not have a button.
+
+[pages omitted]
+
+Page 24
+ 1  Q. Tell me how a cycle test on a latch pawl works.
+ 2  A. We bolt a section of rail to a steel frame. A cylinder raises it,
+ 3     lets it latch, puts a load on it, unlatches it and drops it. That
+ 4     is one cycle. There is a counter on the frame, and each station has
+ 5     its own switch, so that if one pawl goes the others carry on.
+ 6  Q. How many stations?
+ 7  A. Ten. Two of them stuck in damp weather.
+ 8  Q. How long does a test to fifteen thousand cycles take?
+ 9  A. Around three days if nothing goes wrong, because we did not run it
+10     overnight. The people next door complained about the noise. Obadiah
+11     liked the evenings, when he could hear himself think, and he would
+12     stay until somebody told him to go home.
+13  Q. Did you choose which parts were tested?
+14  A. Usually. I would take them out of the carton myself if I was there.
+15     I didn't like suppliers handing me the ones they wanted tested.
+16  Q. Was there a written test plan for each job?
+17  A. There was one plan for each kind of part. The request form just
+18     gave the item number and how many pieces. If I wanted something
+19     different I wrote it on the form.
+20  Q. What happened to the parts afterwards?
+21  A. If they passed, they went in the scrap bin. If they failed, they
+22     were supposed to be kept until somebody signed the disposition
+23     sheet. In practice they lived in Obadiah's bench.
+24  Q. For how long?
+25  A. Until the drawer was full. I once found a caster in there from
+
+Page 25
+ 1     before I was hired.
+
+[pages omitted]
+
+Page 33
+ 1  Q. I have handed you what was marked Wren Exhibit 6, CARR-001204. Do
+ 2     you recognize it?
+ 3  A. Yes. That is an e-mail from me to Lenore about the bench numbers on
+ 4     the Quillon pawl.
+ 5  Q. When did you send it?
+ 6  A. Whatever the e-mail says. I would not remember.
+ 7  Q. Were you present for the test?
+ 8  A. No. Obadiah ran it. I had gone home. He called me with the count
+ 9     and I typed it up.
+10  Q. So the count of three out of ten came from Mr. Finch?
+11  A. By phone, yes. I looked at the broken ones later that week. I did
+12     not see them break and I did not read the counter.
+13  Q. Was a report written?
+14  A. LT-0417. Obadiah wrote those. He was very careful, he photographed
+15     everything. It would have the counter readings, the date and time
+16     of each one, the photographs, and what was done with the pieces.
+17  Q. Have you seen it since you left?
+18  A. No. I assumed you had it.
+19  Q. Did Ms. Tasker answer your e-mail?
+20  A. I believe she did. I don't have it. It was short, I remember that.
+21     I was annoyed.
+22  Q. What did it say?
+23  A. I would rather you found it than have me guess.
+24  Q. Did you speak with her about it afterwards?
+25  A. We talked most days. I said I still didn't like it. She said that
+
+Page 34
+ 1     she had heard me.
+
+[pages omitted]
+
+Page 46
+ 1  Q. Did you ever discuss the pawl test with Mr. Brisco?
+ 2  A. No.
+ 3  Q. Were you ever on a call with him where it came up?
+ 4  A. I was never on a call with Mr. Brisco about the latch. I presented
+ 5     to him once, about a new environmental chamber. He asked what it
+ 6     cost.
+ 7  Q. Do you know of anyone else who told him?
+ 8  A. I don't know what other people told him.
+ 9  Q. Did you tell anyone at Carrowmere that Mr. Brisco knew?
+10  A. I may have said that somebody ought to tell him. That is a
+11     different thing.
+12  Q. Did you know Mr. Kettering?
+13  A. Yes, from Customer Care. Nice man. We had lunch sometimes. He
+14     started after the pawl went in, I think, or around then. I couldn't
+15     give you a date.
+16  Q. Why did you leave the company?
+17  A. My husband's job moved to Orrin Falls. I left in March 2023. It had
+18     nothing to do with this.
+
+
+==============================================================
+EXHIBIT 17
+Procedure QP-07, Engineering Changes, revision 9
+CARR-000640 to CARR-000652 (Volume 1; selected sections)
+Effective September 1, 2021
+==============================================================
+
+1.0 Purpose. This procedure describes how changes to released products, parts, drawings and suppliers are proposed, reviewed, approved and recorded. It applies to every product made at Bellhaven. It does not apply to buildings, vehicles or office equipment, although the Change Board may look at those as a convenience.
+
+2.0 Definitions.
+2.1 Engineering Change Order (ECO): the record in the change control system that describes a change and carries its approval.
+2.2 Class I: a change that alters the intended use, the labeling claims or the safety classification of a product.
+2.3 Class II: a change to the dimensions, tolerances or performance requirement of a released part or assembly.
+2.4 Class III: a change of source, process or material that the released drawing already permits, with no change to dimensions or performance requirement.
+2.5 Effectivity: the serial number, lot or date from which a change is used in production.
+
+3.0 Who approves.
+3.1 Class I changes are approved by the President, the Vice President, Quality and the Vice President, Regulatory.
+3.2 Class II changes are approved by the Director of Plant Operations and the Vice President, Quality.
+3.3 Class III changes are approved by the Director of Plant Operations alone.
+3.4 Approval is given in the change control system under the approver's own network ID. A show of hands at a meeting is not approval.
+
+4.0 Change Board.
+4.1 The Change Board meets monthly. It discusses open ECOs and makes a recommendation. It has no power to release a change.
+4.2 Document Control keeps the minutes. A draft goes out the day after the meeting. Final minutes are issued after corrections and are stored with the ECOs to which they relate.
+4.3 The standing invitation list is the President, the Director of Plant Operations, the Vice President, Quality, Purchasing, and the line supervisors. Not everyone comes to every meeting.
+
+5.0 Notices.
+5.1 On release, the system sends a NOTIFY message to every name on the routing list.
+5.2 A person who receives a NOTIFY closes it once it has been read. Closing it records that the message was opened. It is not a review and it is not an approval.
+5.3 A NOTIFY that has not been closed in ten working days is sent again.
+
+6.0 Supplier samples. Purchasing may buy trial quantities from a supplier that is not on the approved list. Trial material is kept in the blue cage and may not be used in beds that will be shipped.
+
+7.0 Limits of this procedure.
+7.1 The Director of Plant Operations applies this procedure as it is written. The Director may not waive it, vary it or approve an exception to it.
+7.2 This procedure, the company's sourcing policy and the product safety policy are set and changed only by the President and the Vice Presidents acting together.
+7.3 The Director may commit the company to purchases of up to $150,000 a year for any one item. Anything higher goes to the President.
+
+8.0 Records. ECO records are kept for the life of the product plus ten years. Lab reports relied on for a change are kept with the ECO.
+
+9.0 Effectivity changes. Document Control may move the starting serial number forward to use up existing stock, and records the new number in the system. The printed form is not reissued.
+
+
+==============================================================
+EXHIBIT 18
+Change Board minutes, April 11, 2022
+CARR-007122 to CARR-007126 (Volume 3; pages 007122 to 007124 reproduced)
+==============================================================
+
+[CARR-007122]
+FINAL, issued 25 April 2022
+Change Board, Bellhaven, large conference room
+Monday, April 11, 2022, 2:00 p.m. to 3:10 p.m.
+
+Present: L. Tasker (chair), C. Adeyemi-Holt, S. Imrie, R. Quint (notes)
+By phone for items 1 to 3: T. Marchetti
+Apologies: H. Brisco (distributor conference, Dunfallon, 10 to 13 April)
+
+Changes from the draft of 12 April: attendance (S. Imrie); wording of items 3 and 4 (L. Tasker); eyewash station added (T. Marchetti).
+
+1. Minutes of March 14. Agreed.
+
+2. ECO-22-0409, mattress strap color. Marketing want slate, not navy. No cost effect. Recommended.
+
+[CARR-007123]
+3. ECO-22-0412, plant signage and floor marking. Imrie showed the layout. The forklift route moves to the north door. LT content for it to go ahead and wants it done before the insurer's visit. Imrie to ask the painters whether they can do it on a Saturday. Marchetti asked that the eyewash station stay visible from the aisle. Marchetti left the call.
+
+4. ECO-22-0417, rail pawl, Hestrel to Quillon. Corinne went through the numbers. $3.18 against $1.27, four a bed. There are about 480 beds' worth of Hestrel pawls in the building, some of which have to be held back for service kits. Class III. Board recommends. Release is LT's in the system as usual. LT said that she would look at it tonight once she had Lila's bench count.
+
+5. ECO-22-0422, caster brake pedal. Sent back. The drawing and the sample do not agree. Imrie to take it up with the supplier, who has moved offices and is not answering the old number.
+
+[CARR-007124]
+6. Any other business. Reminder about badge photos. The vending machine on the mezzanine is still taking money. Canteen refit starts on May 30 and there will be sandwiches in the training room.
+
+Next meeting: Monday, May 9.
+RQ
+
+
+==============================================================
+EXHIBIT 19
+Change control system activity report
+CARR-007099 to CARR-007121 (Volume 3; pages 007099 to 007102 reproduced)
+==============================================================
+
+[CARR-007099]
+Report: ACTIVITY BY ECO, 01-Mar-2022 to 31-May-2022
+Run 14-Feb-2023 10:22 by rquint
+Fields: date, time, user, action, note
+
+ECO-22-0409  Mattress strap color
+07-Mar-2022  09:14:02  RQUINT     CREATE
+11-Apr-2022  15:20:37  RQUINT     BOARD-RECOMMEND
+11-Apr-2022  16:02:11  LBOYD      APPROVE            Class III, 1 of 1
+11-Apr-2022  16:02:12  SYSTEM     RELEASED
+
+ECO-22-0412  Plant signage
+14-Mar-2022  13:40:55  SIMRIE     CREATE
+11-Apr-2022  15:22:08  RQUINT     BOARD-RECOMMEND
+11-Apr-2022  16:03:40  LBOYD      APPROVE            Facilities, 1 of 1
+11-Apr-2022  16:03:41  SYSTEM     RELEASED
+
+ECO-22-0417  Rail pawl 40-7716, source change
+28-Mar-2022  10:12:19  RQUINT     CREATE             for CADEYEMI
+28-Mar-2022  10:31:44  CADEYEMI   ATTACH             Quillon quotation 22-Mar
+06-Apr-2022  15:47:30  CADEYEMI   EDIT               effectivity A4-22-08700
+11-Apr-2022  15:26:03  RQUINT     BOARD-RECOMMEND
+
+[CARR-007100]
+11-Apr-2022  21:05:44  LBOYD      APPROVE            Class III, 1 of 1; remote session
+11-Apr-2022  21:05:45  SYSTEM     RELEASED
+11-Apr-2022  21:05:46  SYSTEM     NOTIFY             TMARCHETTI, LWREN, SIMRIE, CADEYEMI
+12-Apr-2022  07:02:15  SIMRIE     NOTIFY-CLOSED
+12-Apr-2022  08:14:20  TMARCHETTI NOTIFY-CLOSED
+12-Apr-2022  08:51:09  LWREN      NOTIFY-CLOSED
+12-Apr-2022  09:30:27  CADEYEMI   NOTIFY-CLOSED
+12-Apr-2022  12:10:33  RQUINT     PRINT
+25-Apr-2022  14:18:52  RQUINT     ATTACH             Board minutes, final
+26-Apr-2022  11:38:06  RQUINT     EDIT               effectivity A4-22-08700 to A4-22-08790, Hestrel stock used through 08789
+03-May-2022  09:05:12  RQUINT     CLOSE              first Quillon build 08790 confirmed by S. Imrie
+
+ECO-22-0422  Caster brake pedal
+30-Mar-2022  11:26:47  SIMRIE     CREATE
+11-Apr-2022  15:27:50  RQUINT     BOARD-RETURN       drawing and sample differ
+19-May-2022  10:09:31  SIMRIE     EDIT               new drawing, revision D
+
+[CARR-007101]
+Report settings
+Sort: ECO, then time. Deleted entries shown: none. Clock: plant server, local time. Bellhaven keeps US Central time (UTC minus 6 hours in winter, UTC minus 5 hours from the second Sunday in March to the first Sunday in November). User names are network IDs as first issued. Attachments are listed by title only and are held in the document vault.
+
+[CARR-007102]
+ECO-22-0425  Carton label font
+04-Apr-2022  08:33:26  CADEYEMI   CREATE
+09-May-2022  15:41:18  RQUINT     BOARD-RECOMMEND
+09-May-2022  17:12:54  LBOYD      APPROVE            Class III, 1 of 1
+09-May-2022  17:12:55  SYSTEM     RELEASED
+
+
+==============================================================
+EXHIBIT 20
+April 2022 e-mails from Volume 3
+==============================================================
+
+(a) CARR-007203 to CARR-007204 (custodian R. Quint)
+
+From: Lenore Tasker
+To: Rafferty Quint
+Date: 2022-04-12 13:47:21
+Subject: FW: Rail pawl bench numbers
+Attachments: none
+
+Raff, for the 0417 folder. LT
+
+Forwarded message
+From: Lila Wren
+To: Lenore Tasker
+Date: 2022-04-12 01:33:08
+Subject: Rail pawl bench numbers
+Message-ID: <7f3e1c.0412@mail.carrowmere.example>
+
+Lenore,
+
+You wanted the bench count on the Quillon rail pawl as soon as I had it. Obadiah rang me from the lab just now. We put ten on the rig. 3 of 10 pawls cracked before 6,000 cycles against a 15,000 requirment. The other seven are still going. The cracks all start at the root of the tooth, which makes me think heat treatment and not the pattern.
+
+For comparison, the last Hestrel lot went past 40,000 without a mark.
+
+I would not release this. I can get Quillon on the phone about their tempering and have a second lot on the rig in about three weeks.
+
+Obadiah will write it up as LT-0417 when the rest have finished.
+
+Lila
+
+(b) CARR-007205 to CARR-007206 (custodian L. Tasker)
+
+From: Lenore Tasker
+To: Lila Wren
+Date: 2022-04-12 01:52:40
+Subject: RE: Rail pawl bench numbers
+Attachments: none
+
+Lila, I have read it. Three out of ten is not what I hoped for. The stock position is what it is and Corinne has already told Hestrel. I am going to release it and we will watch the field. Talk tomorrow. Please don't let Obadiah stay on past ten again, payroll has been after me.
+
+L.
+
+[CARR-007206 is the end of the same message and carries only the standard confidentiality footer.]
+
+(c) CARR-007309 to CARR-007310 (custodian L. Tasker)
+
+From: Obadiah Finch
+To: Lenore Tasker; Lila Wren
+Date: 2022-04-14 15:20:16
+Subject: LT-0417
+
+Ms. Tasker, Lila,
+
+LT-0417 is finished. The photographs are at the back and the last page is the disposition sheet, which one of you needs to initial. I have the ten pieces in a bag in the second drawer of my bench until somebody tells me what to do with them.
+
+Two other things while I am writing. The rig is booked for the caster job from Monday until the 22nd, so nothing else can go on until then unless Mr. Imrie gives up his slot. And the compressor is making the noise again. I have put in a work order but the last one took five weeks.
+
+I am off on Friday the 29th.
+
+Obadiah Finch
+Reliability Laboratory
+
+[CARR-007310 carries the standard confidentiality footer.]
+
+
+==============================================================
+EXHIBIT 21
+Reliability lab request tracker, 2022
+CARR-007319 to CARR-007343 (Volume 3; extract from page 007324)
+Columns: number | item | requested by | technician | pieces | rig finished | report issued | pages | copies to
+==============================================================
+
+LT-0409 | Head section actuator, noise after 8,000 cycles | S. Imrie | O. Finch | 2 | 18-Mar | 22-Mar | 5 | Imrie, Wren
+LT-0410 | Caster, 5 inch, wet floor | L. Wren | O. Finch | 8 | 23-Mar | 28-Mar | 11 | Wren
+LT-0411 | Mattress strap buckle | R. Quint | intern | 20 | 24-Mar | 25-Mar | 2 | Quint
+LT-0412 | Foot board clip, repeat | L. Wren | O. Finch | 6 | 29-Mar | 01-Apr | 4 | Wren, Marchetti
+LT-0413 | IV pole socket, incoming check | C. Adeyemi-Holt | intern | 4 | 30-Mar | 30-Mar | 1 | Adeyemi-Holt
+LT-0414 | Not used
+LT-0415 | Caster brake pedal, new supplier | S. Imrie | O. Finch | 3 | 04-Apr | 06-Apr | 6 | Imrie
+LT-0416 | Night light lens | Marketing | intern | 12 | 05-Apr | 06-Apr | 2 | Quint
+LT-0417 | Rail pawl 40-7716, Quillon sample | L. Wren | O. Finch | 10 | 13-Apr | 14-Apr | 8 | Tasker, Wren
+LT-0418 | Caster, 5 inch, second supplier | L. Wren | O. Finch | 8 | 22-Apr | 27-Apr | 9 | Wren
+LT-0419 | Rail bumper, adhesive | S. Imrie | intern | 5 | 26-Apr | 27-Apr | 3 | Imrie
+LT-0420 | Head section actuator, replacement motor | S. Imrie | O. Finch | 2 | 05-May | 09-May | 5 | Imrie, Wren
+LT-0421 | Pendant cable strain relief | T. Marchetti | O. Finch | 10 | 11-May | 16-May | 7 | Marchetti, Wren
+
+Note at the foot of the page: reports are filed on the lab drive under the LT number. Paper copies with original photographs are kept in the gray cabinet for two years and then boxed.
+
+
+==============================================================
+EXHIBIT 22
+L. Tasker and H. Brisco e-mails, May 2022
+CARR-007344 to CARR-007346 (Volume 3)
+==============================================================
+
+[CARR-007344]
+From: Lenore Tasker
+To: Halvard Brisco
+Date: 2022-05-04 16:18:55
+Subject: Q2 cost pack
+Attachments: Q2_Cost_Pack_v2.xlsx
+
+Halvard,
+
+The Q2 pack is attached, ahead of the board call on the 12th. The short version is that we are $61,000 better than plan on material and $18,000 worse on freight, and I think freight will come back when the port sorts itself out.
+
+Tab 1 is the summary. Tabs 2 and 3 are steel and foam. Tab 4 is the rail pawl, which moved to Quillon while you were in Dunfallon. I signed that one off myself. It saves $1.91 apiece, and there is some background on the tab that you should look at before anyone on the board asks. Tabs 5 to 9 are smaller items. Tab 10 is the caster problem, which is not solved. Tab 11 is headcount.
+
+Usual password. Shout if it does not open on the tablet.
+
+Two other matters. The insurer's visit went well apart from the ladder. And I would like fifteen minutes about the vending contract, which I realize is not your favorite subject.
+
+Lenore
+
+[CARR-007345]
+SLIP SHEET
+File name: Q2_Cost_Pack_v2.xlsx
+Parent: CARR-007344
+File could not be opened for processing. Password required.
+
+[CARR-007346]
+From: Halvard Brisco
+To: Lenore Tasker
+Date: 2022-05-05 12:03:31
+Subject: Re: Q2 cost pack
+Attachments: none
+
+Thanks Lenore. Good numbers. I will go through the tabs at the weekend. Yes to fifteen minutes, Monday.
+
+H
+
+
+==============================================================
+EXHIBIT 23
+Weekly operations notes, week ending April 15, 2022
+CARR-007466 to CARR-007468 (Volume 3)
+==============================================================
+
+[CARR-007466]
+Bellhaven weekly operations notes
+Compiled by R. Quint from what people send in by Friday noon. Not minutes. Distribution: line supervisors, Purchasing, lab, Customer Care desk.
+
+Output. Line 1 shipped 212 against a plan of 220. Line 2 shipped 148 against 140. The short days on Line 1 were the wrong foam on Tuesday and the fire drill on Wednesday.
+
+People. Two starters on Line 2, both from the evening course at the technical college. Shipping is still one short. The Customer Care manager job is offered and accepted, start date to follow; until then please send anything urgent for the desk to Gideon.
+
+Safety. One first aid case, a cut thumb on a carton knife. The new knives with the retracting blade are in the tool crib. The north door route opens to forklifts on Monday. Walk on the green, not on the yellow.
+
+Purchasing. Steel is up again. Hestrel have been told that we are finishing with the rail pawl and are not happy. The Quillon first production cartons are due on the 21st. Corinne is away Thursday and Friday.
+
+[CARR-007467]
+Lab. Actuator noise report issued. Caster job goes on the rig from Monday until the 22nd. Rail pawl: 3 of 10 pawls cracked before 6,000 cycles against a 15,000 requirment (LW). The compressor is making the noise again. The small oven is out of use until the door seal comes.
+
+Engineering changes. Released this week: 0409 strap color, 0412 signage, 0417 rail pawl. Sent back: 0422 brake pedal.
+
+Regulatory. The annual file for the 300 series is with Thessaly's team. The new label for the 300 foot board can wait for next year's file. If a customer asks for a certificate, send the request to the shared mailbox and not to a person.
+
+Facilities. The canteen will close from May 30 for about five weeks. The training room will have sandwiches and a coffee machine. Please do not store bicycles in the chamber corridor. Someone has left a blue umbrella in the large conference room.
+
+[CARR-007468]
+Customer visits. A buying group from Orrin Falls is on site on the 27th. They will walk both lines and want to see a bed being tested. Please have the visitors' glasses washed.
+
+Social. The softball sign-up is on the board by the clock. We had nine last year and that is the minimum.
+
+Next notes: Friday, April 22.
+
+
+==============================================================
+EXHIBIT 24
+Personnel notices and roster extract
+CARR-007469 to CARR-007502 (Volume 3; Confidential; selected pages)
+==============================================================
+
+[CARR-007471]
+Notice to all staff, March 1, 2022
+Badge photographs. All badges issued before 2018 will be replaced by the end of June. Photographs are taken on Tuesdays between noon and 1:00 in the training room. If you have changed your name since your badge was issued, please bring something that shows it, and tell Human Resources whether you want your network ID changed as well. Most people leave it as it is, because the change control and payroll systems do not carry history across to a new ID.
+
+[CARR-007478]
+Notice to all staff, June 29, 2022
+Summer arrangements and other news.
+The plant will be closed on Monday, July 4. The last truck on Friday, July 1 leaves at 2:00 p.m. Please have paperwork at the dock by noon. Vacation requests for August should go to your supervisor by July 8, and requests for the week of August 15 will be drawn from a hat again, because eleven people have asked for it.
+The canteen refit is on schedule and should finish in the first week of July. Thank you for your patience with the sandwiches.
+At its meeting on June 28 the board of directors elected Lenore Tasker as Vice President, Operations, with effect from July 1. The post has been vacant since Martin Oxley retired in 2020, and Halvard has been covering its share of policy and sourcing decisions in the meantime. Lenore has been Director of Plant Operations since October 2019 and will keep responsibility for the plant until a new director is found. Please congratulate her.
+The parking area behind the paint shop will be resurfaced on July 9 and 10. Cars left there will be moved, and the company will not be responsible for mirrors.
+The company picnic is on September 17. Volunteers for the grill should speak to Sam Imrie.
+
+[CARR-007485]
+Notice to supervisors, October 31, 2022
+Clock change. The clocks go back one hour on Sunday, November 6. Supervisors on the Sunday shift should check that time cards show eight hours and not nine.
+
+[CARR-007498]
+Roster extract, Bellhaven, as at December 31, 2022
+Columns: name | network ID | start date | position on the date of the extract
+
+Adeyemi-Holt, Corinne | CADEYEMI | 11-Sep-2017 | Purchasing Manager
+Ashgrove, Prudence | PASHGROVE | 04-Feb-2019 | Associate General Counsel
+Brisco, Halvard | HBRISCO | 05-Jan-2015 | President and Chief Executive Officer
+Finch, Obadiah | OFINCH | 14-Aug-2006 | Laboratory Technician
+Imrie, Samuel | SIMRIE | 22-May-2011 | Line 2 Supervisor
+Kettering, Ambrose | AKETTERING | 16-May-2022 | Customer Care Manager
+Marchetti, Thessaly | TMARCHETTI | 08-Jul-2018 | Vice President, Quality
+Pohl, Gideon | GPOHL | 19-Oct-2020 | Customer Care Analyst
+Quint, Rafferty | RQUINT | 02-Mar-2009 | Document Control Lead
+Tasker, Lenore (formerly Boyd) | LBOYD | 03-Jun-2013 | Vice President, Operations
+Wren, Lila | LWREN | 27-Jan-2020 | Reliability Engineer
+
+
+==============================================================
+EXHIBIT 25
+Customer Care ticket log, Aurelle 400, June to December 2022
+CARR-007503 to CARR-007541 (Volume 3; rail and general tickets reproduced)
+Run by G. Pohl, January 9, 2023. "Received" is the day the ticket was opened.
+==============================================================
+
+C-1184 | Received 06-Jun-2022 | Serial A4-22-08640 | Tillbrook Community Hospital | Pendant cable frayed. Sent new pendant.
+C-1188 | Received 14-Jun-2022 | Serial A4-22-08655 | Harlan Ridge Nursing Center | Right rail dropped when a visitor leaned on it. No injury. Kit SK-210 sent.
+C-1193 | Received 22-Jun-2022 | Serial A4-22-08931 | Orrin Falls General | Right rail let go under patient's arm. Bruise. Kit SK-210 sent.
+C-1201 | Received 05-Jul-2022 | Serial A4-22-08731 | St. Brannoc's Rehabilitation | Left rail came unlatched during a bed move. No injury. Told to check that latch is fully home.
+C-1207 | Received 19-Jul-2022 | Serial A4-22-09466 | Orrin Falls General | Caster squeals. Sent lubricant.
+C-1214 | Received 02-Aug-2022 | Serial A4-22-09622 | Lake Pellam Medical Center | Phone. Left rail will not stay latched. Dropped twice while the nurse was trying it. Taken out of use. Kit sent.
+C-1215 | Received 03-Aug-2022 | Serial A4-22-09622 | Lake Pellam Medical Center | E-mail from biomedical department with photograph of the rail reported by phone yesterday. Added to file.
+C-1222 | Received 18-Aug-2022 | Serial A4-22-09987 | Tillbrook Community Hospital | Wants a second manual.
+C-1229 | Received 30-Aug-2022 | Serial A4-22-10149 | Harlan Ridge Nursing Center | Right rail stiff to raise and grinds. Holds when up. Sent lubricant.
+C-1236 | Received 12-Sep-2022 | Serial A4-22-10358 | Vessey County Hospital | Right rail fell open as patient was sitting up. No injury. Kit sent.
+C-1240 | Received 20-Sep-2022 | Serial A4-22-08774 | St. Brannoc's Rehabilitation | Rail unlatched itself, side not stated. Bed was being cleaned. Kit sent.
+C-1248 | Received 27-Sep-2022 | Serial A4-22-09843 | Lake Pellam Medical Center | Right rail released while patient was turning. Skin tear. Kit sent.
+C-1251 | Received 29-Sep-2022 | Serial A4-22-10358 | Vessey County Hospital | Same bed as C-1236 but the other side. Left rail let go on September 28 when an aide leaned on it. Kit sent.
+C-1260 | Received 11-Oct-2022 | Serial A4-22-10594 | Tillbrook Community Hospital | Paint chips on foot board. Photographs requested.
+C-1266 | Received 25-Oct-2022 | Serial A4-22-10767 | Corvane Veterans Home | Left rail let go during a transfer. Patient caught by staff. Kit sent.
+C-1271 | Received 08-Nov-2022 | Serial A4-22-09843 | Lake Pellam Medical Center | Risk manager asks what came of C-1248 and wants something in writing. Passed to GP.
+C-1274 | Received 10-Nov-2022 | Serial A4-22-10851 | Harlan Ridge Nursing Center | Night light out. Bulb sent.
+C-1279 | Received 17-Nov-2022 | Serial A4-22-09114 | St. Averil's Medical Center | Right rail released at about 6:20 a.m., patient fell, hip fracture. Passed to LT and Legal.
+C-1283 | Received 22-Nov-2022 | Serial A4-22-10917 | Vessey County Hospital | Right rail let go on November 15. No injury. Reported late because the charge nurse was on leave.
+C-1290 | Received 06-Dec-2022 | Serial A4-22-11438 | Corvane Veterans Home | Left rail will not stay up. Kit sent.
+C-1294 | Received 14-Dec-2022 | Serial A4-22-09466 | Orrin Falls General | Caster squeals again. New caster sent.
+
+
+==============================================================
+EXHIBIT 26
+October 2022 e-mails from Volume 3
+==============================================================
+
+(a) CARR-007542 to CARR-007543 (custodian L. Tasker)
+
+From: Lenore Tasker
+To: Gideon Pohl
+Cc: Ambrose Kettering
+Date: 2022-10-05 13:05:47
+Subject: RE: Rail tickets
+Attachments: none
+
+Gideon,
+
+Thank you. I know what this is. It is the Quillon pawl doing what Lila's rig said it would do in April. We stay on it until the January revision. I have looked at what it would cost to go back to Hestrel and I am not stopping the line for nine tickets.
+
+Keep sending kits when people ask. Do not send a general notice. If the number gets to twenty, come and see me.
+
+Lenore Tasker
+Vice President, Operations
+
+Original message
+From: Gideon Pohl
+To: Lenore Tasker
+Cc: Ambrose Kettering
+Date: 2022-10-04 20:12:09
+Subject: Rail tickets
+
+Lenore,
+
+You asked for the rail count for the quarterly summary. It is nine tickets since the start of June where the rail let go or would not stay up. I have left out the one at Harlan Ridge that is only stiff. I have not taken out doubles or looked at serial numbers. Nobody has been badly hurt. Two of them have marks.
+
+For the summary I also have forty-one tickets for casters, which is the real problem if you ask the hospitals.
+
+Gideon
+
+(b) CARR-007590 to CARR-007591 (custodian L. Tasker)
+
+From: Lenore Tasker
+To: Prudence Ashgrove
+Date: 2022-10-12 14:07:30
+Subject: Rail question
+Attachments: none
+
+Prudence,
+
+I need your advice on something before the budget meeting. We changed the rail latch pawl in the spring. I had a poor bench result in front of me when I released it, and since the summer hospitals have been calling about rails letting go. I have decided to stay with the part until January.
+
+Are we obliged to tell the hospitals, and what is our position if somebody is hurt before then? Please call me rather than write.
+
+Lenore
+
+[CARR-007591 carries the standard confidentiality footer.]
+
+
+==============================================================
+EXHIBIT 27
+Supplier correspondence register, fourth quarter 2022
+CARR-007592 to CARR-007611 (Volume 3; extract from pages 007601 to 007604)
+Kept by Purchasing. Columns: received | supplier | kind | subject | their reference | passed to
+==============================================================
+
+04-Oct-2022 | Pellam Foam | invoice query | short delivery in August | PF-20911 | C. Adeyemi-Holt
+11-Oct-2022 | Quillon Castings | e-mail | October call-off confirmed, 2,500 pieces | none | C. Adeyemi-Holt
+19-Oct-2022 | Marrick Steel | letter | price increase from January 1 | MS/22/118 | C. Adeyemi-Holt, L. Tasker
+27-Oct-2022 | Greel Casters | letter | new address and telephone number | none | S. Imrie
+02-Nov-2022 | Quillon Castings | credit query | four short cartons, September despatch | QC/BH/0702 | S. Imrie
+14-Nov-2022 | Pellam Foam | certificate | fire test, renewed | PF-CERT-9 | T. Marchetti
+18-Nov-2022 | Hestrel Precision | letter | final account and return of gauges | HP-3307 | C. Adeyemi-Holt
+29-Nov-2022 | Quillon Castings | visit | F. Dunmorrow on site, carton count with S. Imrie | none | S. Imrie
+01-Dec-2022 | Marrick Steel | e-mail | holiday closing dates | none | C. Adeyemi-Holt
+09-Dec-2022 | Quillon Castings | letter, 2 pp. | pricing, cartons, sundry | QC/BH/0731 | L. Tasker
+13-Dec-2022 | Greel Casters | sample | brake pedal, revision E | GC-55 | S. Imrie
+20-Dec-2022 | Pellam Foam | card | season's greetings | none | canteen notice board
+
+
+==============================================================
+EXHIBIT 28
+St. Averil's Medical Center equipment and event records
+SAMC-000031 to SAMC-000038 (subpoena production, November 2024)
+==============================================================
+
+[SAMC-000031] Equipment history, asset 40-1187
+Description: Aurelle 400 bed, serial A4-22-09114
+2022-06-08  Received, inspected, put into service, 4 East.
+2022-07-14  Moved to 4 West.
+2022-09-08  Latch on side rail replaced, left side. Reason: rail rattles, latch worn. Part: manufacturer's kit SK-210, pawl marked HP (Hestrel). Work order 22-6610. Technician D. Amory.
+2022-10-20  Annual electrical safety check. Passed. Rails raised and lowered, both sides, satisfactory.
+2022-11-17  Taken out of use after event 22-1117. Moved to locked cage, biomedical department.
+
+[SAMC-000034] Event report 22-1117
+Date and time: Thursday, November 17, 2022, 6:20 a.m.
+Location: 4 West, room 418, bed by the window
+Patient: O. Brandvik, 71, third day after surgery
+What happened: Patient was turning toward the right side of the bed, holding the right rail. The rail dropped. Patient went to the floor on her left hip. Call light was on. Nurse arrived within two minutes. Both rails had been checked at 4:00 a.m. rounds and were up.
+Told: attending physician 6:31; family 7:05; manufacturer by telephone 9:40.
+Completed by: R. Osei-Lund, RN
+
+[SAMC-000037] Biomedical examination, November 18, 2022
+Right rail latch: pawl in two pieces, broken across at the root of the tooth. Marked QC. No sign of misuse. Hinge and spring in order.
+Left rail latch: pawl whole, marked HP. Latches and holds under load.
+Broken pawl bagged and tagged 22-1117. Kept in the locked drawer in the biomedical office. Keys are held by the department manager and the risk manager. Photographs 1 to 9 on the department drive.
+D. Amory
+
+[SAMC-000038] Telephone note, risk manager, November 21, 2022
+Manufacturer called and asked for the bed back. Told them that it stays here until our insurer has seen it.
+
+[End of packet]

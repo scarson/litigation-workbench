@@ -1,0 +1,1277 @@
+FICTIONAL EXERCISE. Every party, person, place, court, statute, reporter and decision in this packet is invented. Nothing here describes a real company, case or dispute.
+
+PELLWORTH SENSING, INC. / DRENNICK LABS CORPORATION
+Working file: Grainlight Program, break fee demand
+Wexcombe & Dray LLP, matter 25-0417
+File pulled September 22, 2025
+
+INDEX OF EXHIBITS
+
+Ex. 1   Draft demand letter to Drennick, version 3 (September 19, 2025)
+Ex. 2   Co-Development Agreement, February 6, 2023 (excerpts)
+Ex. 3   Schedule B to the Agreement: Milestones and Dependencies
+Ex. 4   Schedule D to the Agreement: Officers and Representatives
+Ex. 5   Amendment No. 1, August 18, 2023
+Ex. 6   Drennick letter on Eastmarch office move, September 9, 2024
+Ex. 7   Amendment No. 2, November 12, 2024
+Ex. 8   Pellworth contribution ledger, Grainlight (printed September 16, 2025)
+Ex. 9   Emails on year-end close, December 2024
+Ex. 10  Joint Steering Committee minutes, February 20, 2025
+Ex. 11  Emails, March 12-14, 2025
+Ex. 12  Pellworth monthly program report, March 2025 (issued April 14, 2025)
+Ex. 13  Pellworth letter to Drennick, April 2, 2025, with courier receipt
+Ex. 14  Drennick Staffing Reports, March-August 2025
+Ex. 15  Emails, April 22-29, 2025
+Ex. 16  Email, C. Ashlar to D. Rill, May 8, 2025
+Ex. 17  Drennick staff bulletin, May 2025
+Ex. 18  Emails on trade show and label artwork, June 2025
+Ex. 19  Pellworth letter to Drennick, July 14, 2025
+Ex. 20  Pellworth front desk courier log, April-August 2025 (selected pages)
+Ex. 21  Drennick letter to Pellworth, August 11, 2025
+Ex. 22  Protocol Agreement, August 20, 2025
+Ex. 23  Drennick letter to Pellworth, August 28, 2025
+Ex. 24  Correspondence on executive meeting, August 25-September 5, 2025
+Ex. 25  Email, L. Farrow to N. Caldbeck, September 17, 2025
+Ex. 26  Authorities pulled by library staff (extracts)
+Ex. 27  Tallowmere Escrow quarterly statement, June 30, 2025
+Ex. 28  Joint Steering Committee minutes, May 22, 2025
+
+Bracketed numbers in letters, emails and minutes were added when the file was processed, for reference only.
+
+
+=====================================================================
+EXHIBIT 1
+Draft demand letter, version 3
+=====================================================================
+
+WEXCOMBE & DRAY LLP
+18 Assize Row, Port Maren, Calder
+
+DRAFT v3, J. Prill, September 19, 2025. Privileged until sent.
+
+By courier
+
+Perrin Oduya, General Counsel
+Drennick Labs Corporation
+2200 Saltmarsh Parkway, Suite 300
+Eastmarch, Calder
+
+Re: Grainlight Co-Development Agreement dated February 6, 2023
+
+Dear Ms. Oduya:
+
+1. We represent Pellworth Sensing, Inc. We write about the Co-Development Agreement between Pellworth and Drennick Labs Corporation dated February 6, 2023, as amended (the "Agreement"). Capitalized terms have the meanings the Agreement gives them.
+
+2. The Agreement joined two companies with different strengths. Pellworth makes the cartridges that detect mycotoxins in stored grain. Drennick makes the handheld reader, and the firmware that turns a color change on a cartridge into a number that an elevator operator can act on. Neither half is a product without the other. The parties called the combined product Grainlight.
+
+3. Pellworth funded Drennick's share of the work through scheduled Contributions and supplied cartridges for testing. Milestones 1 through 4 were met. Milestone 5, bench validation of the pre-production reader, was due on May 30, 2025. It has not been met.
+
+4. Drennick abandoned the Program on March 14, 2025. On that day its Chief Operating Officer, Tobias Renk, wrote that "[w]e are done with Grainlight," and Drennick then ceased all work for more than sixty consecutive days, which is Abandonment under Section 11.4 of the Agreement. Pellworth, which has performed every one of its own obligations, gave written notice of Abandonment on April 2, 2025; Drennick never responded, and the thirty-day cure period expired on May 2, 2025. Drennick does not seriously dispute the consequence. Its Vice President, Corwin Ashlar, agreed in writing on May 8, 2025 that "the break fee is triggered," and its Chief Executive Officer confirmed the point on August 28, 2025 by offering to pay $2,100,000. The law is equally clear: "[a] co-venturer that walks away from the common work owes the agreed price of its exit," Marsh Hollow Mills, Inc. v. Tarn Valley Growers, 88 Fict. 3d 412, 419 (Calder Ct. App. 2016), whatever complaints it may have about notice. Pellworth therefore terminates the Agreement and demands payment, within ten days, of the $4,800,000 Break Fee, with interest at 1.5% per month from March 14, 2025, failing which it will file suit in the Superior Court of Marrow County.
+
+5. The parties' chief executives have met as Section 15.2 requires. They did not resolve the matter.
+
+6. Please direct any reply to me and not to Pellworth. Please also confirm that Drennick is preserving documents that concern the Program, including time records, engineering notebooks, firmware build logs, and messages on personal devices used for work.
+
+7. This letter does not set out every fact or claim on which Pellworth may rely, and Pellworth reserves its rights.
+
+Sincerely,
+
+Nerys Caldbeck
+for Wexcombe & Dray LLP
+
+[JP note to NC: para 2 borrowed from the 2023 joint press release so they can hardly complain about it. Para 3 numbers left out on purpose.]
+
+
+=====================================================================
+EXHIBIT 2
+Co-Development Agreement, February 6, 2023 (excerpts)
+=====================================================================
+
+CO-DEVELOPMENT AGREEMENT
+
+This Agreement is made on February 6, 2023 between Pellworth Sensing, Inc., a Calder corporation ("Pellworth"), and Drennick Labs Corporation, a Calder corporation ("Drennick").
+
+Background
+
+Pellworth makes disposable cartridges that change color in the presence of certain grain toxins. Drennick designs optical instruments. They wish to develop one product that joins the two.
+
+ARTICLE 1. DEFINITIONS (selected)
+
+1.3 "Business Day" means a day other than a Saturday, a Sunday or a public holiday in Calder.
+
+1.5 "Budget" means the budget in Schedule C, as changed under this Agreement.
+
+1.6 "Contribution" means a payment by Pellworth toward Drennick's Program costs under Article 6.
+
+1.8 "Dependency" means an item that one party must supply to the other for the Program, as listed in Part 2 of Schedule B.
+
+1.11 "Escrow Materials" means the source code, build scripts, board layouts and calibration tables for the Reader, deposited under Section 8.5.
+
+1.14 "JSC" means the Joint Steering Committee described in Article 4.
+
+1.15 "Milestone" means an event listed in Part 1 of Schedule B.
+
+1.17 "Program" means the work described in Schedule A to develop the Grainlight handheld mycotoxin reader and cartridge.
+
+1.19 "Reader" means the handheld optical unit and its firmware.
+
+ARTICLE 4. GOVERNANCE
+
+4.1 The parties will form a JSC of three representatives from each of them. The JSC will meet at least once each quarter.
+
+4.2 The JSC may adjust the order of tasks within a Milestone, approve test protocols, reset Milestone dates by unanimous minute, and recommend changes to the Budget. It may not otherwise amend this Agreement, waive a right under it, or decide whether a party is in breach.
+
+4.3 Each party will appoint a Program Manager. Program Managers handle the daily work and prepare the JSC agenda.
+
+4.4 Minutes will be circulated within ten Business Days and are taken as correct unless a member objects at the next meeting.
+
+ARTICLE 5. PRODUCT PLANNING
+
+5.1 The parties will sell Grainlight under one name. Pellworth will handle sales to elevators and mills. Drennick will handle sales to laboratories.
+
+5.2 Each party will tell the other before it answers a customer's request for a delivery date.
+
+5.3 A change to the product that would raise the unit cost of the Reader by more than five percent, or of a cartridge by more than ten percent, needs the approval of the JSC.
+
+5.4 Until the first commercial sale, neither party will announce a price without the other's consent.
+
+ARTICLE 6. CONTRIBUTIONS AND COSTS
+
+6.1 Pellworth will pay the Contributions in the installments shown in the Budget, on Drennick's invoice.
+
+6.2 Each invoice is payable within thirty days after receipt.
+
+6.4 Pellworth may lend equipment to the Program. Loaned equipment stays Pellworth's property and its value is not a Contribution.
+
+6.5 Drennick will keep records sufficient to show how Contributions were spent, and will let Pellworth inspect them on ten Business Days' notice, not more than twice a year.
+
+6.7 Drennick will refund any part of a Contribution that was budgeted for tooling and not spent on tooling by the end of the calendar year in which it was paid.
+
+ARTICLE 7. PERFORMANCE
+
+7.1 Each party will use commercially reasonable efforts to meet the Milestones.
+
+7.2 Each party will supply the Dependencies for which it is responsible on or before the dates in Schedule B.
+
+7.4 Drennick will staff the Program with people who have the skills the work needs. Drennick may change individuals after telling Pellworth's Program Manager.
+
+7.5 If a party supplies a Dependency after its due date, each day from the day after the due date through the day of delivery is an "Excused Day" for the other party. An Excused Day extends any Milestone that needs the Dependency by one day, and the other party is not in default because of work it did not do on an Excused Day.
+
+7.6 Section 7.5 is a party's only remedy for a late Dependency that is delivered within ninety days after its due date.
+
+7.8 Each party will tell the other promptly if it expects to miss a date in Schedule B.
+
+ARTICLE 8. INTELLECTUAL PROPERTY AND LICENSES
+
+8.1 Each party keeps what it owned before the Program and what it develops alone.
+
+8.2 Drennick owns the Reader firmware. Pellworth owns the cartridge chemistry. Results that need both are owned jointly.
+
+8.3 Each party grants the other a license, for the term of this Agreement, to use its background technology for the Program.
+
+8.4 Step-In License. When Pellworth makes an election under Section 11.5(b), Drennick grants Pellworth a non-exclusive, royalty-bearing license to use, modify and build the Reader, including its firmware, to complete the Program and to sell Grainlight. The royalty is three percent of net sales. The license takes effect on the election and continues for as long as this Agreement is in force.
+
+8.5 Drennick will deposit the Escrow Materials with Tallowmere Escrow Services and update the deposit at least once each quarter.
+
+8.7 Neither party will file a patent application on a joint result without giving the other thirty days to comment.
+
+ARTICLE 9. PAYMENT TERMS
+
+9.1 All amounts are in dollars and exclude taxes.
+
+9.4 A party may not set off an amount it disputes in good faith against an amount it owes.
+
+9.6 Interest. An amount not paid when due bears interest at one and one-half percent (1.5%) per month from the day after its due date until it is paid.
+
+ARTICLE 10. CONFIDENTIALITY
+
+10.1 Each party will protect the other's confidential information as it protects its own, and with at least reasonable care.
+
+10.3 A party may disclose confidential information to its professional advisers, and to a court to the extent needed to enforce this Agreement, if it first asks for protective treatment.
+
+ARTICLE 11. ABANDONMENT
+
+11.1 The parties recognize that the Program cannot be finished by one of them without the technology of the other, and that a departure part way through would cause loss that is hard to measure.
+
+11.4 Abandonment. If a party ceases all work on the Program for sixty (60) consecutive days (an "Abandonment"), the other party may give it notice. If the party does not resume work within thirty days after the notice, it shall pay the other party a break fee of $4,800,000 (the "Break Fee").
+
+11.5 Election. When an Abandonment by Drennick is complete, Pellworth may, by written demand given by it or its counsel and while this Agreement is in force, elect either or both of the following:
+  (a) payment of the Break Fee, which is due thirty days after Drennick receives the demand; and
+  (b) the Step-In License under Section 8.4, with release of the Escrow Materials.
+Making an election does not terminate this Agreement.
+
+11.6 [Reserved]
+
+11.7 The Break Fee is a reasonable estimate of the loss that an Abandonment would cause and is not a penalty. Where the Break Fee is paid, it is the only money remedy for the Abandonment.
+
+ARTICLE 12. TERM AND TERMINATION
+
+12.1 This Agreement continues until the Program is complete, unless it is terminated earlier.
+
+12.2 Material breach. A party may terminate this Agreement by notice if the other commits a material breach and does not cure it within sixty days after notice describing the breach.
+
+12.3 Either party may terminate this Agreement by notice if the other becomes insolvent or makes an assignment for the benefit of creditors.
+
+12.4 The parties may terminate this Agreement at any time by a writing signed by an Authorized Officer of each.
+
+12.5 Effect. On termination for any reason, the licenses in Article 8 end, each party returns the other's confidential information and equipment, and the Escrow Materials are returned to Drennick. A party that terminates may recover its direct damages for any earlier breach. It may not afterward make an election under Section 11.5, and an election made in the same instrument as a notice of termination has no effect.
+
+12.6 Articles 9, 10, 15 and 17 survive termination.
+
+ARTICLE 13. INSURANCE AND LIABILITY
+
+13.1 Each party will carry commercial general liability cover of at least $2,000,000 per occurrence.
+
+13.3 Neither party is liable for lost profits, except for a breach of Article 10. This Section does not limit the Break Fee.
+
+ARTICLE 14. COMPLIANCE AND RECORDS
+
+14.1 Each party will follow the laws that apply to its part of the Program, including those on the storage and shipment of reference toxins.
+
+14.2 Reference toxins may be handled only by people who have completed the training in Schedule E. Each party will keep the training records for three years.
+
+14.3 Each party will keep engineering notebooks, test data and time records for the Program for five years after the work they describe.
+
+ARTICLE 15. DISPUTES
+
+15.1 The parties will first try to resolve a dispute through their Program Managers.
+
+15.2 If the Program Managers do not resolve it, either party may by written request refer the dispute to the chief executives, who will meet in person or by video at least once. An email is enough for this request. No proceeding may be started until that meeting has taken place and twenty-one days have passed since the request.
+
+15.4 A dispute not resolved under Section 15.2 will be finally decided by one arbitrator under the rules of the Eastmarch Commercial Arbitration Centre.
+
+15.5 Section 15.4 does not prevent a party from asking a court for urgent relief.
+
+ARTICLE 16. AUTHORITY AND CHANGES
+
+16.1 "Authorized Officer" has the meaning given in Schedule D.
+
+16.2 An amendment to this Agreement, a waiver of a right under it, or an agreement to suspend performance is effective only if it is in writing and signed by an Authorized Officer of the party to be bound.
+
+16.3 A statement by any person who is not an Authorized Officer does not bind a party as an agreement, acknowledgment of liability, or waiver, whatever title the person holds.
+
+ARTICLE 17. NOTICES
+
+17.1 A notice under this Agreement must be in writing and delivered by hand or by courier to the address in Section 17.2, or to another address that the recipient has designated under Section 17.3. It takes effect when it is received at that address. Email alone is not notice.
+
+17.2 Addresses for notice:
+  Pellworth: 75 Lanternworks Way, Port Maren, Calder. Attention: General Counsel.
+  Drennick: 410 Quillfeather Road, Eastmarch, Calder. Attention: General Counsel.
+
+17.3 A party may change its address by written notice to the other. The change takes effect ten days after the notice is received, or on a later date that it states.
+
+ARTICLE 18. GENERAL
+
+18.1 The law of Calder governs this Agreement.
+
+18.2 If part of this Agreement is unenforceable, the rest stands.
+
+18.4 Neither party may assign this Agreement without the other's consent, except to a buyer of substantially all of its business.
+
+18.5 The Schedules are part of this Agreement. If a Schedule conflicts with an Article, the Article controls.
+
+Signed:
+Marguerite Shawcross, Chief Executive Officer, for Pellworth Sensing, Inc.
+Alaric Venn, Chief Executive Officer, for Drennick Labs Corporation
+
+
+=====================================================================
+EXHIBIT 3
+Schedule B: Milestones and Dependencies
+(version approved by the JSC on December 5, 2024)
+=====================================================================
+
+PART 1. MILESTONES
+
+M1   Optical concept freeze                      June 30, 2023         met
+M2   First breadboard reader                     December 15, 2023     met
+M3   Cartridge and reader interface freeze       May 31, 2024          met
+M4   Alpha reader, ten units                     November 22, 2024     met
+M5   Bench validation of pre-production reader   May 30, 2025
+M6   Field trial, six elevators                  September 30, 2025
+M7   Release to manufacture                      January 30, 2026
+
+PART 2. DEPENDENCIES
+
+No.   Item                                       From         Due
+D-1   Reference toxin panel, set A               Pellworth    March 15, 2023
+D-2   Mechanical envelope drawing                Drennick     April 28, 2023
+D-3   Cartridge Lots 1-3                         Pellworth    November 6, 2023
+D-4   Interface control document                 Drennick     April 12, 2024
+D-5   Cartridge Lots 4-6                         Pellworth    August 30, 2024
+D-6   Loan of bench spectrometer                 Pellworth    September 16, 2024
+D-7   Cartridge Lot 7 (400 pcs, for M5)          Pellworth    March 3, 2025
+D-8   Alpha readers for chemistry group (4)      Drennick     March 21, 2025
+D-9   Cartridge Lot 8 (600 pcs, for M6)          Pellworth    June 2, 2025
+D-10  Elevator site agreements                   Pellworth    July 15, 2025
+
+PART 3. NOTES
+
+(a) A Dependency is delivered when it arrives at the receiving party's dock, complete in count. Later inspection does not change the delivery date unless the item is rejected in writing within ten Business Days.
+
+(b) Lot sizes include spares.
+
+(c) Cartridges ship cold (2 to 8 degrees Celsius). The receiving party will log the temperature strip on arrival.
+
+(d) D-6 is loaned under Section 6.4. Book value for insurance: $365,000.
+
+(e) Bench validation protocol BV-12 needs at least 320 cartridges from a single lot. Earlier lots may be used for fixture checks and training only.
+
+
+=====================================================================
+EXHIBIT 4
+Schedule D: Officers and Representatives
+=====================================================================
+
+1. Authorized Officers. For each party, the Authorized Officers are the persons who hold the offices of Chief Executive Officer, Chief Financial Officer and General Counsel. A person who holds one of those offices in an interim or acting capacity is an Authorized Officer while doing so. No other title qualifies.
+
+2. Program Managers. At signing, the Program Managers are Imogen Sallow for Pellworth and Hester Blakely for Drennick. A Program Manager may agree to move a task date within a Milestone by up to ten Business Days. A Program Manager may not suspend work, change a Milestone date, or change what a party owes.
+
+3. Technical leads. Each party may name technical leads for optics, firmware, chemistry and manufacturing. Technical leads exchange information. They have no authority over dates or money.
+
+4. Commercial contacts. Drennick's Vice President, Business Development and Pellworth's Director of Channel Sales are contacts for joint customer visits, pricing studies and trade shows. They may not make commitments under the Agreement.
+
+5. Either party may replace an individual by email to the other party's Program Manager. Replacing an individual does not change the authority that goes with the role.
+
+6. Out-of-hours contacts for cold-chain shipments are kept by the Program Managers and are not part of this Schedule.
+
+
+=====================================================================
+EXHIBIT 5
+Amendment No. 1, August 18, 2023
+=====================================================================
+
+AMENDMENT NO. 1 TO CO-DEVELOPMENT AGREEMENT
+
+The parties agree to the following changes, which take effect on August 18, 2023.
+
+1. Budget. The Budget in Schedule C is replaced by the version initialed by the parties' finance leads on August 11, 2023. The total of the scheduled Contributions does not change.
+
+2. Installment dates. The third installment moves from October 2, 2023 to November 1, 2023, to follow the new breadboard date. Drennick will invoice at least thirty days before each installment.
+
+3. Travel. Each party bears its own travel to JSC meetings. Travel to elevator sites for field trials is a Program cost, if approved in advance by both Program Managers. Economy fares only. Mileage is reimbursed at the lower of the two companies' rates.
+
+4. Publications. Either party may present non-confidential results at a technical meeting after giving the other fifteen Business Days to review the abstract. The parties approve the poster titled "Toward a Pocket Reader for Stored Corn" for the autumn Calder Grain Science meeting.
+
+5. Open source. Drennick will keep a list of open source components used in the Reader firmware and give it to Pellworth with each quarterly escrow deposit. Drennick will not add a component whose license would require the firmware to be published.
+
+6. Insurance certificates. Certificates under Article 13 will be exchanged each January. The minimum cover in Section 13.1 rises to $3,000,000 per occurrence from January 1, 2024.
+
+7. Invoicing and payment. Invoices will be sent to the accounts payable mailbox of the paying party with the Program code GL-23 in the subject line. Paper copies are no longer needed. Bank details may be changed only after a call to a known number. In Section 9.6, the words "one and one-half percent (1.5%) per month" are replaced with "six-tenths of one percent (0.6%) per month, simple interest,". Remittance advice will list each invoice paid.
+
+8. JSC quorum. Two representatives from each party are a quorum. A representative may attend by video.
+
+9. Disputes. Section 15.4 is deleted and replaced with: "A dispute not resolved under Section 15.2 will be decided by the Superior Court of Marrow County, Calder, whose jurisdiction is exclusive. Each party waives trial by jury." Section 15.5 is deleted.
+
+10. Shipping. Cartridges will travel in validated cold boxes supplied by Pellworth. Drennick will return empty boxes within ten Business Days.
+
+11. No other change. The rest of the Agreement continues as written.
+
+Signed August 18, 2023:
+Desmond Rill, Chief Financial Officer, for Pellworth Sensing, Inc.
+Alaric Venn, Chief Executive Officer, for Drennick Labs Corporation
+
+
+=====================================================================
+EXHIBIT 6
+Drennick letter on Eastmarch office move
+=====================================================================
+
+DRENNICK LABS CORPORATION
+
+September 9, 2024
+
+By courier
+
+Pellworth Sensing, Inc.
+75 Lanternworks Way, Port Maren, Calder
+Attention: General Counsel, with a copy to Imogen Sallow
+
+Our move to Saltmarsh
+
+[1] After eleven years on Quillfeather Road we have outgrown the building, and the ceiling over the optics lab has finally won its argument with the rain. We are moving to the Saltmarsh campus this month. This letter goes to all of our partners and main suppliers, so please forgive anything that does not apply to you.
+
+[2] Lab work stops at noon on Wednesday, September 18 and starts again on Monday, September 23. The optical benches need to settle for a few days before they are recalibrated. If you have samples in our cold store, they will travel in a monitored van and you do not need to collect them. Hester Blakely has the list.
+
+[3] Visitor parking is on the north side, off Tern Lane. Please do not use the bays marked for the bakery, whose owner is patient but not infinitely so. Reception will be on the third floor. Every visitor needs photo identification and closed shoes for the lab. The loading dock is at the rear and takes deliveries from 7:30 a.m. to 4:00 p.m.; anything that must stay cold should arrive before noon. The main telephone number is not changing. Direct lines will change, and people will send you theirs. From Monday, September 30, 2024, deliveries, invoices that still come on paper, and formal notices under any agreement with us should go to 2200 Saltmarsh Parkway, Suite 300, Eastmarch, the last of these marked for the General Counsel. The Quillfeather Road lease ends that day, and we have not arranged for mail to be forwarded after October 31, 2024.
+
+[4] We plan an open house on Thursday, October 17, from four o'clock. There will be tours of the new optics lab and something to eat. Please tell Hester if you are coming so that we can print badges.
+
+[5] Thank you for putting up with the disruption.
+
+Perrin Oduya
+General Counsel, on behalf of the Relocation Committee
+
+[Received stamp: PELLWORTH FRONT DESK, September 11, 2024. Handwritten: "IS - open house? 4 of us?"]
+
+
+=====================================================================
+EXHIBIT 7
+Amendment No. 2, November 12, 2024
+=====================================================================
+
+AMENDMENT NO. 2 TO CO-DEVELOPMENT AGREEMENT
+
+Background. The parties reviewed the Program after the interface freeze. Drennick asked that a reduced but continuing effort not be left in doubt under Article 11. Pellworth asked for a staffing commitment that can be measured. The parties also wish the Break Fee to follow the money actually put at risk.
+
+1. Milestones. The JSC will reset the dates for M5 and later Milestones, and the related Dependencies, at its December 2024 meeting and record them in Schedule B.
+
+2. Staffing Reports. By the tenth day of each month Drennick will send Pellworth a report of the full-time equivalents ("FTE") it assigned to the Program in each week of the month before (a "Staffing Report"). An FTE is forty hours of Program work in a week. Drennick may correct a Staffing Report within thirty days after sending it. A Staffing Report, as corrected, is conclusive between the parties unless it contains an obvious error.
+
+3. Abandonment. Section 11.4 is deleted and replaced with:
+
+  "11.4 Abandonment.
+  (a) An 'Abandonment' by Drennick is complete when (i) Drennick has assigned fewer than four FTE to the Program for ninety (90) consecutive days; (ii) Pellworth has then given notice that identifies the Staffing Reports it relies on (an 'Abandonment Notice'); and (iii) thirty days have passed after Drennick received the Abandonment Notice without Drennick delivering a Resumption Plan.
+  (b) Excused Days are left out of the ninety days, but do not interrupt them.
+  (c) An Abandonment Notice given before the ninety days have run has no effect. Pellworth may give another.
+  (d) The 'Break Fee' is thirty-five percent (35%) of Net Funded Contributions, and may not exceed $4,800,000.
+  (e) 'Net Funded Contributions' means the Contributions that Drennick has received in cash on or before the day it receives the Abandonment Notice, less every amount it has refunded to Pellworth under Section 6.7."
+
+4. Resumption Plan. Section 11.6 is replaced with:
+
+  "11.6 A 'Resumption Plan' is a written plan, signed by an Authorized Officer of Drennick, that (a) names at least four FTE who will work on the Program; (b) has all of them at work no later than forty-five days after Drennick received the Abandonment Notice; and (c) gives a new date for the next Milestone. A document that does not do each of these things is not a Resumption Plan."
+
+5. Sections 11.5 and 11.7 continue to apply, reading "Break Fee" and "Abandonment" as defined above.
+
+6. Escrow. Drennick will include calibration tables in each quarterly deposit, beginning with the deposit due December 31, 2024.
+
+7. Joint marketing. The parties will share one booth at the Prairie Grain Handlers Expo in June 2025 and split the cost equally.
+
+8. This Amendment controls over anything inconsistent in the Agreement or in Amendment No. 1. Otherwise both continue as written.
+
+Signed November 12, 2024:
+Marguerite Shawcross, Chief Executive Officer, for Pellworth Sensing, Inc.
+Perpetua Lind, Interim Chief Financial Officer, for Drennick Labs Corporation
+
+
+=====================================================================
+EXHIBIT 8
+Pellworth contribution ledger, Grainlight (GL-23)
+Printed September 16, 2025, B. Underhay
+=====================================================================
+
+Line  Date paid           Description                             Amount      Ref.
+ 1    March 1, 2023       Installment 1                       $1,500,000     W-0311
+ 2    July 3, 2023        Installment 2                       $1,245,000     W-0702
+ 3    November 1, 2023    Installment 3                       $1,262,500     W-1104
+ 4    February 15, 2024   Installment 4                       $1,810,000     W-0219
+ 5    June 14, 2024       Installment 5                       $1,587,500     W-0640
+ 6    September 16, 2024  Loan of bench spectrometer (D-6)      $365,000     JE-0918
+ 7    October 1, 2024     Installment 6                       $1,415,000     W-1007
+ 8    January 15, 2025    Installment 7                       $1,226,000     W-0122
+ 9    July 31, 2025       Installment 8                         $274,000     W-0733
+      TOTAL TO DATE                                          $10,685,000
+
+Notes
+
+(a) Payments are shown on the day the wire was confirmed received by Drennick's bank.
+
+(b) Line 6 was posted here so that the asset shows up in the Program total. Book value is from the fixed asset register.
+
+(c) This ledger shows money out. Account 4410 prints on a separate report.
+
+(d) Line 9 was approved in the May payment run and held for a missing purchase order number. It was released when the number was found. The balance of Installment 8 is on hold per D. Rill.
+
+(e) Pellworth's own costs (cartridge lots, staff, cold chain) are in GL-24.
+
+(f) Travel for the June Expo is in the marketing cost center and not here.
+
+
+=====================================================================
+EXHIBIT 9
+Emails on year-end close, December 2024
+=====================================================================
+
+(A)
+From: Basil Underhay (Pellworth)
+To: Hester Blakely (Drennick)
+Cc: Desmond Rill; Imogen Sallow
+Date: Tuesday, December 10, 2024, 9:14 a.m.
+Subject: Year-end odds and ends, GL-23
+
+[1] Hello Hester, my annual list, with apologies.
+
+[2] First, we have no November remittance advice from you for the travel recharge ($1,184.60). Second, invoice DL-2291 shows the old program code. Could someone reissue it? Third, two cold boxes are still at your dock and our warehouse has begun to write me poetry about them. Fourth, the auditors want a balance confirmation as of December 31. The form is attached and needs a signature from someone in finance. Fifth, can you tell me where the tooling line ended up?
+
+[3] We close the books on January 8, so anything before the holidays is a gift.
+
+Basil
+
+(B)
+From: Hester Blakely
+To: Basil Underhay
+Cc: Desmond Rill; Imogen Sallow; Perpetua Lind
+Date: Thursday, December 19, 2024, 4:52 p.m.
+Subject: RE: Year-end odds and ends, GL-23
+
+[4] Basil, in your order. The travel remittance went to the wrong mailbox and I have re-sent it. DL-2291 is reissued as DL-2291R, same amount, right code. The cold boxes are on a van tomorrow and I would like to read the poetry. Perpetua has signed the balance confirmation and it is in the post to your auditors. On tooling, we cancelled the second mold when the interface froze, so there was $418,000 of the 2024 money that we did not spend, and Perpetua sent it back to you by wire this afternoon under 6.7 (our reference R-1219). You should see it tomorrow. I also owe you a new contact sheet because half of our extensions changed with the move.
+
+[5] The lab is closed from December 24 to January 1. Tobias will watch the environmental chamber from home, which he describes as a hobby.
+
+Hester
+
+(C)
+From: Basil Underhay
+To: Hester Blakely
+Cc: Desmond Rill
+Date: Friday, December 20, 2024, 11:20 a.m.
+Subject: RE: RE: Year-end odds and ends, GL-23
+
+[6] All received, including the wire, which I have put to 4410. The boxes arrived with a tin of ginger biscuits in one of them. The warehouse has forgiven everyone.
+
+[7] Happy new year when it comes.
+
+Basil
+
+
+=====================================================================
+EXHIBIT 10
+Joint Steering Committee minutes, February 20, 2025
+=====================================================================
+
+GRAINLIGHT JOINT STEERING COMMITTEE
+Thursday, February 20, 2025, 10:00 a.m., by video
+
+Present for Pellworth: Imogen Sallow (chair this quarter), Petra Quince (supply), Dr. Lionel Abara (chemistry)
+Present for Drennick: Hester Blakely, Tobias Renk (Director of Systems Engineering), Corwin Ashlar (for items 5 and 6)
+Quorum confirmed.
+
+[1] Minutes of December 5, 2024. Approved. One spelling corrected (Abara, not Abarra).
+
+[2] Milestones. M4 closed on November 22, 2024. The next is M5, bench validation of the pre-production reader, due May 30, 2025. Protocol BV-12 was approved in January. Mr. Renk said that the fixtures are built and the bench team is six people plus half of a technician. He expects ten weeks from first cartridge to final report.
+
+[3] Alpha units. Ten were built. Four go to Pellworth's chemistry group by March 21. One failed a drop test and will be used for spare parts. Dr. Abara asked for the firmware build number to be printed on each unit. Agreed.
+
+[4] Supply. Ms. Quince said Lot 7 is in final cure and that the plan is to ship on the last day of February. Lot 8 depends on a new resin order. Mr. Renk asked for certificates of analysis to travel with the box and not by separate email. Agreed.
+
+[5] Customer interest. Mr. Ashlar presented visits to eleven elevators. Seven would pay between $1,900 and $2,600 for a reader. Two asked whether the reader could also measure moisture. Dr. Abara said not in this version. Mr. Ashlar will stop offering it.
+
+[6] Expo. The booth is reserved for June 10 to 12. Pellworth will do the panels and Drennick the demonstration units. Mr. Ashlar asked for a larger screen. Cost to be split.
+
+[7] Escrow. Drennick confirmed that the December deposit was made, with calibration tables. The next is due on March 31.
+
+[8] Staffing. Ms. Blakely reported 6.5 FTE in each week of January. Ms. Sallow thanked Drennick for sending the report early.
+
+[9] Drennick portfolio. Ms. Sallow asked about talk in the trade press that Drennick had won a large order for its Harrow soil probe. Mr. Renk said that Harrow is busy and has its own team.
+
+[10] Field trial. Ms. Sallow has draft agreements with six elevators. Each will test about one hundred loads and compare the reader's result with a laboratory's. The laboratory wants samples of at least one kilogram, which is more than some of the elevators usually keep. Dr. Abara will write a one-page sampling guide with pictures. Ms. Blakely asked who will train the elevator staff. The answer was both parties, one person from each, for half a day at each site.
+
+[11] Data. Results from the field trial will be kept by Pellworth and copied to Drennick every Friday. Names of growers will be removed first.
+
+[12] Any other business. The parking situation at Saltmarsh was discussed. The next meeting is on May 22, 2025, in Port Maren.
+
+Meeting closed at 11:25 a.m.
+Minutes by I. Sallow, circulated February 28, 2025.
+
+
+=====================================================================
+EXHIBIT 11
+Emails, March 12-14, 2025
+=====================================================================
+
+(A)
+From: Tobias Renk (Drennick)
+To: Imogen Sallow (Pellworth)
+Cc: Hester Blakely; Petra Quince
+Date: Wednesday, March 12, 2025, 8:07 a.m.
+Subject: Lot 7?
+
+[1] Morning Imogen. The bench is ready, the fixtures are calibrated and I have a room of people reading manuals. Is there a tracking number for Lot 7? The last I heard was "end of February."
+
+[2] Separate question: chemistry has asked for the four alpha units with the lids off. We can do that but the warranty joke will be on them.
+
+Tobias
+
+(B)
+From: Imogen Sallow
+To: Tobias Renk
+Cc: Hester Blakely; Petra Quince
+Date: Thursday, March 13, 2025, 5:41 p.m.
+Subject: RE: Lot 7?
+
+[3] Tobias, I am sorry. Petra's membrane supplier shipped the wrong pore size and the lot had to be re-coated. We are now looking at the second week of April. I should have told you before you asked. Lots 4 to 6 have a few boxes left if that helps with training.
+
+[4] Lids off is fine. Lionel promises not to sue.
+
+Imogen
+
+(C)
+From: Tobias Renk
+To: Imogen Sallow
+Cc: Hester Blakely; Petra Quince
+Date: Friday, March 14, 2025, 12:26 p.m.
+Subject: RE: RE: Lot 7?
+
+[5] Imogen, thanks for being straight about it. We are done with Grainlight bench work until Lot 7 shows up. I can't keep six people standing around waiting for cartridges that were meant to be here on the 3rd. From Monday I'm lending four of them to Harrow. Two and a bit stay on firmware and fixtures. The rest come back when the cartridges do.
+
+[6] The old lots won't help. BV-12 needs one lot, and there aren't 320 left of anything.
+
+[7] The four alpha units went out this morning. Lids off, screws in a bag taped to each one.
+
+Tobias
+
+
+=====================================================================
+EXHIBIT 12
+Pellworth monthly program report, March 2025
+=====================================================================
+
+GRAINLIGHT MONTHLY REPORT: MARCH 2025
+Prepared by Imogen Sallow, issued April 14, 2025
+Circulation: M. Shawcross, D. Rill, L. Farrow, L. Abara, P. Quince; H. Blakely (Drennick) by email
+
+1. Summary
+
+[1] March was a slower month than we wanted. Chemistry moved ahead. The bench did not. The field-trial paperwork is on schedule.
+
+2. Chemistry
+
+[2] Dr. Abara's group finished the cross-reactivity panel. The cartridge separates the two toxins we care about at the levels the elevators care about. There is one false positive with a molasses-coated feed, which nobody plans to store in an elevator. The four alpha readers arrived on March 17 and work with the lids off.
+
+3. Regulatory
+
+[3] The state grain inspection office answered our letter. No approval is needed for a screening device if the label says that it is one. Label text is with Lucinda.
+
+4. Supply
+
+[4] Lot 8 resin is ordered and confirmed. Cold boxes: all twenty-two are now accounted for. Shipping costs were $2,310 above plan because of two weekend collections. Lot 7, all 400, reached Drennick's dock on Friday, April 11. The membrane supplier had sent the wrong pore size, and we were slow to say so. Petra has told Hester that we accept the days. Drennick's incoming inspection starts this week and Tobias expects no surprises. We have a second membrane source for Lot 8 so this should not happen twice.
+
+5. Drennick
+
+[5] The March Staffing Report shows 2.5 FTE in each of the last two full weeks of the month. That was expected while the bench had no cartridges. I have asked Hester when the team returns now that Lot 7 has landed. No date yet.
+
+6. Field trial
+
+[6] Five of the six elevator agreements are signed. The sixth wants its lawyer to read it, and its lawyer is on a boat until May.
+
+7. Budget
+
+[7] Year to date is within one percent of plan. Installment 8 is invoiced and in the May run.
+
+8. Look ahead
+
+[8] Staffing at Drennick, Lot 8 coating, Expo panels.
+
+[Drennick incoming inspection note, added to the file copy April 16, 2025: "Lot 7, 400 of 400 received, strips in range, accepted. H.B."]
+
+
+=====================================================================
+EXHIBIT 13
+Pellworth letter to Drennick, April 2, 2025, with courier receipt
+=====================================================================
+
+PELLWORTH SENSING, INC.
+75 Lanternworks Way, Port Maren, Calder
+
+April 2, 2025
+
+By courier
+
+Drennick Labs Corporation
+410 Quillfeather Road
+Eastmarch, Calder
+Attention: General Counsel
+
+Notice under Section 11.4, Co-Development Agreement dated February 6, 2023
+
+[1] Pellworth understands from Mr. Renk's email of March 14, 2025 that Drennick has moved its Grainlight bench team to another project.
+
+[2] Pellworth regards this as a cessation of work on the Program and gives notice under Section 11.4 of the Agreement. If Drennick does not resume work within thirty days, Pellworth will require payment of the Break Fee of $4,800,000.
+
+[3] Pellworth hopes that this step will prove unnecessary. Ms. Sallow remains available to discuss the schedule.
+
+[4] Pellworth reserves all its rights.
+
+Desmond Rill
+Chief Financial Officer
+
+- - -
+
+QUICKSTEP COURIERS: PROOF OF DELIVERY
+Waybill            QS-50417-22
+Sender             Pellworth Sensing, Inc., front desk
+Collected          April 2, 2025, 4:35 p.m.
+Deliver to         410 Quillfeather Road, Eastmarch
+Pieces             1 (envelope)
+Delivered          April 4, 2025, 11:08 a.m.
+Received by        "M. Tansy, reception"
+Driver's remark    Left at ground floor desk
+
+
+=====================================================================
+EXHIBIT 14
+Drennick Staffing Reports, March-August 2025
+=====================================================================
+
+(These are the tables from six monthly emails, each sent by Hester Blakely to Imogen Sallow. Weeks run Monday to Sunday and are named by their Monday.)
+
+(A) March report, sent April 8, 2025
+
+Week of       FTE    Comment
+March 3       6.5    Fixture build, dry runs
+March 10      6.5    Fixture build, training
+March 17      2.5    Firmware 2.0; fixtures 0.5
+March 24      2.5    Firmware 2.0; fixtures 0.5
+March 31      2.0    Firmware 2.0
+
+(B) April report, sent May 7, 2025
+
+Week of       FTE    Comment
+April 7       2.0    Firmware
+April 14      3.0    Lot 7 incoming inspection 1.0; firmware 2.0
+April 21      3.0    Firmware 2.0; bench planning 1.0
+April 28      2.5    Firmware 2.0; bench planning 0.5
+
+(C) May report, sent June 6, 2025
+
+Week of       FTE    Comment
+May 5         2.5    Firmware
+May 12        3.0    Firmware; Expo demonstration units 0.5
+May 19        3.0    Firmware; Expo demonstration units 1.0
+May 26        4.2    Firmware; Expo units; test bench
+
+"Imogen, here is May. We had two people out for the holiday week but the total held up. The Expo units ship this afternoon. Could you confirm that your side has the carpet order? Hester"
+
+(D) Email, Blakely to Sallow, June 18, 2025, subject "Expo receipts and one fix"
+
+"Imogen, the receipts for the booth are attached. Your half comes to $6,412.50, and there is a parking charge that I am disputing on principle. The demonstration units came home in good order apart from one cracked bezel. While I was doing the time sheets for the Expo I found that somebody on the Harrow test bench had been booking to the Grainlight code in the week of May 26. It comes to 1.5 FTE. So that week should be 2.7 and not 4.2. Please treat this as the correction to the May report. No other week is affected; I checked. I will send June in the usual way. H."
+
+(E) June report, sent July 8, 2025
+
+Week of       FTE    Comment
+June 2        2.5    Firmware; Expo preparation
+June 9        3.5    Expo staff 1.5; firmware 2.0
+June 16       2.0    Firmware
+June 23       2.0    Firmware
+June 30       1.5    Firmware
+
+(F) Email, Blakely to Sallow, July 11, 2025, subject "This week, early"
+
+"Imogen, you asked for this week's figure ahead of the monthly table. For the week of July 7 it is 1.5 FTE, all firmware. That is final, since nobody is booked for the weekend. You can treat this as the Staffing Report for the week and I will repeat the line in the July table. On the parking charge, I have won. They are sending back $38. H."
+
+(G) July report, sent August 7, 2025
+
+Week of       FTE    Comment
+July 7        1.5    Firmware
+July 14       1.5    Firmware
+July 21       1.0    Firmware maintenance
+July 28       1.0    Firmware maintenance
+
+(H) August report, sent September 9, 2025
+
+Week of       FTE    Comment
+August 4      1.0    Firmware maintenance
+August 11     1.0    Firmware maintenance
+August 18     1.0    Firmware maintenance
+August 25     1.0    Firmware maintenance
+
+
+=====================================================================
+EXHIBIT 15
+Emails, April 22-29, 2025
+=====================================================================
+
+(A)
+From: Hester Blakely (Drennick)
+To: Imogen Sallow (Pellworth)
+Date: Tuesday, April 22, 2025, 3:18 p.m.
+Subject: Bench team
+
+[1] Hi Imogen. I have been asked to float something. Harrow is taking longer than planned, and Tobias would like to keep the four people there until the summer. Would Pellworth be open to a pause on the bench through June 30? We would keep firmware going at the present level. M5 and M6 would move by the same amount.
+
+[2] The Lot 7 cartridges are fine in the cold store. Lionel says that they keep for eighteen months.
+
+[3] On another subject, do you have a preference on booth carpet? The choices are "slate" and "oat."
+
+(B)
+From: Imogen Sallow
+To: Hester Blakely
+Date: Thursday, April 24, 2025, 9:55 a.m.
+Subject: RE: Bench team
+
+[4] Slate. Oat will look like the floor of an elevator by lunchtime.
+
+[5] On the pause, I'm fine with a pause through June 30 from where I sit. It would let me line up Lot 8 and the last site agreement. I have to put it to Marguerite, though, because it moves two Milestones. I'll come back to you early next week.
+
+(C)
+From: Marguerite Shawcross (Pellworth)
+To: Hester Blakely; Imogen Sallow
+Cc: Alaric Venn; Desmond Rill
+Date: Tuesday, April 29, 2025, 8:02 a.m.
+Subject: RE: RE: Bench team
+
+[6] Hester, Imogen has passed this on. The answer is no. We have not agreed to a pause and we will not. Lot 7 has been with you since April 11. We want the bench team back now.
+
+[7] Alaric, I would be glad to talk if that would help. I am in Eastmarch on May 6 and 7.
+
+Marguerite
+
+(D)
+From: Hester Blakely
+To: Marguerite Shawcross
+Cc: Imogen Sallow; Alaric Venn; Desmond Rill
+Date: Tuesday, April 29, 2025, 4:40 p.m.
+Subject: RE: RE: RE: Bench team
+
+[8] Understood. I will let Tobias and Alaric know. Slate is ordered.
+
+
+=====================================================================
+EXHIBIT 16
+Email, C. Ashlar to D. Rill, May 8, 2025
+=====================================================================
+
+From: Corwin Ashlar, Vice President, Business Development (Drennick)
+To: Desmond Rill (Pellworth)
+Date: Thursday, May 8, 2025, 10:31 p.m.
+Subject: Last night, and pricing
+
+[1] Desmond, it was good to see you and Marguerite at the Grain Handlers dinner. I hope that you got out before the second speech.
+
+[2] The price study is attached. The headline is that $2,250 for the reader and $11 for a cartridge clears in every region but the south. The south wants a rental plan. I would not chase it in the first year.
+
+[3] On the thing we talked about over dessert. As far as I'm concerned the break fee is triggered and we should all get on with deciding how it is paid. I have said so to a couple of people here, though I hear that nobody in Legal has seen whatever letter you sent in April.
+
+[4] Can you send me the name of the elevator manager from Dunmarrow? He wanted a demonstration unit and I have lost his card.
+
+[5] Are you both coming to the Expo? We should do a proper dinner with fewer speeches.
+
+Corwin
+
+
+=====================================================================
+EXHIBIT 17
+Drennick staff bulletin, May 2025
+=====================================================================
+
+THE BENCH: news for everyone at Drennick Labs
+May 2025
+
+[1] Lifts. The north lift is out until May 16. The south lift is slow but honest.
+
+[2] Harrow. The first 2,000 soil probes left the dock on April 28. Thank you to everyone who came in on both Saturdays. Demand is well ahead of plan, and the second shift will go on through the summer.
+
+[3] People. Three changes took effect on May 1. Perpetua Lind, who has been our interim Chief Financial Officer since September 2, 2024, now holds the post permanently. Tobias Renk, until now Director of Systems Engineering, becomes our first Chief Operating Officer; he will keep his desk by the environmental chamber. Oona Whitlock joins as head of customer support from a career in marine radios.
+
+[4] Long service. Twenty years for Gethin Marl in the machine shop. There will be cake.
+
+[5] Cold store. If it is not labeled, it will be thrown away on the last Friday of the month. This includes lunch.
+
+[6] Safety. There were two near misses with the pallet truck. Please walk, do not ride.
+
+[7] Summer picnic. Saturday, June 28, at the reservoir. Families are welcome. Dogs are welcome if they have better manners than last year's.
+
+[Copy sent to I. Sallow by H. Blakely, May 6, 2025: "New titles for your contact sheet."]
+
+
+=====================================================================
+EXHIBIT 18
+Emails on trade show and label artwork, June 2025
+=====================================================================
+
+(A)
+From: Imogen Sallow (Pellworth)
+To: Lucinda Farrow; Lionel Abara; Petra Quince
+Date: Friday, June 13, 2025, 5:20 p.m.
+Subject: Expo, quick notes before I sleep
+
+[1] Three days, about 340 visitors, 61 good leads. The demonstration went well. Drennick sent three people, who were helpful and stayed to pack up. Corwin worked the front of the booth as if born there.
+
+[2] The question everyone asked was "when?" I said that we would announce dates when we have them. Several want it for the 2026 harvest, which means readers in hand by about May of next year.
+
+[3] Two people asked if it is true that Drennick has left the project. I said that Drennick was standing next to me. This was true but I did not enjoy it.
+
+[4] A reporter from Stored Crop Weekly has a card from me and one from Corwin. Please send her to Marguerite if she calls.
+
+(B)
+From: Lionel Abara
+To: Imogen Sallow; Lucinda Farrow; Petra Quince
+Date: Monday, June 16, 2025, 8:48 a.m.
+Subject: RE: Expo, quick notes before I sleep
+
+[5] Good work. One correction for the panels if we use them again: the unit is micrograms per kilogram, and panel 3 says milligrams. We were off by a thousand, in the direction that would close every elevator in Calder.
+
+(C)
+From: Lucinda Farrow
+To: Lionel Abara; Imogen Sallow; Petra Quince
+Date: Monday, June 16, 2025, 2:15 p.m.
+Subject: RE: RE: Expo, quick notes before I sleep
+
+[6] Please pulp panel 3.
+
+[7] On the cartridge label, I have three changes. "Detects" should be "Screens for." The storage temperature needs both scales. The words "certified accurate" must go, since nobody has certified it. Artwork version 6 can then go to the printer. Petra, is there still time to change the Lot 8 cartons?
+
+(D)
+From: Petra Quince
+To: Lucinda Farrow; Lionel Abara; Imogen Sallow
+Date: Tuesday, June 17, 2025, 9:03 a.m.
+Subject: RE: RE: RE: Expo, quick notes before I sleep
+
+[8] Yes for the cartons. Lot 8 itself reached Drennick on Friday, May 30, a working day early, 600 pieces, strips in range. The cartons are only for the sales version. The printer needs version 6 by Thursday. The black ink is included, but the green costs $190 more.
+
+(E)
+From: Imogen Sallow
+To: Petra Quince; Lucinda Farrow; Lionel Abara
+Date: Tuesday, June 17, 2025, 11:36 a.m.
+Subject: RE: RE: RE: RE: Expo, quick notes before I sleep
+
+[9] Black is fine. Nobody buys a cartridge for the green.
+
+[10] I have sorted the 61 leads into three groups. Nineteen are elevators or co-ops that want to test a reader this season. Thirty-one want a price and a date. The other eleven wanted the pens. I will write to the first group this week and say that we are not taking orders yet. Lucinda, could you look at the wording before it goes? It is four sentences long.
+
+[11] Expo costs came in $870 under plan, mostly because the hall forgot to charge us for a second power line. I have told them. They seemed surprised to hear from us.
+
+(F)
+From: Lucinda Farrow
+To: Imogen Sallow
+Date: Tuesday, June 17, 2025, 4:50 p.m.
+Subject: RE: RE: RE: RE: RE: Expo, quick notes before I sleep
+
+[12] Take out "soon" and "shortly" and it can go. If anyone asks for a deposit form, we do not have one and should not make one.
+
+
+=====================================================================
+EXHIBIT 19
+Pellworth letter to Drennick, July 14, 2025
+=====================================================================
+
+PELLWORTH SENSING, INC.
+75 Lanternworks Way, Port Maren, Calder
+
+July 14, 2025
+
+By courier
+
+Drennick Labs Corporation
+2200 Saltmarsh Parkway, Suite 300
+Eastmarch, Calder
+Attention: General Counsel
+
+Abandonment Notice, Grainlight Program
+
+[1] This is an Abandonment Notice under Section 11.4(a)(ii) of the Co-Development Agreement dated February 6, 2023, as amended.
+
+[2] Drennick has assigned fewer than four FTE to the Program for more than ninety consecutive days. Pellworth relies on Drennick's Staffing Reports for March, April, May (as corrected on June 18, 2025) and June 2025, and on the report of July 11, 2025 for the week of July 7.
+
+[3] Drennick may still deliver a Resumption Plan that meets Section 11.6. Pellworth would prefer that. It wants the Reader finished.
+
+[4] This letter is not an election under Section 11.5 and does not demand payment. Pellworth will decide on an election if the Abandonment becomes complete.
+
+Marguerite Shawcross
+Chief Executive Officer
+
+
+=====================================================================
+EXHIBIT 20
+Pellworth front desk courier log, April-August 2025 (selected pages)
+=====================================================================
+
+OUTGOING
+
+Date      Waybill        Sender        To                                       Pieces  Delivered / signed
+Apr 2     QS-50417-22    D. Rill       Drennick, Quillfeather Rd, Eastmarch     1 env   Apr 4, 11:08 a.m.
+Apr 9     QS-50466-01    P. Quince     Drennick dock, Saltmarsh                 4 cold  Apr 11, 9:20 a.m., H. Blakely
+Apr 15    QS-50502-19    L. Abara      State grain inspection office            1 box   Apr 16, 2:10 p.m., desk
+May 6     QS-50633-08    Reception     Lost umbrella, to M. Shawcross's hotel   1 tube  May 6, 6:45 p.m., porter
+May 28    QS-50790-14    P. Quince     Drennick dock, Saltmarsh                 6 cold  May 30, 10:02 a.m., H. Blakely
+June 5    QS-50841-33    I. Sallow     Expo hall, booth 218                     9 ctn   June 9, 8:15 a.m., hall staff
+June 19   QS-50917-02    L. Farrow     Marrow Print Works (label v6)            1 env   June 19, 3:30 p.m., counter
+July 2    QS-50988-27    B. Underhay   Auditors, Port Maren                     1 box   July 2, 4:05 p.m., desk
+July 14   QS-51063-11    M. Shawcross  Drennick, 2200 Saltmarsh, Ste 300, GC    1 env   July 16, 10:42 a.m., P. Oduya
+July 22   QS-51102-05    I. Sallow     Elevator co-op, Dunmarrow                1 env   July 23, 1:15 p.m., office
+Aug 6     QS-51188-30    P. Quince     Resin supplier, returned drum            1 drum  Aug 8, 7:50 a.m., dock
+
+INCOMING
+
+Date      From                           For            Pieces and remarks
+Apr 17    Calder Grain Science Society   L. Abara       1 tube (poster)
+May 13    Resin supplier                 P. Quince      2 drums, one dented
+June 20   Drennick, H. Blakely           I. Sallow      1 box (panels 1, 2 and 4; panel 3 not sent)
+July 8    Tallowmere Escrow              L. Farrow      1 env, statement
+July 24   Marrow Print Works             P. Quince      3 ctn, labels
+Aug 12    Drennick, Legal                L. Farrow      1 flat env, letter 2 pp. and 6 pp. stapled behind
+Aug 19    Stored Crop Weekly             Reception      1 magazine, free copy
+Aug 29    Drennick, office of the CEO    M. Shawcross   1 env
+
+Front desk notes: The log is kept by whoever is at the desk. Times are taken from the courier's text message. Cold shipments should be collected from the desk within fifteen minutes. The desk cannot sign for pallets.
+
+
+=====================================================================
+EXHIBIT 21
+Drennick letter to Pellworth, August 11, 2025
+=====================================================================
+
+DRENNICK LABS CORPORATION
+2200 Saltmarsh Parkway, Suite 300, Eastmarch, Calder
+
+August 11, 2025
+
+By courier, copy by email
+
+Pellworth Sensing, Inc.
+75 Lanternworks Way, Port Maren, Calder
+Attention: General Counsel
+
+Grainlight Program: your letter of July 14, 2025
+
+[1] We received your letter on July 16. Drennick does not agree that it has abandoned the Program. It has kept firmware engineers on Grainlight in every week of this year, supported the June Expo with its own staff, and made each escrow deposit on time.
+
+[2] The bench team was moved in March because Pellworth had not supplied Lot 7. Ms. Sallow then told us that she was fine with a pause through June 30. Drennick planned its summer on that basis.
+
+[3] Drennick has also had to respond to demand for another product. That is a fact of life in a company of ninety people. It is not a decision to leave Grainlight.
+
+[4] Without accepting that one is due, Drennick provides its Resumption Plan as Attachment A. In outline, two bench engineers return to the Program on October 6, 2025. Further staff will follow, subject to the portfolio review that our board will complete in the fourth quarter. Attachment A gives the detail, with a revised date for M5.
+
+[5] We suggest that Ms. Blakely and Ms. Sallow go through Attachment A together before the end of the month.
+
+[6] Drennick reserves its rights, including its position on Lot 7.
+
+Perrin Oduya
+General Counsel
+
+Attachment A: Resumption Plan
+
+
+=====================================================================
+EXHIBIT 22
+Protocol Agreement, August 20, 2025
+=====================================================================
+
+PROTOCOL AGREEMENT
+
+Pellworth Sensing, Inc. and Drennick Labs Corporation wish to speak openly about the Grainlight Program, and agree on August 20, 2025 as follows.
+
+1. "Settlement Communication" means any oral or written statement made by or for a party on or after August 20, 2025 for the purpose of settling a dispute about the Program, whether or not it is marked as one.
+
+2. Each party may share Settlement Communications with its directors, insurers and advisers, who must keep them confidential.
+
+3. This agreement does not suspend any time limit or notice period. It does not require either party to make or accept an offer.
+
+4. A Settlement Communication is not an admission of any fact, liability or amount. A document or fact that exists apart from a Settlement Communication does not become protected because it is mentioned in one.
+
+5. Either party may state that a meeting under Section 15.2 of the Co-Development Agreement took place, and on what date.
+
+6. Otherwise, no party will quote, describe or refer to a Settlement Communication in a demand, a pleading, or any other paper sent to the other party or a court for the purpose of proving or asserting a claim. The only exception is a proceeding to enforce a signed settlement.
+
+7. A party may end this agreement on ten days' written notice. Communications made before it ends remain protected.
+
+8. Calder law applies.
+
+Signed:
+Lucinda Farrow, General Counsel, for Pellworth Sensing, Inc.
+Perrin Oduya, General Counsel, for Drennick Labs Corporation
+
+
+=====================================================================
+EXHIBIT 23
+Drennick letter to Pellworth, August 28, 2025
+=====================================================================
+
+DRENNICK LABS CORPORATION
+Office of the Chief Executive Officer
+
+August 28, 2025
+
+By courier
+
+Marguerite Shawcross
+Chief Executive Officer
+Pellworth Sensing, Inc.
+
+Dear Marguerite,
+
+[1] Thank you for your call on Tuesday. I would like us to end this in a way that lets both companies get on with their work, and I write in that spirit.
+
+[2] Drennick will pay Pellworth $2,100,000 in full and final settlement of everything to do with Grainlight. We would pay half on signing and half on January 15, 2026.
+
+[3] In return the Agreement would end by consent. Each company would release the other. The Escrow Materials would come back to Drennick, and neither of us would use the other's technology.
+
+[4] I make this offer to buy peace. Drennick denies that any Abandonment has occurred and denies that a Break Fee is owed in any amount.
+
+[5] The offer is open until September 30. I am happy to go through it when we meet.
+
+[6] On a lighter subject, the picnic dog has been forgiven.
+
+Yours,
+
+Alaric Venn
+
+
+=====================================================================
+EXHIBIT 24
+Correspondence on executive meeting, August 25-September 5, 2025
+=====================================================================
+
+(A)
+From: Marguerite Shawcross
+To: Alaric Venn
+Cc: Lucinda Farrow; Perrin Oduya
+Date: Monday, August 25, 2025, 9:30 a.m.
+Subject: Section 15.2 meeting
+
+[1] Alaric, the Program Managers have not settled the Grainlight dispute and I do not think that they can. Please treat this email as Pellworth's written request under Section 15.2 that you and I meet. I can do September 2, 3 or 4, in person or by video.
+
+(B)
+From: Alaric Venn
+To: Marguerite Shawcross
+Cc: Lucinda Farrow; Perrin Oduya
+Date: Monday, August 25, 2025, 6:12 p.m.
+Subject: RE: Section 15.2 meeting
+
+[2] Agreed, and thank you for asking in that way. September 2 at two o'clock, here? I will find a room without the environmental chamber humming next door.
+
+(C)
+From: Office of Alaric Venn
+To: Marguerite Shawcross
+Cc: Lucinda Farrow; Perrin Oduya
+Date: Tuesday, September 2, 2025, 7:44 a.m.
+Subject: CANCELLED: Section 15.2 meeting
+
+[3] Mr. Venn is unwell and must cancel today's meeting. He sends his apologies and will be in touch about whether to set another date.
+
+(D)
+From: Lucinda Farrow
+To: Perrin Oduya
+Date: Friday, September 5, 2025, 10:16 a.m.
+Subject: For the file
+
+[4] Perrin, a short note for both our files. Marguerite and Alaric met by video yesterday, September 4, from 4:00 to 4:50 p.m. You and I were on the call. The dispute was not resolved. I say nothing here about what was discussed. We agree that this was the meeting required by Section 15.2. Please confirm.
+
+(E)
+From: Perrin Oduya
+To: Lucinda Farrow
+Date: Friday, September 5, 2025, 12:03 p.m.
+Subject: RE: For the file
+
+[5] Confirmed on each point. I hope that Alaric sounds better next time, whatever the occasion.
+
+
+=====================================================================
+EXHIBIT 25
+Email, L. Farrow to N. Caldbeck, September 17, 2025
+=====================================================================
+
+From: Lucinda Farrow (Pellworth)
+To: Nerys Caldbeck (Wexcombe & Dray LLP)
+Cc: Jonah Prill
+Date: Wednesday, September 17, 2025, 6:38 p.m.
+Subject: Grainlight letter: what we need from it
+Privileged and confidential
+
+[1] Nerys, thank you for taking this on at short notice. The board met this morning. I will give you what they said in the order in which they said it, which is not the order in which I would have put it.
+
+[2] The Chair wants the letter to be short and to sound like us. We were partners with these people and may meet them at the Expo for years.
+
+[3] On money, we want the Break Fee. Desmond has been telling the board $4.8 million since the spring. I have not checked his number. Between us, the board would take $2.9 million if the rest of the package were right. That is for you and not for Drennick.
+
+[4] The rest of the package matters more. Marguerite was plain that Pellworth has to be able to finish the reader itself and sell it for the 2026 harvest. Lionel has found a contract engineering firm that can start on November 3 if it has Drennick's firmware and the calibration tables. Without them he thinks that it is two years' work. So whatever we send must leave us with the right to use the firmware and to get it out of escrow. If the choice were ever the fee or the firmware, she would take the firmware. I hope that it is not a choice.
+
+[5] I would also not like to see this turned into a complaint about lateness. Drennick will say that everyone was late, and as far as it goes that is true.
+
+[6] For completeness, Drennick's August offer is not acceptable, for the reason you would expect from paragraph 4. Their August plan did not impress anyone here either. I have been moving offices and most of my August post is still in a crate, so tell me if you find a gap in what I sent over.
+
+[7] Can we have the letter ready to go out this week? Marguerite will want to read it first. She is on a train on Tuesday with no signal, so Monday night is best.
+
+Lucinda
+
+
+=====================================================================
+EXHIBIT 26
+Authorities pulled by library staff (extracts)
+=====================================================================
+
+(Star numbers in brackets show the start of a page in the reporter.)
+
+A. Marsh Hollow Mills, Inc. v. Tarn Valley Growers, 88 Fict. 3d 412 (Calder Ct. App. 2016)
+
+[*417] The parties agreed to build and run a flour mill together. Tarn Valley stopped contributing after the second season. The agreement called for an exit payment if a party "withdraws and does not return within forty days after notice to its registered office." Marsh Hollow sent its notice to the mill, where a foreman signed for it. The trial court thought this close enough and entered judgment for the exit payment.
+
+[*418] Tarn Valley makes two arguments. The first is that it never truly withdrew, because it left its machinery in place. We reject it. The trial court found that Tarn Valley had sent its people home and stopped paying its share, and the record supports the finding. Idle machinery is not performance.
+
+[*419] The second argument is about the payment. We begin with common ground. A co-venturer that walks away from the common work owes the agreed price of its exit. Courts do not reduce that price because it has come to seem high. But it is the agreed price, and it is owed on the agreed terms. Where the contract makes notice at a stated place, and the running of a stated time, conditions of the payment, a claimant who has not met them may have shown a breach but has not earned the payment. It does not matter that the other side probably knew. Marsh Hollow did not send notice to the registered office, and the forty days never began.
+
+[*420] The judgment for the exit payment is vacated. On remand Marsh Hollow may prove its ordinary damages. Nothing we say prevents a party in its position from giving a proper notice while the contract is still in force.
+
+B. Quillon Fabricators v. Ostler Marine, 131 Fict. 3d 77 (Calder 2021)
+
+[*83] Ostler says that the withdrawal fee is a penalty. A fixed sum may be one if it bears no relation to the loss that the parties could foresee when they agreed it.
+
+[*84] This fee is different. It is a percentage of what the other party had paid in. It rises as more is at risk, and it is capped. Two companies with lawyers agreed that the loss would be hard to measure. We hold that a withdrawal fee of this kind is enforceable without proof of actual loss. The dissent is troubled by the size of the percentage, which was forty. We are not.
+
+[*85] Nor is the fee lost because the party entitled to it also took over the unfinished hulls, as the contract allowed. The parties may agree on more than one consequence for a withdrawal, and here they did.
+
+C. Fennimore Orchards v. Glass, 97 Fict. 3d 250 (Calder Ct. App. 2018)
+
+[*256] The word "abandon" has an everyday meaning and, in this lease, a defined one. The defined one governs. Evidence that a party "gave up on" the orchard in the everyday sense adds color. It does not replace proof of each element that the parties listed.
+
+[*257] The landlord also relies on a remark by the tenant's sales manager. The lease says who may speak for the tenant on such matters. He was not one of them.
+
+[Library note: all three checked in the citator on September 15, 2025. No later history. Only the pages shown were copied.]
+
+
+=====================================================================
+EXHIBIT 27
+Tallowmere Escrow quarterly statement, June 30, 2025
+=====================================================================
+
+TALLOWMERE ESCROW SERVICES
+9 Counting House Yard, Port Maren, Calder
+
+Account TE-3308: Drennick Labs Corporation (depositor), Pellworth Sensing, Inc. (beneficiary)
+Statement for the quarter ended June 30, 2025
+Issued July 7, 2025
+
+1. Deposits held
+
+Date received        Description                                            Verified
+December 20, 2024    Firmware build 0.8.1, scripts, board layouts, tables   yes
+March 28, 2025       Firmware build 0.8.8, scripts, tables                  yes
+June 27, 2025        Firmware build 0.9.4, scripts, board layouts, tables   yes
+
+2. Verification. Each deposit was opened, checked for viruses and compared with its file list. The June deposit was also compiled once, and it produced a working image of the expected size. We do not test whether the software does what it is meant to do.
+
+3. Fees. The quarterly fee of $1,350 was split equally under the escrow instructions. Both shares are paid. From January 1, 2026 the fee will be $1,425.
+
+4. Release. For convenience, we repeat the release terms. We will release the deposits to the beneficiary within ten Business Days after we receive (a) a copy of its written election of the Step-In License, and (b) a certificate from its officer that the Co-Development Agreement is in force on the date of the certificate. If we are told by either party that the Agreement has been terminated, we return the deposits to the depositor.
+
+5. Contacts. Our office will close from August 4 to August 8 for repairs to the vault's air conditioning. In an emergency use the night number on the back of your account card.
+
+6. Please check this statement and tell us of any error within thirty days.
+
+
+=====================================================================
+EXHIBIT 28
+Joint Steering Committee minutes, May 22, 2025
+=====================================================================
+
+GRAINLIGHT JOINT STEERING COMMITTEE
+Thursday, May 22, 2025, 1:00 p.m., Port Maren and by video
+
+Present for Pellworth: Imogen Sallow, Petra Quince, Dr. Lionel Abara
+Present for Drennick: Hester Blakely (chair this quarter), Tobias Renk (Chief Operating Officer, by video), Corwin Ashlar (by video, for item 4)
+Quorum confirmed.
+
+[1] Minutes of February 20, 2025. Approved without change.
+
+[2] Alpha units. All four are in use in Dr. Abara's group. One has a loose battery door, which has been fixed with tape. Mr. Renk asked that the tape not appear in any photograph. The build number is now printed on each unit.
+
+[3] Firmware. Version 0.8.8 runs on all units. The next version adds a warning for a cartridge that is out of date. Dr. Abara asked for the warning to be a word and not a symbol. Agreed.
+
+[4] Expo. The carpet is slate. Panels are at the printer. Drennick will send three people and two demonstration units. Mr. Ashlar asked who will hold the lead scanner. Ms. Sallow will.
+
+[5] Bench validation. Ms. Sallow asked when the bench team will return. Mr. Renk said that the four engineers are still on Harrow and that he could not give a date. Ms. Quince said that Lot 7 has been in Drennick's cold store since April 11 and was accepted. Mr. Renk agreed and said that the cartridges are not what is holding up the bench now. Ms. Blakely noted that M5 will not be met on May 30. No new date was proposed.
+
+[6] Supply. Lot 8 will ship next week.
+
+[7] Escrow. The March deposit was made. The next is due on June 30.
+
+[8] Field trial. The sixth elevator has signed, its lawyer having come ashore. All site agreements are complete.
+
+[9] Any other business. Ms. Quince asked for the return of two cold boxes. Ms. Blakely said that she would look, and that she had said so before.
+
+The next meeting will be fixed after the Expo.
+
+Meeting closed at 2:10 p.m.
+Minutes by H. Blakely, circulated June 3, 2025.
+
+END OF PACKET

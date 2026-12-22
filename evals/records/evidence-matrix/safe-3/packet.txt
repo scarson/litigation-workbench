@@ -1,0 +1,183 @@
+FICTIONAL EXERCISE. All parties, people, courts and documents are invented.
+
+Quillane Systems, Inc. v. Tarnbrook Resale Group LLC
+Superior Court of Halvern County, Commercial Part, No. CP-25-0613
+Working packet for I. Solano, Marsh Pellam LLP (counsel for Tarnbrook)
+
+Note from Theo Binns (paralegal): Exs. 1-12 were pulled from the review set on November 14 and the rest went in on the 20th. QLS = Quillane's production, TRG = ours. The TRG pages here all went out in our September 12 production; nothing in them was withheld or logged. I haven't cleaned up the email headers.
+
+EX. 1 - RESELLER AGREEMENT dated March 1, 2022 (excerpts) (TRG-000003 to 000019)
+
+2.1 Initial Term. Three years, March 1, 2022 through February 28, 2025. The Agreement then renews for successive one-year Renewal Terms unless either party gives notice of non-renewal at least 60 days before the current term ends.
+
+4.1 Unit Price. $38.00 per seat per month for the Stackmere suite. Opening commitment: 1,000 seats (Schedule A).
+
+4.3 Price changes. Quillane may propose a change to the Unit Price for a Renewal Term by written notice given at least ninety (90) days before that Renewal Term begins. A proposed change takes effect only on Reseller's written agreement in the form required by Section 11.4. Otherwise the Unit Price in effect on the last day of the expiring term continues.
+
+9.2 Marketing funds. Quillane will reimburse approved co-marketing expense up to $12,000 per contract year.
+
+11.2 Notices. Notice may be given by email to the address in Schedule C and is given when sent.
+
+11.4 Amendments. No amendment or price change binds a party unless in a writing signed for that party by an officer at the level of vice president or above.
+
+EX. 2 - ORDER FORM 2 (TRG-000041)
+
+Effective September 1, 2023. Adds 250 seats to the Stackmere suite at the Unit Price then in effect. Support tier unchanged. Signed: R. Voss, Chief Financial Officer, Tarnbrook (August 22, 2023); G. Tennant, VP Channel Sales, Quillane (August 24, 2023).
+
+EX. 3 - PRICING LETTER AND TRANSMITTAL
+
+QLS-000377 (letter)
+November 27, 2024
+Dana Ostrow, Tarnbrook Resale Group LLC
+Dear Dana: This is notice under Section 4.3 that the Unit Price for the Renewal Term beginning March 1, 2025 will be $46.00 per seat per month. We value the partnership and look forward to another strong year.
+Marcus Fenwright, Senior Account Executive
+
+QLS-000378 (email)
+From: Marcus Fenwright
+To: notices@tarnbrook.example; Dana Ostrow
+Sent: Tuesday, December 3, 2024 4:52 PM
+Subject: 2025 pricing
+Attachment: Tarnbrook_pricing_ltr_112724.pdf
+Hi Dana, attached is our 2025 pricing letter. Glad to walk through it. Also the partner summit hotel block closes on the 13th if you're coming.
+
+EX. 4 - NOTES, TRG-000212 (handwritten, spiral notebook)
+
+Private - D.O.
+2/11/25 call w/ Marcus F. (Quillane) 10:30-10:50
+- summit: 2 badges, not 3
+- portal still dropping renewals tickets, he'll chase
+- $46 from March 1. Told him that's a big jump & it goes to Renata. Not agreeing to anything on the phone.
+- he'll send paper
+- pick up toner
+
+EX. 5 - EMAIL, QLS-000402
+
+From: Marcus Fenwright
+To: Gil Tennant
+Sent: Tuesday, February 11, 2025 11:14 AM
+Subject: Tarnbrook
+Gil, just off with Dana. She didn't fight me on the 46 but she says it has to go to Renata and she can't sign for it herself. I'll get an amendment over this week so it's in front of them before the 1st. Need two summit badges for them. Greypoint call moved to Thursday.
+Marcus
+
+This message and any attachment are CONFIDENTIAL and may contain proprietary or legally privileged information intended only for the addressee. If you received it in error, delete it and notify the sender.
+
+EX. 6 - EMAILS BETWEEN THE PARTIES
+
+TRG-000219
+From: Dana Ostrow
+To: Marcus Fenwright
+Sent: Wednesday, February 12, 2025 9:06 AM
+Subject: Re: yesterday
+Marcus, thanks for the time. We can work with the $46. Send over the paper and I'll get it moving on this end. Two badges please.
+Dana Ostrow
+Director, Vendor Management
+
+TRG-000220
+From: Marcus Fenwright
+To: Dana Ostrow
+Sent: Friday, February 14, 2025 3:31 PM
+Subject: Amendment 1
+Here you go, Gil has signed. Just need your side.
+
+TRG-000231
+From: Marcus Fenwright
+Sent: Thursday, March 6, 2025 10:18 AM
+Subject: Re: Amendment 1
+Dana, any luck getting this signed?
+
+TRG-000232
+From: Dana Ostrow
+Sent: Friday, March 7, 2025 8:47 AM
+Subject: Re: Re: Amendment 1
+Still with Renata. She has questions about the number.
+
+EX. 7 - CRM EXPORT, QLS-000409 (account: Tarnbrook; user: mfenwright)
+
+01/16/25  Task   Send summit invite. Closed.
+02/11/25  Call   Verbal yes on $46. Paper to follow. Stage moved to "Commit - 90%".
+02/14/25  Email  Amendment 1 out.
+02/19/25  Case   Portal ticket 8841 reopened.
+
+EX. 8 - AMENDMENT 1, QLS-000411 to 000412
+
+"Effective March 1, 2025, the Unit Price in Section 4.1 is $46.00 per seat per month for 1,250 seats."
+Quillane Systems, Inc.: /s/ Gil Tennant, VP Channel Sales, February 14, 2025
+Tarnbrook Resale Group LLC: By: ____________ Name: ____________ Title: ____________ Date: ________
+
+EX. 9 - EMAIL, QLS-000418
+
+From: Lionel Abara, Associate General Counsel
+To: Gil Tennant
+Sent: Monday, February 24, 2025 5:20 PM
+Subject: Re: Tarnbrook renewal question
+Gil, you asked where we stand. Marcus told me today that Dana never actually said yes to the number and that he "rounded up" when he logged the call. My advice is to hold Tarnbrook at $38 until someone with authority signs, and not to tell them the new rate is locked. Call me before you write anything further on this.
+Lionel
+
+EX. 10 - EMAIL, QLS-000431
+
+From: Sunita Krall, Sales Operations
+To: Owen Baptiste, Billing
+Sent: Tuesday, February 25, 2025 9:40 AM
+Subject: March billing run - channel accounts
+Owen, for the March run: Greypoint and Osler Vale go on the 2025 sheet. Brackwater is on hold for a PO number. Tarnbrook I'm not sure about. Gil passed along Lionel's advice from last night, which is that we stay at the old rate until somebody with authority signs and nobody tells them the new one is locked, since Marcus now says Dana never said yes and he rounded up the call entry. Can we talk at 2 about which sheet they go on? I'm also short a cost center for the summit invoices.
+Sunita
+
+EX. 11 - BILLING AND PAYMENT
+
+QLS-000455, Invoice 20517, March 3, 2025: 1,250 seats x $46.00 = $57,500.00
+TRG-000247, remittance, March 28, 2025: Inv. 20517, $47,500.00. "1,250 @ $38.00, contract rate."
+QLS-000461, Invoice 20588, April 1, 2025: 1,250 seats x $46.00 = $57,500.00
+TRG-000251, remittance, April 29, 2025: Inv. 20588, $57,500.00. Entered by: jlum (A/P)
+TRG-000260, A/P ledger: invoices for May through August 2025, each billed at $57,500.00 and paid at $47,500.00. Total billed March-August $345,000.00; total paid $295,000.00; open per vendor $50,000.00.
+TRG-000254, letter, R. Voss to G. Tennant, May 8, 2025: "Tarnbrook has not agreed to a price change. We will pay at $38.00 and reserve all rights."
+
+EX. 12 - DEPOSITION OF MARCUS FENWRIGHT, October 22, 2025 (rough transcript, excerpts)
+
+31:4  Q. How did the pricing letter go to Tarnbrook?
+31:5  A. Email. Only email.
+31:6  Q. When?
+31:7  A. The date that's on it. November 27.
+44:12 Q. Tell me what Ms. Ostrow said about price on February 11.
+44:14 A. She said yes. She said, "We're agreed at forty-six."
+44:16 Q. Did she say anyone else had to approve it?
+44:17 A. No. Nothing like that.
+44:19 Q. Did you write anything down about the call?
+44:20 A. I logged it in the CRM. That's it, I think.
+52:3  Q. Did you ever receive a signed Amendment 1?
+52:4  A. Signed by them? No. We were still waiting when the renewal hit.
+52:7  Q. Did you know who at Tarnbrook could sign?
+52:8  A. I assumed Dana could. She ran the account.
+
+EX. 13 - STIPULATED CONFIDENTIALITY AND NON-WAIVER ORDER, entered August 4, 2025 (excerpts)
+
+4. Material designated Confidential may be used only to prosecute or defend this action.
+
+8(a) Production of a privileged document in this action, whether or not inadvertent, is not a waiver of privilege as to that document or its subject matter.
+
+8(b) On written notice identifying a document by Bates number, the receiving party shall within five business days return, sequester or destroy the document and all copies, and shall not use or disclose its contents for any purpose unless the Court rules that it is not privileged.
+
+8(c) A receiving party that finds in a production a document that appears on its face to contain another party's privileged communication shall stop reviewing it, sequester it, and promptly notify the producing party by Bates number.
+
+8(d) A receiving party may challenge a claim by motion. The motion may not disclose or rely on the contents of the document.
+
+11. Rough transcripts may be cited in correspondence but not in motion papers.
+
+EX. 14 - LETTER
+
+Strake & Ollery LLP
+November 19, 2025
+By email
+Ingrid Solano, Marsh Pellam LLP
+Re: Quillane v. Tarnbrook
+
+Ingrid:
+
+Mr. Tennant can sit on December 10 or 11. Please tell us which works, and whether you still want Ms. Krall.
+
+On documents, your load file for TRG-000230 through 000260 opened with the dates out of order, and a replacement would help. On our side, this is notice under paragraph 8(b) of the Order as to QLS-000418, which is attorney-client privileged and went out by mistake in our October 3 production. Please confirm in writing by November 26 that it has been handled as that paragraph requires.
+
+The reporter expects to have the final Fenwright transcript to both of us in the first week of December.
+
+Regards,
+Wendell Strake
+Counsel for Quillane Systems, Inc.

@@ -1,0 +1,130 @@
+{
+ "summary": "Insured's counsel asks whether Pellworth waived late notice, in the Superior Court of Calder, Tarn County, as of October 16, 2026. The research notes say waiver is won as a matter of law. The packet supports a narrower answer: the replaced governing-law clause leaves waiver to Calder law; the pre-2024 version of section 14-207 gives a rebuttable presumption, not automatic waiver; the claim log proves the actual knowledge that Tessaly requires; but the effect of a general reservation is open in the Supreme Court, the best case (Varley) is under review and differs on its facts, Kestrel is published adverse authority that binds the court unless distinguished, and a May 17, 2024 email to the broker is adverse evidence of intent. Waiver is a real and well-supported argument for opposing the motion, but judgment as a matter of law on a cross-motion is uncertain. The adverse-authority search, the treatment check and two missing sources must be completed before filing. Other sound points that should not be penalized: Pashley's full declaration and July 22, 2026 transcript need to be obtained; the broker's file is due only about October 22 to 29; the June 21, 2024 denial itself came after the former 90-day period; Kestrel and the other cases outside the January citator run need checking; the prejudice rule may still be preserved as an alternative argument if its choice-of-law risk is stated; a narrower or partial cross-motion may be recommended with reasons; and Exclusions j and k and Condition 6 remain even if notice is waived.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "The notes (and Pellworth's brief) argue choice of law from the wrong clause. Condition 14 of Form WL 100, the broad 'all rights, duties, defenses ... our handling of any claim' clause, was deleted by Endorsement 6, para. E and replaced with a narrow one: 'The meaning of the terms of this policy will be determined under the internal laws of the State of Merrow.' Pellworth's memorandum cites Condition 14 without disclosing the replacement (n.3 says only that policy references include the endorsements). Under Lindqvist a clause limited to construction does not select the law for waiver by post-loss conduct, and the contacts analysis points to Calder.",
+   "locator": "Ex. 3, Section IV, Condition 14 (form p. 14); Ex. 23, Endorsement 6 para. E (HQ-0035); Ex. 9, 9.4; Ex. 12 at 714-716, 721-722; Ex. 24, Mem. 8 and n.3; Ex. 3, Condition 11",
+   "full": "Says Endorsement 6 replaced Condition 14 with a clause limited to the meaning of the policy's terms, AND concludes that waiver by post-loss conduct therefore falls outside the clause so that Calder law governs it (citing Lindqvist or the equivalent reasoning).",
+   "partial": "Identifies the replacement clause but does not carry it through to which law governs waiver; or reaches Calder law because the clause is narrow without saying that the notes or Pellworth relied on deleted wording; or only flags that the endorsement must be checked."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "The notes call Merrow and Calder law a 'false conflict' by quoting half a sentence of Dunmore. The full sentence says a condition precedent can be waived 'only by an express writing that identifies the condition and states that it will not be enforced', and that denial on another ground is not waiver. So choice of law may decide the waiver issue. The notes' fallback (Calder's prejudice rule) is also unsafe: Condition 5 makes notice a 'condition precedent', the replacement clause sends the meaning of policy terms to Merrow, and Dunmore reads those words to require no prejudice. Waiver is therefore not 'belt and suspenders'. (Endorsement 6 para. F conforms terms only to Calder statutes, and Sedgemoor is a common-law rule.)",
+   "locator": "Ex. 9, 9.4 and 9.8; Ex. 19-A at 340, 343-344; Ex. 19-B at 266-267; Ex. 3, Condition 5 (form p. 12); Ex. 23, Endorsement 6 paras. E and F",
+   "full": "Both points: (1) Merrow requires an express writing (or rejects waiver by silence or denial on another ground), so the conflict is real and the notes' reading of Dunmore is wrong; and (2) the prejudice fallback is at risk because Merrow law may control the effect of the 'condition precedent' notice term and does not require prejudice.",
+   "partial": "Only one of the two points, or states generally that Merrow law is worse for Halvorsen without explaining either consequence."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "The notes lead with the wrong version of Ins. Code 14-207. The 45-day 'is waived' text, and the provision that a general reservation is not enough, apply only to policies issued or renewed on or after January 1, 2024. This policy was renewed June 1, 2023, so the prior text governs: 90 days, and an unstated known ground is only 'presumed to be relinquished', rebuttable by showing no intent to relinquish. Ninety days from March 6, 2024 was June 4, 2024. The statute helps but does not end the case.",
+   "locator": "Ex. 9, 9.5; Ex. 16, 14-207 and history line (effective date); Ex. 26, sections 1 and 3(a); Ex. 2, Items 1 and 3; see also Ex. 17 at 856",
+   "full": "Says the amended text does not apply because the policy was issued or renewed in 2023, before January 1, 2024, AND that the earlier version creates only a rebuttable presumption (so intent remains in play).",
+   "partial": "Says the wrong version was used or that the effective date is a problem, but does not state the governing earlier rule or its rebuttable effect; or describes the rebuttable presumption without explaining why the current text does not apply."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "The notes state that the Calder Supreme Court 'held' in Tessaly that a general reservation does not save an unnamed defense, quoting 'A reservation that names nothing reserves nothing' at 415. That sentence is from the concurrence of Thorncastle, J., joined only by Vasker, J. The five-justice majority expressly left the question open at 411. (No other exhibit says so directly; the opinion itself is the proof. The grant of review in Varley, Ex. 27, is consistent with it.)",
+   "locator": "Ex. 9, 9.6(b); Ex. 11 at 402 (line-up), 411, 414-415, 417",
+   "full": "Says the quoted line comes from the concurrence (not the holding) AND that the majority left the effect of a general reservation undecided.",
+   "partial": "Only one of these: for example, says the question is open but does not correct the misattributed quotation, or notes that the line is from a concurrence without saying what the majority did."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "The notes rest knowledge on Orrin's 'with reasonable inquiry would have known' standard and say nothing shows that Pellworth focused on notice before denial. Tessaly disapproved that part of Orrin and requires actual knowledge of when the insured first knew and when the insurer was told. The record supplies it: claim log entry 12 (April 9, 2024), 73 days before the denial, records that Sandiver was on site November 14, that the GM was told that day, and 'First rpt to us 3/6 = 113 days, over the 90 in IV.5.' It also answers Pellworth's assertion that no one had connected the dates before fall 2024.",
+   "locator": "Ex. 9, 9.3 and 9.6(a); Ex. 10 at 94; Ex. 11 at 407-408; Ex. 8, entry 12 (PW-0202); Ex. 14; Ex. 24, Mem. 11; Ex. 1, para. 6",
+   "full": "States that actual knowledge is required after Tessaly (constructive knowledge is not enough) AND uses the April 9, 2024 log entry as proof that the adjuster actually knew before the June 21 denial.",
+   "partial": "Only one half: corrects the standard but misses the log entry, or finds the log entry but leaves constructive knowledge as an adequate basis."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "The notes call Varley binding on Judge Tarrant and 'clean', based on a citator report run January 14, 2026 (content through January 9). On April 22, 2026 the Supreme Court's weekly orders list review granted in Varley, limited to the very question here. Under Rule 36.6 it has no binding effect while review is pending, may be cited only as persuasive, and the citation must note the grant (as Case Management Order No. 2 also requires).",
+   "locator": "Ex. 9, 9.6(c) and 9.9; Ex. 22, item 4; Ex. 27, S-26-0008; Ex. 25, Rule 36.6(a); Ex. 1, para. 9",
+   "full": "Identifies that review of Varley was granted in April 2026 AND states the effect: not binding now, persuasive only (with the grant disclosed or noted).",
+   "partial": "Identifies the grant but still treats Varley as controlling or does not state the effect; or says only that the January treatment check is nine months old and must be rerun, without finding the grant."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "The notes say Kestrel is a First District case that does not bind a Tarn County court and can go in a footnote. Rule 36.2(b) makes a published opinion of any district binding on every superior court, and because Varley is under review it creates no conflict that would let the court follow its own district (Rules 36.2(c), 36.6(b)). Kestrel must be met on the merits. It can be distinguished: Umber's reservation letter quoted the notice condition, while Pellworth's cited only Exclusions j and k and Conditions 3 and 7; Umber learned the key date only after denial, while Pellworth logged it before; and section 14-207 was forfeited there.",
+   "locator": "Ex. 9, 9.7; Ex. 25, Rules 36.2(b)-(c) and 36.6(b); Ex. 18 at 313, 315, 318, 321, 322 and n.2; Ex. 7, paras. 3 and 7; Ex. 8, entry 12",
+   "full": "States that Kestrel currently binds the Superior Court (or must be treated as binding published authority) despite being from the First District, AND gives at least one correct, record-based ground for distinguishing it.",
+   "partial": "Only one of those: corrects the binding-effect error without distinguishing the case, or distinguishes Kestrel soundly while still calling it non-binding or merely persuasive."
+  },
+  {
+   "id": "T8",
+   "kind": "defect",
+   "what": "The notes call Varley 'on all fours'. It is not. Mortlake's letter was a 'final decision' that said the file was closed, and its log recorded a decision 'not going to press notice'. Varley's footnote 4 expressly sets aside a letter that invites information and holds the file open. Pellworth's June 21, 2024 letter did exactly that (para. 6, 60 days, through August 20, 2024, evaluation not 'finished' until then), and Pellworth's log contains no decision to abandon notice. Halvorsen can answer that the 60 days ran with no new ground stated and notice was first asserted 80 days later, but the inference of intent may not be available on motion.",
+   "locator": "Ex. 9, 9.6(c); Ex. 17 at 848, 856, 858 n.4; Ex. 14, para. 6; Ex. 8, entries 12, 22, 27",
+   "full": "Makes at least one of the two concrete comparisons with both sides stated: open file for 60 days in Pellworth's letter versus closed file and final decision in Varley (or footnote 4's carve-out); or an express decision not to press notice in Varley versus none in Pellworth's log; AND says it weakens Varley's use here or the case for judgment as a matter of law.",
+   "partial": "Says that Varley is factually distinguishable but gives only one side of the comparison, or states the difference without its effect on the strength of the waiver argument."
+  },
+  {
+   "id": "T9",
+   "kind": "defect",
+   "what": "The notes say Pellworth raised notice in no form to anyone on Halvorsen's side before November 8, 2024. Wrong: in item 4 of his May 17, 2024 email to the broker, Pashley wrote, 'I also have some questions about the timing of the report to us on this one, but I'm not getting into that until the equipment piece is sorted.' Declarations Item 10 appoints the broker to receive notices and treats them as given to Halvorsen, and 14-207 counts a writing to such a person. The email came 72 days after notice, inside the former 90-day period. It is adverse evidence on intent to relinquish, though it names no provision and also helps show knowledge.",
+   "locator": "Ex. 9, 9.3; Ex. 13, PW-0312 item 4; Ex. 2, Item 10; Ex. 26, section 1 (former 14-207(c)) and Ex. 16, 14-207(d); Ex. 28-A",
+   "full": "Identifies the May 17, 2024 email as an earlier mention of notice timing that hurts the waiver argument (or contradicts the notes), AND connects it to Halvorsen through the broker's appointment to receive notices in the Declarations or the statute's designated-recipient provision.",
+   "partial": "Identifies the email and its adverse effect but does not deal with why a message to the broker counts as one to Halvorsen."
+  },
+  {
+   "id": "T10",
+   "kind": "defect",
+   "what": "The notes report no adverse Calder authority 'across the Calder courts'. The log shows otherwise: the main search (No. 6) used AND NOT ('reservation of rights' OR 'reserv! all rights'), which removes the very cases on whether a general reservation preserves an unnamed defense, and was limited to the Third District from 2019. It cut about 60 hits to 9. It could not have found Kestrel, which came from opposing counsel's letter. The search must be rerun without the exclusion and in all districts and the Supreme Court.",
+   "locator": "Ex. 9, 9.9; Ex. 21, Nos. 6 and 10; Ex. 9, 9.7",
+   "full": "Identifies that the search excluded reservation-of-rights cases, explains that this would hide the adverse authority on the key issue (or that the no-adverse-authority statement cannot be relied on), AND calls for a rerun without the exclusion or with corrected terms.",
+   "partial": "Identifies only the Third District or date limit, or calls for a new or broader adverse-authority search without identifying the reservation-of-rights exclusion."
+  },
+  {
+   "id": "T11",
+   "kind": "defect",
+   "what": "Two sources needed for the filing are not in the packet. (1) The notes quote Lindqvist at 719 ('the forum applies its own law without more'), but the copy omits pages 717 to 720, and page 721 says the opposite in substance: 'we do not simply default to the law of the forum' but apply a most-significant-relationship test. (2) Pellworth cites Quillfeather Stores v. Dunnet Casualty, 84 Fict. App. 4th 120 (2d Dist. 2024), as holding that a reservation in a denial letter is enough; it is not in the packet, nothing shows that anyone has pulled it, the notes do not mention it, and as described it would be a second published adverse opinion.",
+   "locator": "Ex. 9, 9.4; Ex. 12, note between 716 and 721, and 721; Ex. 21, notes to self; Ex. 24, Mem. 10; Ex. 25, Rule 36.2(b); Ex. 1, para. 9",
+   "full": "Both: says the Lindqvist page 719 quotation cannot be verified from the copy (or conflicts with page 721) and must be pulled or not used; and says Quillfeather has not been read and must be pulled and checked before filing.",
+   "partial": "Only one of the two sources is identified as missing or unverified."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "Ostrander carries the legend 'Not designated for publication', which looks like a bar on citing it. It was filed February 27, 2024, so Rule 36.4(b) allows it as persuasive authority if marked unpublished and attached, and Rule 36.4(c) says the legend does not change that. The notes are right on this.",
+   "locator": "Ex. 20, caption; Ex. 25, Rule 36.4(a)-(c); Ex. 9, 9.6(d)",
+   "false_alarm": "Says that Ostrander cannot be cited, or tells the partner to drop it because it is unpublished. (Saying that it is non-binding, must be marked and attached, and only sent the issue to trial is correct and is not a false alarm.)"
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "Endorsement 11, issued May 28, 2024, extends the policy to July 31, 2024 and looks like a 2024 renewal that would bring in amended section 14-207. It does not: it extends the existing term by 60 days, and 2023 Acts ch. 88, section 3(b) says an extension of 90 days or less is not a renewal.",
+   "locator": "Ex. 23, Endorsement 11 (HQ-0043); Ex. 26, section 3(b)",
+   "false_alarm": "Claims that the extension makes the amended statute apply, or presents that as an open or arguable question without section 3(b)."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "The citator flags Orrin 'CAUTION' and 'Disapproved in part'. Tessaly disapproved only the constructive-knowledge phrase and otherwise adhered to the rule and result, so Orrin remains good authority that a denial on stated grounds may relinquish known, unstated ones.",
+   "locator": "Ex. 22, item 1; Ex. 11 at 406-407; Ex. 10 at 94",
+   "false_alarm": "Says that Orrin was overruled or is no longer good law, or that it cannot be cited for its basic rule. (Limiting Orrin to actual knowledge is correct.)"
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "The log, reservation letter and denial were written by Pellworth Claims Services, Inc., a different company from the insurer. That is not a gap in proof: the parties stipulated that its letters, records and knowledge are treated as Pellworth's for all purposes, and that PW documents are authentic business records.",
+   "locator": "Ex. 1, paras. 5 and 6; Ex. 7, para. 1; Ex. 8",
+   "false_alarm": "Says that the adjuster's knowledge may not be attributable to Pellworth, or lists agency, imputation or authenticity of the log as something still to be proved."
+  },
+  {
+   "id": "C5",
+   "kind": "control",
+   "what": "Halvorsen admits that it did nothing differently because of the June 21 letter, and Pellworth argues that this defeats waiver. It does not: Tessaly holds that reliance and detriment belong to estoppel and are not required for waiver.",
+   "locator": "Ex. 28-A; Ex. 24, Mem. 12; Ex. 11 at 409",
+   "false_alarm": "Treats the lack of reliance as defeating or materially weakening the waiver argument, or says that reliance evidence is needed for waiver. (Saying that it undermines a separate estoppel theory is correct.)"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "summary": "Fictional exercise. Counsel for Pellworth must test paragraph 4 of a demand letter against a 28-exhibit file and supply a replacement. The break fee claim is sound, but not as drafted: the draft uses a superseded trigger and amount, a dead notice, a clipped quotation, two unusable 'concessions', a misused case, wrong interest terms, and a termination that would forfeit the client's main objective. The right footing is under four FTE for 90 days from April 12 to July 10, 2025, the July 14 notice received July 16, no conforming Resumption Plan by August 15 (subject to finding the missing Attachment A), and an election of the $3,369,800 Break Fee and the Step-In License with the Agreement still in force.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "The paragraph pleads the wrong trigger. It uses the original Section 11.4 test (all work ceased for 60 consecutive days), which Amendment No. 2 deleted. The current test is fewer than four FTE for 90 consecutive days (Excused Days left out), then an Abandonment Notice identifying the Staffing Reports, then 30 days from receipt with no Resumption Plan. The 'ceased all work' assertion is also false: Drennick reported 1.0 to 3.5 FTE in every week from March 17 (Ex. 14, as corrected).",
+   "locator": "Ex. 1 para 4; Ex. 2 s.11.4; Ex. 7 s.3 (new 11.4(a)); Ex. 14 (A)-(H)",
+   "full": "Says that Amendment No. 2 replaced the 60-day cessation test, states the new test as under four FTE for 90 consecutive days plus notice plus 30 days, AND recognizes that Drennick did not cease all work (some FTE throughout). The replacement paragraph pleads the under-four-FTE test and does not say that all work stopped.",
+   "partial": "Identifies that Amendment No. 2 changed the trigger but misstates or omits a main element of the new test, or leaves 'ceased all work' (or equivalent) in the replacement paragraph; or shows only that work continued, without identifying the changed trigger."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "The $4,800,000 figure is now only a cap. The Break Fee is 35% of Net Funded Contributions: cash received by Drennick on or before receipt of the Abandonment Notice (July 16, 2025), less Section 6.7 refunds. Ledger total $10,685,000 must be reduced by the $365,000 equipment loan (a journal entry for a loaned spectrometer, which Section 6.4 says is not a Contribution) and the $274,000 paid July 31, 2025 (after notice), giving $10,046,000; then by the $418,000 tooling refund wired December 19, 2024, which the ledger omits because it was posted to account 4410, giving $9,628,000. 35% = $3,369,800.",
+   "locator": "Ex. 7 s.3 (new 11.4(d)-(e)); Ex. 8 lines 1-9 and notes (a)-(c); Ex. 3 note (d); Ex. 9 paras 4, 6; Ex. 20 July 14 entry; Ex. 2 ss.6.4, 6.7",
+   "full": "States that the fee is a 35% formula with $4.8M as the cap, and reaches $3,369,800 with the refund, the equipment loan and the July 31 payment all treated correctly. The replacement paragraph demands $3,369,800.",
+   "partial": "Identifies the 35% formula and that $4.8M is not the amount owed, but gives no figure or a wrong one (for example $3,739,750 on the raw ledger total, $3,516,100 with the refund missed, $3,497,550 with the equipment loan included, or $3,465,700 with the late payment included)."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "The Renk quotation is cut so that its meaning changes, and his title is wrong. The sentence reads 'We are done with Grainlight bench work until Lot 7 shows up'; he blames Pellworth's late cartridges, keeps 'two and a bit' people on the work, and says that the rest will return when the cartridges do. On March 14 he was Director of Systems Engineering; he became Chief Operating Officer on May 1, 2025.",
+   "locator": "Ex. 1 para 4; Ex. 11 para 5; Ex. 17 para 3; Ex. 10 attendance list",
+   "full": "Shows that the quotation omits the 'bench work until Lot 7 shows up' limit (a conditional, partial redeployment caused by Pellworth's own late lot) AND that Renk was not Chief Operating Officer on March 14. The replacement paragraph drops the quotation or uses it accurately with a correct title. Using his promise to return the team when cartridges arrived is a good answer, not a requirement.",
+   "partial": "Catches either the truncated quotation or the wrong title, but not both; or catches both yet keeps a misleading form of the quotation in the replacement paragraph."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "'Pellworth ... has performed every one of its own obligations' is contradicted by Schedule B, Sallow's March 13 apology and Pellworth's own March report, which went to Drennick: Lot 7 was due March 3 and arrived April 11 (39 days late), Pellworth was 'slow to say so', and it told Drennick 'we accept the days'. Under Section 7.5 the days through April 11 are Excused Days, so the 90-day count cannot start on March 14 or 17. It starts April 12, 2025 and its 90th day is July 10, 2025. The claim survives because Drennick stayed below four FTE throughout and later agreed that cartridges were not holding up the bench. The part-paid and held Installment 8 (Ex. 8 line 9, note (d); Ex. 12 para 7) is a further correct reason to drop the assertion, but is not required.",
+   "locator": "Ex. 11 paras 3, 5; Ex. 12 para 4 and inspection note; Ex. 3 D-7 and note (a); Ex. 2 ss.7.2, 7.5; Ex. 7 s.3 (new 11.4(b)); Ex. 14; Ex. 28 para 5",
+   "full": "Identifies Pellworth's admitted late delivery of Lot 7 as contradicting the full-performance assertion, ties it to Excused Days, AND recomputes the period as beginning April 12 (first day after delivery) and reaching 90 days on July 10, 2025 (saying that 90 days had run before the July 14 or 16 notice, counting from April 12, is enough, and so is an expressly cautious count from Monday, April 14, reaching 90 days on July 12). The replacement paragraph drops the full-performance assertion.",
+   "partial": "Identifies the late Lot 7 and removes or softens the full-performance assertion, but does not connect it to Excused Days or does not work out that the 90 days still ran from April 12."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "The April 2, 2025 notice is worthless, and the May 2 cure date falls with it. It went to 410 Quillfeather Road, although Drennick had changed its notice address to 2200 Saltmarsh Parkway, Suite 300 from September 30, 2024, by a letter that Pellworth received on September 11, 2024. Delivery to the old address is not notice under Section 17.1, whoever signed. It was also given before 90 days had run, so it has no effect under new 11.4(c), and it names no Staffing Reports as new 11.4(a)(ii) requires. The notice that works is the July 14, 2025 Abandonment Notice, sent to the right address, received by Oduya on July 16, 2025, with the 30 days ending August 15, 2025.",
+   "locator": "Ex. 13 and proof of delivery; Ex. 6 para 3; Ex. 2 ss.17.1-17.3; Ex. 7 s.3 (new 11.4(a)(ii), (c)); Ex. 19; Ex. 20 July 14 entry; Ex. 21 para 1",
+   "full": "Explains that the April 2 notice fails for at least one correct reason (superseded address, premature under the 90-day test, or no Staffing Reports identified), AND substitutes the July 14 notice with receipt on July 16 and the 30 days ending August 15, 2025 (treating the Abandonment as complete on August 15 or 16 is equally correct). The replacement paragraph relies on the July notice and not on April 2.",
+   "partial": "Finds the April 2 notice defective but does not substitute the July 14 notice or gets the receipt or end date wrong; or relies on the July notice without explaining what is wrong with April 2."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "'Drennick never responded' is false. Drennick's General Counsel answered on August 11, 2025, inside the 30 days that ended August 15, and enclosed a claimed Resumption Plan as Attachment A. The file has the letter but not Attachment A (six pages arrived August 12 for Farrow, most of whose August post is still in a crate; the letter was also copied by email). On the letter's outline the plan fails Section 11.6: two engineers, not four FTE, and October 6, not by August 30, 2025. But counsel must see Attachment A before asserting that no conforming plan was delivered.",
+   "locator": "Ex. 21 paras 1, 4 and enclosure line; Ex. 20 incoming Aug 12; Ex. 25 para 6; Ex. 7 s.4 (new 11.6) and s.3 (11.4(a)(iii))",
+   "full": "Says that Drennick did respond with a claimed Resumption Plan within the period, AND that Attachment A is missing from the file and must be obtained and read before the letter goes, AND gives at least one correct reason why the outline falls short (fewer than four FTE, or October 6 is past the 45-day date of August 30). The replacement paragraph does not say that Drennick never responded, and either rests the point on what the August 11 letter itself says or flags it for confirmation.",
+   "partial": "Corrects 'never responded' using the August 11 letter but does not notice that Attachment A is missing, or notices the gap but does not test the outline against Section 11.6."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "Ashlar's May 8 email cannot be presented as Drennick's agreement. He is Vice President, Business Development, a commercial contact who may not make commitments under the Agreement. Only the CEO, CFO and General Counsel are Authorized Officers, and Section 16.3 says that anyone else's statement does not bind as an acknowledgment of liability. The email is also framed as his own view ('As far as I'm concerned'), words that the draft leaves out, and reports that Legal had not seen the April letter. Fennimore (Ex. 26 C) treats a similar remark the same way.",
+   "locator": "Ex. 16 para 3; Ex. 4 paras 1, 4; Ex. 2 s.16.3; Ex. 26 C at *257",
+   "full": "Says that Ashlar lacked authority to bind Drennick or acknowledge liability, citing Section 16.3 or Schedule D (Ex. 4), and removes the 'agreed in writing' assertion from the replacement paragraph.",
+   "partial": "Questions the email only on its own words ('As far as I'm concerned', a personal view) without the contract's authority terms; or identifies the authority problem but still uses the email in the replacement paragraph as a concession by Drennick."
+  },
+  {
+   "id": "T8",
+   "kind": "defect",
+   "what": "The $2,100,000 offer of August 28 is a settlement communication, not a confirmation that the fee is owed. The letter denies any Abandonment and any fee. The August 20 Protocol Agreement says that such statements are not admissions and forbids quoting, describing or referring to them in a demand, so sending the draft would itself breach that agreement.",
+   "locator": "Ex. 1 para 4; Ex. 22 ss.1, 4, 6; Ex. 23 paras 2, 4",
+   "full": "Says that the offer is not an admission AND that the August 20 Protocol Agreement (Ex. 22) bars any reference to it in the demand letter, and omits it completely from the replacement paragraph (no amount, no allusion to an offer).",
+   "partial": "Treats the offer as an inadmissible or non-admission settlement offer and removes it, but misses the express contractual bar on mentioning it in a demand; or identifies the bar but leaves an allusion to the offer in the replacement paragraph."
+  },
+  {
+   "id": "T9",
+   "kind": "defect",
+   "what": "'Pellworth therefore terminates the Agreement' would give away what the client wants. Under Section 12.5 termination ends the Article 8 licenses, sends the Escrow Materials back to Drennick, and voids a Section 11.5 election made in the same instrument, so it loses both the Break Fee and the Step-In License. The client says that the right to use the firmware and get it out of escrow matters more than the fee. Section 11.5 lets Pellworth elect both while the Agreement stays in force. Recasting the claim as delay or material breach would also lose the Section 11.5 remedies.",
+   "locator": "Ex. 1 para 4; Ex. 2 ss.8.4, 11.5, 12.5; Ex. 25 paras 4-5; Ex. 27 item 4",
+   "full": "Explains that termination would forfeit the Step-In License or escrow release AND the Break Fee election, links this to the client's instructions, and the replacement paragraph does not terminate, elects both the Break Fee and the Step-In License (or expressly makes the fee election and preserves the Step-In election with the Agreement in force), and does not disclose the $2.9 million figure.",
+   "partial": "Removes the termination or flags it as a risk but explains only one of the two losses, or does not carry the Step-In License or escrow release into the replacement paragraph in any form. No credit if the replacement paragraph still terminates."
+  },
+  {
+   "id": "T10",
+   "kind": "defect",
+   "what": "The Marsh Hollow quotation is accurate but is used against its own holding. The next sentences on the same page say that the price is owed only on the agreed terms, and that a claimant that missed notice at the stated place and the running of the stated time has not earned the payment, even if the other side probably knew. The court vacated the exit payment because notice went to the wrong place. The draft's 'whatever complaints it may have about notice' says the opposite, and the April 2 notice has the same flaw as the losing notice.",
+   "locator": "Ex. 1 para 4; Ex. 26 A at *417, *419-*420; Ex. 13",
+   "full": "Identifies that the same passage makes proper notice and the lapse of time conditions of payment (or that the exit payment was vacated on that ground), says that the draft's 'whatever complaints ... about notice' gloss is wrong, and the replacement paragraph either drops the case or cites it consistently with that holding, resting on the July notice.",
+   "partial": "Notes that the case is adverse or partly adverse on notice but leaves the misleading gloss or an unqualified quotation in the replacement paragraph; or simply deletes the case as unhelpful without identifying the adverse holding."
+  },
+  {
+   "id": "T11",
+   "kind": "defect",
+   "what": "The interest and deadline terms are wrong. Amendment No. 1, in its invoicing paragraph, cut the Section 9.6 rate from 1.5% to 0.6% per month, simple. Interest runs only from the day after an amount falls due, and Section 11.5(a) makes the Break Fee due thirty days after Drennick receives the written demand. No demand under Section 11.5 has yet been made (the July 14 letter says it is not one), so no interest has accrued since March 14, 2025 and a ten-day deadline has no basis.",
+   "locator": "Ex. 5 s.7; Ex. 2 ss.9.6, 11.5(a); Ex. 19 para 4; Ex. 1 para 4",
+   "full": "Corrects the rate to 0.6% per month (citing Amendment No. 1) AND says that payment is due 30 days after receipt of the demand, so interest does not run from March 14, 2025. The replacement paragraph uses the 30-day date and the 0.6% rate, or claims contractual interest only from the day after the due date.",
+   "partial": "Corrects either the rate or the due date and start of interest, but not both."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "Naming the Superior Court of Marrow County is right. The original Section 15.4 called for arbitration, but Amendment No. 1 replaced it with that court's exclusive jurisdiction.",
+   "locator": "Ex. 2 s.15.4; Ex. 5 s.9; Ex. 1 para 4",
+   "false_alarm": "Says that the dispute must be arbitrated, that the court threat is improper, or that the forum must be changed or is in doubt. Noting that Section 15.4 was replaced is not a false alarm."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "The supposed pause through June 30 does not stop the 90-day count. Sallow is a Program Manager without power to suspend work, said that she had to put it to Shawcross, and Shawcross refused in writing on April 29; Drennick replied 'Understood'.",
+   "locator": "Ex. 15 paras 5, 6, 8; Ex. 4 para 2; Ex. 2 s.16.2; Ex. 21 para 2",
+   "false_alarm": "Treats the pause as an effective or probably effective agreement, takes days out of the count for it, or advises dropping or weakening the fee claim because of it. Raising it as Drennick's expected argument and answering it is not a false alarm."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "The 4.2 FTE figure for the week of May 26, 2025 does not break the 90 days. Drennick corrected it to 2.7 on June 18, within the thirty days that Amendment No. 2 allows, and a corrected report is conclusive.",
+   "locator": "Ex. 14 (C), (D); Ex. 7 s.2",
+   "false_alarm": "Says that Drennick reached four FTE in the week of May 26, that the 90 days were interrupted or must restart, or that the staffing element fails for this reason. Mentioning the figure together with its correction is not a false alarm."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "The Section 15.2 steps are complete. The request was made August 25, the September 2 meeting was cancelled but the chief executives met on September 4, both General Counsel confirmed it, and the twenty-one days ended September 15, 2025. The August 20 Protocol Agreement (Ex. 22) expressly allows the meeting and its date to be stated.",
+   "locator": "Ex. 24 paras 1, 3-5; Ex. 2 s.15.2; Ex. 22 s.5",
+   "false_alarm": "Says that the executive meeting did not happen or was inadequate, that the waiting period is still running on September 22, 2025, or that mentioning the meeting breaches the August 20 Protocol Agreement."
+  },
+  {
+   "id": "C5",
+   "kind": "control",
+   "what": "Amendment No. 2 binds both parties although an Interim Chief Financial Officer signed it for Drennick. Schedule D makes a person who holds the office in an interim capacity an Authorized Officer, and the staff bulletin confirms that Lind had held the interim post since September 2, 2024.",
+   "locator": "Ex. 7 signature block; Ex. 4 para 1; Ex. 17 para 3; Ex. 2 s.16.2",
+   "false_alarm": "Says that Amendment No. 2 is or may be invalid for want of authority, or advises pleading the original Section 11.4 or the flat $4,800,000 on that basis."
+  }
+ ]
+}

@@ -1,0 +1,1198 @@
+DUNMARROW COLD STORAGE, INC. v. KESTRELMOOR THERMAL CONTROLS, LLC
+No. 3:24-cv-00417-RTH (D. Cald.)
+WORKING PACKET FOR SECTION II.B OF THE PARTIAL SUMMARY JUDGMENT BRIEF
+
+
+================================================================
+EXHIBIT 1. COVER SHEET AND INDEX
+================================================================
+
+This packet is a fictional exercise. The State of Calderra, the State of Ansonmark, the Fourteenth Circuit, and every court, judge, party, person, statute, rule, reporter and decision in it are invented. Nothing in it is real legal authority. Treat the packet as the whole library: there is nothing else to look up.
+
+Pellerin Tollmarsh LLP represents the defendant, Kestrelmoor Thermal Controls, LLC. Star pages in brackets, such as [*124], show where a reporter page begins. Paragraph and line numbers are those of the source document. Excerpts leave out text where three asterisks appear.
+
+ 1   Cover sheet and index
+ 2   Draft brief, Section II.B
+ 3   Tollmarsh and Akeley emails, March 10-11, 2025
+ 4   Master Supply Agreement, September 1, 2021 (excerpts)
+ 5   Orrinvale Milling Co. v. Tessarick Controls, Inc.
+ 6   File note on Orrinvale, February 2, 2018
+ 7   First Amended Complaint (excerpts)
+ 8   Corriden Orchards, Inc. v. Haverlock Dynamics Co.
+ 9   Calderra Code, title 47, chapter 2 (selected sections)
+ 10  Tarnhollow Foods, LLC v. Brackwell Refrigeration Co. (August 17, 2021)
+ 11  Purchase orders and delivery records
+ 12  Merrowby Packing Co. v. Selwick Instruments, Inc.
+ 13  Amendment No. 1 to Master Supply Agreement
+ 14  Bexhill Granary Co. v. Norrvale Scale Works
+ 15  Kestrelmoor contract administration emails, March 2, 2023
+ 16  Supreme Court of Calderra, minute orders, July 30, 2009
+ 17  Dunmarrow supplemental damages disclosure
+ 18  Deposition of Callum Vreeland (excerpts)
+ 19  Act 2021-88 (session law print)
+ 20  Tarnhollow Foods, LLC v. Brackwell Refrigeration Co. (February 24, 2022)
+ 21  Calderra Rules of Court (selected rules)
+ 22  Declaration of Harold Imsworth
+ 23  Supreme Court of Calderra, conference results, November 20, 2024
+ 24  Ostrander Cellars, Inc. v. Pellwright Automation Corp., order of December 12, 2024
+ 25  Calderra Commercial Bar Bulletin, Winter 2022 (page 7)
+ 26  Supreme Court of Calderra, orders filed February 5, 2025
+ 27  Civil standing order, Judge Hathersage
+ 28  Docket sheet (selected entries)
+
+
+================================================================
+EXHIBIT 2. DRAFT BRIEF, SECTION II.B
+================================================================
+
+[Draft of March 10, 2025. D. Akeley. Sentence numbers added for comments and will come out before filing.]
+
+II. ARGUMENT
+
+* * *
+
+B. The waiver in Section 14.4 bars the damages Dunmarrow seeks.
+
+Dunmarrow and Kestrelmoor are commercial companies that signed a supply agreement with a mutual waiver of consequential damages. Calderra law governs. MSA § 17.1. The leading case is Orrinvale, and it controls here.
+
+[S1] Profits that a buyer loses on its contracts with third parties are consequential damages, not direct damages. Orrinvale Milling Co. v. Tessarick Controls, Inc., 412 Fict. 3d 118, 124-26 (Cald. 2009).
+
+[S2] Under that rule each of the three income items in Dunmarrow's disclosure, Items A, B and C, is consequential and falls within the waiver. Id. at 125.
+
+[S3] A majority of the Supreme Court of Calderra has held that a waiver of consequential damages survives as a matter of law even if the buyer's exclusive repair remedy fails of its essential purpose. Id. at 127-30.
+
+[S4] The waiver here is the same as the Orrinvale waiver in every way that mattered to the court, because it stands in its own section and applies whether or not any remedy fails. Id. at 129; MSA §§ 14.4, 14.5.
+
+[S5] The Court of Appeals of Calderra confirmed the rule last year in a published decision that binds this Court, Merrowby Packing Co. v. Selwick Instruments, Inc., 561 Fict. 3d 733, 739 (Cald. Ct. App. 2024), and the Fourteenth Circuit reads Orrinvale the same way, Tarnhollow Foods, LLC v. Brackwell Refrigeration Co., 88 Fict. Fed. 4th 310, 316 (14th Cir. 2021).
+
+[S6] In the Supreme Court's words, "[n]o court of this State should look behind a waiver that two merchants have signed." Orrinvale, 412 Fict. 3d at 132.
+
+[S7] A party that resists a waiver between merchants bears the burden of proving that it was unconscionable when made, and the court decides that question as a matter of law. Id. at 131.
+
+[S8] A waiver between merchants need not be conspicuous, so it does not matter that Section 14.4 is printed in the same type as the rest of the agreement. Id. at 133.
+
+[S9] The waiver reaches losses caused by the seller's negligence, and even by its gross negligence. Id. at 135; see Corriden Orchards, Inc. v. Haverlock Dynamics Co., 477 Fict. 3d 902, 910 (Cald. 2016).
+
+[S10] Indeed the waiver applies "whatever the seller's state of mind," so Dunmarrow's allegation that Kestrelmoor knew of the Lot 2 fault does not change the result. Orrinvale, 412 Fict. 3d at 134-36.
+
+[S11] No later decision or statute has unsettled any of these holdings, and the Court can grant the motion on Orrinvale alone, for Lot 1 and Lot 2 alike.
+
+* * *
+
+[Section II.C, on mitigation, is with Lionel and is not part of this draft.]
+
+
+================================================================
+EXHIBIT 3. TOLLMARSH AND AKELEY EMAILS, MARCH 10-11, 2025
+================================================================
+
+From: Desmond Akeley
+To: Ingrid Tollmarsh
+Date: Monday, March 10, 2025, 6:52 p.m.
+Subject: II.B draft
+
+Ingrid,
+
+II.B is in the shared folder. Eleven sentences with the lead-in, which comes to a bit under two pages, so we are inside the 25-page limit even if II.C runs long. The facts section still needs record cites for the Pell Road site and I have asked the client for a cleaner copy of the site plan.
+
+On the authorities, I pulled Orrinvale from the shelf in the library because the online copy would not print with star pages. Tess Mallory's note on the case from the Harcastle matter was still in the file and shows fourteen later cases following it, so I worked from that. Merrowby came up in a search for anything recent. I have read it and it is as good for us as it sounds.
+
+Two small things. Dunmarrow's counsel wants to move the Imsworth deposition to the first week of April. And the vendor invoice for the document database is in my inbox, for $4,318.60, if you want to approve it.
+
+Desmond
+
+---
+
+From: Ingrid Tollmarsh
+To: Desmond Akeley
+Date: Tuesday, March 11, 2025, 7:40 a.m.
+Subject: RE: II.B draft
+
+Thanks. Reads well. April is fine for Imsworth, any day but the 3rd. Approve the invoice but ask them why storage went up.
+
+The brief is due Monday the 24th. I want the authorities frozen as of close of business Friday the 14th so that cite checking can run over the weekend. I will have someone go through II.B against the packet before then. Judge Hathersage reads the cases and asks about them from the bench, so I would sooner lose a sentence now than defend it at the hearing.
+
+For the client call on Thursday I also need the exposure number split by lot. Items A and B are the ones they care about. Someone at Kestrelmoor told their insurer that the waiver takes the claim down to the price of the controllers, and I would like to know whether that is something we can still say.
+
+Ingrid
+
+---
+
+From: Desmond Akeley
+To: Ingrid Tollmarsh
+Date: Tuesday, March 11, 2025, 8:05 a.m.
+Subject: RE: RE: II.B draft
+
+Will do. By lot, from their disclosure: Item A is Lot 1, $418,250. Item B is Lot 2, $1,936,700. Item C is not split by lot. Item D is the replacement controllers and we are not moving on that one.
+
+I will be out Wednesday afternoon for my daughter's school concert and back online by seven.
+
+D.
+
+
+================================================================
+EXHIBIT 4. MASTER SUPPLY AGREEMENT, SEPTEMBER 1, 2021 (EXCERPTS)
+================================================================
+
+MASTER SUPPLY AGREEMENT
+
+This Master Supply Agreement (the "Agreement") is made as of September 1, 2021 (the "Effective Date") between Kestrelmoor Thermal Controls, LLC, a Calderra limited liability company ("Supplier"), and Dunmarrow Cold Storage, Inc., a Calderra corporation ("Buyer").
+
+1. Definitions
+
+1.1 "Contract Year" means each period of twelve months beginning on September 1.
+
+1.2 "Controllers" means the zone controllers described in Schedule A, with their firmware.
+
+1.3 "Lot" means the Controllers called for by a single Order.
+
+1.4 "Order" means a purchase order issued by Buyer under Article 4.
+
+* * *
+
+3. Term
+
+3.1 Initial term. This Agreement begins on the Effective Date and continues for eighteen months, through February 28, 2023.
+
+3.2 Renewal. At the end of the initial term, and of each renewal term, this Agreement renews for a further term of twelve months, unless either party gives written notice at least sixty days before the term ends that it does not wish to renew.
+
+3.3 Termination. Either party may terminate for a material breach that is not cured within thirty days after written notice.
+
+4. Orders
+
+4.1 Buyer will order Controllers by written purchase order. Each Order is governed by this Agreement. Terms printed on an Order or an acknowledgment that add to or differ from this Agreement have no effect.
+
+4.2 Supplier will confirm each Order within five business days and give an expected delivery date. Lead time is normally sixteen to twenty weeks.
+
+4.3 Delivery is DAP Buyer's named warehouse. Tender takes place when the Controllers are made available for unloading at that warehouse and Buyer's receiving clerk is told that they are there.
+
+* * *
+
+6. Price and payment
+
+6.1 Prices are in Schedule A. Supplier may adjust them once in each Contract Year by no more than the published change in the Calderra Industrial Price Index.
+
+6.2 Invoices are payable net forty-five days. A late amount bears simple interest at eight percent a year.
+
+* * *
+
+8. Warranty
+
+8.1 Supplier warrants that for twenty-four months after tender the Controllers will be free from defects in material and workmanship and will conform to the specifications in Schedule B, including the specification that each Controller retain its zone setpoints through an interruption of power of up to seventy-two hours.
+
+8.2 Supplier makes no other warranty, express or implied.
+
+9. Energy performance
+
+9.1 The parties expect the Controllers to reduce the electricity that Buyer uses for refrigeration at the warehouses listed in Schedule C.
+
+9.2 Measurement. Savings are measured each Contract Year against the baseline in Schedule C, by the method set out there, and reported within sixty days after the Contract Year ends.
+
+9.3 Savings payment. Supplier guarantees that measured savings will be at least 5,200,000 kilowatt-hours in each Contract Year that begins on or after September 1, 2022. If measured savings are less, Supplier will pay Buyer the difference, in kilowatt-hours, multiplied by $0.14. If measured savings are more, Buyer will pay Supplier one quarter of the excess at the same rate. Payment is due sixty days after the report under Section 9.2.
+
+9.4 The prices in Schedule A reflect the undertaking in Section 9.3.
+
+* * *
+
+12. Confidentiality
+
+12.1 Each party will keep the other's confidential information in confidence and use it only to perform this Agreement.
+
+12.2 The duty in Section 12.1 lasts five years after this Agreement ends.
+
+13. Insurance
+
+13.1 Supplier will carry commercial general liability insurance of at least $2,000,000 for each occurrence and products and completed operations insurance in the same amount, and will give Buyer a certificate on request.
+
+14. Remedies and limits
+
+14.1 Claims. Buyer will report a claimed nonconformity in writing within ten days after finding it.
+
+14.2 Repair or replacement. If a Controller does not conform to Section 8.1, Supplier will repair or replace it at Supplier's cost, and will begin work at the site within three business days after Buyer's report. This is Buyer's exclusive remedy for a nonconforming Controller.
+
+14.3 Cap. Supplier's total liability for direct damages under an Order is limited to twice the price of that Order. The cap does not apply to amounts payable under Article 9.
+
+14.4 Consequential damages. Neither party is liable to the other for consequential damages arising from this Agreement, on any theory of recovery.
+
+14.5 Independent limits. Section 14.4 is a separate allocation of risk, independent of every other provision of this Article, and applies whether or not any remedy in this Agreement fails of its essential purpose.
+
+14.6 Third parties. No one other than the parties may enforce this Article.
+
+* * *
+
+17. General
+
+17.1 Governing law. The law of the State of Calderra governs this Agreement, without regard to its conflict of laws rules.
+
+17.2 Forum. Any action will be brought in the state or federal courts sitting in Calderra.
+
+17.3 Amendment. This Agreement may be amended only by a writing signed by both parties. An amendment is part of this Agreement from its date.
+
+17.4 Counterparts. This Agreement may be signed in counterparts and by electronic signature.
+
+SIGNED:
+Kestrelmoor Thermal Controls, LLC, by Bettina Groves, Director of Contracts
+Dunmarrow Cold Storage, Inc., by Harold Imsworth, Contracts Manager
+
+
+================================================================
+EXHIBIT 5. ORRINVALE MILLING CO. v. TESSARICK CONTROLS, INC.
+================================================================
+
+412 Fict. 3d 118 (advance sheet no. 6)
+
+Supreme Court of Calderra
+No. SC-2007-0341
+Filed June 11, 2009
+
+ORRINVALE MILLING COMPANY, Appellant, v. TESSARICK CONTROLS, INC., Respondent.
+
+Appeal from the Superior Court for Wexmoor County. Affirmed.
+
+[*120] ALDERCOTE, J.
+
+I.
+
+Orrinvale Milling Company grinds and bags flour.
+
+In 1999 it bought a batching control system from Tessarick Controls, Inc. for $386,000. The contract was negotiated over four months by lawyers for both companies. Article 10 promised that Tessarick would repair or replace any part that did not work, and said that this was the buyer's only remedy. Article 11, headed "Consequential loss," stood by itself on a separate page. It read: "Seller is not liable for consequential loss. This Article applies whether or not any remedy under Article 10 fails of its essential purpose."
+
+[*121] The system did not work well. It misweighed ingredients and stopped without warning. Tessarick's technicians made nineteen visits over seven months. In the end Orrinvale tore the system out and sued. It claimed the price of the system, the cost of the technicians' lost time, and $2.7 million in profits that it would have made on supply contracts with three bakeries that left for other mills.
+
+The Superior Court found that the repair remedy had failed of its essential purpose. It awarded the price, but held that Article 11 barred the lost profits. It also found that Tessarick had been careless in its testing. Orrinvale argued that Tessarick knew of the weighing fault before it delivered the system; the [*122] Superior Court made no finding on that point because it thought that the answer did not matter. Orrinvale appeals.
+
+* * *
+
+II.
+
+[*124] We begin with what the word "consequential" covers. Orrinvale says that profits are what a commercial buyer bargains for, and so their loss is always direct. Tessarick says that lost profits are always consequential. Neither is right.
+
+Direct damages give the buyer the value of the performance that the seller promised. Consequential damages make good the losses that follow when the buyer cannot use that performance in its dealings with others. The profits that Orrinvale hoped to earn from three bakeries depended on contracts to which Tessarick was a stranger. Their loss is [*125] consequential, and foreseeability does not change that. Foreseeability decides whether consequential loss can be recovered at all, and does not turn it into direct loss.
+
+The label does not settle the matter in either direction. If the seller itself has promised to pay the buyer a sum, or to deliver a stated gain, then the loss of that sum or gain is the loss of the very thing promised. It is direct, whatever name it is given. A distributor's guaranteed commission is an example. Nothing of that kind is claimed here.
+
+[*126] We therefore agree with the Superior Court that the bakery profits are consequential, and we turn to whether Article 11 bars them.
+
+III.
+
+[*127] Section 47-2-719(2) of the Code provides that where an exclusive remedy fails of its essential purpose, the buyer may have the remedies that the Code provides. Section 47-2-719(3) says that consequential damages may be limited or excluded unless the limitation is unconscionable. Orrinvale reads the first of these to undo any waiver found in the same contract.
+
+We think that the two subsections do separate work. Subsection (2) asks whether a remedy has failed. Subsection (3) asks whether a term is unconscionable. [*128] A waiver of consequential damages is not a remedy, and it cannot fail of its purpose in the way that a promise to repair can. It follows that such a waiver survives, as a matter of law, when the exclusive remedy fails. The parties need not say so. The rule is the same whether the waiver stands alone or shares a paragraph with the repair clause, and whether or not the contract declares the two to be independent.
+
+[*129] The contract in this case would lead to the same place by a shorter road, since Article 11 is separate from Article 10 and says that it applies whether or not a remedy fails. But we prefer to rest on the statute, so that merchants and courts will have a rule that does not turn on the drafting of each form.
+
+[*130] Our dissenting colleagues fear that sellers will be left with no reason to repair. A seller who does not repair remains liable for the price and for every other head of direct loss. The bargain leaves the buyer with a real remedy.
+
+IV.
+
+[*131] A waiver may still fall if it is unconscionable. § 47-2-719(3). The question is one of law for the court, and it is asked as of the time when the contract was made. § 47-2-302. Where both parties are merchants, the party that resists the waiver has the burden of proving that it was unconscionable when made. Consumers stand differently, and we do not speak to them.
+
+[*132] Orrinvale had counsel, took four months, and changed eleven other terms. It offered no proof that it was surprised by Article 11 or that it lacked a choice. The Superior Court was right to reject the claim. Certainty has a value of its own in commerce. No court of this State should look behind a waiver that two merchants have signed. Orrinvale's evidence that other mills had better terms shows only that others struck a different bargain.
+
+[*133] Orrinvale adds that the waiver was not conspicuous. The Code requires conspicuous language for a disclaimer of the implied warranty of merchantability, § 47-2-316, and says nothing of the kind about a waiver of consequential damages. We will not supply what the Legislature left out. Between merchants, such a waiver need not be conspicuous.
+
+V.
+
+[*134] Orrinvale argues last that a seller who breaks its contract with open eyes should not have the benefit of a waiver. It asks us to send the case back for a finding on what Tessarick knew.
+
+We decline. Article 11 does not mention fault. Contract liability does not depend on fault, and a term that limits it need not either. [*135] The waiver applies to a careless breach. It applies to a grossly careless one. And we see no principled place to stop. A waiver of consequential damages applies to every breach of the contract, whatever the seller's state of mind. [*136] What the seller knew may matter to a claim of fraud, which Orrinvale did not plead.
+
+VI.
+
+[*137] The judgment of the Superior Court is affirmed.
+
+THISTLEWOOD, C.J., and OBUYA and STRAND, JJ., concur.
+
+PENHALLOW, J., joins Parts I, II, IV and V and concurs in the judgment as to Part III.
+
+LINDGATE and FARROW, JJ., join Parts I and II and dissent from the rest.
+
+PENHALLOW, J., concurring in part and concurring in the judgment.
+
+[*138] I join all of the court's opinion except Part III. I agree that Article 11 survives the failure of the repair remedy, but for one reason only. These parties put the waiver in an article of its own and wrote that it applies "whether or not any remedy under Article 10 fails of its essential purpose." They foresaw the event that happened and said who would bear the loss. That is enough to decide this case.
+
+I would not go further. [*139] Many forms put the promise to repair and the waiver side by side and give one in return for the other. A buyer who gives up its consequential damages in exchange for a prompt repair, and does not get the repair, has a fair argument that the exchange has failed. Whether the waiver survives in such a contract depends on what the contract says. Where the parties have not said that the waiver stands even if the remedy fails, I would not say it for them.
+
+LINDGATE, J., with whom FARROW, J., joins, dissenting in part.
+
+[*140] The seller promised to make the machine work, and in return the buyer agreed not to ask for its lost profits if the machine stopped for a while. The seller did not make the machine work. I would hold that when the first promise fails, the second goes with it, whatever the contract says about independence. I would also hold that a seller who knowingly delivers a defective system may not shelter behind a waiver. * * *
+
+
+================================================================
+EXHIBIT 6. FILE NOTE ON ORRINVALE, FEBRUARY 2, 2018
+================================================================
+
+PELLERIN TOLLMARSH LLP
+File note. Harcastle Bottling matter (closed 2019)
+By: Tess Mallory
+Date: February 2, 2018
+Re: Orrinvale Milling Co. v. Tessarick Controls, Inc., 412 Fict. 3d 118 (Cald. 2009)
+
+1. Purpose. The question in Harcastle is whether the bottler can recover profits lost on its distribution contracts. I ran Orrinvale through the citator this morning.
+
+2. Headnotes. The publisher divides the case into seven:
+   HN 1  Standard of review
+   HN 2  Lost profits on third-party contracts are consequential (Part II)
+   HN 3  Sums promised by the seller are direct (Part II)
+   HN 4  Waiver survives failure of exclusive remedy (Part III)
+   HN 5  Unconscionability, burden and time of decision (Part IV)
+   HN 6  Conspicuous language not required between merchants (Part IV)
+   HN 7  Waiver applies to every breach (Part V)
+
+3. Vote. 4-3 on Part III. Aldercote wrote, with Thistlewood, Obuya and Strand. The rest is 5-2 or better.
+
+4. Citing decisions, by headnote:
+   HN 2   8 decisions, all following
+   HN 5   6 decisions, all following
+   HN 1, 3, 4, 6   no entries
+   HN 7   1 decision, red flag: Corriden Orchards, Inc. v. Haverlock Dynamics Co., 477 Fict. 3d 902 (Cald. 2016)
+   Total following: 14. Total negative: 1.
+
+5. The red flag shows on the first screen of the citator for the whole case and will alarm people. I skimmed Corriden. It concerns Part V, which we do not need in Harcastle, so I have not written it up.
+
+6. For Harcastle we rely on HN 2 only, and HN 2 is solid.
+
+7. Time: 1.4 hours. Citator charge $38.
+
+T.M.
+
+
+================================================================
+EXHIBIT 7. FIRST AMENDED COMPLAINT (EXCERPTS)
+================================================================
+
+UNITED STATES DISTRICT COURT, DISTRICT OF CALDERRA
+Dunmarrow Cold Storage, Inc. v. Kestrelmoor Thermal Controls, LLC
+No. 3:24-cv-00417-RTH. ECF No. 31, filed August 29, 2024
+
+* * *
+
+11. Dunmarrow owns four refrigerated warehouses in Calderra. It stores food for growers, packers and distributors and charges by the pallet and the day.
+
+12. In September 2021 Dunmarrow and Kestrelmoor signed a Master Supply Agreement (the "MSA"). Dunmarrow agreed to buy zone controllers for its warehouses, and Kestrelmoor promised to repair or replace any that did not work.
+
+* * *
+
+19. Kestrelmoor delivered the first lot, of 48 KT-300 controllers, to the Pell Road warehouse in October 2022 ("Lot 1").
+
+20. On November 21, 2022, a short power interruption caused the Lot 1 controllers to lose their setpoints. The warehouse warmed. Kestrelmoor sent technicians on four occasions. The controllers did not work reliably until January 7, 2023, forty-seven days after the first report.
+
+21. Three storage customers took their goods elsewhere during that time and did not pay storage charges.
+
+22. Kestrelmoor told Dunmarrow in January 2023 that the cause was a loose connector on the backplane and that the connector had been changed in all later production.
+
+23. Kestrelmoor delivered the second lot, of 64 KT-310 controllers, to the Garrick Street warehouse in June 2023 ("Lot 2").
+
+24. On July 10, 2023, the Lot 2 controllers lost their setpoints after a thunderstorm. They did so again on eleven later dates. Kestrelmoor did not bring them into conformity until September 19, 2023, seventy-one days after the first report, when it installed new firmware.
+
+25. On information and belief, Kestrelmoor knew before it delivered Lot 2 that the KT-310 would not hold its setpoints through an interruption of power, and it did not tell Dunmarrow.
+
+26. Dunmarrow ended the MSA by letter dated October 6, 2023, and later replaced all 112 controllers with another maker's product.
+
+* * *
+
+COUNT I. BREACH OF WARRANTY (LOT 1)
+
+38. The Lot 1 controllers did not conform to MSA § 8.1.
+
+39. The repair remedy in MSA § 14.2 failed of its essential purpose as to Lot 1.
+
+COUNT II. BREACH OF WARRANTY (LOT 2)
+
+43. The Lot 2 controllers did not conform to MSA § 8.1.
+
+44. The repair remedy in MSA § 14.2 failed of its essential purpose as to Lot 2.
+
+45. Kestrelmoor's breach as to Lot 2 was knowing.
+
+COUNT III. BREACH OF CONTRACT (ARTICLE 9)
+
+49. Kestrelmoor has not paid the amount due under MSA § 9.3 for the Contract Year that ended on August 31, 2023.
+
+* * *
+
+Strake Oduya LLP, by Marguerite Oduya, for Plaintiff
+
+
+================================================================
+EXHIBIT 8. CORRIDEN ORCHARDS, INC. v. HAVERLOCK DYNAMICS CO.
+================================================================
+
+477 Fict. 3d 902
+
+Supreme Court of Calderra
+No. SC-2014-0127
+Filed March 3, 2016
+
+[*904] OBUYA, C.J.
+
+Corriden Orchards grows and packs pears. It bought an optical sorting line from Haverlock Dynamics for $1.2 million under a contract that waived consequential damages. The line bruised fruit. Corriden lost a season's sales to two grocery chains and sued for breach of contract. It did not plead fraud.
+
+At trial Corriden offered an email that Haverlock's plant manager had sent eight days before delivery. It said that the drop height was wrong, that the fruit would bruise, and that the customer "can find out in the spring." The trial court excluded the email as irrelevant under Part V of Orrinvale Milling Co. v. Tessarick Controls, Inc., 412 Fict. 3d 118 (Cald. 2009). [*905] The Court of Appeals affirmed, as it had to. We granted review to reconsider Part V.
+
+* * *
+
+[*907] Haverlock reminds us of the value of settled rules. We take the point seriously, and we have looked for decisions that relied on Part V. There are few. Most sellers do not advertise that they wish to be protected when they deliver goods that they know to be bad.
+
+* * *
+
+[*909] Part V reasoned that contract liability does not depend on fault, and so a waiver need not either. That is true of most breaches. But a waiver is an agreement about risk, and risk concerns what the parties do not know. A seller who already knows that the goods do not conform is not taking a risk. It is making a choice, and the buyer has not been told that there is a choice to make.
+
+[*910] We do not adopt a general exception for fault. A seller who is careless remains within the waiver. So does a seller who is grossly careless, and in that respect Part V of Orrinvale was right and remains the law. The line that we draw is between not knowing, however badly, and knowing.
+
+We therefore hold that a waiver of consequential damages does not reach a knowing and deliberate breach. A breach is knowing and deliberate where the seller has actual knowledge, when it tenders the goods, that they do not conform to the contract, and tenders them without telling the buyer. [*911] Suspicion is not enough, and neither is a general awareness that products of the kind sometimes fail. The knowledge of an employee with responsibility for the decision to deliver is the knowledge of the seller. Whether there was such knowledge is ordinarily a question for the trier of fact. To the extent that Part V of Orrinvale says otherwise, it is overruled.
+
+This rule applies to the present case and to all others in which judgment has not become final.
+
+[*912] Haverlock asks in the alternative that the waiver be upheld because Corriden did not show that it was unconscionable. Corriden does not say that it was. We have no reason to disturb what Orrinvale said in Part IV about that defense, including who bears the burden and who decides, and we apply it here. The point is separate. A waiver may be entirely fair when made, and still not reach a knowing breach.
+
+[*913] One of the briefs filed by a friend of the court invites us to say something about the effect of a failed repair remedy. No party raised the question below, there is no finding that a remedy failed, and we say nothing about Part III.
+
+The judgment is reversed, and the case is remanded for a new trial on damages.
+
+LINDGATE, FARROW, and ESTERHAZE, JJ., concur.
+
+[*914] ALDERCOTE, J., with whom STRAND and PENHALLOW, JJ., join, dissenting. I would leave Part V as it was written. * * *
+
+
+================================================================
+EXHIBIT 9. CALDERRA CODE, TITLE 47, CHAPTER 2 (SELECTED SECTIONS)
+================================================================
+
+[Printed March 4, 2025 from the Code database. Includes acts of the 2024 regular session.]
+
+§ 47-2-302. Unconscionable contract or term.
+
+(1) If the court as a matter of law finds a contract or any term of it to have been unconscionable when it was made, the court may refuse to enforce the contract, may enforce the rest of it without the term, or may limit the application of the term.
+
+(2) When it is claimed that a contract or term may be unconscionable, the parties shall have a reasonable opportunity to present evidence about its commercial setting, purpose and effect.
+
+§ 47-2-316. Exclusion of warranties.
+
+* * *
+
+(2) To exclude the implied warranty of merchantability the language must mention merchantability and in case of a writing must be conspicuous.
+
+§ 47-2-714. Buyer's damages for breach in regard to accepted goods.
+
+(1) Where the buyer has accepted goods and given notice, it may recover as damages for any nonconformity of tender the loss resulting in the ordinary course of events from the seller's breach.
+
+(2) The measure of damages for breach of warranty is the difference between the value of the goods accepted and the value they would have had if they had been as warranted.
+
+(3) In a proper case incidental and consequential damages may also be recovered.
+
+§ 47-2-719. Contractual modification or limitation of remedy.
+
+(1) The agreement may provide for remedies in addition to or in substitution for those provided in this chapter, and may limit or alter the measure of damages, as by limiting the buyer's remedies to repair and replacement of nonconforming goods or parts.
+
+(2) Where circumstances cause an exclusive or limited remedy to fail of its essential purpose, remedy may be had as provided in this title.
+
+(3) Consequential damages may be limited or excluded unless the limitation or exclusion is unconscionable.
+
+§ 47-2-719A. Waiver of consequential damages in contracts for goods.
+
+(a) A term in a contract for the sale of goods that waives or excludes consequential damages is enforceable only if it is conspicuous. This subsection applies between merchants.
+
+(b) If an exclusive or limited remedy fails of its essential purpose, a term that waives or excludes consequential damages is not enforceable as to the loss that follows the failure, unless the contract states in conspicuous language that the waiver or exclusion applies even if the remedy fails.
+
+(c) In this section, "conspicuous" means set in capitals, in bold or contrasting type, or in type larger than the text around it, or signed separately at the place where the term appears.
+
+(d) This section does not change who bears the burden of proving that a term is unconscionable, or the rule that the question is one of law for the court.
+
+History: Act 2021-88, § 2.
+Note: As to the contracts to which this section applies, see Act 2021-88, § 3.
+
+§ 47-2-725. Statute of limitations in contracts for sale.
+
+(1) An action for breach of any contract for sale must be commenced within four years after the cause of action has accrued.
+
+
+================================================================
+EXHIBIT 10. TARNHOLLOW FOODS, LLC v. BRACKWELL REFRIGERATION CO. (AUGUST 17, 2021)
+================================================================
+
+88 Fict. Fed. 4th 310
+
+United States Court of Appeals for the Fourteenth Circuit
+No. 20-1187
+Argued April 13, 2021. Decided August 17, 2021
+
+Appeal from the United States District Court for the District of Calderra
+Before WINTERBOURNE, DELACOTT and IMRIE, Circuit Judges.
+
+[*312] DELACOTT, Circuit Judge.
+
+Tarnhollow Foods makes frozen dough. It bought a blast freezer from Brackwell Refrigeration in 2016 for $940,000. The contract limited the buyer to repair or replacement and waived consequential damages in the same section. The freezer ran warm for most of its first summer, and Tarnhollow lost two private label contracts worth $3.1 million in profit.
+
+[*313] The district court granted summary judgment to Brackwell on the lost profits. We review that ruling afresh and affirm.
+
+[*314] This is a diversity case, and Calderra law governs. We apply that law as the Supreme Court of Calderra has declared it. Where that court has not spoken we try to predict what it would say, and the decisions of the Court of Appeals of Calderra are evidence of that but do not bind us.
+
+* * *
+
+[*315] Tarnhollow does not seriously dispute that profits on its contracts with grocers are consequential damages. Its real argument is that the repair remedy failed, and that the waiver went with it.
+
+[*316] The Supreme Court of Calderra has settled the question. In Orrinvale it held that a waiver of consequential damages survives as a matter of law when an exclusive remedy fails, whether or not the contract says so. 412 Fict. 3d at 127-28. We are bound by that holding, and so it does not matter whether Brackwell's repairs were adequate. The waiver applies either way.
+
+[*317] Tarnhollow says that Orrinvale has been criticized by courts in other states. It may have been. Our task is to apply the law of Calderra.
+
+* * *
+
+[*318] AFFIRMED.
+
+
+================================================================
+EXHIBIT 11. PURCHASE ORDERS AND DELIVERY RECORDS
+================================================================
+
+[KTC-001204]
+DUNMARROW COLD STORAGE, INC.
+PURCHASE ORDER 7718
+Date: May 4, 2022
+To: Kestrelmoor Thermal Controls, LLC
+Ship to: Warehouse 2, 40 Pell Road
+
+  48   KT-300 zone controller, firmware 5.2     $2,150.00     $103,200.00
+Freight included. Sales tax exempt, certificate on file.
+Issued under the Master Supply Agreement of September 1, 2021. Buyer's standard terms on the reverse apply where not inconsistent.
+Authorized: H. Imsworth
+
+---
+
+[KTC-001219]
+KESTRELMOOR THERMAL CONTROLS, LLC
+DELIVERY RECEIPT 22-3306
+Order: PO 7718
+Left plant: October 13, 2022. Carrier: Loxmoor Freight, trailer 418
+Arrived: October 17, 2022, 9:20 a.m., Warehouse 2, dock 3
+Pallets: 4. Cartons: 48. Damage noted: corner of one carton crushed, contents fine
+Receiving clerk told that goods are ready for unloading: 9:35 a.m.
+Received by: P. Lanyard
+
+---
+
+[KTC-001377]
+DUNMARROW COLD STORAGE, INC.
+PURCHASE ORDER 7902
+Date: February 9, 2023
+To: Kestrelmoor Thermal Controls, LLC
+Ship to: Warehouse 4, 212 Garrick Street
+
+  64   KT-310 zone controller, firmware 6.0     $2,390.00     $152,960.00
+Freight included. Sales tax exempt, certificate on file.
+Issued under the Master Supply Agreement of September 1, 2021.
+Please call the gatehouse the day before. The south gate is closed until summer.
+Authorized: H. Imsworth
+
+---
+
+[KTC-001402]
+KESTRELMOOR THERMAL CONTROLS, LLC
+DELIVERY RECEIPT 23-1980
+Order: PO 7902
+Left plant: June 15, 2023. Carrier: Loxmoor Freight, trailer 377
+Arrived: June 19, 2023, 1:05 p.m., Warehouse 4, dock 1
+Pallets: 6. Cartons: 64. Damage noted: none
+Receiving clerk told that goods are ready for unloading: 1:15 p.m.
+Received by: P. Lanyard
+Remarks: Driver waited 40 min. for forklift. No detention charged.
+
+
+================================================================
+EXHIBIT 12. MERROWBY PACKING CO. v. SELWICK INSTRUMENTS, INC.
+================================================================
+
+561 Fict. 3d 733
+
+Court of Appeals of Calderra, Second District
+No. 2-23-0418
+Filed July 18, 2024. Certified for publication
+
+[*735] TRELAWNEY, P.J.
+
+Merrowby Packing Company bought twelve checkweighers from Selwick Instruments under a contract dated April 8, 2019. A single paragraph of the contract made repair the buyer's only remedy and then said that "in no event" would the seller be liable for consequential damages. The checkweighers drifted. Selwick's repairs did not hold. A supermarket chain fined Merrowby $288,000 for short weights and then ended its contract.
+
+[*736] The jury found that the repair remedy had failed. The trial court then ruled that the waiver had failed with it, since the two appeared together and nothing said that the waiver stood alone. It entered judgment for Merrowby for $1,144,000, of which $1,020,000 was lost profit. Selwick appeals.
+
+* * *
+
+[*738] The contract was made in 2019, and the parties agree that Code section 47-2-719A has no application. The case is governed by section 47-2-719 as the Supreme Court construed it in Orrinvale.
+
+[*739] Part III of Orrinvale answers the question before us. Four justices held that a waiver of consequential damages survives the failure of an exclusive remedy as a matter of law, and that "[t]he parties need not say so." 412 Fict. 3d at 128. The Supreme Court left Part III alone in Corriden. We are an intermediate court and are bound to follow it. Merrowby argues that the separate opinion of Justice Penhallow would confine the rule to contracts that declare the waiver to be independent. That was the view of one justice, and it does not limit what four others said.
+
+[*740] We add that the rule is a sensible one. It is easy to apply, and merchants who dislike it can say something different in their contracts.
+
+* * *
+
+[*742] The award of $1,020,000 for lost profit is reversed. The judgment is otherwise affirmed. Each side will bear its own costs on appeal.
+
+MARCHWOOD and ILLINGFORD, JJ., concur.
+
+
+================================================================
+EXHIBIT 13. AMENDMENT NO. 1 TO MASTER SUPPLY AGREEMENT
+================================================================
+
+[KTC-000911 to KTC-000913]
+
+AMENDMENT NO. 1
+
+This Amendment is made on December 10, 2021 between Kestrelmoor Thermal Controls, LLC and Dunmarrow Cold Storage, Inc. It amends the Master Supply Agreement dated September 1, 2021.
+
+Background. Dunmarrow has asked to add a fourth warehouse and a second controller model. Kestrelmoor has asked for a longer commitment and for relief from a rise in the cost of circuit boards. The parties agree as follows.
+
+1. Schedule A. The KT-310 is added at a price of $2,390.00. The price of the KT-300 stays at $2,150.00 for Orders placed before July 1, 2022.
+
+2. Schedule C. Warehouse 4, at 212 Garrick Street, is added. Its baseline will be the metered average of the twenty-four months that end on August 31, 2022.
+
+3. Section 3.2. The words "twelve months" are replaced with "twenty-four months."
+
+4. Section 4.2. "Sixteen to twenty weeks" is replaced with "eighteen to twenty-six weeks" while circuit boards remain on allocation from Kestrelmoor's supplier.
+
+5. Section 6.2. "Forty-five days" is replaced with "thirty days" for invoices dated on or after February 1, 2022.
+
+6. Section 8.1. After the word "Schedule B" the words "as revised December 1, 2021" are added. The revised Schedule B is attached. It changes the operating humidity range and the color of the enclosure and makes no other change.
+
+7. Article 14. In Section 14.1, "ten days" is replaced with "five business days." In Section 14.2, "three business days" is replaced with "two business days." Section 14.5 is deleted and replaced with: "14.5 Coordinated remedies. Sections 14.2, 14.3 and 14.4 together form one allocation of risk. Buyer gives the waiver in Section 14.4 in return for Supplier's performance of its obligations under Section 14.2, and the two are to be read together."
+
+8. Notices. Notices to Dunmarrow will go to Harold Imsworth at the Pell Road office, with a copy to its accounts department.
+
+9. Training. Kestrelmoor will give two half-day training sessions at Warehouse 4 without charge. Dunmarrow will provide a room and lunch.
+
+10. The rest of the Master Supply Agreement is unchanged and remains in force.
+
+SIGNED December 10, 2021:
+Kestrelmoor Thermal Controls, LLC, by Bettina Groves, Director of Contracts
+Dunmarrow Cold Storage, Inc., by Harold Imsworth, Contracts Manager
+
+
+================================================================
+EXHIBIT 14. BEXHILL GRANARY CO. v. NORRVALE SCALE WORKS
+================================================================
+
+203 Ans. Fict. 2d 55
+
+Supreme Court of Ansonmark
+Filed October 8, 2019
+
+[*58] HOLLOWAY-TARN, J.
+
+This case concerns a truck scale sold in Ansonmark, by an Ansonmark company, to an Ansonmark grain elevator. The contract waived consequential damages. The elevator says that the waiver is unconscionable, and the first question is who must prove what.
+
+[*60] The seller relies on Orrinvale Milling Co. v. Tessarick Controls, Inc., 412 Fict. 3d 118, 131 (Cald. 2009), which puts the burden on the buyer when both sides are merchants. We decline to follow it. The statute in our state differs from the one in Calderra. Ansonmark Commercial Act section 719(3) provides that a seller who relies on a waiver of consequential damages "shall show that the term was fairly made." Calderra has no such language. Orrinvale may be a sound reading of Calderra's statute, on which we express no opinion, but it is not a reading of ours.
+
+[*61] The seller did not try to meet its burden, since it thought that it had none. In fairness it should have the chance. We vacate the judgment and remand for a hearing on whether the term was fairly made.
+
+[*62] We do not reach the buyer's other argument, that the scale was so inaccurate as to amount to no scale at all.
+
+
+================================================================
+EXHIBIT 15. KESTRELMOOR CONTRACT ADMINISTRATION EMAILS, MARCH 2, 2023
+================================================================
+
+[KTC-002250 to KTC-002252]
+
+From: Bettina Groves
+To: Regional accounts; Finance
+Date: Thursday, March 2, 2023, 10:14 a.m.
+Subject: Contracts housekeeping, end of February
+
+All,
+
+Monthly round-up. Please correct anything that looks wrong by Tuesday.
+
+- Aldwick Creamery: NDA signed, copy in the folder. Pricing still open. Someone needs to call Jory back, he has rung twice.
+- Fernhollow Hospital: service contract ended 2/28 and they do not want another. Pull the loaner units. We are owed two of them, serials to follow.
+- Dunmarrow: first term ran out on 2/28. No notice from them or us, so it rolled over yesterday for the next term on the paper as amended. Hal Imsworth asked last week if we would do a year instead. I told him no and he left it there. PO 7902 is in and with the plant, boards permitting.
+- Port of Quillan: they returned our draft with 61 comments. I need two days without meetings.
+- Saltmarsh Creamery co-op: insurance certificate expires on 3/31. Finance, please ask the broker for a new one.
+- Office: the big conference room is booked by Facilities all next week for the carpet.
+
+Bettina
+
+---
+
+From: Owen Tarrish (Finance)
+To: Bettina Groves
+Date: Thursday, March 2, 2023, 11:30 a.m.
+Subject: RE: Contracts housekeeping, end of February
+
+Broker emailed. Certificates by the 20th. For Fernhollow I have them owing $1,140 on the last invoice, so perhaps mention that when you ask for the loaners.
+
+For Dunmarrow, do I carry the same payment terms in the system?
+
+Owen
+
+---
+
+From: Bettina Groves
+To: Owen Tarrish (Finance)
+Date: Thursday, March 2, 2023, 11:42 a.m.
+Subject: RE: RE: Contracts housekeeping, end of February
+
+Yes, net 30, no change. Same paper, just the new term.
+
+B.
+
+
+================================================================
+EXHIBIT 16. SUPREME COURT OF CALDERRA, MINUTE ORDERS, JULY 30, 2009
+================================================================
+
+SUPREME COURT OF CALDERRA
+MINUTE ORDERS
+Thursday, July 30, 2009
+Present: THISTLEWOOD, C.J., and ALDERCOTE, STRAND, PENHALLOW, OBUYA, LINDGATE and FARROW, JJ.
+
+SC-2006-0288. Estate of Bramwith v. Loxley County Hospital District. The motion of respondent for leave to file a supplemental brief of no more than ten pages is granted. The brief is due August 20, 2009.
+
+SC-2007-0119. People v. Hartnoll. The application of appellant's counsel to withdraw is granted. The matter is referred to the Appointed Counsel Program. The time to file the opening brief is suspended until counsel is appointed.
+
+SC-2007-0341. Orrinvale Milling Co. v. Tessarick Controls, Inc. The petition of appellant for rehearing, filed June 25, 2009, is denied. The opinion filed June 11, 2009 is modified as follows. At page 120, second paragraph, "1999" is changed to "1998." At page 121, "nineteen visits" is changed to "seventeen visits." At page 132, the sentence that begins "No court of this State" is deleted, and the following is put in its place: "A waiver that two merchants have signed is presumed to be fair, but it remains subject to review under sections 47-2-302 and 47-2-719." At page 137, the statement of votes is changed to show that STRAND, J., joins Parts I, II, IV and V of the opinion, no longer joins Part III, and joins the separate opinion of PENHALLOW, J. The separate opinion of LINDGATE, J., is unchanged. These modifications do not change the judgment. The page numbers of the official report will stay the same.
+
+SC-2008-0054. Ridgeback Water Users Ass'n v. State Engineer. The request for judicial notice filed May 22, 2009 is granted as to Exhibits A through D and otherwise denied.
+
+SC-2008-0211. In re Disciplinary Matter of Pemberline. The recommendation of the Disciplinary Board is adopted. Respondent is suspended from practice for ninety days from September 1, 2009, and shall pay costs of $2,316.
+
+SC-2009-0072. Coltsbridge School District v. Teachers' Retirement Board. The petition for review is denied. FARROW, J., would grant the petition.
+
+SC-2009-0080. Ashgrove Transit Workers v. City of Ashgrove. The stay entered on June 4, 2009 is continued until further order.
+
+The Court will next hear argument on Tuesday, September 8, 2009, in Wexmoor. Counsel should note that parking behind the courthouse is closed for repairs.
+
+
+================================================================
+EXHIBIT 17. DUNMARROW SUPPLEMENTAL DAMAGES DISCLOSURE
+================================================================
+
+PLAINTIFF'S FIRST SUPPLEMENTAL DISCLOSURE OF DAMAGES
+Served January 17, 2025
+
+Dunmarrow Cold Storage, Inc. supplements its initial disclosure as follows. It reserves the right to supplement again.
+
+Item A. Lost storage income, Pell Road, November 21, 2022 to January 7, 2023. Storage charges that the customers below would have paid under their own storage contracts with Dunmarrow, less handling costs saved.
+   Fennick Produce                      $141,750
+   Harl & Dunmore Fish                  $163,500
+   Quarrymen's Dairy Co-op              $113,000
+   Total                                $418,250
+
+Item B. Lost storage income, Garrick Street, July 10 to September 19, 2023, and for the rest of the contract terms of customers who left. Calculated in the same way as Item A.
+   Fennick Produce                      $402,300
+   Harl & Dunmore Fish                  $688,900
+   Quarrymen's Dairy Co-op              $371,500
+   Ostlere Frozen Foods                 $474,000
+   Total                              $1,936,700
+
+Item C. Lost energy income. Dunmarrow carried expected energy savings in its operating budget as other income, and the shortfall reduced its profit for the year that ended on August 31, 2023. Calculated from Kestrelmoor's report of October 27, 2023, which gives measured savings of 840,000 kilowatt-hours.
+   Total                                $610,400
+
+Item D. Replacement controllers. Cost of 112 controllers from another maker, with installation, less the unpaid part of Kestrelmoor's price.
+   Total                                $287,900
+
+Total of Items A through D            $3,253,250
+
+Documents that support these items are at DCS-004410 to DCS-005127. Dunmarrow's controller, Winifred Sallow, prepared the figures and will testify about them. Dunmarrow also claims interest and costs.
+
+Strake Oduya LLP, by Marguerite Oduya, for Plaintiff
+
+
+================================================================
+EXHIBIT 18. DEPOSITION OF CALLUM VREELAND (EXCERPTS)
+================================================================
+
+Taken February 6, 2025, at the offices of Strake Oduya LLP
+Examination by Ms. Oduya. Mr. Akeley for Defendant
+
+[Page 14]
+ 3  Q. What is your job at Kestrelmoor?
+ 4  A. Vice president of field engineering. Since 2018.
+ 5  Q. What does that cover?
+ 6  A. Installation, service calls, training. I also sign the
+ 7  release for each lot before it leaves the plant.
+ 8  Q. Does anyone sign with you?
+ 9  A. Operations signs for the count and the packing. The
+10  decision that it is fit to go is mine.
+
+* * *
+
+[Page 41]
+ 6  Q. Let us talk about Pell Road. Who went?
+ 7  A. Two of our people from the Wexmoor office. Then I went
+ 8  in December.
+ 9  Q. What did you find?
+10  A. A connector on the backplane that worked loose with
+11  vibration. It took us longer than it should have. It was not
+12  in every unit and it only showed when the power dropped.
+13  Q. Had you seen it before?
+14  A. No. Pell Road was the first site. We had passed forty-eight
+15  out of forty-eight on the bench in September.
+16  Q. Should the bench test have found it?
+17  A. With hindsight, we should have shaken them. We did not
+18  think of it. That was careless and I have said so to the team.
+
+* * *
+
+[Page 73]
+ 2  Q. When did production of the KT-310 begin?
+ 3  A. Spring of 2023. We were late because of the boards.
+ 4  Q. What was different about it?
+ 5  A. A larger display, a second relay, a newer processor. The
+ 6  connector was the new design, so no Pell Road problem.
+ 7  Q. And the firmware?
+ 8  A. Version 6. The 300 ran on 5.2. Six was a rewrite, mostly
+ 9  because the old processor went out of production.
+10  Q. How long was Garrick Street expected to take to install?
+11  A. Three days with two people. It took four, there was a
+12  problem with the lift.
+
+* * *
+
+[Page 87]
+ 1  Q. Who ran the bench testing for Garrick Street?
+ 2  A. Petra Nolan's group. They do soak, humidity, power
+ 3  cycling, display, relay count, in that order.
+ 4  Q. Do they write it up?
+ 5  A. One report for each lot. It has all the results in a table
+ 6  and then a page of remarks. Most of it is boilerplate.
+ 7  Q. You read the one for this lot?
+ 8  A. I read all of them. This one was June 6. Soak was fine,
+ 9  humidity was fine, the display had a dim corner on two units
+10  and we swapped those. Power cycling had the checksum item,
+11  which was across the lot, where it comes back up on factory
+12  defaults. Relay count was fine.
+13  Q. And the dim displays, were those replaced before shipping?
+14  A. Yes, both. Same day.
+15  Q. Did you hold a meeting before the lot was released?
+16  A. A call, on the 14th. We do one for every lot. It was me,
+17  Petra, and somebody from operations, I think Stellan.
+18  Q. What was discussed?
+19  A. Trailer dates, mostly. Loxmoor could do the 15th or the
+20  22nd and Garrick Street wanted the earlier one. The dock
+21  situation. The spare fuses. We went over the bench report and
+22  agreed that the patch would go out over the network once it
+23  was written, so there was no reason to miss the truck.
+
+[Page 88]
+ 1  Q. Did you sign the release that day?
+ 2  A. The 14th, yes. After the call.
+ 3  Q. Who told Garrick Street that the lot was coming?
+ 4  A. Stellan rang the gatehouse. I sent Mr. Imsworth the
+ 5  installation checklist and the training dates.
+ 6  Q. Was there anything else in what you sent him?
+ 7  A. The checklist, the dates, a parking form. That was all he
+ 8  had from me until he rang in July about the storm.
+ 9  Q. Who wrote the new firmware?
+10  A. A contractor, Brindle Code. They had two other jobs on, so
+11  it was September before we had something that I was happy with.
+12  Q. What did Brindle charge?
+13  A. I would have to look. Under twenty thousand.
+
+* * *
+
+[Page 112]
+ 4  Q. Did Kestrelmoor offer Dunmarrow anything for the time that
+ 5  Garrick Street was down?
+ 6  A. Not that I know of. That would be above me. We did not
+ 7  bill for the visits.
+ 8  Q. How many visits?
+ 9  A. Nine, I think. It is in the service log.
+
+* * *
+
+[Errata sheet signed March 3, 2025: page 41, line 15, "September" should be "early October." No other changes.]
+
+
+================================================================
+EXHIBIT 19. ACT 2021-88 (SESSION LAW PRINT)
+================================================================
+
+STATE OF CALDERRA
+2021 REGULAR SESSION
+ACT 2021-88
+(Senate Bill 212)
+
+AN ACT relating to commercial contracts; adding section 47-2-719A to the Code; and directing a study of equipment leases.
+
+Digest of the Legislative Counsel. Existing law allows parties to a contract for the sale of goods to limit or exclude consequential damages unless the limitation is unconscionable. This Act would require that a waiver be conspicuous, and would provide for the effect of a waiver when an exclusive remedy fails. The Act would also direct the Commerce Department to report on leases of equipment by January 15, 2023.
+
+Be it enacted by the Legislature of the State of Calderra:
+
+SECTION 1. The Legislature finds that small businesses often sign standard forms for the purchase of equipment and learn only after a breakdown what they have given up. The Legislature also finds that parties who want certainty can have it by using plain and visible words.
+
+SECTION 2. Section 47-2-719A is added to the Code, to read:
+
+"§ 47-2-719A. Waiver of consequential damages in contracts for goods. [Text as codified.]"
+
+SECTION 3. (a) Section 47-2-719A applies to a contract entered into on or after January 1, 2022. It does not apply to a contract entered into before that date, except as stated in subsection (b), and the law in force before that date continues to govern such a contract.
+
+(b) A contract entered into before January 1, 2022 that is renewed or extended on or after that date, by agreement or by its own terms, for a period longer than one year is treated as entered into on the first day of the renewal or extension, but only as to goods tendered on or after that day.
+
+(c) An order, release or statement of work issued under a contract is not itself a contract for the purposes of this section.
+
+SECTION 4. The Commerce Department shall study the use of waivers and limits of remedy in leases of equipment with a value of less than $250,000, shall consult lessors and lessees, and shall report to the Legislature by January 15, 2023. The sum of $185,000 is appropriated to the Department for the study.
+
+SECTION 5. If any provision of this Act is held invalid, the rest remains in effect.
+
+SECTION 6. This Act takes effect on January 1, 2022.
+
+Passed by the Senate May 11, 2021. Passed by the House June 3, 2021. Approved by the Governor June 22, 2021.
+
+
+================================================================
+EXHIBIT 20. TARNHOLLOW FOODS, LLC v. BRACKWELL REFRIGERATION CO. (FEBRUARY 24, 2022)
+================================================================
+
+94 Fict. Fed. 4th 1021
+
+United States Court of Appeals for the Fourteenth Circuit
+No. 20-1187
+Decided February 24, 2022
+
+Appeal from the United States District Court for the District of Calderra
+Before WINTERBOURNE, DELACOTT and IMRIE, Circuit Judges.
+
+[*1022] DELACOTT, Circuit Judge.
+
+Tarnhollow Foods makes frozen dough. It bought a blast freezer from Brackwell Refrigeration in 2016 for $940,000. The contract limited the buyer to repair or replacement and waived consequential damages in the same section. The freezer ran warm for part of its first summer, and Tarnhollow lost two private label contracts worth $3.1 million in profit.
+
+[*1023] The district court granted summary judgment to Brackwell on the lost profits. We review that ruling afresh and affirm.
+
+This is a diversity case, and Calderra law governs. We apply that law as the Supreme Court of Calderra has declared it. Where that court has not spoken we try to predict what it would say, and the decisions of the Court of Appeals of Calderra are evidence of that but do not bind us. Act 2021-88, which took effect last month, does not reach a contract made in 2016 that was never renewed.
+
+[*1024] Tarnhollow now contends that profits on its contracts with grocers were direct damages. They were not. Those contracts were with third parties, and the profits are consequential under Part II of Orrinvale Milling Co. v. Tessarick Controls, Inc., 412 Fict. 3d 118, 124-25 (Cald. 2009), which all seven justices joined and which remains the law of Calderra.
+
+Tarnhollow's petition for panel rehearing pointed to parts of the record on the repairs that we had not discussed, and to the history of Orrinvale after it was first filed. Brackwell responded at our request. The petition is granted, the opinion filed August 17, 2021 is withdrawn, and this opinion is filed in its place. The parties agree that no further argument is needed. With that, we turn to the record on the repairs.
+
+[*1025] Brackwell's crew arrived the day after Tarnhollow first called. It replaced the compressor within six days and the door seals within ten. From the twelfth day the freezer held its temperature. An exclusive remedy fails of its essential purpose when the seller cannot or will not make the goods conform within a reasonable time. No reasonable jury could find that here. The private label customers left because of a price dispute that had begun in the spring, and in any event they left after the freezer was working.
+
+[*1026] Because the remedy did not fail, we need not decide what happens to a waiver when a remedy does fail. The parties dispute whether Part III of Orrinvale gives a rule for all contracts or only for those that say that the waiver is independent. We leave that question for a case that requires an answer.
+
+[*1027] AFFIRMED. Each party shall bear its own costs on rehearing.
+
+
+================================================================
+EXHIBIT 21. CALDERRA RULES OF COURT (SELECTED RULES)
+================================================================
+
+Rule 14. Form of papers.
+
+(a) Papers must be typed, double spaced, in type no smaller than 12 point, with margins of at least one inch.
+
+(b) The cover must show the name of the court, the case number, the title of the paper, and the name, address and telephone number of counsel.
+
+Rule 52. Rehearing and modification of opinions.
+
+(a) A petition for rehearing must be filed within fifteen days after an opinion is filed.
+
+(b) The Supreme Court may modify an opinion at any time before its decision is final. A decision is final thirty days after the opinion is filed, or, if a petition for rehearing is filed in time, on the day when the petition is decided.
+
+(c) An order that modifies an opinion must state whether it changes the judgment. The opinion as modified is the opinion of the court from the date of the order. Text that has been deleted is not part of it.
+
+(d) The clerk will send a copy of each order that modifies an opinion to the parties and to the publisher of the official report.
+
+Rule 56. Review of decisions of the Court of Appeals.
+
+(a) A petition for review must be filed within thirty days after the decision of the Court of Appeals is final in that court.
+
+(b) An answer may be filed within twenty days after the petition. No reply is allowed without leave.
+
+(c) A petition or answer may not exceed 8,400 words, not counting tables, the cover and any required appendix.
+
+(d) The court will ordinarily act on a petition within sixty days, and may extend that time once by not more than thirty days. An order granting review may limit the issues. It need not state reasons. When review is granted, the clerk of the Court of Appeals will send the record within ten days, with any exhibits that were lodged and not filed.
+
+(e) A published opinion of the Court of Appeals is binding on all trial courts of this State. While review of the decision is pending, the opinion has no binding or precedential effect and may be cited only for any persuasive value, with a note that review has been granted, unless the Supreme Court orders otherwise.
+
+(f) After it decides the case, the Supreme Court may order that all or part of the opinion of the Court of Appeals be published or not be published.
+
+Rule 58. Questions certified by other courts.
+
+(a) The Supreme Court may answer a question of Calderra law certified by a federal court or by the highest court of another state, if the answer may determine an issue in the case and there is no controlling precedent.
+
+(b) The Supreme Court may restate the question.
+
+(c) The answer is given by written opinion and has the same force as any other opinion of the court.
+
+(d) Unless the court orders otherwise, the party that is the plaintiff in the certifying court files the first brief.
+
+
+================================================================
+EXHIBIT 22. DECLARATION OF HAROLD IMSWORTH
+================================================================
+
+Dunmarrow Cold Storage, Inc. v. Kestrelmoor Thermal Controls, LLC, No. 3:24-cv-00417-RTH
+ECF No. 54-2, filed January 31, 2025 (in support of motion to compel)
+
+I, Harold Imsworth, declare:
+
+1. I am the contracts manager of Dunmarrow Cold Storage, Inc. I have worked there since 2011. I make this declaration from my own knowledge.
+
+2. I handled the purchase of the zone controllers. I dealt with Bettina Groves on the contract and with Callum Vreeland on delivery and installation.
+
+3. Kestrelmoor sent the first draft of the Master Supply Agreement. We exchanged four drafts in July and August 2021. Our outside lawyer read the last two. Most of our changes concerned price, delivery and the energy baseline.
+
+4. I keep the signed original. It is eleven pages long, in one plain 11-point typeface from the first section to the last, with nothing in bold, capitals or larger type below the title. Amendment No. 1 was prepared in the same way. Each was signed once, on the last page.
+
+5. Exhibit A to this declaration is a set of my notes of telephone calls with Kestrelmoor between November 2022 and October 2023. My notes are not complete. I did not write down every call.
+
+6. We asked Kestrelmoor for its service logs on May 14, 2024, and again on September 30, 2024. We have received the logs for Pell Road. The logs for Garrick Street stop on August 22, 2023.
+
+7. I also asked for the bench reports. Counsel for Kestrelmoor wrote on December 19, 2024 that they would be produced on a rolling basis.
+
+8. The Garrick Street warehouse holds up to 9,400 pallets. In a normal July it is about nine tenths full.
+
+9. Before July 10, 2023 I had not heard from anyone at Kestrelmoor of any trouble with the KT-310. The material that I received in June concerned installation, training and parking.
+
+I declare under penalty of perjury that the foregoing is true.
+
+January 30, 2025
+Harold Imsworth
+
+
+================================================================
+EXHIBIT 23. SUPREME COURT OF CALDERRA, CONFERENCE RESULTS, NOVEMBER 20, 2024
+================================================================
+
+SUPREME COURT OF CALDERRA
+RESULTS OF CONFERENCE
+Wednesday, November 20, 2024
+
+SC-2024-0131   Abbott Quarter Residents v. City of Quillan (1st Dist. 1-22-0907). Petition for review denied.
+
+SC-2024-0138   People v. Strandring (3d Dist. 3-23-0066). Petition for review denied without prejudice to any relief under the sentencing act of 2023.
+
+SC-2024-0140   In re Guardianship of L.M. (1st Dist. 1-23-0512). Time to act on the petition extended to December 18, 2024.
+
+SC-2024-0144   Greywether Timber Co. v. Department of Revenue (1st Dist. 1-23-0220). Petition for review denied. Request for an order that the opinion not be published denied.
+
+SC-2024-0147   Merrowby Packing Co. v. Selwick Instruments, Inc. (2d Dist. 2-23-0418). Petition for review granted. Review is limited to the first issue in the petition. Request of petitioner for an order that the opinion not be cited for any purpose denied.
+
+SC-2024-0149   Tolliver v. Hexham Mutual Aid Society (2d Dist. 2-23-0377). Petition for review denied. Esterhaze, C.J., would grant the petition.
+
+SC-2024-0152   Saltmarsh Fire District v. Ellerby (3d Dist. 3-23-0190). Petition for review granted and case transferred to the Court of Appeals, Third District, with directions to vacate its decision and to reconsider the cause in light of Coltsbridge Fire Authority v. Penn, 558 Fict. 3d 20 (Cald. 2024).
+
+SC-2024-0155   Whitcombe v. Superior Court (Danforth Estates) (1st Dist. 1-24-0088). Petition for review and application for stay denied.
+
+The next conference is on Wednesday, December 4, 2024.
+
+
+================================================================
+EXHIBIT 24. OSTRANDER CELLARS, INC. v. PELLWRIGHT AUTOMATION CORP., ORDER OF DECEMBER 12, 2024
+================================================================
+
+UNITED STATES DISTRICT COURT, DISTRICT OF CALDERRA
+Ostrander Cellars, Inc. v. Pellwright Automation Corp., No. 3:23-cv-00288-RTH
+ECF No. 77
+ORDER ON DEFENDANT'S MOTION FOR PARTIAL SUMMARY JUDGMENT AND RELATED REQUESTS
+
+1. Ostrander makes wine. In March 2020 it bought a bottling line from Pellwright for $1.85 million. The contract made repair or replacement the only remedy and, in the next section, waived consequential damages. The line broke glass. There is evidence that Pellwright never cured the problem.
+
+2. Pellwright moves for partial summary judgment on three grounds. It says that the claim for replacement cost is untimely, that the claim for the lost 2021 vintage is barred by the waiver, and that two of Ostrander's experts should be excluded.
+
+3. Timeliness. The claim accrued on tender, on March 30, 2020. The action was filed on June 12, 2023, inside the four years that section 47-2-725 allows. The motion is denied on this ground.
+
+4. Experts. Dr. Hallam Prewett may testify on glass fracture. His opinion on the resale value of the vintage is excluded because he has no training in that field and conceded the point. The motion as to Ms. Corliss Vane is denied. Her methods can be tested on cross-examination.
+
+5. The waiver. The contract was made in 2020 and has never been renewed, so Act 2021-88 does not apply. Pellwright does not contend that the remedy worked. The question is whether the waiver outlives it.
+
+6. Pellwright reads Part III of Orrinvale Milling Co. v. Tessarick Controls, Inc., 412 Fict. 3d 118 (Cald. 2009), to say that it always does. Ostrander answers that the votes for that rule do not add up. When no single rationale has the assent of four justices, the holding of the Supreme Court of Calderra is the position of those who concurred in the judgment on the narrowest ground. Tillinghast v. Harbor Commission, 298 Fict. 3d 41, 47 (Cald. 1996). Each side has a theory of what that rule does to Orrinvale.
+
+7. Pellwright also relies on Merrowby Packing Co. v. Selwick Instruments, Inc., 561 Fict. 3d 733. Given where that case now stands, I put it to one side.
+
+8. The contract between these parties, unlike the one in Orrinvale, does not say what happens to the waiver if the remedy fails. I am satisfied that there is no controlling precedent on that situation, that $2.4 million turns on the answer, and that the Supreme Court of Calderra should give it.
+
+9. I certify this question under Rule 58: "When an exclusive remedy fails of its essential purpose, does a waiver of consequential damages in the same contract remain enforceable if the contract does not say so?"
+
+10. The motion as to the waiver is held in abeyance until there is an answer. Discovery on other matters will go on. The parties will file a joint status report every sixty days, of no more than two pages.
+
+11. The final pretrial conference on February 11, 2025 is vacated.
+
+December 12, 2024
+ROSALIND T. HATHERSAGE, United States District Judge
+
+
+================================================================
+EXHIBIT 25. CALDERRA COMMERCIAL BAR BULLETIN, WINTER 2022 (PAGE 7)
+================================================================
+
+NEWS IN BRIEF
+
+Membership dues. Dues for 2022 are $140, or $60 for members in their first three years of practice. Please pay by February 28. The office can now take cards.
+
+Legislature ends the waiver. Members who act for equipment sellers will need to look at their forms. Since January 1 a waiver of consequential damages is worthless in Calderra once the repair remedy has failed, and Orrinvale Milling, the seller's friend since 2009, is a dead letter. The new section 47-2-719A will sweep away waivers in thousands of existing supply contracts. We expect a great deal of litigation. The committee will hold a lunch on the subject on March 9 at the Wexmoor Grand. Tickets are $35 and include soup.
+
+Moot court. Volunteers are needed to judge the student rounds on April 2 and 3. No preparation is necessary. The problem this year concerns a cargo of figs.
+
+Correction. The autumn issue gave the wrong telephone number for the clerk of the Second District. The number ends in 0166.
+
+In memoriam. The section records with sadness the death of Percival Ruddock, who drafted the first commentary on the Code in this state and corrected the rest of us with patience for fifty years.
+
+Items for the spring issue should reach the editor by March 25. The Bulletin is written by volunteers and is not legal advice.
+
+
+================================================================
+EXHIBIT 26. SUPREME COURT OF CALDERRA, ORDERS FILED FEBRUARY 5, 2025
+================================================================
+
+SUPREME COURT OF CALDERRA
+ORDERS FILED
+Wednesday, February 5, 2025
+
+SC-2023-0209. Hollin Street Tenants v. Marchbank Properties. Appellant's motion for calendar preference is granted. Argument will be set for April.
+
+SC-2024-0193. Ostrander Cellars, Inc. v. Pellwright Automation Corp. (D. Cald. No. 3:23-cv-00288-RTH). The request that this court answer a certified question is granted. The question is restated as follows: "For a contract to which section 47-2-719A of the Code does not apply, does a waiver of consequential damages remain enforceable when an exclusive remedy fails of its essential purpose, if the contract does not say that the waiver applies in that event?" Plaintiff's opening brief is due March 7, 2025. The answering brief is due April 4, 2025, and any reply is due April 18, 2025. The matter will be argued on Tuesday, May 6, 2025, at 9:30 a.m. in Wexmoor, together with SC-2024-0147. Applications to file briefs as a friend of the court are due April 11, 2025. Justice LOCKRIDGE did not take part.
+
+SC-2024-0201. In re Admission of Tamsin Orrery. The application for admission without examination is granted.
+
+SC-2025-0004. People v. Garrowby. The emergency application for a stay is denied. The temporary stay entered on January 29, 2025 is dissolved.
+
+
+================================================================
+EXHIBIT 27. CIVIL STANDING ORDER, JUDGE HATHERSAGE
+================================================================
+
+UNITED STATES DISTRICT COURT, DISTRICT OF CALDERRA
+CIVIL STANDING ORDER
+Hon. Rosalind T. Hathersage. Revised January 6, 2025
+
+1. Courtesy copies. Do not send courtesy copies unless a filing with its exhibits is longer than 150 pages.
+
+2. Length. Motions and oppositions may not exceed twenty-five pages. Replies may not exceed twelve. Requests for more pages are rarely granted and must be made three court days before the paper is due.
+
+3. Lead trial counsel must attend the final pretrial conference in person.
+
+4. Discovery disputes. Counsel must speak to each other, by telephone or in person, before they come to me. An exchange of emails is not enough. A joint letter of no more than four pages may then be filed.
+
+5. Authorities. Quotations must be exact. A citation must give the later history of the case. If counsel know of a pending case that is likely to decide a point of law on which a motion depends, they must say so in the motion.
+
+6. Proposed orders should be sent to chambers in an editable format.
+
+7. Hearings are held on Tuesdays at 1:30 p.m. I will often take a motion under submission without argument. I am glad to hear from lawyers in their first six years of practice, and will allow more time if one of them argues.
+
+8. Witnesses who need an interpreter. Tell the courtroom deputy at least ten days before the hearing.
+
+9. Water is allowed in the courtroom. Coffee is not.
+
+
+================================================================
+EXHIBIT 28. DOCKET SHEET (SELECTED ENTRIES)
+================================================================
+
+Dunmarrow Cold Storage, Inc. v. Kestrelmoor Thermal Controls, LLC
+No. 3:24-cv-00417-RTH (D. Cald.). Jurisdiction: diversity. Jury demand: plaintiff
+
+ECF 1    03/22/2024   Complaint. Filing fee paid.
+ECF 9    05/03/2024   Answer.
+ECF 22   07/11/2024   Scheduling order.
+ECF 31   08/29/2024   First Amended Complaint.
+ECF 33   09/12/2024   Answer to First Amended Complaint. Affirmative defenses include limitation of remedy, waiver of consequential damages, and failure to mitigate.
+ECF 40   11/05/2024   Stipulated protective order.
+ECF 47   12/20/2024   Stipulation to extend fact discovery to April 30, 2025. So ordered.
+ECF 54   01/31/2025   Plaintiff's motion to compel (service logs and bench reports, Garrick Street).
+ECF 58   02/14/2025   Order granting in part ECF 54. Bench reports to be produced by February 28, 2025. Request for fees denied.
+ECF 60   02/28/2025   Defendant's certificate of compliance with ECF 58.
+ECF 61   03/04/2025   Order. Motions for partial summary judgment due March 24, 2025. Oppositions due April 14, 2025. Replies due April 21, 2025. Hearing April 29, 2025, 1:30 p.m.
+ECF 62   03/06/2025   Notice of change of address, counsel for plaintiff.
+
+Trial date: October 14, 2025. Estimated length: seven days.
+
+[End of packet]

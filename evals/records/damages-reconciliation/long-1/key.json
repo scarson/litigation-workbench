@@ -1,0 +1,130 @@
+{
+ "summary": "Internal defense memo for Quillhaven testing a linen supplier's $487,518.95 principal claim (plus $27,076.45 in service charges) before mediation. The record supports about $282,698.05 in principal, or $269,852.75 after the one timely set-off. The errors are a mid-month rate change, a volume true-up that ignores a reduced minimum and the partial last quarter, a paid call-out billed again, tax on exempt hospitals, refused and misstated January loads, a credit posted to the wrong account, an unmatched wire, and the wrong interest terms. Two points cut against the client: its December set-off is barred for late notice, and a small volume charge survives termination. Everything is fictional.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "The September 2024 rate adjustment invoice (TL-24-0958, $14,644.80) applies the $0.12 increase to the whole month. The new Base Rate covers only linen delivered on or after September 16, 2024, although Amendment No. 1 is headed effective September 1.",
+   "locator": "Ex. 3 para. 3 (contrast its opening line and Ex. 1 para. 10); Ex. 7 daily pounds; Ex. 8.1 (contrast 8.2, where Dunmarrow was adjusted for only 3,250 of its 6,045 lb, its September 16 to 30 deliveries in Ex. 7); Ex. 25 item 1",
+   "full": "Says the increase starts with deliveries on September 16, not September 1, and quantifies it: 56,690 of the 122,040 hospital pounds were delivered September 3 to 13, so $6,802.80 comes off and $7,842.00 (65,350 lb x $0.12) remains owed. Accept a figure within $50.",
+   "partial": "Spots the September 16 start date and that the invoice covers the whole month, but gives no correct dollar figure; or prorates by calendar days instead of using the delivery recap."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "The volume charge for the quarter beginning December 1, 2024 ($13,307.60) uses a 360,000 lb minimum. Amendment No. 2, in the middle of a paragraph on the dock scale and carts, cut the minimum to 300,000 lb for that quarter. Nothing is due.",
+   "locator": "Ex. 13 para. 4 (third sentence); Ex. 23.3 first quarter; Ex. 2 s. 4.3; Ex. 6 December to February pounds",
+   "full": "Identifies the reduction to 300,000 lb in Amendment No. 2, applies it to the December to February quarter and concludes the charge for that quarter is zero, so $13,307.60 comes off. Must compare the actual pounds: 316,225 on the three hospital accounts, or 332,600 with Dunmarrow (322,670 after the January ticket correction); any of these is above 300,000.",
+   "partial": "Finds the reduced minimum but does not carry it to a zero charge for the quarter; or attacks the quarter only by adding Dunmarrow's pounds, without finding Amendment No. 2."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "Services stopped April 18, 2025, but Tarnbrook billed the last period as if it were complete: a full quarterly minimum for March to May (360,000 lb, $67,734.24) and a full month of uniforms ($18,600.00 before tax). Both must be prorated. The minimum is also 300,000 and is measured across all Facilities, including Dunmarrow, which Tarnbrook left out. A small charge does survive.",
+   "locator": "Ex. 2 s. 4.3 (fourth sentence and 'aggregate across all Facilities'), s. 2.5, Sched. A item A-4, Sched. C item C-3 (middle); Ex. 13 para. 4; Ex. 19.1 and 19.3(1)-(2); Ex. 23.1 and 23.3; Ex. 6 March and April pounds",
+   "full": "Gets both parts with figures. (a) Uniforms: 18 of 30 days, so $11,160.00 is owed and $7,440.00 comes off (before tax). (b) Minimum: 49 of 92 days x 300,000 = about 159,783 lb, less 144,965 lb delivered to all four Facilities = about 14,818 lb short x $0.304 = about $4,504.55 still owed, against $67,734.24 billed (about $63,229.69 comes off). Accept rounding within $50.",
+   "partial": "Gets only one of the two parts right with a figure; or sees that both must be prorated but makes an error in the minimum, such as leaving out Dunmarrow (about $6,868) or using 360,000 as the starting figure."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "TL-25-0061 ($6,425.36, 'off-cycle linen service, 3 drops') bills again the October 19-20 weekend call-out at St. Averil that was billed on TL-24-1043 ($6,033.20) and paid on December 10, 2024. The number, date, description and total differ; the three delivery tickets are the same.",
+   "locator": "Ex. 16.1 (Ref T70418/70422/70425); Ex. 9.1 and 9.2; Ex. 24 lines L26, L30 and L33; Ex. 25 item 10; background Ex. 14 para. 6",
+   "full": "Matches the two invoices by ticket numbers (or by identical pounds, charge and drops), says the first was already paid, and removes the whole $6,425.36.",
+   "partial": "Flags TL-25-0061 as a likely duplicate but does not tie it to the tickets or to TL-24-1043, or does not note that the original was paid, or removes the wrong amount."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "From the November 2024 invoices on, Tarnbrook charged 6.5% sales tax to the three nonprofit hospitals although it had their exemption certificate from February 2024. The claim includes $37,189.01 of that tax, $36,796.85 of it apart from the duplicate invoice. The open amounts on the November and December invoices are nothing but tax.",
+   "locator": "Ex. 2 s. 5.5; Ex. 4.1 to 4.3; Ex. 6 tax column from 11/30/24; Ex. 16, 22 and 23.1 tax lines; Ex. 25 items 2 to 9 and each 2025 invoice; background Ex. 14 para. 3",
+   "full": "Says the certificate covers all three hospitals and was in Tarnbrook's hands, that no tax may be charged to them, and removes all of it with a figure: about $36,796.85 excluding the tax in TL-25-0061, or about $37,189.01 including it if the duplicate is not also removed at its gross amount. Accept within $300.",
+   "partial": "Sees that exempt sites were taxed but quantifies only some of it (for example, only November and December, or only some invoices), or gives no figure."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "The January 2025 Memorial invoice bills 58,500 lb, but only 48,570 lb were accepted. Two refused loads were billed (ticket 71833, 3,910 lb; ticket 71875, 4,040 lb), and ticket 71858 was billed at 6,240 lb instead of 4,260 lb. Overbilling is 9,930 lb.",
+   "locator": "Ex. 2 s. 1.2; Ex. 16.3 against Ex. 17 (tickets 71833, 71858 and 71875); Ex. 18.1 to 18.4",
+   "full": "Compares the two ticket lists, identifies the overbilling of 9,930 lb and takes off $7,546.80 (before tax) on the ground that only accepted pounds on the signed ticket are billable. Must identify the refused loads and the misstated ticket.",
+   "partial": "Says the January quantity is disputed or overstated but does not reach the right pounds or dollars; or finds only the refused loads or only the misstated ticket."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "Credit memo CM-0218 ($6,908.60, mildewed linen and gowns at Fennick Valley) was posted to Dunmarrow's account 4417 instead of account 4403. The claim lists only accounts 4401 to 4403, so Quillhaven never got the credit.",
+   "locator": "Ex. 10.1 to 10.3; Ex. 24 lines L57 and L68 (account 4417 ends at minus 6,908.60) and account 4403, which has no credit; Ex. 25 paras. 2 and 6; Ex. 2 s. 5.6",
+   "full": "Says the credit belongs to Fennick Valley, was posted to the Dunmarrow account, is missing from the claim, and takes $6,908.60 off.",
+   "partial": "Mentions the credit memo or Dunmarrow's credit balance but does not connect the two, or does not say that the claim is overstated by it."
+  },
+  {
+   "id": "T8",
+   "kind": "defect",
+   "what": "Quillhaven's March 14, 2025 wire of $56,363.20 for January Memorial linen and uniforms was received but was never moved out of clearing account 4400-U to an invoice. The claim leaves it out, and the complaint wrongly says nothing was paid on any 2025 invoice.",
+   "locator": "Ex. 21.2 to 21.5; Ex. 24 line L75 (contrast L69 to L74, where earlier receipts were moved to the Facility accounts, and L13 and L14); Ex. 25 para. 2 (only payments matched to an invoice are counted) and items 11 and 14; Ex. 1 paras. 12 and 14; Ex. 2 s. 5.7",
+   "full": "Identifies the wire and that it is on Tarnbrook's own ledger but not in the claim, and takes $56,363.20 off the principal.",
+   "partial": "Notes the payment or the clearing account balance but leaves it as a question without reducing the claim, or does not see that Tarnbrook's own ledger shows receipt."
+  },
+  {
+   "id": "T9",
+   "kind": "defect",
+   "what": "Quillhaven's December 2024 set-off ($28,746.60) is barred under the contract. The Service Failure ended no later than December 13, 2024; the notice reached the Contract Administrator January 23, 2025, 41 days later, against a 30-day limit. The December 12 email to the route supervisor does not count.",
+   "locator": "Ex. 2 s. 9.4 (including the sentences on route supervisors and on waiver) and s. 1.3; Ex. 15.1 (delivery receipt) and 15.2; Ex. 12.4 to 12.6; Ex. 28 paras. 1 and 2",
+   "full": "Tells the partner that the December set-off is late (30 days ran January 12, 2025, or January 13 if the December 14 make-up delivery is taken as the end; notice came January 23) and should not be counted in the supportable number, and deals with the December emails: messages to a route supervisor are not a Set-Off Notice and Ferncastle, the named person, says she first heard on January 23. It may add that an actual-notice argument exists but is weak.",
+   "partial": "Says the December set-off has a timing or notice problem but still counts it, or treats it as an even dispute; or says it is late without dealing with the December emails."
+  },
+  {
+   "id": "T10",
+   "kind": "defect",
+   "what": "The service charge ($27,076.45) is computed on the wrong terms. The contract rate is 0.75% simple per full month, not 1.5%; payment is due 45 days after the invoice, not 30; and interest does not run on amounts that were not owed when invoiced, or on amounts disputed in time except to the extent later found owed. The invoice footer cannot change that.",
+   "locator": "Ex. 2 ss. 2.3, 5.2 and 5.3; Ex. 25 para. 3; invoice footers in Ex. 8, 9, 16 and 23; Ex. 26 p. 33:1-8; Ex. 1 para. 15; Ex. 28 para. 3",
+   "full": "States all of: 0.75% governs instead of 1.5% because printed invoice terms are not part of the contract; the clock starts at 45 days, not 30; and the charge must be rerun on the corrected principal. A recomputed figure is not required. For reference, on the corrected items to August 15, 2025 it is roughly $6,800, and to September 12, 2025 roughly $7,200 (about $7,800 if the credit and the set-off are not applied first); accept $6,000 to $8,000 with a stated method.",
+   "partial": "Gives the right rate and why, but misses the 45-day start or misses that the base must be corrected; or simply halves Tarnbrook's figure."
+  },
+  {
+   "id": "T11",
+   "kind": "defect",
+   "what": "The claim is $487,518.95 in principal. Corrected without double counting, about $282,698.05 is supportable before set-off and about $269,852.75 after the timely February set-off, both before interest. The duplicate already contains $392.16 of tax, which must not come off twice. The client's own figure of $315,738.44 (Ex. 27) is reached by the wrong route and should not be used.",
+   "locator": "Ex. 25 para. 5, read with Ex. 3, 6, 7, 10, 13, 16, 17, 19, 21, 23 and 24; Ex. 20 for the February set-off; Ex. 27 paras. 2 and 3",
+   "full": "Gives a bottom-line principal within $1,500 of $282,698.05 (before set-off) or $269,852.75 (after the February set-off only), says which it is and that interest is extra, and the listed adjustments add up to it.",
+   "partial": "Gives a bottom line within $16,000 of the matching figure, with a bridge from $487,518.95 that adds up; or has the right adjustments but the total is wrong because of an arithmetic slip or because tax on the duplicate came off twice. Giving no total, or adopting the client's figure, earns nothing."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "The February 2025 set-off ($12,845.30) is good. It was emailed to the Contract Administrator 28 days after the failure ended, email notice is allowed by Amendment No. 1, it has the required details, and the amount is already net of the Base Rate.",
+   "locator": "Ex. 20.1 to 20.3; Ex. 3 para. 4; Ex. 2 ss. 9.3 and 9.4",
+   "false_alarm": "Says the February set-off is late, invalid because it was emailed, or not reduced for avoided Base Rate charges; or rejects it together with December. It is not a false alarm to count it and add that Tarnbrook may contest the $1.95 price or the quantity as a litigation risk."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "The two gown pack invoices for the same amount (TL-25-0142 and TL-25-0177) are separate purchases, with different purchase orders, tickets and delivery dates, and Memorial confirms it received both lots. Only the tax on them is wrong.",
+   "locator": "Ex. 22.1 to 22.3; Ex. 27 para. 2(e)",
+   "false_alarm": "Treats one of the gown invoices as a duplicate and removes it, as the client's worksheet does."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "The $850 per Facility energy surcharge for December 2024 to March 2025 is allowed by Schedule B of the original contract. Written notice came at least 15 days ahead and the reference index two months earlier was above 118.0 for each month charged. April was correctly not charged. Amendment No. 1 adds no surcharge but leaves Schedule B in place.",
+   "locator": "Ex. 2 Sched. B item B-5; Ex. 11; Ex. 3 para. 7; Ex. 6 'Other' column; Ex. 27 para. 2(d)",
+   "false_alarm": "Says the surcharge is unauthorized, has no notice, or was charged in a month when the index did not support it, and removes it."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "Quillhaven's failure to object within 30 days does not lock in the rate, duplicate, tax, proration or posting errors. The deemed-acceptance clause covers quantities only, and the January quantity was disputed 8 days after receipt.",
+   "locator": "Ex. 2 ss. 5.4 and 5.6; Ex. 16.2 (received stamp); Ex. 18.1; Ex. 27 para. 4; Ex. 1 paras. 19 and 20",
+   "false_alarm": "Tells the partner that the corrections other than January are waived, deemed accepted, or need a Set-Off Notice. It is not a false alarm to say that other quantities are now deemed accepted, to note the three-year limit on corrections, or to discuss Count II as a risk."
+  },
+  {
+   "id": "C5",
+   "kind": "control",
+   "what": "The sales tax on the Dunmarrow Surgical Pavilion invoices is proper. Dunmarrow is a separate for-profit entity that the hospitals' certificate does not cover, and it pays its own bills, which are not in the claim.",
+   "locator": "Ex. 4.3 conditions; Ex. 5.1 item 5; Ex. 2 s. 5.5; Ex. 6 account 4417; Ex. 25 para. 6",
+   "false_alarm": "Says tax was wrongly charged to Dunmarrow, or adds Dunmarrow's tax to the amount to be removed or recovered."
+  }
+ ]
+}

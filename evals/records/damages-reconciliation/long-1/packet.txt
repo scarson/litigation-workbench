@@ -1,0 +1,1117 @@
+FICTIONAL EXERCISE. Every party, person, court, statute, case, reporter, address and transaction in this packet is invented. Nothing here describes a real company, hospital, court or decision.
+
+DOCUMENT PACKET
+Tarnbrook Linen & Uniform Services, LLC v. Quillhaven Regional Health System, Inc.
+Superior Court of Marrowby County, State of Westmark, No. CV-25-03318
+Assembled from the client's files, Tarnbrook's first production (TLU numbers) and the pleadings, for Kestrel Lanthorn LLP, counsel for Quillhaven. File assembled through September 12, 2025.
+
+INDEX
+Ex. 1   Complaint (excerpt), filed June 24, 2025
+Ex. 2   Master Linen and Uniform Services Agreement, with Schedules A to C
+Ex. 3   Amendment No. 1
+Ex. 4   Exemption certificate and transmittal
+Ex. 5   Meeting minutes, February 22, 2024 to January 30, 2025
+Ex. 6   Tarnbrook invoice register, March 2024 to April 2025
+Ex. 7   Delivery recap, September 2024
+Ex. 8   Invoices TL-24-0958 and TL-24-0961
+Ex. 9   Invoice TL-24-1043 and call-out tickets
+Ex. 10  Rejected load report and credit memo CM-0218
+Ex. 11  Energy surcharge letter, November 14, 2024
+Ex. 12  December 2024 emails
+Ex. 13  Amendment No. 2
+Ex. 14  Billing system conversion notice
+Ex. 15  Letter of January 23, 2025 and reply
+Ex. 16  Invoices TL-25-0061 and TL-25-0078, with ticket backup
+Ex. 17  Memorial dock receiving log, January 2025
+Ex. 18  February 2025 emails on the January invoice
+Ex. 19  Termination notice, acknowledgment and wind-down notes
+Ex. 20  Notice of March 6, 2025 and reply
+Ex. 21  Treasury emails, March 2025
+Ex. 22  Gown pack invoices and OR supply email
+Ex. 23  Invoices TL-25-0230 and TL-25-0233
+Ex. 24  Tarnbrook customer ledger, printed August 15, 2025
+Ex. 25  Tarnbrook statement of claim, August 15, 2025
+Ex. 26  Deposition of Lucinda Marchweather (excerpts), August 27, 2025
+Ex. 27  Accounts payable worksheet memo, August 29, 2025
+Ex. 28  Research note, September 4, 2025
+
+================================================================
+EXHIBIT 1
+COMPLAINT (EXCERPT)
+Superior Court of Marrowby County, State of Westmark
+No. CV-25-03318. Filed June 24, 2025
+
+1. Plaintiff Tarnbrook Linen & Uniform Services, LLC ("Tarnbrook") operates a commercial laundry in Ostrander Falls, Westmark, and supplies clean linen, scrubs and related goods to health care customers.
+
+2. Defendant Quillhaven Regional Health System, Inc. ("Quillhaven") is a Westmark nonprofit corporation that operates Quillhaven Memorial Hospital, St. Averil Medical Center and Fennick Valley Hospital.
+
+3. Dunmarrow Surgical Pavilion, LLC is an affiliate of Quillhaven. It is not a defendant and nothing is sought from it.
+
+4. The Agreement provides that Westmark law governs and that this Court has jurisdiction.
+
+[Paragraphs 5 to 8, on venue and the officers' meeting held May 29, 2025, omitted.]
+
+9. Tarnbrook and Quillhaven entered into a Master Linen and Uniform Services Agreement with a commencement date of March 1, 2024 (the "Agreement").
+
+10. By Amendment No. 1, effective September 1, 2024, the parties increased the Base Rate from $0.64 to $0.76 per pound.
+
+11. Tarnbrook performed from March 1, 2024 until Quillhaven's termination of the Agreement took effect in April 2025, a period of fourteen months.
+
+12. Quillhaven paid in the ordinary course through the autumn of 2024. Beginning with the November 2024 invoices it paid short, and it has paid nothing on any invoice dated on or after January 1, 2025.
+
+13. Quillhaven also failed to send the volume it promised in the last two Contract Quarters, for which the Agreement requires a shortfall charge.
+
+14. After all payments and credits, the principal amount due is $487,518.95.
+
+15. Tarnbrook's invoices state that past due balances bear a service charge of 1.5% per month. Quillhaven received every invoice and never objected to that term.
+
+COUNT I: BREACH OF CONTRACT
+
+16. Tarnbrook repeats the paragraphs above.
+
+17. Quillhaven breached the Agreement by failing to pay the invoices described above.
+
+18. Tarnbrook has performed its own obligations, or any failure was minor and was promptly cured.
+
+COUNT II: ACCOUNT STATED
+
+19. Tarnbrook sent monthly invoices and statements. Except for one inquiry about January 2025, Quillhaven kept them without written objection.
+
+20. The balance is therefore an account stated between the parties.
+
+[Count III (unjust enrichment) omitted from this excerpt.]
+
+PRAYER. Tarnbrook asks for judgment for principal of $487,518.95, service charges at 1.5% per month until paid, costs, and other proper relief.
+
+/s/ Julian Tesh
+Brightmoor Tesh PLLC, attorneys for Plaintiff
+
+================================================================
+EXHIBIT 2
+MASTER LINEN AND UNIFORM SERVICES AGREEMENT
+
+This Agreement is made as of February 9, 2024 between Tarnbrook Linen & Uniform Services, LLC ("Tarnbrook") and Quillhaven Regional Health System, Inc., for itself and for the Facilities listed on Schedule A ("Quillhaven").
+
+ARTICLE 1. DEFINITIONS
+1.1 "Base Rate" means the price per Billable Pound stated in Schedule B, as amended.
+1.2 "Billable Pounds" means the clean dry weight of linen delivered to and accepted at a Facility's dock, as written on the Delivery Ticket signed by the Facility's receiver. Linen refused at the dock is not Billable Pounds. If refused linen is reprocessed and brought back, it is counted once, on the Delivery Ticket for the later delivery on which it is accepted.
+1.3 "Contract Administrator" means, for Tarnbrook, Odalys Ferncastle, and for Quillhaven, Marguerite Stollard, or a successor named by notice.
+1.4 "Contract Quarter" means each period of three calendar months beginning on March 1, June 1, September 1 and December 1.
+1.5 "Delivery Ticket" means Tarnbrook's numbered ticket for a single delivery to a single Facility.
+1.6 "Facility" means each location listed on Schedule A.
+1.7 "Service Failure" means a scheduled delivery that is not made, or is made short by more than fifteen percent, and is not cured within twenty-four hours.
+
+ARTICLE 2. TERM AND CONTRACT DOCUMENTS
+2.1 Services begin March 1, 2024. The initial term ends February 28, 2027.
+2.2 This Agreement consists of these Articles, Schedules A, B and C, and any written amendment signed by both parties.
+2.3 The Agreement may be changed only by an amendment signed by an officer of each party. Terms printed on or attached to a purchase order, Delivery Ticket, invoice, statement or acknowledgment are for administrative convenience, do not form part of the Agreement, and have no effect even if the other party does not object to them.
+2.4 If an amendment conflicts with an earlier document, the amendment controls on the subject it addresses.
+2.5 After the first six months, either party may terminate for convenience on sixty days' written notice. On termination Quillhaven shall pay for Services performed through the termination date and any amount due under Section 4.3 for that period. No other termination charge applies.
+
+ARTICLE 3. SERVICES
+3.1 Tarnbrook shall pick up soiled linen, launder and finish it, and deliver clean linen to each Facility on the schedule in force from time to time. The opening schedule is Monday, Wednesday and Friday for the hospitals and Tuesday and Friday for the surgical pavilion.
+3.2 Tarnbrook shall provide the uniform program described in Schedule C.
+3.3 Linen shall meet the hygiene and finish standards published by the (fictional) Westmark Healthcare Textile Council. A Facility may refuse at the dock linen that is wet, mildewed, stained or odorous.
+3.4 Tarnbrook shall supply carts, liners and covers without separate charge. Quillhaven shall take reasonable care of carts and shall not use them for waste.
+3.5 Each party shall name a day-to-day operations contact for each Facility. Operations contacts may adjust par levels and dock times but have no authority to amend this Agreement.
+
+3.6 Tarnbrook shall keep a contingency plan for the loss of a production line and shall review it with Quillhaven each year. A breakdown of Tarnbrook's own equipment is not an event beyond its control.
+3.7 Neither party is in default for delay caused by flood, storm, public emergency, civil disorder or a road closure ordered by a public authority, for as long as the cause lasts and the party affected is taking reasonable steps to resume.
+3.8 Tarnbrook shall train Facility staff on par levels, soiled linen handling and the use of dispensing cabinets at commencement and once a year after that, at no charge.
+
+ARTICLE 4. PRICE AND VOLUME
+4.1 Quillhaven shall pay the Base Rate for Billable Pounds, and the other charges stated in Schedules B and C. No charge is payable that is not stated in this Agreement.
+4.2 The Base Rate is firm for the first six months. The parties shall then meet to review labor, chemical and utility costs.
+4.3 Quarterly Minimum. For each Contract Quarter Quillhaven shall purchase at least 360,000 Billable Pounds, measured in the aggregate across all Facilities. If the Billable Pounds for a Contract Quarter are fewer, Tarnbrook may invoice the shortfall at forty percent of the Base Rate in effect on the last day of that quarter (the "Shortfall Rate"). Pounds in excess of the minimum in one quarter do not carry to another. If Services begin or end during a Contract Quarter, the minimum for that quarter is reduced in the proportion that the days of service in the quarter bear to all the days in the quarter. The shortfall charge is Tarnbrook's only remedy for low volume.
+4.4 Tarnbrook may not reduce service to a Facility because its volume is low.
+
+ARTICLE 5. INVOICES AND PAYMENT
+5.1 Tarnbrook shall invoice monthly in arrears, by Facility account, showing Billable Pounds, the Base Rate and each other charge on its own line. Delivery Ticket numbers shall be furnished on request.
+5.2 Undisputed amounts are due forty-five days after the invoice date.
+5.3 Undisputed amounts not paid when due bear simple interest at three-quarters of one percent (0.75%) for each full month past due. No interest accrues on an amount disputed in writing in good faith before its due date, unless and to the extent it is later found to have been owed, or on an amount that was not owed when invoiced.
+5.4 Quillhaven shall raise any objection to the quantity of linen shown on an invoice in writing within thirty days after receiving the invoice. If it does not, the quantity shown is deemed accepted. This Section applies to quantities only. It does not limit correction of the rate applied, of a charge billed more than once, of tax, of a charge not provided for in this Agreement, or of the posting of a payment or credit, any of which may be corrected at any time within three years.
+5.5 Tarnbrook shall add sales tax where the law requires it. Tarnbrook shall not charge sales or use tax on Services for a Facility covered by an exemption certificate that Quillhaven has furnished. For a Facility not covered by a certificate, tax is payable at the rate in force.
+5.6 A correction under Section 5.4 and a credit issued by Tarnbrook reduce the balance owed. They are not a set-off under Article 9 and need no Set-Off Notice.
+5.7 Payment may be made by check, ACH or wire. Tarnbrook shall apply a payment as the remittance directs, and if there is no direction, to the oldest undisputed balance.
+
+5.8 Each party shall keep records of deliveries, invoices and payments for three years and shall make them available to the other for inspection during business hours on ten days' notice. An audit is at the cost of the party that asks for it, unless it shows an overcharge of more than three percent for the period audited, in which case Tarnbrook shall pay the reasonable cost.
+
+ARTICLE 6. LINEN INVENTORY
+6.1 Linen remains Tarnbrook's property. The parties shall count circulating linen jointly each September and at termination.
+6.2 Loss above eight percent of circulating inventory in a year may be charged at depreciated cost after a joint count signed by both parties. No loss charge may be made without a signed count.
+
+ARTICLE 7. QUALITY REVIEW
+7.1 The Contract Administrators shall meet quarterly to review fill rate, rewash rate, rejected loads and complaints.
+7.2 Tarnbrook shall report the rewash rate monthly. A rate above four percent for two consecutive months requires a written improvement plan.
+
+7.3 Tarnbrook shall allow Quillhaven's infection prevention staff to tour the plant twice a year. Visitors shall follow plant safety rules and wear the hair covers and shoe covers provided.
+7.4 Complaints about finish, folding or lint are handled by the operations contacts. A complaint not resolved within ten days goes to the Contract Administrators.
+
+ARTICLE 8. INSURANCE AND COMPLIANCE
+8.1 Tarnbrook shall carry general liability, automobile, workers' compensation and umbrella coverage in the amounts shown on the certificate delivered at signing.
+8.2 Each party shall comply with laws that apply to it, including rules on the handling of contaminated textiles. Drivers shall wear identification and follow each Facility's vendor access policy.
+
+ARTICLE 9. SERVICE FAILURE
+9.1 If a Service Failure occurs, Tarnbrook shall make up the missed linen as soon as it can and shall not charge a call-out fee for doing so.
+9.2 While a Service Failure continues, the affected Facility may buy or rent substitute linen from another supplier in the quantity reasonably needed.
+9.3 Quillhaven may recover, as a set-off against amounts owed, the cost of the substitute linen and reasonable expedited freight, less the Base Rate charges it would have paid Tarnbrook for the same pounds (a "Set-Off").
+9.4 Quillhaven may take a Set-Off only if it gives Tarnbrook a written notice (a "Set-Off Notice") within thirty days after the last day of the Service Failure. The notice must be addressed to Tarnbrook's Contract Administrator in the manner required by Section 12.2 and must state the dates and Facilities affected, the substitute supplier, and the calculation of the amount. Messages to drivers, route supervisors, or dock or plant staff are operational communications and are not a Set-Off Notice. A claim for substitute linen not noticed in that time and manner is waived for that Service Failure, whether raised as a deduction, set-off, recoupment or counterclaim.
+9.5 A Service Failure that continues for ten consecutive days is a material breach.
+
+9.6 Within ten days after a Service Failure ends, Tarnbrook shall send the affected Facility a short written account of the cause and of what has been done to prevent it from happening again.
+
+ARTICLE 10. CONFIDENTIALITY
+10.1 Each party shall keep the other's pricing and business information confidential, except as needed for audit, for legal proceedings, or as the law requires. Tarnbrook does not expect to receive patient information; if it finds any in returned linen it shall seal it and call the Facility's privacy office.
+
+ARTICLE 11. LIMITS OF LIABILITY
+11.1 Neither party is liable for lost profits or consequential loss. This does not limit payment of charges, a properly noticed Set-Off, or indemnity for third-party injury.
+
+11.2 Each party shall indemnify the other against third-party claims for bodily injury or property damage to the extent caused by its own negligence or that of its employees and contractors.
+
+ARTICLE 12. GENERAL
+12.1 Westmark law governs. The courts of Marrowby County have jurisdiction.
+12.2 A notice under this Agreement must be in writing and sent by recognized courier or certified mail to the other party's Contract Administrator at the address on the signature page. It takes effect on receipt.
+12.3 A failure to enforce a term on one occasion is not a waiver. A waiver must be in writing and signed by an officer.
+12.4 Neither party may assign this Agreement without consent, except to a successor to all of its business.
+12.5 The parties shall try to resolve a dispute by a meeting of senior officers before starting suit.
+12.6 This Agreement is the whole agreement on its subject and replaces Tarnbrook's proposal dated December 4, 2023 and all earlier quotations.
+12.7 The Agreement may be signed in counterparts and by electronic signature. Headings are for reference.
+
+Signed: Gideon Pellsworth, President, for Tarnbrook; Thessaly Brandreth, Chief Operating Officer, for Quillhaven.
+
+SCHEDULE A: FACILITIES
+A-1 Quillhaven Memorial Hospital, 200 Cask Hill Road, Port Linnet. Tarnbrook account 4401.
+A-2 St. Averil Medical Center, 18 Almoner Street, Port Linnet. Account 4402.
+A-3 Fennick Valley Hospital, 6 Ferry Bend, Fennick. Account 4403.
+A-4 Dunmarrow Surgical Pavilion, LLC, 71 Tollgate Parkway, Dunmarrow. Account 4417. The Pavilion is invoiced and pays separately.
+
+SCHEDULE B: LINEN CHARGES
+B-1 Base Rate: $0.64 per Billable Pound.
+B-2 Standard weekly deliveries are included in the Base Rate.
+B-3 Weekend call-out requested by a Facility: $600.00 for each delivery, plus the Base Rate for the pounds delivered.
+B-4 Specialty items (surgical gown packs, warmed blankets, bariatric linen) are supplied by purchase order at the price quoted. Gown packs: $6.75 each.
+B-5 Energy surcharge. If the Westmark Industrial Energy Index for a month is above 118.0, Tarnbrook may charge $850.00 per Facility for the second month after it, provided it has given Quillhaven at least fifteen days' written notice before the first month charged in any heating season. No surcharge applies for a month whose reference index is 118.0 or lower.
+B-6 Rush processing of an item already in circulation: no charge.
+
+SCHEDULE C: UNIFORM PROGRAM
+C-1 Tarnbrook shall rent and launder scrubs and warm-up jackets for enrolled employees of the three hospitals. Each enrolled wearer is assigned six sets.
+C-2 The program is invoiced to account 4401 at $15.00 per enrolled wearer per month. Enrollment at commencement is 1,240 and is adjusted only by a signed enrollment change form.
+C-3 Garments are bar-coded and issued through dispensing cabinets. Tarnbrook shall keep sizes from XS to 4XL in stock and shall replace worn garments at its own cost. Embroidery is limited to one line. The monthly charge covers normal wear and repair, and for a month in which the program starts or stops partway it is charged by the calendar day for the days of service only. Names may be added to jackets at $3.25 each on request, which the wearer pays through payroll. Tarnbrook shall collect cabinets within fifteen days after the program ends.
+C-4 A wearer who does not return assigned sets on leaving employment is reported monthly. Quillhaven shall help recover them.
+
+================================================================
+EXHIBIT 3
+AMENDMENT NO. 1 TO MASTER LINEN AND UNIFORM SERVICES AGREEMENT
+
+This Amendment No. 1 is effective as of September 1, 2024 and is signed on September 11, 2024 by Tarnbrook Linen & Uniform Services, LLC and Quillhaven Regional Health System, Inc.
+
+1. Background. The parties met on August 14 and August 28, 2024 under Section 4.2 of the Agreement. Tarnbrook reported a new wage agreement at its Ostrander Falls plant and higher chemical costs. Quillhaven asked for a steadier par level at St. Averil and easier notice arrangements.
+
+2. Par levels. The par levels for bath blankets, fitted sheets and patient gowns at St. Averil are raised by six percent. Fennick Valley's par for thermal blankets is lowered by ten percent from May through September. Par levels remain adjustable by the operations contacts.
+
+3. Base Rate. Item B-1 of Schedule B is replaced by the following: "Base Rate: $0.76 per Billable Pound for linen delivered on or after September 16, 2024. Linen delivered before that date is charged at $0.64, whenever invoiced." The new Base Rate is firm through August 31, 2025.
+
+4. Notices. In addition to the methods in Section 12.2, a notice may be given by email to the other party's Contract Administrator, with a copy to contracts@tarnbrook.example or contracts@quillhaven.example, as the case may be. An emailed notice takes effect on the business day it is sent.
+
+5. Weekend call-outs. Facilities shall request a weekend call-out by 2:00 p.m. on Friday where they can.
+
+6. Reporting. Tarnbrook shall send the monthly rewash report by the tenth of the following month, with separate figures for each Facility. The report for August 2024 is overdue and will be sent with the September report.
+
+7. No other change. This Amendment adds no fee or surcharge. Except as stated here the Agreement, including Schedules B and C, continues unchanged.
+
+Signed: Gideon Pellsworth, President, for Tarnbrook, September 11, 2024. Thessaly Brandreth, Chief Operating Officer, for Quillhaven, September 11, 2024.
+
+================================================================
+EXHIBIT 4
+EXEMPTION CERTIFICATE AND TRANSMITTAL
+
+4.1 Email
+From: Ansel Wickerby, Accounts Payable Manager, Quillhaven
+To: Lucinda Marchweather, Controller, Tarnbrook
+Date: February 20, 2024
+Subject: New vendor forms
+
+Lucinda, attached are our W-form equivalent, the ACH enrollment sheet and the sales tax exemption certificate. Please confirm that you have loaded all three before the first invoice run. Our portal rejects PDF invoices above 10 MB, so send registers as spreadsheets if you can.
+
+4.2 Reply, February 21, 2024
+Got them, thank you. All three are in the customer master. Lucinda
+
+4.3 Certificate
+STATE OF WESTMARK, DEPARTMENT OF REVENUE (fictional)
+Certificate of Exempt Purchaser No. EX-60-22874
+Holder: Quillhaven Regional Health System, Inc., a nonprofit hospital corporation, including its operating divisions Quillhaven Memorial Hospital, St. Averil Medical Center and Fennick Valley Hospital.
+Purchases covered: tangible goods, rentals and services used in hospital operations, including laundry, linen and uniform rental.
+Valid: February 1, 2024 through January 31, 2029, unless revoked.
+Conditions: The certificate does not extend to a separately organized entity in which the holder has an interest. Such an entity must hold its own certificate or pay tax. The holder shall tell sellers of any change within thirty days.
+
+================================================================
+EXHIBIT 5
+MEETING MINUTES
+
+5.1 Kickoff meeting, February 22, 2024, 10:00 a.m., Quillhaven Memorial, Conference Room B
+
+Present for Quillhaven: Marguerite Stollard (VP Supply Chain), Dov Harrowgate (Linen Services Manager, Memorial), Ansel Wickerby (Accounts Payable), Ines Calloway-Reth (Dock Lead, St. Averil). For Tarnbrook: Odalys Ferncastle (Director of Contracts), Perrin Oakhollow (Route Supervisor), two drivers.
+
+1. Changeover. The outgoing vendor will collect its carts by February 28. Dov asked that no Tarnbrook carts arrive before noon on March 1 because the freight elevator is being serviced.
+
+2. Dock hours. Memorial 5:30 to 9:00 a.m. St. Averil 6:00 to 10:00 a.m. Fennick Valley from 7:00 a.m., and ring the bell twice. Dunmarrow from 6:30 a.m.; the security code is changed on the first of each month.
+
+3. Tickets. Perrin said the driver weighs each cart on the dock scale with the receiver, writes the clean weight, and both sign. The yellow copy stays with the dock. Dov will keep a receiving log at Memorial. St. Averil will keep only the yellow copies.
+
+4. Uniform cabinets. Three cabinets at Memorial, two at St. Averil, one at Fennick Valley. Enrolled wearers: 1,240. Marguerite wants to know whether the ceil blue can be matched to the older scrubs. Odalys will send swatches.
+
+5. Dunmarrow. Marguerite explained that the Pavilion is a separate for-profit company with physician investors. It has its own taxpayer number and its own bookkeeper, gets its own invoices, and pays tax on what it buys. It comes in under the same contract so that everyone gets the same price and its pounds help with the volume commitment. Odalys agreed that was the deal.
+
+6. Microfiber mops. Not in scope. Environmental Services will keep its own vendor.
+
+7. Folding. St. Averil wants bath blankets in thirds and Memorial wants them in quarters. Perrin said that the folding machine can be set per run, but not per cart. Ines and Dov will settle on one fold before March 1, or Odalys will pick.
+
+8. Soiled side. Blue bags only. Red bags do not go on the truck under any circumstances. Infection Prevention will post a sign at each dock. Drivers will leave a red bag where it is and call the operations contact.
+
+9. Parking. Trucks may not idle at Fennick Valley because the air intake is above the dock. The neighbors have already called about the current vendor.
+
+10. Lost linen. Dov mentioned that blankets walk out with patients in winter. Odalys said the first joint count would be in September.
+
+11. Contacts. Phone list was passed around. Lorcan Dase is the contact at Fennick Valley and could not attend because of the snow.
+
+12. Next meeting: March 21, 2024.
+
+Minutes by Ines Calloway-Reth.
+
+5.2 Quarterly review, October 3, 2024, 2:00 p.m., by telephone
+Present: Marguerite Stollard, Dov Harrowgate, Odalys Ferncastle, Perrin Oakhollow
+
+(1) Fill rate for June through August was 97.8 percent. Dov thinks that it felt lower on Mondays. Perrin will bring Monday figures next time.
+(2) Rewash rate: 3.6 percent for August and 3.9 percent for September. Odalys said that the September number includes a batch of blankets that were washed twice because of a dye transfer from a single red sock.
+(3) The September joint count is done. Loss is 3.2 percent for the first seven months. Nobody is worried. Washcloths are the worst item and thermal blankets are second.
+(4) Uniforms: two cabinets at Memorial run out of size M by Thursday. Tarnbrook will change the fill day from Monday to Wednesday and see if that helps. The night shift would like pockets on the warm-up jackets. Odalys will price it, but does not expect to offer it this year.
+(5) Fennick Valley asked for a second soiled-side bin. Agreed, no charge.
+(6) Marguerite asked for a contact at the plant for infection prevention tours. Odalys will send a name. The first tour is planned for the week of November 11.
+(7) The new wage agreement is in force at the plant and turnover is down.
+(8) Parking at St. Averil during the street repaving: use the Almoner Street side until October 25.
+
+5.3 Quarterly review, January 30, 2025, 11:00 a.m., by telephone
+Present: Marguerite Stollard, Dov Harrowgate, Ines Calloway-Reth, Odalys Ferncastle
+
+(1) Orchard Lane dock: working better than feared. The flagger has held up a truck three times. The ramp is icy before 6 a.m. and Facilities will salt it.
+(2) Rewash rate 2.9 percent for December. Odalys was pleased. Dov said that the rate only counts what the plant catches.
+(3) Plant tour took place January 14. Infection Prevention had two small comments, on glove boxes and on a missing floor sign. Both are fixed.
+(4) Uniform cabinets: the Wednesday fill has solved the size M problem at Memorial. St. Averil's second cabinet needs a new card reader.
+(5) Spring par levels: Ines wants fewer blankets from April. To be settled by email.
+(6) The washer line has been rebuilt and has a new control board. Odalys said a spare is on order. She offered to walk Dov through the contingency plan, and he would like that in writing.
+(7) Marguerite said that she would raise the commercial items separately, in writing.
+(8) Next review: April 24, 2025.
+
+================================================================
+EXHIBIT 6
+TARNBROOK INVOICE REGISTER, MARCH 2024 TO APRIL 2025
+TLU-000211 to TLU-000219. Printed from billing system July 30, 2025
+
+Accounts: 4401 Memorial, 4402 St. Averil, 4403 Fennick Valley, 4417 Dunmarrow. "Other" holds the uniform program, call-out fees, gown packs, energy surcharge and volume charges. Pounds and rate are blank where they do not apply.
+
+Invoice     Date      Acct   Pounds  Rate      Linen      Other       Tax      Total
+TL-24-0211  03/31/24  4401   63,840  0.64  40,857.60                       40,857.60
+TL-24-0212  03/31/24  4402   39,120  0.64  25,036.80                       25,036.80
+TL-24-0213  03/31/24  4403   21,870  0.64  13,996.80                       13,996.80
+TL-24-0214  03/31/24  4417    6,120  0.64   3,916.80               254.59   4,171.39
+TL-24-0215  03/31/24  4401                            18,600.00            18,600.00
+TL-24-0304  04/30/24  4401   64,510  0.64  41,286.40                       41,286.40
+TL-24-0305  04/30/24  4402   38,645  0.64  24,732.80                       24,732.80
+TL-24-0306  04/30/24  4403   21,460  0.64  13,734.40                       13,734.40
+TL-24-0307  04/30/24  4417    6,085  0.64   3,894.40               253.14   4,147.54
+TL-24-0308  04/30/24  4401                            18,600.00            18,600.00
+TL-24-0398  05/31/24  4401   65,220  0.64  41,740.80                       41,740.80
+TL-24-0399  05/31/24  4402   39,470  0.64  25,260.80                       25,260.80
+TL-24-0400  05/31/24  4403   22,015  0.64  14,089.60                       14,089.60
+TL-24-0401  05/31/24  4417    6,210  0.64   3,974.40               258.34   4,232.74
+TL-24-0402  05/31/24  4401                            18,600.00            18,600.00
+TL-24-0489  06/30/24  4401   62,975  0.64  40,304.00                       40,304.00
+TL-24-0490  06/30/24  4402   37,980  0.64  24,307.20                       24,307.20
+TL-24-0491  06/30/24  4403   21,240  0.64  13,593.60                       13,593.60
+TL-24-0492  06/30/24  4417    5,940  0.64   3,801.60               247.10   4,048.70
+TL-24-0493  06/30/24  4401                            18,600.00            18,600.00
+TL-24-0586  07/31/24  4401   61,880  0.64  39,603.20                       39,603.20
+TL-24-0587  07/31/24  4402   37,515  0.64  24,009.60                       24,009.60
+TL-24-0588  07/31/24  4403   20,955  0.64  13,411.20                       13,411.20
+TL-24-0589  07/31/24  4417    5,880  0.64   3,763.20               244.61   4,007.81
+TL-24-0590  07/31/24  4401                            18,600.00            18,600.00
+TL-24-0747  08/31/24  4401   63,410  0.64  40,582.40                       40,582.40
+TL-24-0748  08/31/24  4402   38,260  0.64  24,486.40                       24,486.40
+TL-24-0749  08/31/24  4403   21,385  0.64  13,686.40                       13,686.40
+TL-24-0750  08/31/24  4417    6,015  0.64   3,849.60               250.22   4,099.82
+TL-24-0751  08/31/24  4401                            18,600.00            18,600.00
+TL-24-0902  09/30/24  4401   62,960  0.64  40,294.40                       40,294.40
+TL-24-0903  09/30/24  4402   37,960  0.64  24,294.40                       24,294.40
+TL-24-0904  09/30/24  4403   21,120  0.64  13,516.80                       13,516.80
+TL-24-0905  09/30/24  4417    6,045  0.64   3,868.80               251.47   4,120.27
+TL-24-0906  09/30/24  4401                            18,600.00            18,600.00
+TL-24-0958  10/08/24  4401  122,040  0.12  14,644.80                       14,644.80
+TL-24-0961  10/08/24  4417    3,250  0.12     390.00                25.35     415.35
+TL-24-1043  10/28/24  4402    5,570  0.76   4,233.20   1,800.00             6,033.20
+TL-24-1048  10/31/24  4401   64,105  0.76  48,719.80                       48,719.80
+TL-24-1049  10/31/24  4402   38,730  0.76  29,434.80                       29,434.80
+TL-24-1050  10/31/24  4403   21,690  0.76  16,484.40                       16,484.40
+TL-24-1051  10/31/24  4417    6,130  0.76   4,658.80               302.82   4,961.62
+TL-24-1052  10/31/24  4401                            18,600.00            18,600.00
+TL-24-1140  11/30/24  4401   61,730  0.76  46,914.80             3,049.46  49,964.26
+TL-24-1141  11/30/24  4402   37,290  0.76  28,340.40             1,842.13  30,182.53
+TL-24-1142  11/30/24  4403   21,075  0.76  16,017.00             1,041.11  17,058.11
+TL-24-1143  11/30/24  4417    5,985  0.76   4,548.60               295.66   4,844.26
+TL-24-1144  11/30/24  4401                            18,600.00  1,209.00  19,809.00
+TL-24-1236  12/31/24  4401   57,940  0.76  44,034.40     850.00  2,917.49  47,801.89
+TL-24-1237  12/31/24  4402   35,860  0.76  27,253.60     850.00  1,826.73  29,930.33
+TL-24-1238  12/31/24  4403   19,980  0.76  15,184.80     850.00  1,042.26  17,077.06
+TL-24-1239  12/31/24  4417    5,760  0.76   4,377.60     850.00    339.79   5,567.39
+TL-24-1240  12/31/24  4401                            18,600.00  1,209.00  19,809.00
+TL-25-0061  01/10/25  4402    5,570  0.76   4,233.20   1,800.00    392.16   6,425.36
+TL-25-0078  01/31/25  4401   58,500  0.76  44,460.00     850.00  2,945.15  48,255.15
+TL-25-0079  01/31/25  4402   34,215  0.76  26,003.40     850.00  1,745.47  28,598.87
+TL-25-0080  01/31/25  4403   18,940  0.76  14,394.40     850.00    990.89  16,235.29
+TL-25-0081  01/31/25  4417    5,495  0.76   4,176.20     850.00    326.70   5,352.90
+TL-25-0082  01/31/25  4401                            18,600.00  1,209.00  19,809.00
+TL-25-0131  02/28/25  4401   42,385  0.76  32,212.60     850.00  2,149.07  35,211.67
+TL-25-0132  02/28/25  4402   31,140  0.76  23,666.40     850.00  1,593.57  26,109.97
+TL-25-0133  02/28/25  4403   17,265  0.76  13,121.40     850.00    908.14  14,879.54
+TL-25-0134  02/28/25  4417    5,120  0.76   3,891.20     850.00    308.18   5,049.38
+TL-25-0135  02/28/25  4401                            18,600.00  1,209.00  19,809.00
+TL-25-0142  02/28/25  4401                             4,218.75    274.22   4,492.97
+TL-25-0170  03/31/25  4401   41,270  0.76  31,365.20     850.00  2,093.99  34,309.19
+TL-25-0171  03/31/25  4402   30,475  0.76  23,161.00     850.00  1,560.72  25,571.72
+TL-25-0172  03/31/25  4403   16,510  0.76  12,547.60     850.00    870.84  14,268.44
+TL-25-0173  03/31/25  4417    5,040  0.76   3,830.40     850.00    304.23   4,984.63
+TL-25-0174  03/31/25  4401                            18,600.00  1,209.00  19,809.00
+TL-25-0177  03/31/25  4401                             4,218.75    274.22   4,492.97
+TL-25-0226  04/30/25  4401   22,460  0.76  17,069.60             1,109.52  18,179.12
+TL-25-0227  04/30/25  4402   17,320  0.76  13,163.20               855.61  14,018.81
+TL-25-0228  04/30/25  4403    9,155  0.76   6,957.80               452.26   7,410.06
+TL-25-0229  04/30/25  4417    2,735  0.76   2,078.60               135.11   2,213.71
+TL-25-0230  04/30/25  4401                            18,600.00  1,209.00  19,809.00
+TL-25-0233  04/30/25  4401                            81,041.84            81,041.84
+
+Register notes
+6-A. Monthly linen and uniform invoices carry the last day of the month as the invoice date, whatever day they are sent.
+6-B. The uniform program is always on account 4401.
+6-C. Invoice numbers restart each January. Gaps in the sequence belong to other customers.
+
+================================================================
+EXHIBIT 7
+DELIVERY RECAP, SEPTEMBER 2024
+TLU-000342. Route 12 (Port Linnet) and Route 15 (Fennick and Dunmarrow). Clean pounds from signed Delivery Tickets
+
+Date      Day  Memorial  St. Averil  Fennick Valley  Dunmarrow
+09/03/24  Tue     4,980       3,010           1,690        480
+09/04/24  Wed     4,710       2,870           1,580        455
+09/06/24  Fri     4,865       2,945           1,645        470
+09/09/24  Mon     5,020       2,990           1,610        465
+09/11/24  Wed     4,790       2,905           1,625        450
+09/13/24  Fri     4,935       2,860           1,660        475
+09/16/24  Mon     4,880       2,975           1,595        460
+09/18/24  Wed     4,760       2,890           1,640        470
+09/20/24  Fri     4,905       2,915           1,615        455
+09/23/24  Mon     4,715       2,840           1,570        465
+09/25/24  Wed     4,840       2,955           1,630        480
+09/27/24  Fri     4,690       2,880           1,605        450
+09/30/24  Mon     4,870       2,925           1,655        470
+Month            62,960      37,960          21,120      6,045
+
+7-A. Monday, September 2 was a holiday; the route ran on Tuesday, September 3.
+7-B. Dunmarrow is shown on the hospital delivery days for the convenience of the route office. Actual drops were on Tuesdays and Fridays, and the pounds shown fall in the same half of the month as the actual drops.
+7-C. Truck 4 was out of service September 9 to 12 (brake line). Truck 7 covered. No deliveries were missed.
+7-D. St. Averil asked for flat sheets to be stacked on the top shelf of the cart. Drivers told.
+
+================================================================
+EXHIBIT 8
+INVOICES TL-24-0958 AND TL-24-0961
+TLU-000355 to TLU-000356
+
+8.1 INVOICE TL-24-0958
+Date: October 8, 2024
+Bill to: Quillhaven Regional Health System, Inc., account 4401 (consolidated for accounts 4401, 4402 and 4403)
+Description: Adjustment of September linen to the new Base Rate under Amendment No. 1. September invoices were issued at $0.64 before the amendment was loaded.
+Pounds: Memorial 62,960; St. Averil 37,960; Fennick Valley 21,120. Total 122,040.
+Adjustment: $0.12 per pound
+Amount: $14,644.80
+Footer: Net 30. A service charge of 1.5% per month is added to past due balances. Thank you for your business.
+
+8.2 INVOICE TL-24-0961
+Date: October 8, 2024
+Bill to: Dunmarrow Surgical Pavilion, LLC, account 4417
+Description: Adjustment of September linen to the new Base Rate under Amendment No. 1.
+Pounds: 3,250
+Adjustment: $0.12 per pound, $390.00. Sales tax 6.5%, $25.35.
+Amount: $415.35
+Footer: Net 30. A service charge of 1.5% per month is added to past due balances. Thank you for your business.
+
+8.3 Handwritten note on Quillhaven's copy of 8.1: "Rec'd 10/11. Hold, ask M.S. what this is. AW"
+
+================================================================
+EXHIBIT 9
+INVOICE TL-24-1043 AND CALL-OUT TICKETS
+
+9.1 INVOICE TL-24-1043
+Date: October 28, 2024
+Bill to: Quillhaven Regional Health System, Inc., account 4402 (St. Averil)
+Description: Weekend call-out, October 19 and 20, 2024, requested by I. Calloway-Reth after the sprinkler discharge on 3 West
+Linen: 5,570 pounds at $0.76, $4,233.20
+Call-out fee: 3 deliveries at $600.00, $1,800.00
+Amount: $6,033.20
+Footer: Net 30. A service charge of 1.5% per month is added to past due balances. Thank you for your business.
+
+9.2 Delivery Tickets (yellow copies, St. Averil dock)
+Ticket 70418, Saturday, October 19, 2024, 11:40 a.m., 1,870 pounds clean. Signed I. Calloway-Reth.
+Ticket 70422, Saturday, October 19, 2024, 6:15 p.m., 2,040 pounds clean. Signed I. Calloway-Reth. Remark: two carts short of covers.
+Ticket 70425, Sunday, October 20, 2024, 8:05 a.m., 1,660 pounds clean. Signed T. Vanterpool for I.C.R.
+
+9.3 Email, Ines Calloway-Reth to Ansel Wickerby, October 30, 2024
+Ansel, the weekend bill is right. Three trucks came and I signed for two of them myself. Facilities is asking whether the insurer will pay for it, so please send me a copy once it is paid. Also, the vending machine on 2 still takes my money. Ines
+
+================================================================
+EXHIBIT 10
+REJECTED LOAD REPORT AND CREDIT MEMO CM-0218
+
+10.1 Rejected load report, Fennick Valley Hospital, November 25, 2024
+Prepared by Lorcan Dase, Dock and Stores. On Wednesday, November 20 and Friday, November 22 we accepted carts that looked fine on the outside, signed for them, and then found mildew through the middle layers when the floors opened them. Total weight set aside: 5,260 pounds. The driver took it all back on Monday, November 25. We also threw out 410 patient gowns of our own older stock that had been put in the same linen room and picked up the smell. Photos are on the shared drive. The linen room has been aired out and the dehumidifier replaced.
+
+10.2 Email, Odalys Ferncastle to Marguerite Stollard, November 27, 2024
+Marguerite, I am sorry about Fennick Valley. The plant traced it to a dryer with a failed sensor. We will credit the full 5,260 pounds at the current rate, and since the gowns were yours we will cover them too, at $7.10 each. Lucinda's group will issue the credit next week. Happy Thanksgiving to your team. Odalys
+
+10.3 CREDIT MEMO CM-0218
+Date: December 3, 2024
+Customer: Quillhaven Regional Health System, Inc., Fennick Valley Hospital
+Reason: Mildewed linen, November 20 and 22, 2024, and spoiled customer gowns
+Linen: 5,260 pounds at $0.76, $3,997.60
+Gowns: 410 at $7.10, $2,911.00
+Credit: $6,908.60
+Apply to: next open invoice
+
+================================================================
+EXHIBIT 11
+ENERGY SURCHARGE LETTER
+Tarnbrook letterhead. By courier, received November 15, 2024
+November 14, 2024
+
+Marguerite Stollard, Vice President, Supply Chain
+Quillhaven Regional Health System, Inc.
+
+Dear Marguerite:
+
+1. As you will have seen in the trade press, energy prices have climbed since late summer. The Westmark Industrial Energy Index was 116.4 for September and 119.2 for October.
+
+2. We held off last year, but we do not have the margin to do so again. This letter is notice under item B-5 of Schedule B that Tarnbrook will charge the energy surcharge of $850.00 per Facility beginning with December 2024 service. We will look at the published index each month and will stop when it falls back.
+
+3. The surcharge does not go to profit. Gas and electricity were eleven percent of plant cost last winter and are running at close to fourteen percent now. We have insulated the condensate lines, moved the heaviest wash runs to the night tariff, and put off replacing two delivery trucks.
+
+4. The new boiler at Ostrander Falls should be running by May and will cut gas use by about a fifth.
+
+5. Our holiday route schedule is enclosed. There will be no pickup on December 25 or January 1; those runs move to the next day.
+
+Sincerely,
+Gideon Pellsworth
+
+Attachment, added to Quillhaven's file by A. Wickerby in April 2025: index values from the Westmark Bureau of Industrial Statistics (fictional). September 2024, 116.4. October 2024, 119.2. November 2024, 121.0. December 2024, 122.4. January 2025, 118.6. February 2025, 117.3. March 2025, 115.9.
+
+================================================================
+EXHIBIT 12
+DECEMBER 2024 EMAILS
+
+12.1 Dov Harrowgate to Perrin Oakhollow, Monday, December 9, 2024, 10:22 a.m.
+Perrin, no truck at Memorial this morning and Ines says none at St. Averil either. We are on our last day of flat sheets. What is going on?
+
+12.2 Oakhollow to Harrowgate, December 9, 2024, 11:05 a.m.
+Sorry Dov. The main washer line is down and Route 12 has nothing to load. Fennick and Dunmarrow were loaded Sunday so they are fine. Hoping for Wednesday.
+
+12.3 Harrowgate to Oakhollow, Wednesday, December 11, 2024, 9:48 a.m.
+Nothing again today. I have opened an account with Brackwater Textile Rental and their first truck is due at noon for us and St. Averil.
+
+12.4 Harrowgate to Oakhollow, Thursday, December 12, 2024, 4:31 p.m.
+Brackwater is costing us a fortune, $1.95 a pound plus freight. You know we are going to be charging this back to you, right? Also please ask the driver to stop leaving empty carts in front of the fire door.
+
+12.5 Oakhollow to Harrowgate, December 12, 2024, 4:50 p.m.
+Understood, I would do the same. I will let the office know. Carts noted.
+
+12.6 Oakhollow to Harrowgate, Friday, December 13, 2024, 8:15 a.m.
+No run today either. The line is back up as of 3 a.m. and we will run a full make-up load tomorrow, Saturday the 14th, no charge for the weekend.
+
+12.7 Calloway-Reth to Harrowgate, December 14, 2024
+Full load here at 9:20 this morning. The driver said that they ran the line all night. We put the Brackwater sheets on 4 East because they are a slightly different blue and I did not want them mixed in. Brackwater will send somebody for them, but they want them bagged separately. The volunteers' choir is using our staging bay on Wednesday, so please do not send me your extra carts.
+
+12.8 Harrowgate to Calloway-Reth, December 16, 2024
+Truck came Saturday and again this morning. We are back to normal. Let Brackwater know we do not need the Tuesday drop. Did you get the cookie tin from the plant? Ours was mostly shortbread.
+
+================================================================
+EXHIBIT 13
+AMENDMENT NO. 2 TO MASTER LINEN AND UNIFORM SERVICES AGREEMENT
+(Dock Access and Delivery Windows)
+
+Dated December 18, 2024, between Tarnbrook Linen & Uniform Services, LLC and Quillhaven Regional Health System, Inc.
+
+1. Purpose. Construction on the East Tower at Quillhaven Memorial Hospital will close the Cask Hill Road dock from January 6, 2025. This Amendment sets out temporary delivery arrangements.
+
+2. Temporary dock. Deliveries to Memorial will use the Orchard Lane dock. Trucks longer than 26 feet cannot make the turn, and Tarnbrook will send its shorter trucks. The gate code will be given to drivers by the security desk and changed weekly.
+
+3. Windows. The Memorial delivery window is 4:45 to 7:15 a.m. A driver who will miss the window shall telephone the dock at least thirty minutes ahead. Tarnbrook is not in default for a delivery that waits on the construction manager's flagger, so long as it is completed the same day.
+
+4. Scale and carts. Quillhaven will move the dock scale to Orchard Lane and have it recalibrated before January 6. Soiled carts will be staged in the covered bay and not on the walkway. Because eighty-four beds in the East Tower will be out of use during the work and the linen they would have used will not be needed, the figure "360,000" in Section 4.3 is read as "300,000" for each Contract Quarter any part of which falls between December 1, 2024 and June 30, 2025. Tarnbrook may bring up to six additional carts to Memorial to allow for the longer walk from the temporary dock, and will remove them when the Cask Hill Road dock reopens.
+
+5. Badges. Drivers on the Memorial route shall attend a fifteen-minute site safety talk and wear the orange visitor badge.
+
+6. Duration. Paragraphs 2, 3 and 5 end when Quillhaven gives notice that the Cask Hill Road dock has reopened.
+
+7. Other terms. The Agreement as amended by Amendment No. 1 otherwise continues unchanged.
+
+Signed: Gideon Pellsworth, President, for Tarnbrook, December 18, 2024. Thessaly Brandreth, Chief Operating Officer, for Quillhaven, December 18, 2024.
+
+================================================================
+EXHIBIT 14
+BILLING SYSTEM CONVERSION NOTICE
+Tarnbrook customer bulletin, November 4, 2024
+
+To all customers:
+
+1. We are moving to a new billing system this month. Invoices dated November 30, 2024 and later will come from the new system. Your account numbers will not change.
+
+2. The new invoices will look different. Service descriptions are shorter, and delivery ticket references are printed in one block with a "T" in front.
+
+3. Customer settings have been carried across from the old system in bulk. If something on your first new invoice looks different from what you are used to, call your account representative.
+
+4. The mailbox ar@tarnbrook.example closes on November 29, 2024. Send remittance advice to receivables@tarnbrook.example from then on. Mail sent to the old address will not be forwarded.
+
+5. Checks go to the same lockbox. ACH and wire details are the same.
+
+6. Billing questions left open from the old system, including service tickets that had not been closed there, will be reviewed and invoiced by the end of January 2025.
+
+7. Questions we have been asked:
+Will my price change? No. Prices come from your contract.
+Will I still get a monthly statement? Yes, by the tenth. Statements for November may be a few days late.
+Can I get invoices by Facility? Yes, if that is how you get them now.
+Can I still ask for ticket copies? Yes. Allow five working days while we get used to the new archive.
+Why does my statement show a different logo? We have updated it. The company has not changed.
+
+8. If your organization needs a purchase order number on each invoice, tell us which numbers to use. The new system will not issue an invoice to some hospital customers without one, and we would rather sort that out now than in December.
+
+9. Our office will be closed November 28 and 29. The plant will run a normal schedule on Friday.
+
+================================================================
+EXHIBIT 15
+LETTER OF JANUARY 23, 2025 AND REPLY
+
+15.1 Quillhaven letterhead. By courier. Courier receipt: delivered January 23, 2025, 3:12 p.m., signed O. Ferncastle
+
+January 23, 2025
+Odalys Ferncastle, Director of Contracts
+Tarnbrook Linen & Uniform Services, LLC
+
+Dear Odalys:
+
+(a) I write about the missed deliveries at Memorial and St. Averil on December 9, 11 and 13, 2024. Your plant was down and we had no clean linen. We rented from Brackwater Textile Rental from December 11 through December 13.
+
+(b) Our cost was as follows. Brackwater supplied 22,140 pounds at $1.95, which is $43,173.00. Expedited freight was $2,400.00. We have taken off what we would have paid you for the same pounds at $0.76, which is $16,826.40. The net is $28,746.60.
+
+(c) We will set this sum off against amounts we owe under Section 9.3 of the Agreement. The Brackwater invoices are enclosed.
+
+(d) Our people have been busy with the East Tower move. I value the working relationship and would be glad to talk.
+
+Marguerite Stollard
+Vice President, Supply Chain
+
+15.2 Email, Ferncastle to Stollard, January 28, 2025
+Marguerite, I have your letter of the 23rd. I knew about the washer line, of course, but this is the first I have been told of a charge for substitute linen. Perrin does not recall passing anything on. I have to reserve Tarnbrook's position under the Agreement. Separately, can we find thirty minutes for the quarterly review? Our rewash rate is down to 2.9 percent and I would like some credit for that. Odalys
+
+================================================================
+EXHIBIT 16
+INVOICES TL-25-0061 AND TL-25-0078, WITH TICKET BACKUP
+TLU-000611 to TLU-000615
+
+16.1 INVOICE TL-25-0061
+Date: January 10, 2025
+Bill to: Quillhaven Regional Health System, Inc., account 4402
+Service: Off-cycle linen service, 3 drops
+Ref: T70418/70422/70425
+Linen charge $4,233.20. Drop charge $1,800.00. Sales tax 6.5% $392.16.
+Total: $6,425.36
+Footer: Net 30. A service charge of 1.5% per month is added to past due balances.
+
+16.2 INVOICE TL-25-0078
+Date: January 31, 2025. Stamped received by Quillhaven Accounts Payable February 3, 2025
+Bill to: Quillhaven Regional Health System, Inc., account 4401
+Service: Linen, January 2025, Memorial, 58,500 pounds at $0.76, $44,460.00
+Energy surcharge $850.00. Sales tax 6.5% $2,945.15.
+Total: $48,255.15
+Footer: Net 30. A service charge of 1.5% per month is added to past due balances.
+
+16.3 Ticket backup to TL-25-0078, sent by Tarnbrook on request February 6, 2025
+
+Ticket  Date      Pounds billed
+T71802  01/02/25          4,115
+T71809  01/03/25          3,870
+T71816  01/06/25          4,205
+T71824  01/08/25          3,940
+T71833  01/10/25          3,910
+T71841  01/13/25          4,130
+T71850  01/15/25          3,985
+T71858  01/17/25          6,240
+T71867  01/20/25          3,895
+T71875  01/22/25          4,040
+T71884  01/24/25          4,175
+T71892  01/27/25          4,060
+T71901  01/29/25          3,925
+T71909  01/31/25          4,010
+Total                    58,500
+
+================================================================
+EXHIBIT 17
+MEMORIAL DOCK RECEIVING LOG, JANUARY 2025
+Kept by Dov Harrowgate. Weights copied from the yellow copy of each Delivery Ticket. All deliveries at Orchard Lane from January 6
+
+Ticket  Date      Accepted lb  Signed        Remarks
+71802   01/02/25        4,115  D.H.          moved from New Year's Day
+71809   01/03/25        3,870  D.H.          ok
+71816   01/06/25        4,205  K. Osei-Lunt  first day at Orchard Lane, driver late, flagger
+71824   01/08/25        3,940  D.H.          ok
+71833   01/10/25            0  D.H.          carts wet through, refused, went back with driver
+71841   01/13/25        4,130  D.H.          ok, 2 covers torn
+71850   01/15/25        3,985  K. Osei-Lunt  ok
+71858   01/17/25        4,260  K. Osei-Lunt  short on bath blankets, rest ok
+71867   01/20/25        3,895  D.H.          ok
+71875   01/22/25            0  D.H.          smell of mildew, refused, went back with driver
+71884   01/24/25        4,175  K. Osei-Lunt  ok, full load
+71892   01/27/25        4,060  D.H.          ok
+71901   01/29/25        3,925  D.H.          ok, snow
+71909   01/31/25        4,010  K. Osei-Lunt  ok
+
+Other entries on the same page
+17-A. Scale recalibrated January 4 by the biomedical shop. Sticker attached.
+17-B. January 9: Cabinet 2 jammed. Tarnbrook technician here by 2 p.m.
+17-C. January 21: Orange visitor badges have run out. Security is ordering more.
+17-D. January 28: Found one bag of personal clothing in the soiled carts. Sent to Lost and Found.
+
+================================================================
+EXHIBIT 18
+FEBRUARY 2025 EMAILS ON THE JANUARY INVOICE
+
+18.1 Marguerite Stollard to Odalys Ferncastle, copy contracts@tarnbrook.example, February 11, 2025
+Odalys, we dispute the pounds on TL-25-0078 for Memorial. Dov's receiving log and the yellow tickets do not add up to what you billed. I am attaching the log. Please have someone compare it with your backup and reissue the invoice. We will hold the part in dispute.
+
+18.2 Ferncastle to Stollard, February 14, 2025
+Marguerite, I asked Perrin. He says that when a load is refused it is rewashed and goes back out on the next truck, so in his view it all gets delivered in the end. I have sent the log to Lucinda. She is still digging out from the conversion.
+
+18.3 Stollard to Ferncastle, February 14, 2025
+If it came back, then it is on the next ticket and you have already billed it there. That is how the contract reads. Dov's later tickets are full weights.
+
+18.4 Ferncastle to Stollard, February 19, 2025
+Fair point. I will leave it with Lucinda. On a different note, I have your termination letter and I am disappointed, as you would expect. I will write separately.
+
+18.5 Stollard to Harrowgate, February 19, 2025
+Dov, did anyone from Tarnbrook ever call you about the log? Also I need the East Tower bed count for the board packet, the date the Cask Hill Road dock is supposed to reopen, and somebody to tell the construction manager that his crew cannot store drywall in the covered bay.
+
+18.6 Harrowgate to Stollard, February 20, 2025
+Nothing from Tarnbrook on the log. Eighty-four beds are still out. The dock is now supposed to reopen in July, but they said May last time. I have spoken to the drywall people twice. Also, the night shift says the new blankets shed. I have a bag of lint if anybody wants to see it.
+
+================================================================
+EXHIBIT 19
+TERMINATION NOTICE, ACKNOWLEDGMENT AND WIND-DOWN NOTES
+
+19.1 Quillhaven to Tarnbrook, by courier and email, February 17, 2025
+Dear Odalys: Under Section 2.5 of the Master Linen and Uniform Services Agreement, Quillhaven gives sixty days' notice of termination for convenience. The Agreement will end on April 18, 2025 for all Facilities. We will work with you on an orderly handover. Marguerite Stollard
+
+19.2 Tarnbrook to Quillhaven, February 24, 2025
+Dear Marguerite: We acknowledge your notice and the end date of April 18, 2025. Tarnbrook will serve all Facilities through that day. We expect payment of open invoices and of any volume charge due under Section 4.3. Odalys Ferncastle
+
+19.3 Wind-down call notes, April 22, 2025, taken by Dov Harrowgate
+(1) Last linen drops were Friday, April 18 at all four sites. Dunmarrow's new vendor started on Monday.
+(2) Uniform cabinets were switched off at close of business April 18. The new vendor's cabinets went live Saturday morning. Tarnbrook will collect its six cabinets the week of April 28.
+(3) Joint linen count was done April 21. Both sides signed. Loss is 5.1 percent, so there is no loss charge.
+(4) Eleven carts are still missing. Nine turned up behind the Fennick Valley boiler house. Tarnbrook will not charge for the other two.
+(5) Leftover orange badges go back to Security. They would like the lanyards too.
+(6) Employees have been asking what to do with scrubs they still have at home. They can drop them in the bin by the cafeteria through May 9. Tarnbrook will take the bin with the cabinets. Seven people have asked to buy their jackets, and the answer is no.
+(7) The new vendor weighs carts at its own plant and not at the dock. I do not love this and have said so.
+(8) Perrin is moving to the hotel route. We got him a card.
+
+================================================================
+EXHIBIT 20
+NOTICE OF MARCH 6, 2025 AND REPLY
+
+20.1 Email
+From: Marguerite Stollard
+To: Odalys Ferncastle
+Copy: contracts@tarnbrook.example
+Date: Thursday, March 6, 2025, 2:40 p.m.
+Subject: Set-Off Notice under Section 9.4
+
+Odalys, this is a Set-Off Notice.
+
+(a) Tarnbrook missed the scheduled deliveries at Memorial and Fennick Valley on Monday, February 3 and Wednesday, February 5, 2025. Deliveries resumed Friday, February 7, so the last day of the failure was Thursday, February 6.
+(b) Substitute supplier: Brackwater Textile Rental, February 4 to 6.
+(c) Calculation: 9,870 pounds at $1.95 is $19,246.50. Less the Base Rate on the same pounds at $0.76, $7,501.20. Plus expedited freight, $1,100.00. Net set-off $12,845.30.
+(d) Brackwater's two invoices and its delivery receipts are attached.
+
+Marguerite
+
+20.2 Mail system record: delivered to both addresses March 6, 2025, 2:41 p.m.
+
+20.3 Ferncastle to Stollard, March 11, 2025
+Marguerite, received. We had the flu go through the night shift that week. I had expected something by courier, and I would have thought $1.95 is steep, but I have no better quote to show you. I have passed it to our lawyers with the rest. Can you ask Lorcan whether he still has our long cart hook? The driver thinks he left it at Fennick Valley.
+
+================================================================
+EXHIBIT 21
+TREASURY EMAILS, MARCH 2025
+
+21.1 Rohan Estermark (Treasury) to Ansel Wickerby, March 12, 2025
+Ansel, I have a slot in Friday's wire run. Marguerite wants something sent to Tarnbrook for January so that nobody can say we are sitting on all of it. What is the figure? Reminder that the portal is down for maintenance on Sunday, that I need cost center codes for the parking garage refund, and that the auditors want the February bank confirmations by the 20th.
+
+21.2 Wickerby to Estermark, March 13, 2025
+Memorial for January only. Linen on the pounds Dov logged as accepted, 48,570 at $0.76, is $36,913.20. Add the $850.00 surcharge and $18,600.00 for uniforms. No tax. Total $56,363.20. Garage refund goes to 7710. I will find the bank forms.
+
+21.3 Estermark to Wickerby, copy ar@tarnbrook.example, Friday, March 14, 2025, 3:55 p.m.
+Tarnbrook wire released today, $56,363.20, reference 0314-QRHS-2207, for TL-25-0078 and TL-25-0082. Remittance detail attached. The other eleven wires in the run also went. The snack vendor's bank details still fail validation, so that one will go as a check on Monday.
+
+21.4 Automatic reply to 21.3
+The address ar@tarnbrook.example is no longer monitored.
+
+21.5 Bank statement line, Quillhaven operating account, March 14, 2025
+Outgoing wire 0314-QRHS-2207, beneficiary Tarnbrook Linen & Uniform Services, LLC, $56,363.20, status completed.
+
+================================================================
+EXHIBIT 22
+GOWN PACK INVOICES AND OR SUPPLY EMAIL
+
+22.1 INVOICE TL-25-0142
+Date: February 28, 2025. Account 4401. Purchase order 88164
+Surgical gown packs, 625 at $6.75, $4,218.75. Ref: T72088, delivered February 12, 2025. Sales tax 6.5% $274.22. Total $4,492.97.
+
+22.2 INVOICE TL-25-0177
+Date: March 31, 2025. Account 4401. Purchase order 88310
+Surgical gown packs, 625 at $6.75, $4,218.75. Ref: T72641, delivered March 19, 2025. Sales tax 6.5% $274.22. Total $4,492.97.
+
+22.3 Winsome Tarrant (OR Supply, Memorial) to Marguerite Stollard, April 3, 2025
+A few things from the OR. The second lot of 625 gown packs came in on March 19 and is on the shelf next to what is left of the February 12 lot. We are using about 140 a week with the added spine cases, so one lot a month was about right until our own stock arrives. Do not order a third. Dr. Penhallow would like the larger towels back. The warmer in Room 6 is reading four degrees low and biomedical has a ticket open. Winsome
+
+================================================================
+EXHIBIT 23
+INVOICES TL-25-0230 AND TL-25-0233
+TLU-000702 to TLU-000704
+
+23.1 INVOICE TL-25-0230
+Date: April 30, 2025. Account 4401
+Service: Uniform program, April 2025, 1,240 wearers at $15.00, $18,600.00. Sales tax 6.5% $1,209.00.
+Total: $19,809.00
+Footer: Net 30. A service charge of 1.5% per month is added to past due balances.
+
+23.2 INVOICE TL-25-0233
+Date: April 30, 2025. Account 4401
+Service: Volume true-up under Section 4.3, last two Contract Quarters
+Total: $81,041.84
+Footer: Net 30. A service charge of 1.5% per month is added to past due balances.
+
+23.3 Worksheet attached to TL-25-0233
+
+Quarter beginning December 1, 2024
+Minimum 360,000
+Pounds, accounts 4401, 4402 and 4403, December, January and February: 316,225
+Shortfall 43,775 at $0.304 (40% of $0.76): $13,307.60
+
+Quarter beginning March 1, 2025
+Minimum 360,000
+Pounds, accounts 4401, 4402 and 4403, March and April: 137,190
+Shortfall 222,810 at $0.304: $67,734.24
+
+Worksheet note: first three quarters checked, all above minimum, nothing due.
+
+================================================================
+EXHIBIT 24
+TARNBROOK CUSTOMER LEDGER
+TLU-000801 to TLU-000809. Printed August 15, 2025. Documents dated September 1, 2024 and later. Earlier documents are paid and archived
+
+Credits are shown with a minus sign. "Bal" is the running balance of the account in document entry order.
+
+Account 4401 Quillhaven Memorial
+Line  Date      Document    Entry                    Amount         Bal
+L1    09/30/24  TL-24-0902  Linen                 40,294.40   40,294.40
+L2    09/30/24  TL-24-0906  Uniform program       18,600.00   58,894.40
+L3    10/08/24  TL-24-0958  Rate adj. Sept.       14,644.80   73,539.20
+L4    10/31/24  TL-24-1048  Linen                 48,719.80  122,259.00
+L5    10/31/24  TL-24-1052  Uniform program       18,600.00  140,859.00
+L6    11/08/24  ACH 110824  Pmt 0902, 0906       -58,894.40   81,964.60
+L7    11/30/24  TL-24-1140  Linen                 49,964.26  131,928.86
+L8    11/30/24  TL-24-1144  Uniform program       19,809.00  151,737.86
+L9    12/10/24  ACH 121024  Pmt 1048, 1052       -67,319.80   84,418.06
+L10   12/31/24  TL-24-1236  Linen                 47,801.89  132,219.95
+L11   12/31/24  TL-24-1240  Uniform program       19,809.00  152,028.95
+L12   01/09/25  ACH 010925  Pmt 1140, 1144       -65,514.80   86,514.15
+L13   01/31/25  TL-25-0078  Linen                 48,255.15  134,769.30
+L14   01/31/25  TL-25-0082  Uniform program       19,809.00  154,578.30
+L15   02/07/25  ACH 020725  Pmt 1236, 1240       -63,484.40   91,093.90
+L16   02/28/25  TL-25-0131  Linen                 35,211.67  126,305.57
+L17   02/28/25  TL-25-0135  Uniform program       19,809.00  146,114.57
+L18   02/28/25  TL-25-0142  Surgical gown packs    4,492.97  150,607.54
+L19   03/31/25  TL-25-0170  Linen                 34,309.19  184,916.73
+L20   03/31/25  TL-25-0174  Uniform program       19,809.00  204,725.73
+L21   03/31/25  TL-25-0177  Surgical gown packs    4,492.97  209,218.70
+L22   04/30/25  TL-25-0226  Linen                 18,179.12  227,397.82
+L23   04/30/25  TL-25-0230  Uniform program       19,809.00  247,206.82
+L24   04/30/25  TL-25-0233  Volume true-up        81,041.84  328,248.66
+
+Account 4402 St. Averil
+Line  Date      Document    Entry                  Amount         Bal
+L25   09/30/24  TL-24-0903  Linen               24,294.40   24,294.40
+L26   10/28/24  TL-24-1043  Weekend call-out     6,033.20   30,327.60
+L27   10/31/24  TL-24-1049  Linen               29,434.80   59,762.40
+L28   11/08/24  ACH 110824  Pmt 0903           -24,294.40   35,468.00
+L29   11/30/24  TL-24-1141  Linen               30,182.53   65,650.53
+L30   12/10/24  ACH 121024  Pmt 1049, 1043     -35,468.00   30,182.53
+L31   12/31/24  TL-24-1237  Linen               29,930.33   60,112.86
+L32   01/09/25  ACH 010925  Pmt 1141           -28,340.40   31,772.46
+L33   01/10/25  TL-25-0061  Off-cycle service    6,425.36   38,197.82
+L34   01/31/25  TL-25-0079  Linen               28,598.87   66,796.69
+L35   02/07/25  ACH 020725  Pmt 1237           -28,103.60   38,693.09
+L36   02/28/25  TL-25-0132  Linen               26,109.97   64,803.06
+L37   03/31/25  TL-25-0171  Linen               25,571.72   90,374.78
+L38   04/30/25  TL-25-0227  Linen               14,018.81  104,393.59
+
+Account 4403 Fennick Valley
+Line  Date      Document    Entry         Amount        Bal
+L39   09/30/24  TL-24-0904  Linen      13,516.80  13,516.80
+L40   10/31/24  TL-24-1050  Linen      16,484.40  30,001.20
+L41   11/08/24  ACH 110824  Pmt 0904  -13,516.80  16,484.40
+L42   11/30/24  TL-24-1142  Linen      17,058.11  33,542.51
+L43   12/10/24  ACH 121024  Pmt 1050  -16,484.40  17,058.11
+L44   12/31/24  TL-24-1238  Linen      17,077.06  34,135.17
+L45   01/09/25  ACH 010925  Pmt 1142  -16,017.00  18,118.17
+L46   01/31/25  TL-25-0080  Linen      16,235.29  34,353.46
+L47   02/07/25  ACH 020725  Pmt 1238  -16,034.80  18,318.66
+L48   02/28/25  TL-25-0133  Linen      14,879.54  33,198.20
+L49   03/31/25  TL-25-0172  Linen      14,268.44  47,466.64
+L50   04/30/25  TL-25-0228  Linen       7,410.06  54,876.70
+
+Account 4417 Dunmarrow Surgical Pavilion
+Line  Date      Document    Entry                   Amount        Bal
+L51   09/30/24  TL-24-0905  Linen                 4,120.27   4,120.27
+L52   10/08/24  TL-24-0961  Rate adj. Sept.         415.35   4,535.62
+L53   10/31/24  TL-24-1051  Linen                 4,961.62   9,497.24
+L54   11/07/24  ACH 110724  Pmt 0905, 0961       -4,535.62   4,961.62
+L55   11/30/24  TL-24-1143  Linen                 4,844.26   9,805.88
+L56   12/03/24  ACH 120324  Pmt 1051             -4,961.62   4,844.26
+L57   12/03/24  CM-0218     Linen/gowns          -6,908.60  -2,064.34
+L58   12/31/24  TL-24-1239  Linen                 5,567.39   3,503.05
+L59   01/02/25  ACH 010225  Pmt 1143             -4,844.26  -1,341.21
+L60   01/31/25  TL-25-0081  Linen                 5,352.90   4,011.69
+L61   02/03/25  ACH 020325  Pmt 1239             -5,567.39  -1,555.70
+L62   02/28/25  TL-25-0134  Linen                 5,049.38   3,493.68
+L63   03/05/25  ACH 030525  Pmt 0081             -5,352.90  -1,859.22
+L64   03/31/25  TL-25-0173  Linen                 4,984.63   3,125.41
+L65   04/02/25  ACH 040225  Pmt 0134             -5,049.38  -1,923.97
+L66   04/30/25  TL-25-0229  Linen                 2,213.71     289.74
+L67   05/05/25  ACH 050525  Pmt 0173             -4,984.63  -4,694.89
+L68   06/02/25  ACH 060225  Pmt 0229             -2,213.71  -6,908.60
+
+Account 4400-U Quillhaven group, receipts clearing
+Line  Date      Document     Entry                      Amount          Bal
+L69   12/10/24  ACH 121024   Quillhaven batch      -119,272.20  -119,272.20
+L70   12/10/24  ACH 121024   To 4401, 4402, 4403    119,272.20         0.00
+L71   01/09/25  ACH 010925   Quillhaven batch      -109,872.20  -109,872.20
+L72   01/09/25  ACH 010925   To 4401, 4402, 4403    109,872.20         0.00
+L73   02/07/25  ACH 020725   Quillhaven batch      -107,622.80  -107,622.80
+L74   02/07/25  ACH 020725   To 4401, 4402, 4403    107,622.80         0.00
+L75   03/14/25  WIRE 031425  Ref 0314-QRHS-2207     -56,363.20   -56,363.20
+
+Ledger notes
+24-A. Entry codes are assigned by the branch.
+24-B. Numbers after "Pmt" are the last four digits of the invoices paid.
+24-C. The report does not total across accounts.
+
+================================================================
+EXHIBIT 25
+TARNBROOK STATEMENT OF CLAIM
+Served August 15, 2025, with plaintiff's initial damages disclosure
+
+1. This statement supports the principal sum in paragraph 14 of the Complaint and brings the service charge up to August 15, 2025.
+
+2. Method. Tarnbrook's accounting staff listed every open invoice on accounts 4401, 4402 and 4403 from the customer ledger. For each invoice the open amount is the invoice total less any payment matched to it. Partial payments on the November and December 2024 invoices have been taken into account. The amounts were tied to the invoice register and spot checked against invoice copies. No collection cost, attorney fee or lost linen charge is included.
+
+3. The service charge is 1.5% for each full month past due, counted from thirty days after the invoice date, on the open amount. It is not compounded.
+
+4. Open invoices
+
+Item  Invoice     Acct  Date      Description               Open  Months    Charge
+   1  TL-24-0958  4401  10/08/24  Rate adj. Sept.      14,644.80       9  1,977.05
+   2  TL-24-1140  4401  11/30/24  Linen                 3,049.46       7    320.19
+   3  TL-24-1141  4402  11/30/24  Linen                 1,842.13       7    193.42
+   4  TL-24-1142  4403  11/30/24  Linen                 1,041.11       7    109.32
+   5  TL-24-1144  4401  11/30/24  Uniform program       1,209.00       7    126.95
+   6  TL-24-1236  4401  12/31/24  Linen                 2,917.49       6    262.57
+   7  TL-24-1237  4402  12/31/24  Linen                 1,826.73       6    164.41
+   8  TL-24-1238  4403  12/31/24  Linen                 1,042.26       6     93.80
+   9  TL-24-1240  4401  12/31/24  Uniform program       1,209.00       6    108.81
+  10  TL-25-0061  4402  01/10/25  Off-cycle service     6,425.36       6    578.28
+  11  TL-25-0078  4401  01/31/25  Linen                48,255.15       5  3,619.14
+  12  TL-25-0079  4402  01/31/25  Linen                28,598.87       5  2,144.92
+  13  TL-25-0080  4403  01/31/25  Linen                16,235.29       5  1,217.65
+  14  TL-25-0082  4401  01/31/25  Uniform program      19,809.00       5  1,485.68
+  15  TL-25-0131  4401  02/28/25  Linen                35,211.67       4  2,112.70
+  16  TL-25-0132  4402  02/28/25  Linen                26,109.97       4  1,566.60
+  17  TL-25-0133  4403  02/28/25  Linen                14,879.54       4    892.77
+  18  TL-25-0135  4401  02/28/25  Uniform program      19,809.00       4  1,188.54
+  19  TL-25-0142  4401  02/28/25  Surgical gown packs   4,492.97       4    269.58
+  20  TL-25-0170  4401  03/31/25  Linen                34,309.19       3  1,543.91
+  21  TL-25-0171  4402  03/31/25  Linen                25,571.72       3  1,150.73
+  22  TL-25-0172  4403  03/31/25  Linen                14,268.44       3    642.08
+  23  TL-25-0174  4401  03/31/25  Uniform program      19,809.00       3    891.41
+  24  TL-25-0177  4401  03/31/25  Surgical gown packs   4,492.97       3    202.18
+  25  TL-25-0226  4401  04/30/25  Linen                18,179.12       2    545.37
+  26  TL-25-0227  4402  04/30/25  Linen                14,018.81       2    420.56
+  27  TL-25-0228  4403  04/30/25  Linen                 7,410.06       2    222.30
+  28  TL-25-0230  4401  04/30/25  Uniform program      19,809.00       2    594.27
+  29  TL-25-0233  4401  04/30/25  Volume true-up       81,041.84       2  2,431.26
+
+5. Total principal $487,518.95. Total service charge to August 15, 2025 $27,076.45. Total claimed $514,595.40.
+
+6. Account 4417 (Dunmarrow) has paid its invoices in full. Nothing is claimed from the Pavilion.
+
+7. Tarnbrook does not accept that Quillhaven has any set-off. No set-off has been entered in Tarnbrook's books.
+
+8. Tarnbrook reserves the right to supplement.
+
+Verified by Lucinda Marchweather, Controller
+
+================================================================
+EXHIBIT 26
+DEPOSITION OF LUCINDA MARCHWEATHER (EXCERPTS)
+August 27, 2025. Examination by Nadia Corrigan-Vale for Quillhaven
+
+Page 12
+ 1  Q. Please say your name and what you do.
+ 2  A. Lucinda Marchweather. I am the controller at Tarnbrook.
+ 3  Q. How long have you been there?
+ 4  A. Since 2017. I was at a trucking company before that.
+ 5  Q. Who reports to you?
+ 6  A. Billing, receivables, payables and payroll. Nine people
+ 7  when we are fully staffed. We have not been fully staffed for
+ 8  some time.
+ 9  Q. Do you have anything to do with the plant?
+10  A. I walk through it to get to my car.
+11  Q. Do you work on contracts?
+12  A. No. Odalys Ferncastle does contracts. She sends me what
+13  billing needs.
+
+Page 31
+ 1  Q. Did you prepare the statement served on August 15?
+ 2  A. My staff did. I reviewed it and signed it.
+ 3  Q. How did you review it?
+ 4  A. I looked at the total and at a few of the larger invoices.
+ 5  January Memorial, the volume invoice, and one of the uniform
+ 6  ones.
+ 7  Q. Did you change anything?
+ 8  A. I fixed a typo in the heading and I moved the totals to the
+ 9  bottom.
+10  Q. Is it accurate?
+11  A. It matches the system. I am comfortable with it.
+12  Q. How many customers do you invoice each month?
+13  A. About two hundred and sixty. Quillhaven was in the top
+14  five.
+
+Page 32
+ 1  Q. When was the billing conversion?
+ 2  A. November 2024. The November month-end was the first run.
+ 3  Q. How did it go?
+ 4  A. It was a conversion. We had two temps and a consultant.
+ 5  People were tired. We were current again by the end of
+ 6  January.
+ 7  Q. Who enters credit memos?
+ 8  A. The branch keys them, from the paper form.
+ 9  Q. And payments?
+10  A. The bank file comes in every morning and receivables posts
+11  it. ACH is easy. Checks come through the lockbox and take a
+12  day longer.
+13  Q. Did Quillhaven pay by check?
+14  A. By ACH, mostly. They were a good payer until last winter.
+15  Q. What changed?
+16  A. You would have to ask them. The November payment came in a
+17  little short, and so did December. I had one person out on
+18  leave and we did not call about it until spring.
+
+Page 33
+ 1  Q. What rate do you use for the service charge?
+ 2  A. One and a half percent a month. It is on the bottom of
+ 3  every invoice. It has been there since before I started.
+ 4  Q. When does it start?
+ 5  A. After thirty days. The system does it.
+ 6  Q. Is it the same for every customer?
+ 7  A. Yes. One setting.
+ 8  Q. Did anyone at Quillhaven complain about it?
+ 9  A. Not to me.
+10  Q. Who prepared the volume invoice?
+11  A. I did. Odalys said that we could bill it once they had
+12  given notice.
+13  Q. Had you done one before?
+14  A. For a hotel group, a few years ago. The math is not hard.
+15  You take the minimum, you take off the pounds, and you
+16  multiply.
+17  Q. Where did the pounds come from?
+18  A. The register.
+
+Page 34
+ 1  Q. How is the uniform program billed?
+ 2  A. On the last day of the month, off the wearer count.
+ 3  Q. Does the wearer count change?
+ 4  A. It never has for this customer. Twelve hundred and forty.
+ 5  Q. Is Dunmarrow behind on anything?
+ 6  A. No. They pay like clockwork. They don't owe us a dime.
+ 7  Q. Did you ever see anything from Quillhaven about substitute
+ 8  linen?
+ 9  A. Two items. One in January and one in March. I gave both to
+10  Odalys and I did not book either one.
+11  Q. What did Odalys say?
+12  A. She said the lawyers would deal with it.
+13  Q. Did your plant have trouble last winter?
+14  A. The washer line went down in December. In February half the
+15  night shift had the flu. I had it as well.
+16  MS. CORRIGAN-VALE: Let's take ten minutes.
+
+================================================================
+EXHIBIT 27
+ACCOUNTS PAYABLE WORKSHEET MEMO
+Internal to Quillhaven. Sent to counsel at counsel's request
+
+From: Ansel Wickerby
+To: Marguerite Stollard; copy Nadia Corrigan-Vale
+Date: August 29, 2025
+Subject: What I think we owe Tarnbrook
+
+1. You asked for my number ahead of mediation on October 7. I started from their total principal and took off the things I do not think we should pay. I did this in a day between the audit and the parking garage reconciliation, so treat it as a first cut.
+
+2. My deductions
+(a) Both Brackwater bills, December $28,746.60 and February $12,845.30. They failed to deliver and we had to buy linen. Dov told Perrin at the time that we would be charging it back.
+(b) The volume invoice, all $81,041.84. We terminated, so there is no minimum any more.
+(c) The September adjustment, all $14,644.80. We had already paid September and I do not see how they can go back.
+(d) The energy surcharge for December through March at the three hospitals, $10,200.00. Amendment No. 1 says there are no surcharges.
+(e) One of the two gown invoices, $4,492.97. Same quantity, same amount, a month apart. It has to be the same bill sent twice.
+(f) The April uniform bill, all $19,809.00. They were gone in April.
+
+3. That comes to $171,780.51 off, and leaves $315,738.44.
+
+4. I have assumed that we are stuck with everything else, because the contract gives us thirty days to object to an invoice and the only one we wrote in about was January. If that is wrong, tell me and I will look again.
+
+5. I put interest at zero. We are in a dispute.
+
+6. Things I have not chased: the cookie tin (we are not paying for the cookie tin), the parking citation that one of their drivers got at Memorial in October, and a request from their collections person for a copy of our credit application, which I think is from before my time.
+
+7. For your budget, I have the April and May accruals at the full invoice amounts. The auditors will want a letter from counsel by the end of October.
+
+================================================================
+EXHIBIT 28
+RESEARCH NOTE
+Kestrel Lanthorn LLP. Associate's note to file, September 4, 2025. All authorities are fictional
+
+1. Notice as a condition of set-off. In Harrowfield Catering Co. v. Lowmoor Hospital District, 41 Fict. 3d 118, 124 (Westmark App. 2011), a hospital took deductions for missed meal service without the written notice its contract required. The court enforced the condition as written and held that the supplier need not show prejudice. It noted at 126 that the result might differ if the person named in the contract had in fact received timely written notice in some other form. There was no such evidence there.
+
+2. Knowledge of the event. Harrowfield also says, at 125, that a supplier's knowledge that it missed a delivery is not notice that the customer will charge for it.
+
+3. Printed invoice terms. The general rule in Pell Street Laundries v. Garrick Inns, Inc., 52 Fict. 3d 902, 907 (Westmark 2016), is that a term printed on an invoice does not alter a signed contract that says how it may be changed. I have not found a later appellate decision.
+
+4. Account stated. In re Ostler Produce, 38 Fict. 3d 77 (Westmark App. 2009), allows a customer to reopen an account for mistake or for error in the charges. I have not looked at how it applies to Count II.
+
+5. The defense. Quillhaven's answer was filed July 22, 2025. It denies the balance, pleads payment, and pleads set-off for December 2024 and February 2025. The scheduling order allows amendment without leave until October 24, 2025. Expert disclosures are due in January 2026.
+
+6. Mediation. The mediator is Philippa Garrow-Lund, a retired judge of the (fictional) Marrowby County court. She is known to work from the documents and usually asks each side in the first hour for its own number and how it was built.
+
+7. Still to do: prejudgment interest where the contract sets a rate; costs; whether the mediator wants exhibits in advance. The mediator's office asks for statements of ten pages or fewer by September 30.
