@@ -53,3 +53,7 @@ Look for **$15,000 open**, **$10,000 supported as due** and **$5,000 with an unv
 Use approved matter sources and retain originals. A local project can still send relevant content to the model service. The public repository contains the plugin; it is never a destination for matter files. [OpenAI local data handling](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security)
 
 [Compare existing open-source legal tools](LEGAL-TOOLS.md)
+
+## Maintain this repository
+
+`python3 tools/check.py` checks the manifests, skills, site links and downloads. It also runs on every pull request. `python3 tools/build_zip.py` builds the hosted-upload ZIP, and `python3 tools/build_zip.py --compare released.zip` shows whether a released ZIP still matches the plugin.
