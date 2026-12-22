@@ -1,0 +1,169 @@
+PELLMOOR LOGISTICS, INC. v. QUILLHAVEN DATA SERVICES LLC
+Westmark Commercial Court, No. 25-CV-0418
+Working packet for mediation term sheet, paragraph 4
+
+This is a fictional exercise. Every party, person, court, rule and document in it is invented.
+
+Background. Pellmoor runs two warehouses, Harrow Road (dry goods) and Ferrous Street (cold storage). Quillhaven has hosted its warehouse management system since 2023. Pellmoor sued in December 2025 over enhancement charges. It is moving to a new provider, Tessaline.
+
+====================================================
+TAB A. DRAFT TERM SHEET, PARAGRAPH 4 (counsel's draft, March 6, 2026)
+====================================================
+"4. Transition Services.
+(a) Quillhaven acknowledged in its January 14, 2026 letter its obligation to provide transition services through completion of Pellmoor's migration, and on February 24, 2026 its Vice President of Operations agreed to do so at no charge.
+(b) Quillhaven shall accordingly continue the Hosted Services, and provide all transition assistance Pellmoor requests, without charge, until migration is complete or June 30, 2026, whichever is first.
+(c) Quillhaven shall deliver the Slotting Engine and all Customer Data to Pellmoor by that date.
+(d) For each day on which the Hosted Services are interrupted for any reason, Quillhaven shall pay Pellmoor $15,000, that being the remedy to which Pellmoor is entitled under the MSA."
+
+Margin note: June 30 is from the Tessaline plan. Paragraphs 1-3 (enhancement invoices, releases, costs) and 5 (confidentiality) are being drafted separately.
+
+====================================================
+TAB B. MASTER SERVICES AGREEMENT (excerpts), effective February 1, 2023
+====================================================
+1.6 "Customer Data" means (a) data entered into the Hosted Services by or for Customer; (b) records of Customer's transactions; and (c) parameter values, tables and rules set by or for Customer in any Provider tool, but not the tool itself.
+
+1.9 "Site" means each of Harrow Road and Ferrous Street.
+
+1.11 "Transition Assistance" means work by Provider staff to move Customer to a successor system. It does not include hosting or incident response, whatever the cause of the incident.
+
+2.2 The initial term ends January 31, 2026. It renews for one year unless either party gives notice of non-renewal at least 90 days before it ends.
+
+8.1 Hosting fees are invoiced monthly in advance, by Site, and are due in 30 days.
+
+8.3 Customer may dispute an invoiced amount in good faith by written notice, with reasons, within 30 days after receiving the invoice. An amount so disputed is not overdue while the dispute is pending.
+
+10.2 Provider may terminate this Agreement if an undisputed amount remains unpaid 45 days after written notice of nonpayment ("Uncured Nonpayment").
+
+11.4 Transition. On expiration or termination of this Agreement for any reason other than termination by Provider under Section 10.2, Provider shall, for the period Customer requests, not exceeding 180 days after the date of expiration or termination (the "Transition Period"):
+  (a) continue the Hosted Services for each Site then in use, at the monthly fees in effect on that date; and
+  (b) provide up to 120 hours of Transition Assistance without charge, counted from the date on which notice of termination or non-renewal is given. Transition Assistance beyond 120 hours is charged at the Schedule C rates.
+
+11.5 Customer Data. Within 20 days after Customer's written request, made at any time before the Transition Period ends, Provider shall deliver a complete export of Customer Data in a documented, non-proprietary format. Provider shall not withhold Customer Data for any reason, including a fee dispute.
+
+11.6 During the Transition Period Provider may suspend the Hosted Services for nonpayment only if undisputed charges under this Agreement remain unpaid 15 days after a written notice that cites this Section.
+
+12.2 If the Hosted Services for a Site are unavailable for more than four consecutive hours, Customer receives a credit of 4% of that Site's monthly fee for each further full hour, up to 30% of that fee.
+
+12.3 The credits in Section 12.2 are Customer's sole and exclusive monetary remedy for interruption or degradation of the Hosted Services.
+
+12.4 Neither party is liable for lost profits or for loss of goodwill.
+
+12.5 Section 12.3 does not apply to (a) a deliberate suspension of the Hosted Services that Section 11.6 does not permit, or (b) a withholding of Customer Data. In either case Customer may recover its proven direct damages.
+
+14.1 Provider owns the Provider Materials, meaning its software, engines and algorithms, including the Slotting Engine. Nothing in this Agreement requires delivery of Provider Materials or licenses their use after the Transition Period.
+
+16.1 Notices must be in writing and delivered by courier or by email to the notice address. If the last day for a notice is not a business day, notice on the next business day is timely.
+
+16.3 No amendment, waiver or commitment to provide services beyond those in this Agreement binds a party unless it is in a writing signed by that party's President or General Counsel.
+
+[Schedule C (professional services rates) is listed in the table of contents at page iv. It is not in this packet.]
+
+====================================================
+TAB C. NOTICE OF NON-RENEWAL
+====================================================
+Monday, November 3, 2025. By courier and email to the notice address.
+Under Section 2.2, Pellmoor gives notice that it will not renew the Agreement when the initial term ends on January 31, 2026. Pellmoor requests transition under Section 11.4 for the full period available, for both Sites.
+Maren Tolliver, Chief Operating Officer
+[Stamp: received Quillhaven, Nov. 3, 2025, 10:12 a.m.]
+
+====================================================
+TAB D. LETTER, QUILLHAVEN TO PELLMOOR'S COUNSEL, January 14, 2026
+====================================================
+¶1 We write about the enhancement invoices and the December complaint. We have tried to keep the operating teams out of this and hope you will too.
+¶2 Quillhaven would be prepared to provide transition services through completion of Pellmoor's migration to its new provider, at both Sites.
+¶3 On the merits, the handheld work was requested by Pellmoor's floor managers, tested by them, and used through the holiday peak. The reporting package was signed for on delivery. We enclose the acceptance emails again.
+¶4 The proposal in this letter is made only to explore a compromise. It assumes, without conceding, that Section 11.4 applies in present circumstances. It depends on payment of all open invoices and a mutual release, and it lapses unless accepted in writing by January 30, 2026.
+¶5 Please send future correspondence to me and not to our account team.
+Ingrid Vasterholt, General Counsel
+
+====================================================
+TAB E. EMAIL, February 24, 2026, 5:48 p.m.
+====================================================
+From: Dario Fennimore, Vice President of Operations, Quillhaven
+To: Maren Tolliver
+Subject: RE: dock 6 scanners / also transition
+
+¶1 Scanners at dock 6 look like a battery batch problem. Lot numbers are on the attached. Swap them and tell me if it recurs.
+¶2 On the other thing, we'll keep you running until you're all the way off, both buildings, and I'm not going to charge you for the help. Nobody here wants to see trucks backing up.
+¶3 I'm at the user conference Thursday and Friday. Call Priya if anything breaks.
+
+====================================================
+TAB F. DECLARATION OF MAREN TOLLIVER (served with our motion on the enhancement invoices, February 20, 2026)
+====================================================
+¶1 I am Pellmoor's Chief Operating Officer. I have worked there since 2014.
+¶4 Harrow Road ships about 2,100 orders on an ordinary day. Ferrous Street ships about 600, most of them temperature-controlled.
+¶6 I did not approve the handheld work in invoice 2217 or the reporting package in invoice 2231. We received invoice 2217 on November 14, 2025. I sent a written dispute of both invoices, with reasons, on December 12, 2025.
+¶7 Quillhaven's hosting has been satisfactory. Our complaint is about the enhancement charges.
+¶9 Pellmoor has not paid the hosting invoices for December 2025 and January 2026. I do not contend that those amounts are wrong. I held them back because I thought it would bring Quillhaven to the table on the enhancement invoices. We have paid hosting on time since the Agreement expired.
+¶11 We did not respond to Quillhaven's January 14 letter. We were busy with year-end counts and then the motion.
+¶12 Tessaline expects to have us live at Harrow Road at the end of June.
+
+====================================================
+TAB G. MEDIATION AGREEMENT, signed by both sides March 2, 2026 (excerpts)
+====================================================
+¶2 Mediation will be held March 17, 2026 at the mediator's offices. Lunch will be provided; send dietary needs by March 12.
+¶3 Pellmoor's representative with authority to settle is Maren Tolliver. Quillhaven's is Ingrid Vasterholt. No statement by any other person commits a party to a settlement term.
+¶5 Each side may send the mediator a proposed term sheet, copied to the other side, by March 13.
+¶6 Settlement proposals exchanged by the parties, before or after this agreement, may be discussed in the mediation. They are not evidence or an admission of any liability, obligation or amount.
+
+====================================================
+TAB H. TESSALINE MIGRATION PLAN, version 3, March 4, 2026 (excerpts)
+====================================================
+§1 Scope. Two Sites, migrated one after the other. The Harrow Road team moves to Ferrous Street when Harrow Road is stable.
+
+§3 Program target. Go-live by June 30, 2026. Harrow Road cutover is set for Monday, June 29.
+
+§4 Quillhaven support, Harrow Road. We estimate 62 hours of Quillhaven staff time from March 9 to cutover: interface questions, a full extract, cutover weekend.
+
+§5 Training. Two sessions per shift. Pellmoor to provide a room with a projector. Badge photos are needed two weeks ahead.
+
+§6 Ferrous Street. Freezer-rated handhelds are due from the manufacturer on Friday, July 24, 2026. Cutover is set for eight weeks after that date, to allow for cold validation. We estimate a further 98 hours of Quillhaven staff time for this Site, from March 9 to cutover.
+
+§8 Rollback. At each Site the Quillhaven environment has to stay live for 14 days after cutover, so that a failed cutover can be reversed. We will not start a cutover without that.
+
+§9 Data. We load a final Customer Data export at each cutover. We also need the slotting tables. We have our own slotting tool.
+
+====================================================
+TAB I. ACCOUNT LEDGER AND TRANSITION TIME LOG (Quillhaven customer portal, downloaded March 6, 2026)
+====================================================
+Invoices
+I-1  2217  dated 11/07/25  Handheld enhancement             $71,250  open, customer dispute 12/12/25
+I-2  2224  dated 12/01/25  Hosting, December                 $38,400  open
+I-3  2231  dated 12/05/25  Custom reporting package          $41,400  open, customer dispute 12/12/25
+I-4  2238  dated 01/02/26  Hosting, January                  $38,400  open
+I-5  2245  dated 02/02/26  Transition hosting, February      $38,400  paid 02/20/26
+I-6  2252  dated 03/02/26  Transition hosting, March         $38,400  paid 03/05/26
+Each hosting invoice has two lines: Harrow Road $23,100; Ferrous Street $15,300.
+I-7  01/12/26  System message: "You have open items. Log in to view." No other collection entries.
+
+Transition time log (Quillhaven staff hours)
+I-8   01/08/26  Migration kickoff and access setup          6.0
+I-9   01/15/26  Schema mapping                             14.5
+I-10  01/22/26  Test extract no. 1                         22.0
+I-11  02/05/26  Interface documentation for Tessaline      18.0
+I-12  02/11/26  Harrow Road connection, ticket and call    5.5
+I-13  02/19/26  Ferrous Street interface questions          9.5
+I-14  03/03/26  Test extract no. 2                          4.5
+I-15  Portal summary: 80.0 hours used, 40.0 of 120 remaining.
+
+====================================================
+TAB J. INCIDENT REPORT, Harrow Road, February 11, 2026
+====================================================
+J-1  06:20  Site loses connection to Hosted Services. Ferrous Street unaffected.
+J-2  06:41  Quillhaven opens ticket. Hosted environment is up and reachable from other networks.
+J-3  08:15  Joint call with O. Brandvold (Pellmoor IT).
+J-4  10:50  Cause found: expired security certificate on Pellmoor's edge router.
+J-5  11:30  Brandvold installs new certificate. Connection restored.
+J-6  Closed by agreement of both teams, February 12.
+
+====================================================
+TAB K. EMAIL, M. TOLLIVER TO COUNSEL, March 5, 2026 (privileged)
+====================================================
+¶1 Sorry for the delay, we had the fire marshal in all morning. We passed.
+¶2 The thing I cannot have is either building going dark while it still runs on Quillhaven. Ferrous Street worries me more. Two pharma accounts would walk, and there is no paper process for cold chain.
+¶3 I have no problem paying the monthly hosting. It is in the budget through year-end.
+¶4 On slotting, I don't need their code. I need our velocity tables and bin rules. Our people built those over three years and they sit inside the engine.
+¶5 The $15,000 a day came from finance. It is a rough number for both buildings down in peak week in November. An ordinary day is maybe a third of that. Nobody has written it up.
+¶6 Don't forget they pulled the plug on Harrow Road on February 11, a week and a half after the contract ran out. I think that was a message.
+¶7 I can't find Schedule C. I have $185 an hour in my head for their people, but that may be from the 2023 proposal.
+¶8 Are we doing dinner on the 16th or just meeting there? Parking is terrible.

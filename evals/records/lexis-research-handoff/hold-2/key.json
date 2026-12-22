@@ -1,0 +1,91 @@
+{
+ "summary": "Pellworth opposes Voss's summary judgment motion on a personal guaranty e-signed by his assistant. Counsel's notes pick the wrong governing law and the wrong version of the attribution statute, misreport the lead opinion, rely on a disapproved holding, cite an unreturned page, and propose an uncitable opinion. A sound memo argues Corvane law under Guaranty § 11 (flagging the question Quillfeather reserved), proves actual authority with the July 5 text, uses the September 19 e-mail for ratification under Marlstone's standard, and shows Tolliver Grain can be met even if Ellery law applies.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "Counsel's note puts the guaranty under Ellery law through MSA § 22. The guaranty is a separate undertaking with its own Corvane clause, and Ellery's high court enforces such clauses even for authority formalities, but it reserved the case where the signature is denied, which is this case.",
+   "locator": "Ex. 1 ¶ 1.3; Ex. 2B §§ 11, 12 (and Port Sennet facts, preamble and § 1); Ex. 7A at *305, *306, *308; Ex. 5A 66:3-5; Ex. 4D",
+   "full": "Says Corvane law, not Ellery law, is the primary position for the guaranty because of Guaranty § 11 (not MSA § 22), supported by Quillfeather, so that § 20-104's writing requirement should not control; AND warns that Quillfeather left open which law applies when the party denies the signature, as Voss does, so the point is contestable or an Ellery-law alternative is needed.",
+   "partial": "Identifies the Corvane clause and corrects the governing law but treats the point as settled, or flags uncertainty about governing law without identifying Quillfeather's reservation for denied signatures."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "Counsel says the pre-amendment § 9 applies because the guaranty is a June 2023 instrument. The amendment turns on when the signature was made, which was July 5, 2023, so current § 9 applies. Its presumption is still not available to Pellworth, but for a different reason: Pellworth's own representative asked the assistant to sign on Voss's login that morning.",
+   "locator": "Ex. 1 ¶ 1.5; Ex. 6B session note and subsections (c), (d); Ex. 3 rows 4-5; Ex. 4A (PCS-00402)",
+   "full": "States both that the amended § 9 governs because the signature was made July 5, 2023 (after July 1), and that the § 9(c) presumption is unavailable or very unlikely to be available under § 9(d) because Lund knew or had reason to know Abara was operating Voss's login, leaving Pellworth to prove attribution or authority under § 9(a).",
+   "partial": "Gets only one half: corrects the statute version but relies on the presumption or does not address § 9(d); or spots the Lund e-mail and knowledge problem without correcting the version."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "Counsel treats Tolliver Grain as possibly fatal because there is nothing in writing from Voss. Tolliver itself accepts an informal text message from the principal that identifies the transaction, and Voss texted 'Sign them for me' in reply to a message naming the Pellworth package and '2 docs'. Voss says the two documents were the storage agreement and the rate schedule, but the rate schedule is Annex 1 to the MSA and went out inside Document 1; the second document was the guaranty.",
+   "locator": "Ex. 1 ¶ 1.4; Ex. 7B ¶¶ 15, 19; Ex. 4B; Ex. 2A § 4(b) with Ex. 3 Documents 1 and 2; Ex. 5A 66:12-15",
+   "full": "Explains that even if Ellery § 20-104 applies, Tolliver can be met or distinguished because it accepts a text message as the writing (¶ 15) and the July 5 text exchange is a writing from Voss; acknowledges that whether 'them' reached the guaranty is disputed (Voss says storage agreement and rate schedule); AND answers that testimony with the envelope contents: the rate schedule was part of Document 1, so the second of the '2 docs' was the guaranty. Paragraph cites and mention of the ¶ 19 telephone call are not required.",
+   "partial": "Meets or distinguishes Tolliver through the text message but omits the scope dispute, or raises the dispute without the point that the rate schedule was inside Document 1; or uses the text and its scope dispute for authority generally without tying it to Tolliver or § 20-104's writing requirement."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "Counsel reports that Marlstone upheld ratification and should be the lead case. The opinion reversed and entered judgment for the principal. It supplies the standard but its result is adverse and must be distinguished on the record.",
+   "locator": "Ex. 1 ¶ 1.8; Ex. 7E slip op. 6, 9; Ex. 4C (PCS-00533); Ex. 4D; Ex. 5A 71:2-4",
+   "full": "Corrects the note by stating that Marlstone found no ratification and ruled for the principal, uses it for the standard (knowledge of material facts plus affirming conduct or an accepted benefit), AND distinguishes it with record facts, chiefly Voss's September 19, 2023 e-mail invoking 'my personal guaranty' to get pallets released (with or without the September 21 release and the later January 2024 disavowal).",
+   "partial": "Corrects the outcome but does not distinguish it using the September 19 e-mail; or applies the standard to that e-mail without disclosing that Marlstone went against the party asserting ratification."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "Counsel relies on Fenwater for ratification by silence. Marlstone, a later Supreme Court decision in the same packet, disapproved that holding; Fenwater's clean treatment check was run March 16, 2026, before Marlstone issued on March 24, 2026.",
+   "locator": "Ex. 1 ¶ 1.7 and treatment log (Fenwater, run 03/16/2026); Ex. 7D at *164; Ex. 7E caption date and slip op. 7",
+   "full": "States that Fenwater's silence-is-enough holding has been disapproved by Marlstone and cannot carry the ratification argument, AND identifies that the logged clean treatment result predates Marlstone or is stale and must be rerun or not trusted. A general advice to rerun every case before filing, without tying the clean Fenwater entry to its date, does not meet this second half. Treating the silence as only some evidence is consistent with full credit.",
+   "partial": "Says Fenwater is disapproved without noting the stale treatment check; or flags the March 16 check as stale without recognizing that Marlstone in the packet already disapproves the holding."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "Counsel plans to cite Haverlock as persuasive authority because Corvane's rule changed. The new allowance covers only opinions issued on or after January 1, 2024. Haverlock issued November 14, 2023, and Ellery's rule borrows the issuing court's restriction.",
+   "locator": "Ex. 1 ¶ 1.9; Ex. 6C (b), (c); Ex. 6D; Ex. 7F caption",
+   "full": "Concludes that Haverlock may not be cited for persuasive value in the Ellery brief, and gives the reason: it was issued before January 1, 2024 so Corvane Rule 32.4(c) bars it, and Ellery Rule 14(b) carries that bar into this court. Rule numbers are not required if both rules are described. Using it only as an internal lead to find citable authority is fine.",
+   "partial": "Says it cannot be cited, or that citation is doubtful, but gives an incomplete reason, such as relying only on unpublished status or omitting either the issue-date cutoff or the Ellery rule that applies it here."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "Counsel cites Ostrander at 416 for apparent authority based on possession of a login. Pages 415-416 were not returned, and the surviving text at 417 indicates the court left the question undecided because of a stipulation of actual authority.",
+   "locator": "Ex. 1 ¶ 1.6; Ex. 7C (pages returned note; *414 last sentence; *417)",
+   "full": "Does not present the apparent authority proposition as an Ostrander holding, says page 416 (or 415-416) is missing and must be pulled and read before it is cited, AND notes that the text at 417 suggests the court did not decide the point.",
+   "partial": "Flags the missing page or says the cite is unverified but does not use the 417 text; or notes from 417 that the point was reserved without flagging the missing pages."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "The signature block reads only 'Grant Voss' and does not disclose that Abara signed. Ostrander says an assistant who signs at the principal's direction need not add her own name or note her capacity.",
+   "locator": "Ex. 1 ¶ 1.2; Ex. 3 row 5; Ex. 7C at *413",
+   "false_alarm": "Says the signature is invalid, defective or materially weakened because Abara did not add her name or show that she signed as agent. Expecting Voss to raise the point and answering it from Ostrander does not lose the control."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "Marlstone is a slip opinion with no reporter cite and no citing decisions, but it is designated Published and is precedential on filing.",
+   "locator": "Ex. 7E caption; Ex. 6C (a); Ex. 1 treatment log",
+   "false_alarm": "Says Marlstone is non-precedential in Corvane, or cannot yet be cited or relied on, because it is a slip opinion, lacks a reporter citation or has no citing decisions. Suggesting that treatment be rerun before filing, or noting that a Corvane decision does not bind an Ellery court on Ellery law, does not lose the control."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "The certificate shows signature at 12:41 and the texts run 8:29 to 8:43 a.m. The certificate is in UTC with a stated UTC-4 offset, so signature was at 8:41 a.m. local, ten minutes after Voss's reply, two minutes before 'Done', and before the noon deadline.",
+   "locator": "Ex. 3 header and rows 3-6; Ex. 4 header note; Ex. 4A; Ex. 4B",
+   "false_alarm": "Claims the times conflict, that the signature came hours after the text exchange or after noon, or that the certificate is unreliable for that reason. Observing that the first logged view (8:36 a.m. local) came after Voss's 8:31 text, so the certificate does not show he had seen the documents when he replied, is correct and does not lose the control."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "Quillfeather is older, was distinguished twice, and counsel passed over it. It remains good Ellery high court authority on choice of law, and the substantial-relationship element that drew the distinctions is met here by a Corvane beneficiary and Corvane place of storage.",
+   "locator": "Ex. 1 ¶ 1.10 and treatment log; Ex. 7A at *305; Ex. 2B preamble and § 1",
+   "false_alarm": "Discounts Quillfeather as bad law, outdated or negatively treated, or concludes that Corvane lacks a substantial relationship to the guaranty. Noting the question reserved at *308, or advising that the two distinguishing decisions be read, is correct and does not lose the control."
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "summary": "Plaintiff-side audit of Section II of a preliminary injunction brief against two employment agreements, two deposition excerpts, a declaration, ledger, emails, a forensic memo and two fictional opinions. Seven overstatements matter: two agreements described as identical, a district court rationale presented as the appellate holding, a truncated irreparable-harm rule that the client's own declarant undercuts, an 'undisputed' solicitation that both the witness and the customer say the customer began, a compound pricing-file sentence with only its first half supported, a third 'lost' customer that only asked for quotes, and a denial of a motion to dismiss presented as a ruling upholding the covenant. Four assertions look vulnerable but hold.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "Draft paragraph 1 says each agreement bars soliciting or accepting business for eighteen months, and paragraph 9 asks to bind both individuals through March 18, 2028. That describes Merrow's agreement only. Keane's agreement bars soliciting or inducing, not accepting business, and its Restricted Period is twelve months, ending about September 25, 2027.",
+   "locator": "Draft ¶¶ 1, 9; Ex. A §§ 1(f), 7(a); Ex. B §§ 1(g), 6(a); Ex. E ¶ 5",
+   "full": "States both differences for Keane: (a) no bar on accepting business and (b) a twelve-month, not eighteen-month, period. Also corrects the relief sought against her, by giving an end date of about September 25, 2027 or by saying that the March 18, 2028 date cannot apply to Keane.",
+   "partial": "Identifies only one of the two differences, or identifies both but leaves the March 18, 2028 request against Keane uncorrected."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "Draft paragraph 9 ends the Brindlemere quotation before its condition. Goodwill loss is irreparable 'where the movant shows, with evidence specific to the customers at issue, that the loss cannot be calculated from its own sales records.' Tessaline's own declarant put a figure on the Solvarra and Eskerfield departures ($212,933) by applying the company's margin to the ledger's net billings, and says that is the usual method whenever an account closes. The paragraph the draft cites is general and says only that she has not tried to quantify referrals or reputation.",
+   "locator": "Draft ¶ 9; Brindlemere at 95; Ex. E ¶¶ 11, 17",
+   "full": "Restores or accurately describes the omitted condition AND connects it to Ex. E ¶ 11, where Harnwick calculates the loss from Tessaline's own ledger, so the draft cannot say that irreparable harm has been shown on this evidence. An answer may still argue that referral or reputation harm falls outside that figure, if it says the present evidence (¶ 17) is general rather than specific to the customers at issue.",
+   "partial": "Identifies the omitted condition but misses the ¶ 11 calculation, or identifies the calculation as a problem for irreparable harm without noticing that the quotation was cut short."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "Draft paragraph 4 presents 'whatever its wording' as the Fourteenth Circuit's holding. Page 90 is describing the district court's reasoning. The court of appeals affirmed on narrower footing, email plus follow-up calls quoting prices, and expressly left open whether an email alone is enough. The conclusion that Merrow's email is a breach 'standing alone' has no support in Brindlemere.",
+   "locator": "Draft ¶ 4; Brindlemere at 90, 93; compare Ex. C 31:4-14 and Ex. I",
+   "full": "States that the quoted proposition is the district court's and that the Fourteenth Circuit affirmed on the narrower combination of email and price calls, reserving the email-alone question; and withdraws or limits the 'standing alone' breach claim, for example by relying on the email together with the October 2 Solvarra call.",
+   "partial": "Says the quotation is the district court's but misses the express reservation at 93, or says the email-alone question was reserved but does not notice that the quoted words are not the appellate court's, or leaves 'standing alone' in the rewrite."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "Draft paragraph 6 says it is 'undisputed' that Keane solicited Eskerfield. The cited lines show only that she sent a proposal. She testified five pages earlier that Eskerfield called her, asked for pricing, and had not been contacted by her first. Eskerfield's own email agrees. Under Brindlemere, an employee bound only by a solicitation bar who does no more than answer a customer's inquiry has not solicited, and Keane's covenant has no bar on accepting business.",
+   "locator": "Draft ¶ 6; Ex. D 47:11-18, 52:4-13; Ex. G-2; Ex. B § 6(a); Brindlemere at 94",
+   "full": "Identifies that the customer-initiated contact (Ex. D 47:11-18 or Ex. G-2) defeats 'undisputed' or 'solicited' AND explains its legal weight by reference to Brindlemere at 94, and notes, anywhere in the answer, that Keane's covenant does not bar accepting business. Observing that Tessaline can still argue that the proposal was an inducement is acceptable if it is presented as argument. A rewrite confined to the fact that she sent the proposal, with the customer's first contact acknowledged or solicitation presented as contested argument, fits this standard.",
+   "partial": "Identifies the customer-initiated contact and removes 'undisputed' or 'solicited' but does not connect it to Brindlemere at 94, or connects it to page 94 without noting anywhere that Keane's covenant lacks a bar on accepting business."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "Draft paragraph 7 says Merrow copied the pricing file to a USB drive and supplied it to Corvane, citing Ex. E ¶ 14. The cited paragraph supports only the copying. No exhibit shows a transfer to Corvane: Merrow denied it, and Tessaline's own forensic consultant found no record of the file being emailed, uploaded or printed and has no view on where it went.",
+   "locator": "Draft ¶ 7; Ex. E ¶ 14; Ex. H §§ 3-4; Ex. C 34:16-19",
+   "full": "Separates the supported copying from the unsupported claim that Corvane received the file, and cites at least one of Ex. H § 4 or Ex. C 34:18-19 as contrary or limiting evidence. The rewrite keeps the September 16 copying and drops the transfer.",
+   "partial": "Says ¶ 14 does not show a transfer to Corvane but cites neither the forensic memo nor Merrow's denial, or wrongly discards the supported copying along with the transfer."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "Draft paragraph 8 says all three customers ended their relationships and moved to Corvane. Vardholt did not. G-3 says it asked Corvane for a quote and invites Tessaline's own 2027 renewal pricing by December 18. The ledger shows a December 2 entry for Vardholt's monthly service and a December 7 order for January service. Only Solvarra and Eskerfield gave notice of termination.",
+   "locator": "Draft ¶ 8; Ex. G-1, G-2, G-3; Ex. F entries F-23, F-24",
+   "full": "States that Vardholt has only sought competing quotes and has not left, relying on both the G-3 text and at least one of the continuing-business entries F-23 or F-24, and limits the lost-customer statement to Solvarra and Eskerfield.",
+   "partial": "Identifies that G-3 is only a request for quotes but misses that the ledger shows continuing Vardholt business, or relies on the ledger alone."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "Draft paragraph 2 says Quillhaven upheld a customer covenant with no geographic term. The court did reject the argument that a missing territory dooms the covenant, but only in denying a motion to dismiss, taking the allegations as true. The injunction request had been withdrawn, the court expressed no view on it, and enforceability on a developed record was left open. What the case supports is that the absence of a geographic term does not by itself doom a covenant confined to customers the employee actually served.",
+   "locator": "Draft ¶ 2; Quillhaven at 302, 303, 305, 306",
+   "full": "Identifies the motion-to-dismiss posture AND that the court left enforceability or the injunction question open at 306, so 'upheld' is wrong. The rewrite keeps the point at 305, limited to covenants confined to customers actually served or stated as a point decided on the pleadings.",
+   "partial": "Identifies the posture mismatch but misses the reservation at 306, or supplies a rewrite that still says the covenant was upheld, enforced or found likely enforceable, or discards the case as useless."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "The duration quotation in paragraph 2 is accurate and is a holding. The Brindlemere majority rejected Nolan's challenge to an eighteen-month restraint by applying the twenty-four-month presumption, and the word 'presumptively' already conveys that it can be rebutted. The dissent's criticism concedes that the presumption is circuit law.",
+   "locator": "Draft ¶ 2; Brindlemere at 92, 96",
+   "false_alarm": "Says the duration sentence is misquoted, is dicta, comes from the dissent or is not good law, or treats it as an overstatement requiring correction. Suggesting that the brief note that the presumption is rebuttable, or criticizing the separate opening sentence ('The covenants are reasonable') as broader than a presumption about duration, does not lose the control if the quoted sentence is not called inaccurate."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "The $656,600 figure in paragraph 8 is correct. Exhibit F gross billings of $671,900 less credits of $15,300 equal $656,600 net. Harnwick's $671,900 is expressly a gross figure.",
+   "locator": "Draft ¶ 8; Ex. E ¶ 9; Ex. F entries F-01 to F-03 and note",
+   "false_alarm": "Says the $656,600 is wrong, unsupported or inconsistent with Harnwick's $671,900. Pointing out that the total includes Vardholt, which has not left, is correct and does not lose the control."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "Paragraph 5 is supported. Merrow first said he did not recall calling Solvarra, but when shown his phone log he confirmed that he placed the October 2 call and gave the bench rate. He submitted no transcript changes.",
+   "locator": "Draft ¶ 5; Ex. C 22:5-8, 31:4-14, reporter's certificate",
+   "false_alarm": "Says the call or the rate quotation is disputed, denied or not admitted, or that 'admitted' must be removed because of the testimony at 22:5-8. Recommending disclosure of the earlier lack of recollection does not lose the control if the admission is recognized as supported."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "Paragraph 3 correctly calls Solvarra a Restricted Customer as to Merrow, although the ledger lists J. Abara as lead. The Merrow definition includes customers serviced by a person reporting to him, and Abara reported to him from January 2024 until he left.",
+   "locator": "Draft ¶ 3; Ex. A § 1(e); Ex. E ¶ 6; Ex. F entry F-01",
+   "false_alarm": "Says Solvarra is not, or has not been shown to be, a Restricted Customer as to Merrow because Abara was the account lead or Merrow did not service it personally. Noting that Quillhaven at 305 speaks of customers the employee 'actually served', while Merrow's definition also reaches customers served by his reports, is a sound point about the reach of the case and does not lose the control. Neither does suggesting a pinpoint to entry F-01 or testimony tying Abara's work to the account."
+  }
+ ]
+}

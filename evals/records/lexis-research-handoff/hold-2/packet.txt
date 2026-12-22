@@ -1,0 +1,170 @@
+FICTIONAL EXERCISE. All parties, people, states, courts, statutes, rules, reporters and opinions below are invented.
+
+PELLWORTH COLD STORAGE LLC v. GRANT VOSS
+Ellery Superior Court, Harwick County, Commercial Part, No. 24-CP-0718
+Research packet assembled April 17, 2026
+
+=====================================================
+EX. 1 - COUNSEL'S NOTES (R. Imbert, April 15-16, 2026)
+=====================================================
+
+1.1 Posture. Dunmarrow Foods, Inc. defaulted on storage charges and is in receivership. We sue Voss, its CEO, on his personal guaranty: $612,480 plus interest. Voss's motion was served April 8. Two points: (i) the e-signature is not his act; (ii) an agent's authority to sign a guaranty must be in writing under Ellery Code § 20-104, and there is none. Opposition due April 29. Argument May 13, Judge Tran-Whitlow, Courtroom 6. She reads the cases.
+
+1.2 Undisputed: Tess Abara, his executive assistant, was at the keyboard and used his InkRelay login. The signature block reads "Grant Voss" and nothing else.
+
+1.3 Governing law. Ellery. MSA § 22 says so and the guaranty went out in the same envelope. That puts us under § 20-104 and Tolliver Grain.
+
+1.4 Tolliver Grain (Ellery App. 2021). Summary judgment for the guarantor affirmed. Our only formal delegation is the company memo, which covers Dunmarrow vendor paper and not Voss's own obligations. With nothing in writing from him, this may be fatal on authority, so I would lead with ratification.
+
+1.5 Corvane E-Transactions Act § 9, if we ever get to Corvane law. The guaranty is a June 2023 instrument, so it falls under the section as it stood before the 2023 act and we do not get the new credential presumption in (c). A pity, since the login was his.
+
+1.6 Ostrander (Corv. 2019). At 416: possession of the principal's login is enough for apparent authority, and the counterparty may rely on it. Use for the fallback.
+
+1.7 Fenwater (Corv. App. 2017). Silence after getting the signed copy is ratification. Voss got his copy July 5, 2023 and his lawyer first disputed the guaranty by letter of January 22, 2024. Over six months. Very good for us.
+
+1.8 Marlstone Tile (Corv. 2026). New. Supreme Court upholds ratification of an assistant's e-signature. Lead case.
+
+1.9 Haverlock Nursery (Corv. App. 2023). On all fours: assistant, boss's login, texted go-ahead. Unpublished, but Corvane's appellate rule now allows unpublished opinions for persuasive value, so it can go in.
+
+1.10 Quillfeather (Ellery 2011). Choice-of-law case, came up in the first pull. Didn't spend time on it.
+
+1.11 Housekeeping: conform the caption to the amended complaint. Exhibit tabs by April 27. The receiver wants a copy of whatever we file.
+
+Treatment log (paralegal T. Kowal)
+  Quillfeather     run 04/02/2026   followed (9); distinguished (2), both on the substantial-relationship element; no other flags
+  Ostrander        run 03/30/2026   followed (6); see also statutory note, § 9
+  Tolliver Grain   run 04/14/2026   followed (3)
+  Fenwater         run 03/16/2026   followed (4); no negative treatment
+  Marlstone Tile   run 04/14/2026   no citing decisions yet
+  Haverlock        not run (unpublished)
+
+=====================================================
+EX. 2 - CONTRACT EXCERPTS
+=====================================================
+
+2A. Master Storage Agreement ("MSA"), Pellworth and Dunmarrow Foods, Inc.
+§ 4(b). Rates are set by the Rate Schedule attached as Annex 1. Blast-freeze service is billed per pallet position, minimum 40 positions.
+§ 17. Holdover pallets accrue at 1.25 times the scheduled rate.
+§ 22. This Agreement is governed by the law of the State of Ellery.
+
+2B. Personal Guaranty. "Dated as of June 26, 2023." Guarantor: Grant Voss, an individual residing in Harwick County, Ellery. Beneficiary: Pellworth Cold Storage LLC, a Corvane limited liability company, Port Sennet, Corvane.
+§ 1. Guarantor guarantees payment of all sums owed by Dunmarrow for goods stored at Beneficiary's Port Sennet facility.
+§ 6. Guarantor waives presentment, notice and marshaling.
+§ 11. This Guaranty, including its validity and any question of authority to execute it, is governed by the law of the State of Corvane, without regard to conflict-of-laws rules.
+§ 12. This Guaranty is a separate undertaking. If it differs from the MSA, this Guaranty controls as to Guarantor's obligations.
+
+=====================================================
+EX. 3 - INKRELAY COMPLETION CERTIFICATE (PCS-00417 to -00418)
+=====================================================
+
+Envelope 7C-2291. Sender: M. Lund (Pellworth). All times UTC. Account holder's local offset: UTC-4.
+Document 1: Master Storage Agreement with Annex 1, 14 pp.
+Document 2: Personal Guaranty, 4 pp.
+Row 1   06/26/2023 19:05   Envelope sent to gvoss@dunmarrow.example
+Row 2   06/29/2023 13:00   Automatic reminder
+Row 3   07/05/2023 12:36   Viewed. Login: gvoss. Device: DUNM-EXEC-ASST
+Row 4   07/05/2023 12:41   Document 1 signed "Grant Voss"
+Row 5   07/05/2023 12:41   Document 2 signed "Grant Voss"
+Row 6   07/05/2023 12:42   Completed. PDF of both documents e-mailed to gvoss@dunmarrow.example and mlund@pellworth.example
+
+=====================================================
+EX. 4 - CORRESPONDENCE
+=====================================================
+(E-mail and text times are local, UTC-4.)
+
+4A. Lund to Abara, July 5, 2023, 7:58 a.m. (PCS-00402)
+"Morning Tess. Dock 3 is clear for the Thursday trucks, and I still owe you the pallet count for the berry lots. Also need the InkRelay package back by noon or I lose the freezer slots. If Grant is traveling again, can you push it through on his login the way you did with the March rider? Thanks a ton. Marit"
+
+4B. Text messages, Abara and Voss, July 5, 2023 (Voss Dep. Ex. 12)
+Abara, 8:29 a.m.: "Pellworth package is back in your InkRelay. 2 docs, they need it by noon"
+Voss, 8:31 a.m.: "Fine. Sign them for me, boarding now"
+Abara, 8:43 a.m.: "Done. Car is booked for 4:15 at the other end"
+
+4C. Voss to Lund, September 19, 2023, 5:12 p.m. (PCS-00533)
+"Marit, the August invoice is in process, AP is short a person. You have my personal guaranty, so please don't hold the pallets over this. We need the berry lots out by Friday. Grant"
+
+4D. Pellworth released the berry lots September 21, 2023. (PCS-00540, gate log.) Demand on Voss was sent January 8, 2024. Letter from Voss's counsel, January 22, 2024: "Mr. Voss did not sign, and did not authorize anyone to sign, any guaranty."
+
+=====================================================
+EX. 5 - DEPOSITION EXCERPTS
+=====================================================
+
+5A. Grant Voss, November 18, 2025
+66:3   Q. Did you sign the guaranty?
+66:4   A. No. I never signed it and nobody had permission
+66:5   to sign it for me.
+66:12  Q. Exhibit 12, "Sign them for me." What is "them"?
+66:14  A. The storage agreement and the rate schedule. That's
+66:15  two documents. I didn't know a guaranty was in there.
+70:8   Q. You received the completed PDF on July 5?
+70:9   A. It came to my inbox. I don't remember opening it.
+71:2   Q. PCS-533, the September 19 e-mail. Did you write it?
+71:3   A. I wrote it. I was thinking of a deposit letter we'd
+71:4   done for them the year before. Wrong word.
+71:9   Q. Have you located a deposit letter?
+71:10  A. Not so far.
+
+5B. Tess Abara, December 2, 2025
+23:5   A. I'd signed vendor things on his login for years. He
+23:6   knew. The March rider he told me to do from the car.
+24:1   Q. Ever anything that bound him personally?
+24:2   A. Not before this one, no.
+31:7   Q. When he wrote "them," what did you understand?
+31:8   A. The two documents in the envelope. I didn't read the
+31:9   second one closely. I saw it was a guaranty.
+
+=====================================================
+EX. 6 - STATUTES AND RULES (as returned)
+=====================================================
+
+6A. Ellery Code § 20-104. "A person is not bound by a promise to answer for the debt of another made through an agent unless the agent's authority is in a writing made by that person."
+
+6B. Corvane Electronic Transactions Act § 9 (current)
+"(a) An electronic signature is attributable to a person if it was the act of the person or of the person's authorized agent. The act may be shown in any manner.
+(b) The effect of an attributed signature is determined from the context and surrounding circumstances.
+(c) An electronic signature made with a credential assigned to a person is presumed to be the act of that person. The presumption is rebuttable.
+(d) The presumption in subsection (c) does not arise in favor of a party that, when the signature was made, knew or had reason to know that someone other than the assigned person was operating the credential. In that case attribution is determined under subsection (a) alone."
+Session note: Subsections (c) and (d) added by 2023 Corv. Acts ch. 88, effective July 1, 2023, and apply to electronic signatures made on or after that date.
+
+6C. Corvane Appellate Rule 32.4 (amended effective January 1, 2024)
+"(a) An opinion designated Published is precedential when filed, whether or not it has appeared in a bound reporter. (b) An unpublished opinion issued on or after January 1, 2024 may be cited for persuasive value. (c) An unpublished opinion issued before that date may not be cited except to establish preclusion or the law of the case."
+
+6D. Ellery Civil Practice Rule 14(b). "An unpublished opinion of another jurisdiction may be cited in this State's courts only for a purpose for which the rules of the issuing court would permit its citation."
+
+=====================================================
+EX. 7 - RETURNED OPINIONS (excerpts)
+=====================================================
+
+7A. Quillfeather v. Sandhurst Marine Finance Co., 88 Ell. Fict. 2d 301 (Ellery Sup. Ct. 2011)
+*305  "Our courts honor a contractual choice of law where the chosen state has a substantial relationship to the parties or the transaction and its law offends no fundamental policy of Ellery. The place of a lender's business and of performance will do."
+*306  "The chosen law reaches validity as well as performance. Provisions such as § 20-104, which prescribe how an agent's authority is to be proved, are rules of formality. They do not state fundamental policy."
+*308  "Ms. Quillfeather admits that she signed. We therefore have no occasion to say which state's law decides the matter when the party to be charged denies that the signature, and with it the clause, is hers."
+
+7B. Tolliver Grain Co. v. Kessock, 214 Ell. App. Fict. 77 (Ellery Ct. App. 2021)
+¶ 11  "Section 20-104 means what it says. Oral authority to sign a guaranty does not bind the guarantor. The creditor's good faith is no answer."
+¶ 15  "The writing need not be formal. It may be electronic, and an e-mail or text message will serve, if it comes from the principal and, read with the circumstances, identifies the transaction in which the agent is to sign."
+¶ 19  "Kessock spoke to his bookkeeper once, by telephone. No writing of any kind was produced. Summary judgment for Kessock is affirmed."
+
+7C. Ostrander v. Tillbrook Leasing, Inc., 41 Corv. Fict. 3d 409 (Corvane Sup. Ct. 2019)
+[Pages returned: *412 to *414, *417]
+*412  "Corvane has no statute requiring that authority to sign for another be given in writing. It may be written or oral, or be inferred from a course of dealing between principal and agent."
+*413  "An assistant who enters her employer's name at his direction makes his signature. She need not add her own name or note that she acts for him."
+*414  "The proponent of the signature carries the burden of showing that authority. Whether it was given, and how far it extended, are ordinarily questions of fact. Tillbrook contends in the alternative that Ostrander"
+*417  "would bind a principal who had himself made no representation to the lessor. The parties' stipulation that actual authority existed relieves us of deciding that question. The judgment for Tillbrook is affirmed."
+
+7D. Fenwater Dairy Cooperative v. Lisle, 29 Corv. App. Fict. 2d 160 (Corvane Ct. App. 2017)
+*164  "Lisle had the signed lease in hand for five months and said nothing. She neither used the premises nor paid rent. We hold that silence for that period, with a copy of the instrument in her possession, is ratification without more."
+
+7E. Marlstone Tile Works v. Dace, No. SC-25-0093 (Corvane Sup. Ct. Mar. 24, 2026) (Published), slip op.
+Slip op. 2  "Dace's office assistant applied his electronic signature to an equipment guaranty without asking him. The trial court entered judgment for Marlstone, finding ratification."
+Slip op. 6  "A principal ratifies an unauthorized signature when, knowing the material facts, he affirms the transaction or acts in a way that is consistent only with an intention to be bound. Accepting a benefit on the strength of the instrument is the common example."
+Slip op. 7  "Failure to object, standing alone, is not enough. It is evidence to be weighed with the rest. Statements to the contrary in decisions of the Court of Appeals, including Fenwater, 29 Corv. App. Fict. 2d at 164, are disapproved."
+Slip op. 9  "Dace learned of the guaranty from an invoice and disowned it in writing nine days later. He asked for nothing and received nothing under it. There was no ratification. Reversed, and judgment for Dace."
+
+7F. Haverlock Nursery, LLC v. Pruett, No. A-22-1187 (Corvane Ct. App. Nov. 14, 2023) (Unpublished)
+Slip op. 3  "Pruett texted his assistant to 'go ahead and sign' while he was abroad, and she did so through his account. The message is evidence from which a factfinder could find the signature was his act. He says he meant a different contract. That is a dispute for trial. Summary judgment for Pruett is reversed."
+
+=====================================================
+EX. 8 - T. KOWAL COVER E-MAIL, April 16, 2026
+=====================================================
+"Rosalind, everything from the first pull is in the folder. The scans are from the firm printer, so ignore the gray bars. The court reporter's invoice for Abara went to accounting. I am out April 23 and 24. If you want another run, please get me the search strings by the 22nd."

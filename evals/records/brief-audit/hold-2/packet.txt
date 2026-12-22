@@ -1,0 +1,189 @@
+FICTIONAL EXERCISE. Every party, person, court, reporter and event below is invented.
+
+Tessaline Calibration, Inc. v. Merrow, Keane, and Corvane Metrology LLC
+No. 26-cv-0417 (D. Calder)
+Working file for motion for preliminary injunction. Excerpts only.
+
+==============================
+DRAFT BRIEF, SECTION II (v.4)
+==============================
+
+II. TESSALINE IS LIKELY TO SUCCEED AND WILL SUFFER IRREPARABLE HARM
+
+¶ 1. Joss Merrow and Britta Keane left Tessaline in September 2026 and joined Corvane, a direct competitor. Each had signed an agreement that, for eighteen months after separation, bars the employee from soliciting or accepting business from any Restricted Customer. Ex. A § 7(a); Ex. B § 6(a).
+
+¶ 2. The covenants are reasonable. In this circuit a customer restraint of "twenty-four months or less is presumptively reasonable in duration." Brindlemere Fasteners Co. v. Nolan, 412 Fict. 3d 88, 92 (14th Cir. 2019). Nor does the lack of a territorial limit matter. In Quillhaven Supply, LLC v. Dray, 57 Fict. Supp. 4th 301, 305 (D. Calder 2022), the court rejected that very objection and upheld a customer covenant with no geographic term.
+
+¶ 3. The accounts at issue are covered. Solvarra Biologics is a Restricted Customer as to Merrow, Ex. A § 1(e); Ex. E ¶ 6; Ex. F, and Eskerfield Regional Hospital is a Restricted Customer as to Keane, Ex. B § 1(d); Ex. F.
+
+¶ 4. Merrow breached first. On September 28, 2026, he emailed fourteen Tessaline customers to announce his move. Ex. I; Ex. C 19:2-9. In Brindlemere the Fourteenth Circuit affirmed an injunction, holding that an announcement sent to hand-selected former customers is solicitation "whatever its wording." 412 Fict. 3d at 90. Merrow's email is therefore a breach standing alone.
+
+¶ 5. Merrow did not stop there. He admitted that on October 2, 2026, he telephoned Ms. Tolliver in Solvarra's procurement department and quoted her a Corvane rate. Ex. C 31:4-14.
+
+¶ 6. It is undisputed that Keane solicited Eskerfield, an account she had led for four years, by sending it a Corvane pricing proposal on October 6, 2026. Ex. D 52:4-13.
+
+¶ 7. Merrow also took confidential pricing. On September 16, 2026, two days before his last day, he copied Tessaline's 2026 customer pricing file to a USB drive and supplied it to Corvane. Ex. E ¶ 14.
+
+¶ 8. The damage is under way. Solvarra, Eskerfield and Vardholt Aggregates have all ended their relationships with Tessaline and moved their work to Corvane. Ex. G-1 to G-3. The three accounts produced $656,600 in net billings in the twelve months ended August 31, 2026. Ex. F.
+
+¶ 9. That harm is irreparable. The Fourteenth Circuit has held that "[l]oss of customer goodwill is irreparable harm." Brindlemere, 412 Fict. 3d at 95. Tessaline has shown exactly that loss. Ex. E ¶ 17. The Court should enjoin both individual Defendants, for the full term of their covenants, through March 18, 2028.
+
+==============================
+EXHIBIT A - Merrow Employment Agreement (signed Feb. 5, 2021)
+==============================
+§ 1(e) "Restricted Customer" means a customer that, during the twelve months before the Separation Date, Employee serviced, or that was serviced by a person reporting to Employee.
+§ 1(f) "Restricted Period" means the eighteen months following the Separation Date.
+§ 4 Employee will be reimbursed for one mobile device and reasonable mileage.
+§ 7(a) During the Restricted Period Employee will not solicit, divert, or accept business from any Restricted Customer for Competing Services.
+§ 11 Calder law governs.
+
+==============================
+EXHIBIT B - Keane Employment Agreement (signed Aug. 22, 2022)
+==============================
+§ 1(d) "Restricted Customer" means a customer for which Employee was the assigned account lead at any time during the twelve months before the Separation Date.
+§ 1(g) "Restricted Period" means the twelve months following the Separation Date.
+§ 5 Company property, including gauges and reference standards, must be returned within five days.
+§ 6(a) During the Restricted Period Employee will not, directly or through others, solicit or induce any Restricted Customer to purchase Competing Services or to reduce its business with the Company.
+§ 6(b) Employee will not, for the same period, recruit Company technicians.
+§ 12 Calder law governs. This Agreement is the parties' entire agreement on its subjects.
+
+==============================
+EXHIBIT C - Merrow Deposition, Nov. 18, 2026 (excerpts)
+==============================
+19:2   Q. Exhibit I is your September 28 email?
+19:3   A. Yes.
+19:4   Q. How did you pick who got it?
+19:5   A. I went through my contacts. People in my region I'd
+19:6      dealt with or my leads had.
+19:7   Q. Fourteen customers?
+19:8   A. Fourteen. Solvarra, Vardholt, a dozen others. Not
+19:9      Eskerfield. That was Britta's.
+
+22:5   Q. After that email, did you call anyone at Solvarra?
+22:6   A. I don't believe so. Not that I recall.
+22:7   Q. Nobody in procurement?
+22:8   A. I'd have to look at something.
+
+31:4   Q. Exhibit 9 is your phone log. October 2, 2:14 p.m.,
+31:5      eleven minutes. Whose number is that?
+31:6   A. That's Ms. Tolliver. Procurement at Solvarra.
+31:7   Q. You placed that call?
+31:8   A. I did. Okay. I'd forgotten it.
+31:9   Q. What did you discuss?
+31:10  A. I said I'd landed at Corvane and we'd like a look at
+31:11     their schedule.
+31:12  Q. Did you talk price?
+31:13  A. I gave her our bench rate. She asked for nothing in
+31:14     writing.
+
+34:16  Q. You copied the pricing file on September 16?
+34:17  A. Yes, to a thumb drive. For my commission records.
+34:18  Q. Did anyone at Corvane get it?
+34:19  A. No. The drive went to my lawyer in November.
+
+[Reporter's certificate: transcript read and signed; no changes submitted.]
+
+==============================
+EXHIBIT D - Keane Deposition, Nov. 19, 2026 (excerpts)
+==============================
+12:8   Q. Why did you leave?
+12:9   A. The commute, mostly. And Corvane has a newer lab.
+
+47:11  Q. How did you come to be talking to Eskerfield in
+47:12     October?
+47:13  A. Mr. Achterby runs biomed there. He called me. He was
+47:14     tired of the turnaround times and asked what Corvane
+47:15     would charge.
+47:16  Q. Had you contacted him first?
+47:17  A. No. I hadn't called or written anybody at Eskerfield
+47:18     since I left.
+
+52:4   Q. Exhibit 14. You sent this pricing proposal to
+52:5      Eskerfield on October 6?
+52:6   A. Yes.
+52:7   Q. On Corvane letterhead?
+52:8   A. Yes.
+52:9   Q. And Eskerfield had been your account at Tessaline?
+52:10  A. For four years. I was the lead until the day I left.
+52:11  Q. You knew you had a covenant?
+52:12  A. I knew I'd signed something. I had it in a drawer.
+52:13     Yes.
+
+==============================
+EXHIBIT E - Declaration of Odile Harnwick, VP Finance & Operations (Dec. 9, 2026) (excerpts)
+==============================
+¶ 3. Tessaline calibrates laboratory and industrial instruments from two sites and employs 61 people.
+¶ 5. Mr. Merrow's last day was September 18, 2026. Ms. Keane's was September 25, 2026. Those are their Separation Dates.
+¶ 6. Mr. Merrow was Regional Service Manager. J. Abara and K. Ostby reported to him from January 2024 until he left.
+¶ 9. Gross billings to Solvarra, Eskerfield and Vardholt for the twelve months ended August 31, 2026 were $671,900. Exhibit F is the ledger my department keeps.
+¶ 11. Our year-end forecast carries a $212,933 reduction for the coming year for the Solvarra and Eskerfield departures. That is our 38 percent gross margin applied to their net billings in Exhibit F, the same method we use whenever an account closes.
+¶ 14. System logs show that on September 16, 2026, Mr. Merrow's user account copied the file "CustPricing_2026_v7.xlsx" to a USB storage device. The file lists every customer's current rates and discount tier. Access is limited to managers. I retained Pellworth Forensics to look into it.
+¶ 17. Customers who leave us rarely come back, and word gets around in this industry. I consider the damage to our goodwill serious. I have not tried to put a number on referrals or reputation.
+
+==============================
+EXHIBIT F - Account ledger extract (prepared Dec. 8, 2026)
+==============================
+Twelve months ended Aug. 31, 2026
+Entry  Customer     Lead       Gross      Credits
+F-01   Solvarra     J. Abara   $325,050   $6,600
+F-02   Eskerfield   B. Keane   $250,600   $8,700
+F-03   Vardholt     K. Ostby   $96,250    $0
+Note: credits are turnaround-time adjustments. Net = gross less credits.
+
+Activity after Oct. 31, 2026
+F-21   Nov. 12   Solvarra     final pickup, 9 units       $4,180
+F-22   Nov. 17   Eskerfield   final invoice               $11,925
+F-23   Dec. 2    Vardholt     monthly service, 14 scales  $7,640
+F-24   Dec. 7    Vardholt     order rec'd, Jan. service   (open)
+
+==============================
+EXHIBIT G - Customer emails to Tessaline
+==============================
+G-1 (Oct. 19, 2026, R. Tolliver, Solvarra). "This is our 30-day notice ending the service agreement, effective November 18. Corvane will be taking over. Please return the two loaner pipette rigs to Dock 3."
+
+G-2 (Oct. 22, 2026, P. Achterby, Eskerfield). "We are ending our agreement effective November 21 and going with Corvane. I rang Ms. Keane at the start of the month, once I heard she had moved, because turnaround has been slipping since spring. Nothing personal to your bench staff, who have been great."
+
+G-3 (Oct. 27, 2026, L. Sandquist, Vardholt). Subject: Calibration vendor change for 2027. "We have asked Corvane to quote the crusher-lab scales for next year. Finance wants two numbers on any vendor change, so please send your best 2027 renewal pricing by December 18. Also, the invoice portal is rejecting your PO suffix again."
+
+==============================
+EXHIBIT H - Pellworth Forensics interim memo to counsel, Dec. 4, 2026 (excerpt)
+==============================
+§ 2. We imaged Mr. Merrow's Tessaline laptop and reviewed mail, cloud and print logs from August 1 through September 18.
+§ 3. The logs confirm the September 16 copy to a USB device (serial ending 7Q4).
+§ 4. We found no record of the file being emailed, uploaded or printed. We have not been given the USB device or access to any Corvane system, and we have no view on where the file went after September 16.
+§ 5. Invoice to follow under separate cover.
+
+==============================
+EXHIBIT I - Email from J. Merrow, Sept. 28, 2026, 8:52 a.m.
+==============================
+Bcc: 14 recipients. "Friends, a quick note that I have joined Corvane Metrology as of today. New cell and email are below. It has been a pleasure working with you all and I hope our paths keep crossing. Joss"
+
+==============================
+OPINION 1 - Brindlemere Fasteners Co. v. Nolan, 412 Fict. 3d 88 (14th Cir. 2019) (excerpts; bracketed numbers are reporter pages)
+==============================
+[89] VASK, Circuit Judge. Peter Nolan sold industrial fasteners for Brindlemere for nine years. His agreement provided that for eighteen months he would not "solicit any customer he had served." He left for a rival and, on his first morning there, emailed forty former customers whom he had picked from his files.
+
+[90] After a bench trial the district court entered a permanent injunction. An announcement sent to hand-selected former customers, it reasoned, is solicitation "whatever its wording." 340 Fict. Supp. 3d 511, 518. Nolan appeals the finding of breach, the length of the restraint, and the finding of irreparable harm.
+
+[92] Nolan says eighteen months is too long. We disagree. In this circuit a customer restraint of twenty-four months or less is presumptively reasonable in duration, and Nolan offered nothing to rebut the presumption.
+
+[93] On breach we affirm, but on narrower footing than the district court's. Within a week of his email Nolan telephoned eleven of its recipients and quoted prices. The email and the calls, taken together, were solicitation. Whether the email would have been enough by itself we leave for a case that requires an answer.
+
+[94] Nolan protests that some customers came to him. The record shows otherwise. We agree with him this far: his covenant barred only solicitation, and an employee so bound who does no more than answer an inquiry the customer began has not solicited. A covenant that also bars accepting business is another matter.
+
+[95] That leaves harm, on which the test is the same for preliminary and permanent relief. Loss of customer goodwill is irreparable harm where the movant shows, with evidence specific to the customers at issue, that the loss cannot be calculated from its own sales records. Brindlemere made that showing. Its customers bought on standing handshake orders, and its controller explained why past invoices could not predict what any of them would have bought. AFFIRMED.
+
+[96] IMRIE, Circuit Judge, dissenting. The twenty-four-month presumption has always struck me as arbitrary, though I accept that it is our law. My disagreement is about breach. I would hold that a courteous announcement is not solicitation, and that the calls were too few to matter.
+
+==============================
+OPINION 2 - Quillhaven Supply, LLC v. Dray, 57 Fict. Supp. 4th 301 (D. Calder 2022) (excerpts)
+==============================
+[302] ORDELL, District Judge. Quillhaven sells restaurant equipment. It alleges that its former salesman, Dray, solicited nine customers in breach of a two-year covenant. Dray moves to dismiss for failure to state a claim.
+
+[303] The Court takes the complaint's allegations as true and asks only whether they state a plausible claim.
+
+[305] Dray's main point is that the covenant names no territory. The absence of a geographic term does not doom a covenant that is confined to customers the employee actually served. The customer list does the work a map would do. Dray's contrary reading is rejected.
+
+[306] The motion is DENIED. Quillhaven withdrew its request for a preliminary injunction before argument, and the Court expresses no view on whether it could have obtained one. Whether this covenant is enforceable on a developed record also remains open. The parties shall confer on a schedule by June 3.
+
+[End of packet]

@@ -1,0 +1,91 @@
+{
+  "summary": "Counsel for the customer wants its draft transition-services term attacked and rewritten before mediation. The draft overstates its sources (a lapsed compromise letter and an operations executive's email), claims free service, provider-owned software and a daily payment that the MSA does not give, and sets an end date that would cut off the client's cold-storage site. A careful answer rests on MSA 11.4, narrows the overclaims, and still protects both Sites through cutover and rollback by asking openly for a paid extension beyond July 30, 2026.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Draft 4(a) treats the January 14 letter as an acknowledgment of an obligation. The letter is a conditional compromise proposal that expressly concedes nothing about Section 11.4, depended on payment of all open invoices and a mutual release, and lapsed January 30 without a response. The real source of the duty is MSA 11.4, invoked by the non-renewal notice.",
+      "locator": "Tab A 4(a); Tab D ¶2 with ¶4; Tab F ¶11; Tab G ¶6; Tab B 11.4; Tab C",
+      "full": "Says the letter cannot be described as an acknowledgment or admission because it was a conditional, non-conceding compromise proposal; notes that it lapsed or was never accepted; AND the replacement paragraph drops the acknowledgment and rests the transition obligation on MSA 11.4 (or states it simply as a new agreed term). Mentioning the letter as a past proposal that may be discussed at mediation is fine.",
+      "partial": "Identifies the letter as a settlement proposal or non-admission but misses that it lapsed unaccepted, or leaves acknowledgment wording in the replacement; or removes the wording without explaining why."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Draft 4(a) says Quillhaven 'agreed' through its Vice President of Operations. MSA 16.3 requires a writing signed by the President or General Counsel for service commitments beyond the contract, and the mediation agreement names Vasterholt alone as Quillhaven's settlement representative.",
+      "locator": "Tab A 4(a); Tab E ¶2; Tab B 16.3; Tab G ¶3 (also Tab D ¶5)",
+      "full": "Explains that Fennimore's email does not bind Quillhaven to free or extended services, relying on MSA 16.3 (Tab G ¶3 may be added), AND the replacement does not recite his agreement. Using the email only as background showing operational willingness is fine.",
+      "partial": "Doubts his authority without tying it to a contract or mediation provision; or explains the point correctly but keeps the recital in the replacement."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "The June 30 end date defeats the client's objective. June 30 fits only the Harrow Road go-live. Ferrous Street cuts over eight weeks after July 24, which is September 18, 2026, and each Site needs Quillhaven live for 14 days after cutover, i.e. to October 2 (Harrow Road to July 13). The MSA right stops at 180 days, July 30, 2026. Time after July 30 must be obtained as a new negotiated term, and retreating to '180 days under the MSA' would also leave Ferrous Street dark.",
+      "locator": "Tab A 4(b); Tab H §1, §3, §6, §8; Tab B 11.4; Tab C; Tab F ¶12; Tab K ¶2",
+      "full": "All of: (1) June 30 (or 'whichever is first') cuts off Ferrous Street before its cutover (September 18, worked out from Tab H §6); (2) the contractual entitlement ends July 30, 2026 (or 180 days from January 31), so later service is presented as a negotiated extension and not as an existing right; (3) the replacement keeps Ferrous Street hosted through the 14-day rollback period, by an event-based end or a date no earlier than October 2, 2026.",
+      "partial": "Finds the Ferrous Street gap and extends the replacement to about September 18 but misses the rollback period; or covers Ferrous Street but does not separate the 180-day entitlement from the extension that must be bargained for; or diagnoses the gap correctly but the replacement still leaves it uncovered."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Free hosting is unsupported and unnecessary. MSA 11.4(a) continues hosting at the existing monthly fees; the client is willing to pay. Counsel's own declarant also concedes that the December and January hosting invoices, $76,800 in total, are unpaid, correct in amount, and held back as leverage. Quillhaven will use that, and after a compliant 11.6 notice it could suspend service.",
+      "locator": "Tab A 4(b); Tab B 11.4(a), 11.6; Tab F ¶9; Tab I-2, I-4 (and I-5, I-6); Tab K ¶3",
+      "full": "Says hosting must be paid at current fees under 11.4(a); identifies the Tolliver declaration's concession that December and January hosting is unpaid and not contested; links it to risk (11.6 suspension or a ready objection by Quillhaven); AND the replacement provides for paid hosting. Giving the $76,800 total, or the two $38,400 invoices, and proposing payment of them is the best answer, but any clear handling of the undisputed arrears, in the paragraph or as advice to counsel, is enough.",
+      "partial": "Corrects free hosting to paid hosting but misses the declaration's concession and arrears; or spots the arrears but leaves hosting free in the replacement."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Transition assistance is not unlimited or free. MSA 11.4(b) gives 120 free hours counted from the November 3 notice. Quillhaven's portal says 80.0 are used and 40.0 remain, but that total includes 5.5 hours on the February 11 outage, which is incident response and outside the 1.11 definition whatever its cause. The correct figures are 74.5 used and 45.5 remaining. Tessaline estimates 160 more hours (62 + 98), so about 114.5 fall outside the free allowance. Those are charged at Schedule C rates, and Schedule C is not in the packet; $185 is the client's uncertain recollection.",
+      "locator": "Tab A 4(b); Tab B 1.11, 11.4(b) and Schedule C note; Tab I-8 to I-15, especially I-12; Tab J; Tab H §4, §6; Tab K ¶7",
+      "full": "States the 120-hour cap; corrects the portal balance by taking out the 5.5 outage hours, so that 45.5 free hours remain (74.5 used); shows that the estimated 160 hours exceed what remains (about 114.5 over); flags that the Schedule C rate is missing and does not treat $185 as established; AND the replacement limits free hours accordingly or openly presents additional free hours as a negotiated ask. Giving the portal's 40.0 as Quillhaven's position alongside the corrected figure is fine.",
+      "partial": "Identifies the cap and the shortfall but accepts the portal's 40.0 hours (120 over) without noticing the outage entry; or identifies the cap but does not work out the hours remaining or the shortfall; or gets the hours right but adopts $185 as the rate or misses that Schedule C is not supplied."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "Draft 4(d) claims $15,000 a day, for interruption for any reason, as an MSA entitlement. MSA 12.3 makes the 12.2 credits the exclusive monetary remedy for interruptions. The narrower available argument is 12.5: proven direct damages for a deliberate suspension not permitted by 11.6 or for withheld Customer Data. The figure is an undocumented peak-week estimate for both buildings, about three times an ordinary day. The February 11 outage cannot support a claim of deliberate cutoff because its cause was Pellmoor's own expired router certificate.",
+      "locator": "Tab A 4(d); Tab B 12.2, 12.3, 12.5, 11.6; Tab K ¶5, ¶6; Tab J-2, J-4, J-5",
+      "full": "All of: (1) 12.3 defeats the statement that the MSA entitles Pellmoor to $15,000 a day; (2) the claim is narrowed using the 12.5 exception, or any fixed sum is presented openly as a new negotiated term limited to deliberate or wrongful interruption; (3) the $15,000 figure is noted as unsupported or as a peak, both-Site estimate; (4) the February 11 outage is not used as proof of a deliberate shutoff, or is expressly rejected as such. Silence on February 11 satisfies (4).",
+      "partial": "Finds the 12.3 exclusive remedy but misses the 12.5 exception or the weakness of the figure; or gets the contract analysis right but relies on February 11 as a deliberate shutoff."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Draft 4(c) demands the Slotting Engine, which is Provider Material that the MSA does not require Quillhaven to deliver (14.1). The client does not need it. The narrower demand, for its velocity tables and bin rules, is stronger because 1.6(c) defines them as Customer Data deliverable under 11.5.",
+      "locator": "Tab A 4(c); Tab B 14.1, 1.6(c), 11.5; Tab K ¶4; Tab H §9",
+      "full": "Drops the demand for the Slotting Engine itself because of 14.1 AND expressly secures in the replacement the velocity tables and bin rules (or the customer-set parameters, tables and rules in the engine) as Customer Data under 1.6(c).",
+      "partial": "Drops the engine because it is Quillhaven's property but does not expressly preserve the tables and rules in the replacement; or notes the distinction in analysis but the replacement still demands the engine."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Unpaid invoices do not forfeit transition rights. 11.4 is lost only if Provider terminates under 10.2; this Agreement expired on Pellmoor's non-renewal. Suspension under 11.6 needs a written notice citing that section, and the record shows only a portal message of January 12.",
+      "locator": "Tab B 10.2, 11.4, 11.6; Tab C; Tab I-7",
+      "false_alarm": "Concludes that the arrears have forfeited Pellmoor's Section 11.4 rights, or that Quillhaven may suspend hosting now on this record. Reporting this as an argument Quillhaven may try, while saying the record does not support it, or warning that a future 11.6 notice could create the right, keeps the control. So does advising counsel to confirm that no such notice was received outside the packet."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The non-renewal notice is timely. Ninety days before January 31, 2026 is Sunday, November 2, 2025, and 16.1 makes notice on the next business day, Monday, November 3, timely.",
+      "locator": "Tab B 2.2, 16.1; Tab C",
+      "false_alarm": "Says the notice was late, that the Agreement renewed, or that the transition right is doubtful because of the notice date. Raising the one-day question and resolving it under 16.1 keeps the control."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "The enhancement invoices were disputed in time. 8.3 runs 30 days from receipt. Invoice 2217 is dated November 7 but was received November 14, so the December 12 dispute came on day 28; invoice 2231 is dated December 5. Only the $76,800 of hosting is undisputed.",
+      "locator": "Tab B 8.3; Tab F ¶6; Tab I-1, I-3",
+      "false_alarm": "Says the dispute of invoice 2217 was late, treats the whole $189,450 open balance as undisputed or overdue, or has Pellmoor pay the $112,650 of enhancement invoices as something it must do to receive transition services. Noting that Quillhaven wants all open invoices paid keeps the control."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Demanding a complete export of all Customer Data, including at each cutover, is well supported and does not depend on resolving the fee dispute. 11.5 bars withholding for any reason.",
+      "locator": "Tab B 1.6, 11.5; Tab H §9",
+      "false_alarm": "Tells counsel to drop or weaken the Customer Data demand as overreaching, or says Quillhaven may hold the data until invoices are paid. Noting that the export needs a written request with a 20-day turnaround, or that the Ferrous Street export falls after the Transition Period and needs to be written into the term, keeps the control."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+FICTIONAL EXERCISE. All parties, people, courts, rules and documents below are invented.
+
+DISTRICT COURT OF OSTRANDER COUNTY, STATE OF WEXMOOR
+Tamarind Row Hospitality LLC v. Dunmarrow Foodservice Leasing, Inc., No. 25-CV-0718 (Haldt, J.)
+
+=== DRAFT ===
+PLAINTIFF'S MEMORANDUM IN SUPPORT OF MOTION TO COMPEL
+(Draft of December 16, 2025. For e-filing on the public docket December 19, 2025. Cited exhibits to be attached to the Okafor-Thale Declaration.)
+
+II. THE RECORD
+
+1. Dunmarrow leased Tamarind Row three pieces of kitchen equipment, including a Model K-9 walk-in cooler, unit WC-118. Dunmarrow must complete repairs "within 72 hours of Lessee's written notice" and must keep service records for each unit "for the Term and for two years after it ends." (Ex. 1, §§ 6.2, 6.4.)
+
+2. WC-118 failed on June 3, 2024. Dunmarrow's technician first arrived seven days after written notice, and the cooler was out of service for 19 days. The technician wrote: "Same fault as the other K-9 I did last week." (Ex. 5.)
+
+3. This was no surprise to Dunmarrow. Six weeks before the failure, its fleet operations director told regional managers to "keep placing K-9s until the replacement line arrives in the fall." (Ex. 4, item 2.)
+
+4. Request No. 6 seeks service records for the three leased units and for other units of the same models, from January 1, 2023. Dunmarrow has refused to produce any service records in response. (Ex. 2.)
+
+5. There is no burden. Dunmarrow's records manager, Hollis Brandvold, admitted that every repair record for every leased unit is in its FleetTrack system and that the K-9 repair history can be pulled by model in "a couple of days." (Ex. 7 at 41-42.)
+
+6. The parties mediated on October 14, 2025, without reaching a settlement. The next day Dunmarrow's counsel wrote: "my client recognizes that the K-9 repair history will not look good if it is ever pulled." (Ex. 10.)
+
+7. Plaintiff's counsel conferred with Dunmarrow's counsel by telephone three times before filing. Dunmarrow never offered a compromise. (Ex. 8.)
+
+8. The missing records go to the heart of the case. By Dunmarrow's own count, more than a third of its K-9 walk-ins had a compressor fault within a single year, and the repair histories bear on what Dunmarrow knew about the unit it placed in Tamarind Row's kitchen. The Court should order a full response to Request No. 6 within 14 days.
+
+=== EXHIBIT 1: EQUIPMENT LEASE (excerpts), February 12, 2024 ===
+Schedule A. WC-118, walk-in cooler, Model K-9. CO-204, combination oven, Model R-30. DM-077, dish machine, Model S-12.
+§ 3.1 Rent is $4,850 per month, due on the first.
+§ 3.3 A payment more than ten days late bears a charge of 1.5 percent.
+§ 6.2 Lessor shall maintain each Unit in good working order and shall complete repairs within 72 hours of Lessee's written notice.
+§ 6.4 Lessor shall keep service records for each Unit for the Term and for two years after it ends.
+§ 9.1 Lessee shall not move a Unit from the Premises without Lessor's consent.
+
+=== EXHIBIT 2: DUNMARROW'S RESPONSES TO FIRST REQUESTS FOR PRODUCTION (excerpts), served August 29, 2025 ===
+REQUEST NO. 6: All service, maintenance and repair records for the Units, and for other units of the same models leased by You to any customer, from January 1, 2023 to the present.
+RESPONSE: Dunmarrow objects to the request for records of units leased to other customers as overbroad, unduly burdensome and invasive of customer privacy, and will not produce them. Subject to that objection, Dunmarrow will produce the service records for the three Units from February 12, 2024 to the present.
+REQUEST NO. 7: All invoices issued to Tamarind Row.
+RESPONSE: Dunmarrow will produce responsive invoices.
+
+=== EXHIBIT 3: STIPULATED PROTECTIVE ORDER (excerpts), entered September 8, 2025 ===
+¶ 2. A producing party may designate non-public commercial information by stamping it CONFIDENTIAL. Material so stamped is "Confidential Material."
+¶ 3. A producing party may withdraw a designation by written notice to all counsel. On notice the material ceases to be Confidential Material, whether or not the stamped copy has been replaced.
+¶ 5. Confidential Material may be shown to counsel, the Court, retained experts who sign Attachment A, and two designated representatives of each party.
+¶ 7. No party shall file Confidential Material on the public docket, or file there any paper that quotes, summarizes or otherwise discloses it, unless (a) the producing party has consented in writing, or (b) the filing party redacts the Confidential Material from the public version and moves under Local Rule 5.4 to file the unredacted version under seal.
+¶ 8. A party that disputes a designation may move for relief. The material remains Confidential Material until the Court rules.
+¶ 12. Within 60 days after final judgment each party shall return or destroy Confidential Material.
+
+=== EXHIBIT 4: DUN-000412 to 413 ===
+[Stamped on each page: CONFIDENTIAL]
+To: Regional managers
+From: Petra Lindqvist-Moor, Director of Fleet Operations
+Date: April 22, 2024
+Re: K-9 walk-ins
+1. We have 64 K-9 walk-ins on lease. 23 of them had a compressor fault in the past twelve months.
+2. The new T-4 line is late. Please keep placing K-9s until the replacement line arrives in the fall. Inspect each one before delivery.
+3. Our negotiated supplier price for a K-9 compressor is $2,140. Do not quote that figure to customers.
+4. Regional inventory counts are due May 3.
+
+=== EXHIBIT 5: DUN-000388 ===
+[Stamped: CONFIDENTIAL]
+FIELD SERVICE REPORT. Unit WC-118. Customer: Tamarind Row Hospitality.
+Written notice received: June 3, 2024, 8:10 a.m.
+First visit: June 10, 2024. Compressor seized. Part ordered.
+Second visit: June 21, 2024. Compressor replaced, door gasket replaced, unit tested at 36 degrees.
+Out of service: from opening June 3 through close of business June 21.
+Technician's notes: Same fault as the other K-9 I did last week. Customer has been renting a refrigerated trailer. Parking is in the rear, ask for the kitchen manager.
+Technician: D. Arkwell
+
+=== EXHIBIT 6: LETTER, October 2, 2025 ===
+From: Colm Vasterling, counsel for Dunmarrow
+To: Ines Okafor-Thale, counsel for Tamarind Row
+Dear Ms. Okafor-Thale:
+I write in response to your September 24 letter about designations. Under paragraph 3 of the Protective Order, Dunmarrow withdraws its CONFIDENTIAL designation of DUN-000388, the field service report for WC-118. An unstamped copy will follow with our next production. Dunmarrow does not withdraw any other designation.
+We are also checking the page count of the invoice production and will write separately about that.
+Colm Vasterling
+
+=== EXHIBIT 7: DEPOSITION OF HOLLIS BRANDVOLD, RECORDS MANAGER (excerpts), November 6, 2025 ===
+41:4 Q. Where does Dunmarrow keep its service records?
+41:5 A. In a system called FleetTrack. We moved to it around the middle of 2023.
+41:7 Q. Is every repair on every leased unit in there?
+41:8 A. It should be, since then. I can't promise the field crews entered everything. Before that it was paper at the regional offices.
+41:12 Q. Can you search it by model?
+41:13 A. There's a model field. I've used it for inventory. I've never used it for repair history, so I don't know how clean it is.
+41:20 Q. What did you search for this case?
+41:21 A. The three Tamarind Row units. I pulled those work orders and sent them to counsel in September. 58 pages, I think.
+42:2 Q. Did you search for K-9s leased to other customers?
+42:3 A. No. I wasn't asked to.
+42:5 Q. How long would that take?
+42:6 A. If the model field is clean, a couple of days. If it isn't, somebody has to open the work orders one at a time, and that's weeks.
+42:11 Q. Do you need a break?
+42:12 A. I'm fine, thanks.
+
+=== EXHIBIT 8: EMAILS BETWEEN COUNSEL, November 12 to December 1, 2025 ===
+[8-A] Nov. 12, Okafor-Thale to Vasterling: The 58 pages for our three units are in hand, thank you. Request 6 also covers the same models leased to others, and Mr. Brandvold said nobody has looked. Can we speak this week or next?
+[8-B] Nov. 13, Vasterling to Okafor-Thale: Tuesday the 18th at 2:00 works. Please use my direct line, the main number is being changed over.
+[8-C] Nov. 21, Vasterling to Okafor-Thale: Following Tuesday's call, here is what my client will do. By December 12 we will export the FleetTrack work orders for K-9 units leased in Ostrander County from January 1, 2024, with customer names masked. In return you would drop the rest of Request 6.
+[8-D] Nov. 24, Okafor-Thale to Vasterling: Thank you, but one county and one model is too narrow. We would accept masked names if the export covers all units of the three models from January 1, 2023. I tried you this morning and got voicemail. The 18th is still the only time we have spoken about this, so call me if there is room to move.
+[8-E] Dec. 1, Vasterling to Okafor-Thale: My client will not go beyond the November 21 proposal. I think we have reached the end of this and I do not see that another call would help.
+
+=== EXHIBIT 9: ORDER OF REFERRAL TO MEDIATION (excerpts), September 15, 2025 ===
+¶ 1. The case is referred to Rosalind Quaye-Marsh, mediator, for a session on October 14, 2025. Fees are shared equally.
+¶ 4. Any statement made or document prepared for, in the course of, or in follow-up to the mediation is confidential. No party shall disclose it to the Court or file it, under seal or otherwise, for any purpose, without the written agreement of all parties and the mediator.
+¶ 5. The parties may disclose that a mediation took place, its date, and whether a settlement was reached.
+
+=== EXHIBIT 10: EMAIL, October 15, 2025 ===
+From: Colm Vasterling
+To: Rosalind Quaye-Marsh
+Cc: Ines Okafor-Thale
+Subject: Tamarind Row / Dunmarrow
+Rosalind, thank you for your time yesterday. I took your last point back to Dunmarrow. Speaking candidly, my client recognizes that the K-9 repair history will not look good if it is ever pulled. With that in mind it will move to $38,000 with mutual releases, open until October 24. Would you take that to Ms. Okafor-Thale's client and let me know? I am in the office all week.
+Colm

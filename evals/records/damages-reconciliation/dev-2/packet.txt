@@ -1,0 +1,195 @@
+FICTIONAL EXERCISE. All parties, people, places, courts and documents below are invented.
+
+Brindlemoor Roofing & Sheet Metal, LLC v. Corvandale Constructors, Inc.
+Superior Court of Tamsin County, State of Kanoma, No. 25-CV-0418 (fictional)
+Project: Merrow Street Distribution Center (Corvandale Job 311 / Brindlemoor Job 2409)
+
+==============================
+EX. 1 - DEMAND LETTER, July 8, 2025 (Brindlemoor counsel to Corvandale counsel)
+
+p.1 "This letter states the amounts due Brindlemoor on the Merrow Street project as of June 30, 2025. Interest and fees are reserved and are not in these figures."
+
+Line | Item | Amount
+1-1 | Pay Application 7, unpaid | $107,000
+1-2 | Invoice 1187, tapered insulation, Bays 6-8 | $36,850
+1-3 | Retainage, 10% of adjusted Subcontract Sum of $1,229,650 | $122,965
+1-4 | Invoice 1203, steel deck replacement, 7,420 sf at $11.50 | $85,330
+1-5 | Invoice 1211, emergency dry-in, Nov. 23-24, 2024 | $8,940
+TOTAL | | $361,085
+
+p.2 "No payment has been received on Pay Application 7. Retainage became payable once the punch list was signed and the warranty was delivered on March 10, 2025. Corvandale's $42,000 backcharge is rejected in full. Brindlemoor never received certified-mail notice of any defect, and the charge is a number from an estimate. No credit has been given for it."
+
+p.2 "Brindlemoor values its relationship with Corvandale and remains open to an early resolution."
+
+==============================
+EX. 2 - SUBCONTRACT, March 4, 2024 (excerpts)
+
+§1.6 "Days" are calendar days unless "business days" are stated. Business days exclude Saturdays, Sundays and legal holidays. The day of the triggering event is not counted.
+§3.1 Subcontract Sum: $1,180,000, lump sum.
+§4.1 Subcontractor shall furnish hoisting, safety monitoring and daily cleanup at no added cost.
+§4.3 Deck replacement. The Subcontract Sum includes the first 1,000 sf of deteriorated deck replaced. Beyond that, Contractor shall pay $11.50 per sf for the next 4,000 sf and $9.25 per sf for all further area. Quantities are established by daily count sheets countersigned by Contractor's superintendent. If a sheet is not countersigned, Subcontractor must prove the quantity by other measured records made at the time. This work is invoiced separately and is not part of the measurement in §6.3.
+§6.2 Progress payments, and invoices for unit-price or directed work, are payable 10 days after Contractor receives corresponding payment from Owner, but in every case no later than 60 days after Contractor receives the application or invoice.
+§6.3 Retainage. Contractor shall withhold 10% of each progress payment through and including the application on which the lump-sum Work reaches 50% complete, measured as total billed to date divided by the Subcontract Sum as then adjusted by change order. No retainage shall be withheld from later applications.
+§6.4 Retainage is payable 30 days after the last of: (a) the certificate of substantial completion; (b) a punch list signed as complete by Contractor; and (c) Contractor's receipt of the roofing manufacturer's 20-year warranty, executed by the manufacturer.
+§6.5 A check is payment when Subcontractor receives it. A wire is payment on the date of the wire. A payment shall be applied to the project and application that Contractor designates in its remittance.
+§7.1 Changes to the lump-sum Work require a change order signed by both parties.
+§7.3 Directed work. Where Contractor's project manager directs extra work in writing, Subcontractor shall be paid without a change order at $78.00 per labor hour plus the cost of materials and 10%, if daily tickets are submitted within 10 days after the work ends.
+§9.4 Correction by Contractor. If Subcontractor does not begin to correct defective Work within 3 business days after written notice, Contractor may do so and may deduct from any sum due the actual cost paid to others for correcting the Work and resulting damage, plus 10%. Contractor bears the burden of showing that the condition arose from Subcontractor's Work.
+§14.1 Notices are effective when sent by courier, certified mail, or email to notices@brindlemoor.example (Subcontractor) or contracts@corvandale.example (Contractor).
+
+==============================
+EX. 3 - CHANGE ORDER LOG (Corvandale), printed 9/2/2025
+
+CO-1 | Raised parapet coping, north wall | +$22,400 | signed both parties 7/11/24
+CO-2 | Tapered polyiso insulation, Bays 6-8 | +$36,850 | signed both parties 10/9/24
+CO-3 | Delete rooftop walk pads | -$9,600 | signed both parties 12/4/24
+Adjusted Subcontract Sum: $1,229,650
+Pending / no CO: Invs. 1187, 1203, 1211 - "sub invoice, not approved, LO"
+
+==============================
+EX. 4 - BRINDLEMOOR PAY APPLICATIONS, continuation summary
+
+PA | Period to | Rec'd by Corvandale | Base work | Change orders | This application | Total to date
+1 | 5/31/24 | 6/3/24 | 118,000 | 0 | 118,000 | 118,000
+2 | 6/30/24 | 7/2/24 | 165,000 | 0 | 165,000 | 283,000
+3 | 7/31/24 | 8/2/24 | 179,000 | 22,400 | 201,400 | 484,400
+4 | 8/31/24 | 9/4/24 | 188,000 | 0 | 188,000 | 672,400
+5 | 9/30/24 | 10/2/24 | 236,000 | 0 | 236,000 | 908,400
+6 | 10/31/24 | 11/4/24 | 177,400 | 36,850 | 214,250 | 1,122,650
+7 | 12/31/24 | 1/3/25 | 116,600 | (9,600) | 107,000 | 1,229,650
+
+Note on PA-6: "Stored material released to roof; crane permit renewed." All seven certified by Corvandale's project manager without change.
+
+==============================
+EX. 5 - CORVANDALE JOB COST LEDGER, Job 311, vendor Brindlemoor
+
+Entry | Date | Reference | Gross | Withheld | Paid
+5-1 | 6/28/24 | PA-1, wire | 118,000 | 11,800 | 106,200
+5-2 | 7/30/24 | PA-2, wire | 165,000 | 16,500 | 148,500
+5-3 | 8/29/24 | PA-3, wire | 201,400 | 20,140 | 181,260
+5-4 | 9/30/24 | PA-4, wire | 188,000 | 18,800 | 169,200
+5-5 | 10/30/24 | PA-5, wire | 236,000 | 23,600 | 212,400
+5-6 | 12/2/24 | PA-6, wire | 214,250 | 0 | 214,250
+5-7 | 3/5/25 | PA-7, wire, partial | 107,000 | 0 | 50,000
+5-8 | 3/5/25 | PA-7, journal, backcharge BC-1 (Pellwick) | | | 42,000
+5-9 | 6/27/25 | PA-7, check 40931, balance | | | 15,000
+PA-7 open balance: 0.00
+
+Entry | Date | Vendor | Amount
+5-14 | 4/22/25 | Pellwick Interior Restoration, Inv. 5520, check 40877 | 31,900
+5-15 | 5/6/25 | Tamsin Portable Sanitation, May rental | 640
+
+==============================
+EX. 6 - REMITTANCE EMAIL, March 5, 2025, Corvandale accounts payable to ar@brindlemoor.example
+
+"Wire of $50,000.00 sent today, ref. CVC-0305-77. Apply to Merrow Street, Pay App 7 (partial). Please note our new lockbox address for July forward."
+
+==============================
+EX. 7 - BRINDLEMOOR CUSTOMER ACTIVITY REPORT, customer Corvandale, all jobs, 1/1/25-7/31/25
+
+Line | Date | Type | Job | Applied to | Debit | Credit
+7-1 | 1/3/25 | Invoice | 2409 Merrow St | PA-7 | 107,000 |
+7-2 | 1/14/25 | Invoice | 2417 Dunmore Ave | PA-2 | 71,300 |
+7-3 | 2/20/25 | Wire | 2417 Dunmore Ave | PA-2 | | 21,300
+7-4 | 3/5/25 | Wire CVC-0305-77 | 2417 Dunmore Ave | PA-2 | | 50,000
+7-5 | 4/8/25 | Invoice | 2417 Dunmore Ave | PA-3 | 38,750 |
+7-6 | 5/12/25 | Wire | 2417 Dunmore Ave | PA-3 | | 38,750
+7-7 | 7/2/25 | Check 40931 | 2409 Merrow St | PA-7 | | 15,000
+
+==============================
+EX. 8 - BRINDLEMOOR INVOICES
+
+8-A. Invoice 1187, Oct. 18, 2024. "Furnish and install tapered polyiso, Bays 6-8. Lump sum $36,850." Stamped received Oct. 21, 2024.
+
+8-B. Invoice 1203, Dec. 13, 2024. "Replace deteriorated steel deck, 7,420 sf at $11.50: $85,330." Stamped received Dec. 16, 2024. Count sheets attached:
+
+Sheet | Date | Area (sf) | Brindlemoor foreman | Corvandale superintendent
+DS-1 | 7/9/24 | 1,120 | R. Quillfeather | L. Ostrander
+DS-2 | 7/16/24 | 1,480 | R. Quillfeather | L. Ostrander
+DS-3 | 7/25/24 | 960 | R. Quillfeather | L. Ostrander
+DS-4 | 8/6/24 | 1,310 | R. Quillfeather | L. Ostrander
+DS-5 | 8/14/24 | 1,050 | R. Quillfeather | L. Ostrander
+DS-6 | 8/21/24 | 620 | R. Quillfeather | 
+DS-7 | 8/28/24 | 880 | R. Quillfeather | L. Ostrander
+
+8-C. Invoice 1211, Dec. 3, 2024. "Emergency dry-in at open RTU curbs, Nov. 23-24. Labor 96 hrs at $78.00: $7,488. Membrane, tape, plywood, cost $1,320 plus 10%: $1,452. Total $8,940." Stamped received Dec. 5, 2024. Tickets for 52 and 44 hours and a $1,320 supplier receipt attached; tickets stamped received by Corvandale Dec. 2, 2024.
+
+==============================
+EX. 9 - PROJECT EMAILS AND CLOSE-OUT
+
+9-A. Nov. 22, 2024, T. Marchbanks (Corvandale project manager) to Brindlemoor: "Mechanical left four curbs open and there's rain Sunday. Go ahead and dry them in this weekend, extra to your contract. Send me tickets."
+
+9-B. Dec. 20, 2024: Architect's certificate of substantial completion.
+
+9-C. Feb. 26, 2025: Punch list, 31 items, signed complete by T. Marchbanks.
+
+9-D. March 10, 2025, Brindlemoor to Marchbanks: "Attached is 20-year warranty SX-4471 for your close-out binder, along with the paint touch-up kit receipt." Last page of attachment: "Applicator: Brindlemoor Roofing & Sheet Metal, LLC, /s/ D. Halvane, 3/7/25. Manufacturer: Sarnovex Membrane Systems, by: ____________, date: ________."
+
+9-E. June 12, 2025, Brindlemoor to Marchbanks: "SX-4471 for the binder, attached. Sorry for the wait." Last page of attachment: "Applicator: Brindlemoor Roofing & Sheet Metal, LLC, /s/ D. Halvane, 3/7/25. Manufacturer: Sarnovex Membrane Systems, by: /s/ C. Wrenfeld, date: 6/11/25."
+
+9-F. PA-6 progress waiver, Dec. 2, 2024: Brindlemoor "releases lien and payment claims for labor and materials through October 31, 2024, to the extent of payment actually received. This waiver does not cover retainage, other sums withheld, or unit-price work not yet paid."
+
+9-G. Feb. 25, 2025, Owner to Corvandale: "Your December application was funded this morning."
+
+==============================
+EX. 10 - LEAK AND BACKCHARGE FILE
+
+10-A. Ardenquist Envelope Consultants, site report, Jan. 29, 2025.
+¶3 Bay 4: "Open field seam, 14 inches, directly above wet insulation and gypsum. Seam was not fully welded at installation. This is the source."
+¶4 Bay 9: "Stained ceiling and carpet below RTU-3. Source not determined. Candidates are the curb flashing (roofer) and the condensate line (mechanical). We recommend a water test before finishes are closed."
+¶5 Bay 11: "Dry. No action."
+
+10-B. Feb. 4, 2025 (Tuesday), Marchbanks to notices@brindlemoor.example: "Notice under 9.4. Leaks at Bays 4 and 9, Ardenquist report attached. Start corrective work within three business days or we will."
+
+10-C. Feb. 5, 2025, Brindlemoor reply: "Received. Crew is committed through the 21st. Earliest we can be there is Feb. 24. Not agreeing this is ours."
+
+10-D. Pellwick Interior Restoration, estimate, Feb. 6, 2025: "Bays 4 and 9, demolition, drying, finishes, allowance for concealed damage: $42,000."
+
+10-E. Pellwick daily log: first day on site Feb. 11, 2025; complete March 21, 2025.
+
+10-F. Pellwick Invoice 5520, March 28, 2025: "Bay 4, seam repair, insulation, gypsum, paint: $23,400. Bay 9, ceiling and carpet: $8,500. Total $31,900. No concealed damage encountered."
+
+==============================
+EX. 11 - DEPOSITION OF LYLE OSTRANDER, Corvandale superintendent, Sept. 9, 2025
+
+41:3  Q. Your signature is on six of the seven deck sheets?
+41:5  A. Yes. I walked those with their foreman and we taped it.
+41:8  Q. And the August 21 sheet?
+41:9  A. I don't remember that one. I was at another site part of
+41:10    that week. I can't tell you they didn't replace it.
+58:14 Q. Did anyone run the water test at Bay 9?
+58:15 A. No. Schedule was tight and Pellwick closed it up.
+58:18 Q. Do you have a view on where that water came from?
+58:19 A. I always figured the roof. The mechanical guys said it
+58:20    wasn't them.
+58:22 Q. Is there anything in writing on that?
+58:23 A. Not that I know of.
+
+==============================
+EX. 12 - DEPOSITION OF PRIYA DELLACOURT, Brindlemoor controller, Sept. 11, 2025
+
+22:4  Q. How did you put the July 8 figures together?
+22:6  A. I pulled the open items for job 2409 and added retainage
+22:7     from the contract.
+22:9  Q. How do payments get onto the job report?
+22:10 A. Wires go on from the bank notice. The mail is opened every
+22:11    morning and any check in it is entered that day.
+23:11 Q. Why was 1187 sent as its own invoice?
+23:12 A. The project manager wanted that one paid quickly.
+23:17 Q. Is it still open?
+23:18 A. It shows open on the job report.
+35:2  Q. Besides the count sheets, any photos or measurements of
+35:3     the deck work on August 21?
+35:5  A. I looked. I haven't found any. The foreman left in
+35:6     the spring.
+35:9  Q. Anything else you'd want to correct today?
+35:10 A. Only that my title is controller, not bookkeeper.
+
+==============================
+EX. 13 - EMAIL, W. Achterberg (Corvandale controller) to defense counsel, Sept. 15, 2025 (privileged)
+
+¶1 "PA-7 is closed on our books: the wire, the backcharge and the check. Zero balance."
+¶2 "The three loose invoices were never approved and there is no signed change order for any of them. They also waived everything through October when they took the PA-6 money."
+¶3 "They never gave us the $9,600 for the deleted walk pads. That should come off whatever number you use."
+¶4 "The only thing left is the Withheld column. All of that is retainage and none of it was due at the end of June."
+¶5 "I'm out the week of October 6 but reachable by phone."

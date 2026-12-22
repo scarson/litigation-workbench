@@ -1,0 +1,207 @@
+CORVANE BEVERAGE CO. / TESSALY GLASSWORKS, INC.
+File for response to shortfall invoice
+FICTIONAL EXERCISE. Every party, person, place, court, reporter and document here is invented.
+
+INDEX (prepared by paralegal from client's file, April 3, 2025)
+Ex. 1  Draft paragraph for response letter (O. Fennimoor)
+Ex. 2  Supply Agreement, excerpts
+Ex. 3  Arkwell email, March 14, 2023
+Ex. 4  Valcourt letter, April 6, 2023
+Ex. 5  Corvane order and shipment log, extract
+Ex. 6  Marrish letter, November 18, 2024
+Ex. 7  Discussion protocol, January 27, 2025
+Ex. 8  Call notes, February 12, 2025
+Ex. 9  Tessaly invoice and cover letter, March 3, 2025
+Ex. 10 Marrish email to counsel, April 2, 2025
+Ex. 11 Merrow authorities, extracts
+Paragraph and line numbers in brackets were added for reference.
+
+----------------------------------------------------------------
+EX. 1 - DRAFT PARAGRAPH (counsel's draft of April 3, 2025)
+
+[1] Tessaly has waived the Annual Minimum. [2] In each of the three Contract Years completed to date, Corvane bought fewer than 2,400,000 bottles, and Tessaly raised no shortfall claim until its letter of March 3, 2025. [3] That is a settled course of conduct. [4] It was also deliberate: on March 14, 2023, Delphine Arkwell, who manages the Corvane account for Tessaly, wrote that "we're not going to hold you to the minimum while the furnace is down," and Tessaly's COO followed up in writing on April 6, 2023. [5] As recently as February 12, 2025, Tessaly's CFO confirmed that "the minimum is off the table." [6] Section 4.2 is therefore no longer in force, no Shortfall Payment is due for any Contract Year, past or future, and Corvane rejects the invoice for $151,250 in full.
+
+----------------------------------------------------------------
+EX. 2 - SUPPLY AGREEMENT dated January 10, 2022 (excerpts)
+Tessaly Glassworks, Inc. ("Supplier") and Corvane Beverage Co. ("Buyer")
+
+1.3 "Contract Year" means each twelve months beginning February 1. Contract Year 1 begins February 1, 2022. The Term ends January 31, 2027.
+
+3.2 Buyer shall buy its requirements of 750 ml flint bottles from Supplier, except that Buyer may buy from others during any period for which Supplier has given notice that a furnace serving Buyer is out of service.
+
+3.4 A purchase order conforms if it allows at least 30 days between the order date and the requested ship date and is for full pallets.
+
+3.7 Pallets remain Supplier's property. Buyer shall return them in reasonable condition; unreturned pallets are charged at $14 each.
+
+4.2 Buyer shall make Qualifying Purchases of at least 2,400,000 bottles in each Contract Year (the "Annual Minimum"). "Qualifying Purchases" means bottles shipped to Buyer in the Contract Year plus any credit under Section 4.5.
+
+4.3 No Shortfall Payment is due for a Contract Year in which Qualifying Purchases are at least 95% of the Annual Minimum. If they are less than 95%, Buyer shall pay $0.11 for each bottle by which Qualifying Purchases fall below the full Annual Minimum (the "Shortfall Payment").
+
+4.4 Supplier shall endeavor to invoice any Shortfall Payment within 60 days after the Contract Year ends. Later invoicing does not release the Shortfall Payment.
+
+4.5 If Supplier rejects a conforming purchase order, or fails to ship it within 45 days after the requested ship date, the unshipped quantity is credited to Qualifying Purchases for the Contract Year of the requested ship date, less any part of it that Buyer re-orders and Supplier ships in that Contract Year. Buyer shall identify any credit it relies on in its notice under Section 6.3. A credit not so identified is lost.
+
+5.1 The price per bottle is $0.412 (the "Tier A Price"). Supplier's list price, currently $0.468 (the "List Price"), applies where this Agreement says so.
+
+5.2 The Tier A Price is given in exchange for the Annual Minimum. If the Annual Minimum ceases to apply for the balance of the Term, whether by agreement, waiver or otherwise, the List Price applies to all purchases from the date it ceases to apply.
+
+5.6 Supplier may pass through a cullet surcharge on 30 days' notice, capped at 2% per Contract Year.
+
+6.3 Buyer may dispute an invoice by written notice given within 30 days after it receives the invoice, stating the amount disputed and the grounds. An amount not disputed in that time is payable.
+
+14.4 (a) An amendment requires a writing signed by both parties. (b) A waiver is effective only if it is in writing and signed by an officer of the waiving party at the level of vice president or above, and only for the period stated in it. (c) No failure or delay in enforcing a term is a waiver.
+
+14.6 Electronic signatures have the same effect as ink signatures.
+
+15.1 Invoices, and notices under Section 6.3, go to the other party's General Counsel by courier and are received on actual delivery.
+
+16.1 Merrow law governs.
+
+----------------------------------------------------------------
+EX. 3 - EMAIL
+From: Delphine Arkwell, Key Account Manager, Tessaly
+To: Tobin Marrish, VP Supply, Corvane
+Date: March 14, 2023, 4:52 p.m.
+Subject: Furnace 2 / your spring schedule
+
+[1] Tobin, thanks for the call and for being decent about this. As I said, Furnace 2 comes down on Monday for the rebuild and we will be short on flint for most of the year.
+
+[2] You asked about volume. Obviously we're not going to hold you to the minimum while the furnace is down. Nobody here thinks that would be fair.
+
+[3] On the April schedule, I can protect the first two trucks. After that it is week to week. The embossed bottle is unaffected because it runs on Furnace 1. Can you send me the revised label dimensions? The drawing I have is from last summer.
+
+[4] Also, we're missing about 300 pallets from the Eastgate warehouse. Could someone look? And for your long-range plan, please go back to the full 2.4 million from February 1, whatever stage the ramp-up has reached. Piers will write to you formally.
+
+Delphine
+
+----------------------------------------------------------------
+EX. 4 - LETTER ON TESSALY LETTERHEAD
+April 6, 2023
+To: Tobin Marrish, Corvane Beverage Co.
+Re: Furnace 2 rebuild
+
+[1] This letter is notice that Furnace 2, which serves Corvane, is out of service from March 20, 2023. We expect it back in service on or about December 15, 2023 and will confirm the date.
+
+[2] In view of the outage, Tessaly waives the Annual Minimum for Contract Year 2 (February 1, 2023 to January 31, 2024), subject to the enclosed Rebuild Terms.
+
+[3] The Annual Minimum applies in full for Contract Year 3 and after. Pricing is unchanged.
+
+[4] Our customer service desk will contact your planners each Thursday with the following week's availability. We appreciate Corvane's patience.
+
+/s/ Piers Valcourt (signed electronically)
+Chief Operating Officer
+Encl.
+
+----------------------------------------------------------------
+EX. 5 - CORVANE ORDER AND SHIPMENT LOG (extract, 750 ml flint)
+Kept by Corvane Supply Planning. Printed April 1, 2025.
+
+A. Bottles shipped by Tessaly, by Contract Year quarter
+Entry  Contract Year     Feb-Apr   May-Jul   Aug-Oct   Nov-Jan      Total
+A-1    CY1 (2022-23)     585,000   610,000   560,000   555,000   2,310,000
+A-2    CY2 (2023-24)     290,000   310,000   420,000   500,000   1,520,000
+A-3    CY3 (2024-25)     330,000   505,000   560,000   510,000   1,905,000
+
+B. Notes and exceptions (shipped quantities below are already in Part A)
+B-1  08/02/22. Two pallets, PO 2711, wrong finish. Replaced 08/19/22.
+B-2  06/05/23 to 11/20/23. Cover purchases from Quillmoor Glass, 610,000 bottles.
+B-3  PO 2903, ordered 06/12/23, 120,000, requested ship 07/24/23. Rejected by Tessaly 06/14/23, F2 down.
+B-4  12/15/23. Tessaly notice: F2 back in service, ramping.
+B-5  PO 3117, ordered 03/11/24, 210,000, requested ship 04/15/24. Rejected by Tessaly 03/14/24, "F2 at reduced pull, cannot schedule."
+B-6  PO 3126, ordered 04/02/24, 230,000, requested ship 05/13/24. Rejected by Tessaly 04/05/24, same reason.
+B-7  PO 3140, ordered 05/20/24, 50,000, requested ship 06/24/24. Re-order of part of 3126. Shipped 06/28/24.
+B-8  PO 3152, ordered 07/08/24, 40,000, requested ship 08/05/24. Rejected by Tessaly 07/10/24, "no F2 slot."
+B-9  PO 3171, ordered 08/19/24, 75,000. Cancelled by Corvane 08/27/24, label change.
+B-10 PO 3188, ordered 10/07/24, 160,000, requested ship 11/11/24. Shipped 12/09/24.
+B-11 01/14/25. Cullet surcharge notice, 1.4%, effective 02/14/25.
+All POs above were for full pallets.
+
+----------------------------------------------------------------
+EX. 6 - LETTER, CORVANE TO TESSALY
+November 18, 2024
+To: Delphine Arkwell
+From: Tobin Marrish, VP Supply
+
+[1] Delphine, three items before the holidays.
+
+[2] First, the December shutdown. Please confirm the last loading date at your end is December 20. Our Eastgate crew is on half shifts from the 23rd.
+
+[3] Second, volume. We know the 2.4 million applies again this year, and we are planning on that basis. On shipments we will finish under it. The spring did not help either of us. I would like to sit down in January and look at the numbers together.
+
+[4] Third, the pallet count. We found 212 of the 300 and they are ready for collection.
+
+Tobin
+
+----------------------------------------------------------------
+EX. 7 - DISCUSSION PROTOCOL
+January 27, 2025
+Signed: Ingrid Vossmark, CFO, Tessaly; Tobin Marrish, VP Supply, Corvane
+
+[1] The parties plan to talk between January 28 and March 31, 2025 about extending the Term, future volumes, and any shortfall for past Contract Years.
+
+[2] Those talks are compromise discussions. Neither party will quote, cite or rely on anything said in them, in correspondence or in any proceeding, to prove or disprove a right or obligation under the Agreement.
+
+[3] Invoices, notices under the Agreement, and business records that exist apart from the talks are not affected.
+
+[4] Each party will bring no more than three people to any meeting.
+
+----------------------------------------------------------------
+EX. 8 - CALL NOTES (typed by Corvane planning analyst)
+2/12/25, 10:00-10:40. On: Vossmark, Arkwell (Tessaly); Marrish, me (Corvane)
+
+1   IV: likes the relationship, wants volume certainty through 2029.
+2   TM: price has to hold. Asked about freight from the north plant.
+3   DA: freight study due in March.
+4   TM asked where they are on the minimum.
+5   IV: "Look, the minimum is off the table if we get two more years on the
+6   term. Otherwise I have to bill what I have to bill."
+7   TM: not agreeing to a number. "Hypothetically, if we owed something for
+8   last year it's what, fifty-some thousand? That's not worth a fight."
+9   IV: will send a term sheet. (Not received as of 3/28.)
+10  Next call TBD. DA out the week of the 24th.
+
+----------------------------------------------------------------
+EX. 9 - TESSALY INVOICE AND COVER LETTER
+March 3, 2025. By courier to General Counsel, Corvane.
+Corvane mailroom stamp: RECEIVED MARCH 10, 2025
+
+Invoice SF-0117
+  Contract Year 2   2,400,000 - 1,520,000 = 880,000 x $0.11      $96,800
+  Contract Year 3   2,400,000 - 1,905,000 = 495,000 x $0.11      $54,450
+  Total due                                                     $151,250
+
+[1] Please find our invoice for Shortfall Payments under Section 4.3.
+
+[2] For Contract Year 2, the April 6, 2023 accommodation was given on terms, and Corvane did not keep to them. We note that Corvane found 610,000 bottles elsewhere in the same year.
+
+[3] For Contract Year 3, no accommodation was given or requested. Your Mr. Marrish wrote on November 18 that the minimum applied.
+
+[4] The pallet account will be invoiced separately.
+
+Ingrid Vossmark, Chief Financial Officer
+
+----------------------------------------------------------------
+EX. 10 - EMAIL
+From: Tobin Marrish
+To: Orla Fennimoor (outside counsel)
+Date: April 2, 2025, 7:18 a.m.
+
+[1] Orla, the invoice is attached again in case the first scan was unreadable. I'd like all $151,250 withdrawn. We haven't budgeted for any of it.
+
+[2] We are not looking for an exit. Our two biggest retail programs are priced on 41.2 cents a bottle through January 2027, and nobody else can make the embossed bottle on our schedule. Please keep the tone civil.
+
+[3] I pulled what I had from my own folder. Delphine's email is the best thing in there, I think. The analyst's notes from February are good too.
+
+[4] I'm traveling Thursday and Friday but have my phone.
+
+----------------------------------------------------------------
+EX. 11 - MERROW AUTHORITIES (extracts from research file)
+
+A. Dunmere Packaging Co. v. Astlow Foods, Inc., 41 Fict. 3d 212, 218 (Merrow 2011):
+"Waiver is the intentional relinquishment of a known right, and the party asserting it carries the burden. A party may waive performance for one period and insist on it for the next. Accepting less than was due once does not rewrite the contract for the future."
+
+B. Kessock Mills, Inc. v. Varnley Dairy Co., 58 Fict. 3d 77, 83-84 (Merrow App. 2016):
+"A no-waiver clause may itself be waived by conduct, but only by clear and repeated conduct that cannot be squared with an intent to enforce. [...] Where the contract says who may waive, the other side cannot reasonably rely on the word of an employee below that rank."
+
+C. In re Tolliver Barge Lease, 63 Fict. 3d 401, 409 (Merrow App. 2018):
+"A condition attached to a waiver is part of the waiver. The party relying on the waiver must show that the condition was met or excused."

@@ -1,0 +1,184 @@
+BRINDLECOURT EVENT WORKS LLC / HARROWMERE EXPO GROUP, INC.
+Client document packet, assembled December 9, 2025
+Intended forum: United States District Court for the Northern District of Calloway (not yet filed)
+
+This packet is a fictional exercise. All parties, people, places, events and courts are invented.
+
+People
+Brindlecourt: Jessamy Thorne (owner); Marek Dunleavy (controller); Priya Oskarsson (crew chief).
+Harrowmere: Corwin Haldane (CFO); Odile Varnhem (VP Operations); Tobin Lasker (floor manager).
+
+
+EXHIBIT A - DEMAND LETTER, December 5, 2025
+Thorne to Harrowmere Expo Group, Inc., attention Corwin Haldane. By courier and email.
+
+A-1. Brindlecourt produced two shows for Harrowmere this year, the Pellworth Gift & Craft Fair in April and the Tillbrook Kitchen & Bath Expo in September. Both opened on time.
+
+A-2. The following is due:
+
+  Invoice     Show        Principal      Late charge    Total
+  INV-2214    Pellworth   $62,400.00     $5,616.00      $68,016.00
+  INV-2231    Tillbrook   $88,500.00     $1,327.50      $89,827.50
+  INV-2238    Tillbrook   $14,750.00     $221.25        $14,971.25
+  Total                   $165,650.00    $7,164.75      $172,814.75
+
+A-3. Late charges are figured at 1.5% per month for each full month past due: six months on INV-2214 and one month on each Tillbrook invoice.
+
+A-4. Harrowmere has never seriously contested that this money is owed. Mr. Haldane wrote on June 3 that INV-2214 was correct, and on November 19 he put Harrowmere's own figure at $95,000. He also recognized that the overnight crew cost belongs with Harrowmere.
+
+A-5. Unless we receive $172,814.75 by December 19 we will refer the matter to counsel. Please also return the eleven cable ramps left in the Tillbrook Hall cage.
+
+
+EXHIBIT B - MASTER SERVICES AGREEMENT, January 13, 2025 (excerpts)
+Signed by Thorne and Varnhem.
+
+B-2.1. Services and prices are set out in Statements of Work. A Statement of Work prevails over this Agreement on price only.
+
+B-4.1. Invoices are payable within 30 days of the invoice date.
+
+B-4.3. Overdue amounts bear a late charge of 1% per month, simple, for each full month past the due date, calculated on the balance outstanding at the end of that month. Months run from the due date. No late charge accrues on any portion of an invoice disputed in good faith under 4.4 while the dispute is open.
+
+B-4.4. If Client disputes part of an invoice it shall, before the due date, give written notice of the amount disputed and the reason, and shall pay the remainder when due.
+
+B-6.2. No change to the scope or price of a Statement of Work is binding unless set out in a written change order signed, before the work is done, by the authorized representative of each party named in the Statement of Work.
+
+B-6.3. On-site personnel have no authority to approve changes.
+
+B-9.1. Contractor shall carry general liability insurance of not less than $2,000,000 per occurrence and shall supply a certificate on request.
+
+B-12.2. No waiver is effective unless in writing and signed by the waiving party.
+
+
+EXHIBIT C - STATEMENTS OF WORK (excerpts)
+
+SOW 1, Pellworth Gift & Craft Fair, April 8-10, 2025 (signed by Thorne and Varnhem)
+C-1. Fixed fee $108,000: deposit $48,000, balance $60,000 invoiced after the show.
+C-2. Venue drayage is passed through at cost against the venue's receipt, up to $3,000. No change order is needed.
+
+SOW 2, Tillbrook Kitchen & Bath Expo, September 16-18, 2025 (signed by Thorne and Varnhem)
+C-3. Staging and truss package: $31,000.
+C-4. LED video walls: $9,500 per wall supplied. Three walls planned.
+C-5. Audio package: $13,160.
+C-6. Show crew, day and evening calls: $72 per hour, billed on actual hours per crew log. Estimate 200 hours; the estimate is not a cap.
+C-7. Authorized representatives: for Brindlecourt, Jessamy Thorne; for Harrowmere, Odile Varnhem.
+C-8. Load-in from 7:00 a.m. September 14. Crew parking is in Lot D; passes from the show office.
+
+
+EXHIBIT D - INVOICES
+
+D-1. INV-2201, January 27, 2025. Pellworth deposit. $48,000.00.
+
+D-2. INV-2214, April 21, 2025. Due May 21, 2025.
+  Pellworth balance of fixed fee              $60,000.00
+  Drayage pass-through, receipt attached      $2,400.00
+  Total                                       $62,400.00
+  [Attached: Pellworth Pavilion Dock Services receipt 30817, April 7, 2025, $2,400.00, paid by Brindlecourt.]
+
+D-3. INV-2231, September 29, 2025. Due October 29, 2025.
+  Staging and truss package                   $31,000.00
+  LED video walls, 3 at $9,500                $28,500.00
+  Audio package                               $13,160.00
+  Show crew, 220 hours at $72                 $15,840.00
+  Total                                       $88,500.00
+
+D-4. INV-2238, September 29, 2025. Due October 29, 2025.
+  Overnight crew September 15-16, per CO-03,
+  118 hours at $125                           $14,750.00
+
+
+EXHIBIT E - LEDGER EXTRACTS (printed by M. Dunleavy, December 4, 2025)
+
+E-1. Account 1200, Receivables. Customer 4471, Harrowmere Expo Group
+
+  Date       Ref         Debit         Credit        Balance
+  01/27/25   INV-2201    48,000.00                   48,000.00
+  02/14/25   ACH 7719                  48,000.00     0.00
+  04/21/25   INV-2214    62,400.00                   62,400.00
+  09/29/25   INV-2231    88,500.00                   150,900.00
+  09/29/25   INV-2238    14,750.00                   165,650.00
+
+E-2. Customer memo field, 11/20/25 (MD): "Haldane at 95k per 11/19 email. Treat 95k as confirmed, no reserve needed below that."
+
+E-3. Account 2150, Unapplied receipts, all customers
+
+  Date       Ref         Payer                          Credit
+  05/09/25   CHK 10442   Ostrava Lane Weddings          1,850.00
+  06/27/25   ACH 8306    HMX Treasury Services          20,000.00
+  08/12/25   CHK 2217    Fennimore School Foundation    640.00
+  10/03/25   ACH 8851    Quillon Boat Owners Assn.      3,275.00
+
+E-4. No entries clearing any of the four receipts appear in account 2150 through December 4, 2025.
+
+
+EXHIBIT F - REMITTANCE ADVICE, June 27, 2025
+Emailed to ar@brindlecourt.example
+
+F-1. Paying agent: HMX Treasury Services, for Harrowmere Expo Group, Inc.
+F-2. Amount: $20,000.00. ACH trace 8306.
+F-3. Reference: INV-2214, part payment. Balance to follow.
+
+
+EXHIBIT G - TILLBROOK PERFORMANCE RECORDS
+
+G-1. Delivery ticket DT-5512, September 14, 2025, received by T. Lasker
+  Staging decks and truss, per plot           complete
+  Audio racks and speaker arrays              complete
+  LED wall kits                               ordered 3, delivered 2
+  Driver's note: "Kit 3 stayed at shop, processor fault. Will send if fixed."
+
+G-2. Crew log, show crew hours (P. Oskarsson)
+  September 14, load-in                       64
+  September 15, load-in, day                  72
+  September 16, show call                     20
+  September 18, strike                        64
+  Total                                       220
+
+G-3. Crew log, overnight sheet, September 15-16, 9:30 p.m. to 7:00 a.m.: 118 hours, kept separately from G-2. "Aisle floor not released to us until nearly 9 pm. Aisle build finished 6:40 am."
+
+G-4. Close-out sheet, September 18, 2025, signed by T. Lasker and P. Oskarsson
+  Staging and truss: in place, no issues.
+  Audio: in place, no issues. Hum on stage left fixed before doors, day 1.
+  LED walls: two in use, north and south entrances. East entrance dressed with drape.
+  Crew: good. Two lost radios, found.
+
+
+EXHIBIT H - CHANGE ORDER CO-03
+
+H-1. Dated September 17, 2025. "Overnight crew to recover late release of aisle floor, 118 hours at $125, $14,750."
+H-2. For Brindlecourt: signed J. Thorne, September 17, 2025.
+H-3. For Harrowmere: O. Varnhem ____________________   Date ____________
+
+H-4. Text message, Lasker to Oskarsson, September 15, 2025, 8:52 p.m.: "Aisle floor only just released, we need you overnight. Do what you have to. Paperwork goes through Odile like always."
+
+H-5. Email, Dunleavy to Varnhem, September 22, 2025: "CO-03 attached for your signature, thanks." [No reply in client's file.]
+
+
+EXHIBIT I - CORRESPONDENCE
+
+I-1. Dunleavy to Haldane, June 2, 2025, 10:14 a.m. Subject: Statement
+"Hi Corwin, our May statement has INV-2214 at $62,400 past its date. Can you check it matches yours? Also, your badge office still has our insurance certificate under the old broker. New one attached."
+
+I-2. Haldane to Dunleavy, June 3, 2025, 9:05 a.m. Subject: RE: Statement
+"Marek, checked against the SOW and the drayage receipt. INV-2214 for $62,400 is correct and it is scheduled for payment, starting with the June 27 run. Sorry it slipped past the due date, we were changing banks. Certificate forwarded to the badge office."
+
+I-3. Varnhem to Dunleavy, October 14, 2025. Letter by email. Subject: Tillbrook invoices
+"This is notice under section 4.4. It concerns the Tillbrook show only. (a) INV-2231: we dispute $9,500 for a third LED wall, and the $15,840 crew line, because 220 hours looks high against an estimate of 200. (b) INV-2238: we dispute all $14,750. I did not approve an overnight crew. The late floor release was the venue's doing. We are reviewing the rest."
+
+I-4. Thorne to Varnhem, October 16, 2025. Subject: RE: Tillbrook invoices
+"Odile, we stand by every line. Your floor manager asked for that crew and your aisles were ready because of them."
+
+I-5. Haldane to Thorne, November 19, 2025, 4:47 p.m. Subject: Where we go from here
+"Jessamy, I have read the back and forth between you and Odile. We do not agree with your numbers and I am not going to argue them line by line here. Still, nobody gains from a fight over this. Harrowmere would pay $95,000, half in December and half in January, to put this behind us, if you close out both shows and we each sign off. I can see some of the overnight crew cost landing with us if that helps get it done. Let me know by the 26th. Hope the Fennimore gala went well."
+
+I-6. Thorne to Haldane, November 24, 2025. Subject: RE: Where we go from here
+"Corwin, thanks, but no. That is well short. You will hear from us."
+
+I-7. Oskarsson to Thorne, December 1, 2025. Subject: Shop
+"Forklift recert is booked for the 11th. Kit 3 processor finally came back from the repair house today, so we have all three walls for the spring season."
+
+
+EXHIBIT J - CLIENT COVER NOTE, December 8, 2025
+Thorne to counsel
+
+J-1. "Here is everything I could find. No money has come in on the Tillbrook show. Marek does the books and is away until the 15th. The demand has the right numbers and I would like to file on it before the holidays."
+J-2. "Harrowmere's 2026 calendar has the Pellworth fair going to another producer, so there is no relationship to protect."

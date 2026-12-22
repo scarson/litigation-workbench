@@ -1,0 +1,240 @@
+FICTIONAL EXERCISE. Every party, person, court, address and document below is invented.
+
+Marlowe Bindery & Print LLC v. Quillfeather Industrial Holdings LP
+Circuit Court of Harrow County, State of Carrow, No. 25-CV-0638
+Working file for Marlowe (Plaintiff / Tenant). Fact discovery closes October 31, 2025.
+
+INDEX
+A. Proof matrix v2
+B. Stipulated facts
+Ex. 1 Lease excerpts (QF-0012 to QF-0031)
+Ex. 2 Notice-address letter (MB000088)
+Ex. 3 Okafor declaration
+Ex. 4 Marlowe shift log (MB000411 et seq.)
+Ex. 5 Harte email (MB000420)
+Ex. 6 Harte to broker (MB000421)
+Ex. 7 Voss to Brandt (QF-0455)
+Ex. 8 Corrigan Air invoice (MB000502)
+Ex. 9 Dunmore work order (QF-0460)
+Ex. 10 Toller Roofing ticket (QF-0466)
+Ex. 11 Kessling letter and gateway log (QF-0902 to QF-0903), received September 19, 2025
+Ex. 12 Harte deposition excerpts (August 20, 2025)
+Ex. 13 Odell deposition excerpts (August 27, 2025)
+
+
+A. PROOF MATRIX v2
+Drafted by T. Lim, September 12, 2025. Edits by K. Varga ("KV"), September 15, 2025.
+
+PF-1. No Marlowe employee observed water entry through the roof before April 3, 2025.
+  [KV 9/15: restated. TL had "Marlowe management first learned of the leak on April 3." The lease test is any employee, not management. Keep my wording.]
+  For us: Three emails, including one from Quillfeather's own file, put it at April 3 (Exs. 5, 6, 7). Okafor Decl. ¶ 4. Shift log records the leak on April 3 and has no earlier Bay 6 entry (Ex. 4).
+  Against us: None. The March drip was air conditioning condensate, fixed March 31 (Ex. 8; Harte 21:5-13).
+  Status: Strong.
+  Gap: None.
+
+PF-2. Marlowe's written notice was given on April 14, 2025.
+  For us: Email delivered April 14 at 4:38 p.m. (Ex. 5).
+  Against us: Answer ¶ 14 alleges notice on April 15. No document cited.
+  Status: Strong.
+  Gap: Ask Quillfeather for server records.
+
+PF-3. The April 14 notice stated the location of the water entry.
+  For us: Sketch and photos went with the email (Ex. 5; Harte 31:3-10).
+  Against us: None.
+  Status: Not really contested.
+  Gap: None.
+
+PF-4. On April 3, 2025, Okafor told Odell of Dunmore that water was coming through the roof at Bay 6.
+  [KV 9/15: say "Dunmore," not "Landlord." We do not have the management agreement, and a phone call is not notice under 22.1. This row goes to knowledge only.]
+  For us: Dunmore's own work order records the April 3 report; lead with it (Ex. 9). Ex. 4 (April 3). Okafor Decl. ¶ 5.
+  Against us: Odell's testimony (Ex. 13).
+  Status: Disputed.
+  Gap: Get the management agreement.
+
+
+B. STIPULATED FACTS (filed July 11, 2025)
+1. Marlowe has leased Suite C at 400 Tannery Road since March 1, 2022. Base rent was current at all relevant times.
+2. Dunmore Ridge Property Services ("Dunmore") manages the building.
+3. The Premises are in the Central time zone. Central Daylight Time, five hours behind UTC, was in effect from March 9, 2025 through all dates relevant here.
+4. No state holiday fell in March or April 2025.
+5. The parking-lot restriping dispute was resolved and is not part of this action.
+
+
+EX. 1. LEASE EXCERPTS (February 14, 2022)
+§ 1.4 "Business Day" means Monday through Friday, other than a state holiday.
+§ 7.1 Tenant maintains the heating and cooling units serving the Premises at its own cost.
+§ 9.1 Landlord shall keep the roof and structural walls in good repair.
+§ 9.2 Tenant shall give Landlord written notice of any water entry through the roof, stating its location and general nature, within ten (10) days after the day on which any employee of Tenant first observes it.
+§ 9.3 If notice under § 9.2 is not timely given, Tenant may not recover from Landlord for damage to Tenant's equipment or stock caused by that water entry.
+§ 14.6 Tenant shall not store solvents above the limits in Schedule D.
+§ 22.1 Notices must be in writing. Notice by email is given when the recipient's mail server accepts the message, whether or not it has been opened or placed in a mailbox. A notice accepted after 5:00 p.m. local time at the Premises, or on a day that is not a Business Day, is given on the next Business Day. An oral report is not notice.
+§ 22.3 Landlord's address for email notice: legal@quillfeather.example, or another address Landlord designates in writing.
+§ 22.4 If the last day of a period under this Lease is not a Business Day, the period runs through the next Business Day.
+
+
+EX. 2. LETTER, QUILLFEATHER TO ALL TANNERY ROAD TENANTS (January 6, 2025)
+"Effective February 1, 2025, please send all lease notices by email to notices@dunmoreridge.example. This replaces the address in your lease. Rent payment instructions are not changing. Snow removal will continue to be handled by the same vendor. /s/ Imogen Voss, Asset Manager, Quillfeather Industrial Holdings LP"
+
+
+EX. 3. DECLARATION OF DENA OKAFOR (July 28, 2025)
+1. I am day-shift supervisor at Marlowe Bindery & Print LLC. I have worked there for six years.
+2. I work Monday to Friday, 6:30 a.m. to 2:30 p.m. My duties include the job schedule and the day entries in the shift log.
+3. There was heavy rain overnight on April 2 to 3, 2025.
+4. When I walked the floor on the morning of April 3, I saw water coming through the roof deck over Bay 6. I had not seen water come through the roof at Bay 6 before that morning.
+5. I called Rafe Odell at Dunmore a little before 7:00 a.m. I told him the roof was leaking over Bay 6. He said he would get someone out.
+6. The perfect binder in Bay 6 and eleven pallets of cover stock were damaged during April. I helped prepare the loss list.
+I declare under penalty of perjury that the foregoing is true.
+
+
+EX. 4. MARLOWE SHIFT LOG (bound book; handwritten; transcription agreed by counsel)
+
+MB000411 (book page 61)
+Mon 3/24, Days, D. Okafor: Drip at Bay 2 below RTU-1. Called Corrigan Air, can come 3/31. Alumni magazine job on press.
+Mon 3/24, Nights, M. Pell: Quiet. Folder jammed twice.
+Tue 3/25, Days, D. Okafor: Paper delivery short two skids, vendor notified.
+Tue 3/25, Nights, M. Pell: Ran covers.
+Wed 3/26, Days, D. Okafor: Fire extinguisher inspection done. Still catching the Bay 2 drip in a pan.
+Wed 3/26, Nights, M. Pell: Alumni job boxed. Raining hard when we locked up.
+
+MB000414 (book page 64)
+Tue 4/1, Days, D. Okafor: Bay 2 dry since Corrigan was here. Catalog job started.
+Tue 4/1, Nights, M. Pell: Catalog signatures folded.
+Wed 4/2, Days, D. Okafor: Glue pot on perfect binder replaced.
+Wed 4/2, Nights, M. Pell: Storm rolling in at close.
+Thu 4/3, Days, D. Okafor: 6:50 a.m. Water coming through roof deck above Bay 6. Called Odell at Dunmore, told him roof is leaking, he will send someone. Put a second bucket down.
+Thu 4/3, Nights, M. Pell: Worked around Bay 6.
+
+MB000415 (book page 65)
+Fri 4/4, Days, D. Okafor: No one from Dunmore yet. Catalog job late, customer told.
+Fri 4/4, Nights, M. Pell: Trimmer blade dull, new one on order.
+Mon 4/7, Days, D. Okafor: Garrett back from the show, filled him in on the roof.
+Mon 4/7, Nights, M. Pell: New blade on trimmer.
+Tue 4/8, Days, D. Okafor: Proofs out to three customers.
+Tue 4/8, Nights, M. Pell: Swept Bays 4 to 7. Emptied the Bay 6 buckets. R.T. has had the one by the binder there since the drip on the 27th. Trimmer running fine.
+
+
+EX. 5. EMAIL (MB000420)
+From: Garrett Harte
+To: notices@dunmoreridge.example
+Sent: Monday, April 14, 2025 4:38 PM
+Subject: Roof leak, Suite C
+Attachment: site_photos_sketch.zip
+"To whom it may concern: This is notice under the lease that the roof is leaking into our production area. We first noticed it on April 3, after the storm, and Dena Okafor phoned Mr. Odell that morning. The spot is marked on the attached sketch, with photos. Equipment and stock are being affected. Please have it repaired right away. Separately, the loading dock light is out again. Garrett Harte, Operations Manager, Marlowe Bindery & Print"
+
+
+EX. 6. EMAIL (MB000421)
+From: Garrett Harte
+To: Lucille Amory, Amory Commercial Insurance Brokers
+Sent: Wednesday, April 16, 2025 10:12 AM
+Subject: FW: Roof leak, Suite C
+"Lucille, see below for what we sent the building. As it says, first noticed on April 3. Do you need the loss list now, or can it wait for month-end? Garrett"
+[Below: full text of the April 14, 4:38 PM message]
+
+
+EX. 7. EMAIL (QF-0455)
+From: Imogen Voss
+To: Lena Brandt (Dunmore)
+Sent: Tuesday, April 15, 2025 8:47 AM
+Subject: FW: Roof leak, Suite C
+"Lena, this was in the notices box this morning. Tenant first noticed April 3. Nothing is attached that I can see, and it doesn't say where. Please open a ticket and let me know who we are using for roofs now."
+[Below: full text of the April 14, 4:38 PM message]
+
+
+EX. 8. CORRIGAN AIR INVOICE 7719 (MB000502)
+Bill to: Marlowe Bindery & Print. Call placed: 3/24/2025. Service date: 3/31/2025.
+Line 1. RTU-1 (serves Bays 1 to 3). Condensate line blocked, dripping at Bay 2. Cleared and flushed. $185.00
+Line 2. Filter, RTU-1. $42.00
+Line 3. Trip charge. $60.00
+Technician note: RTU-2 and RTU-3 (Bays 4 to 8) not opened this visit. Recommend spring service on both.
+Total $287.00. Paid 4/9/2025.
+
+
+EX. 9. DUNMORE WORK ORDER 25-0417 (QF-0460)
+Opened: 4/15/2025, 9:20 a.m., L. Brandt
+Suite: C, 400 Tannery Road
+Problem: Roof leak, production area. Location not given, tenant to show.
+Tenant first reported: 4/3/2025, by phone to R. Odell (D. Okafor)
+Assigned: Toller Roofing
+Also: loading dock light out (see 25-0418)
+Closed: 4/23/2025
+
+
+EX. 10. TOLLER ROOFING SERVICE TICKET (QF-0466)
+Date of service: April 22, 2025. Technician: B. Strand.
+"Tenant walked us to spot. Found open seam in membrane above Bay 6, about 14 inches. Water stain on deck. Patched and sealed. Cannot say how long the seam was open. Drain at the north corner needs cleaning." Charge: $940.00.
+
+
+EX. 11. PRODUCTION OF SEPTEMBER 19, 2025
+
+QF-0902. Letter, Adrian Kessling (counsel for Quillfeather) to K. Varga
+"Counsel: Enclosed is the gateway record for your client's email. [¶ 1]
+It shows that the message was not placed in the notices mailbox until 22:14, that is, 10:14 p.m., on April 14, long past the 5:00 p.m. cutoff. Notice was therefore given no earlier than April 15, which was too late even on your client's own account of when the leak began. [¶ 2]
+The message also reached my client with no attachment and no location. And Marlowe knew about this leak well before it wrote. [¶ 3]
+We intend to move for partial summary judgment under § 9.3. We are also still waiting for your client's 2024 equipment appraisals. [¶ 4]"
+
+QF-0903. Mail gateway export, host mx2.dunmoreridge.example
+Message: "Roof leak, Suite C," sender g.harte@marlowebindery.example. Export run 2025-09-17 by Dunmore IT.
+Row 1. 2025-04-14 21:38:50 +0000  CONNECT  from mail.marlowebindery.example
+Row 2. 2025-04-14 21:39:02 +0000  DEFER    new sender, retry requested
+Row 3. 2025-04-14 21:52:07 +0000  ACCEPT   250 OK; 14.2 MB; body plus 1 attachment (site_photos_sketch.zip)
+Row 4. 2025-04-14 22:13:41 +0000  SCAN     rule A-7: .zip attachment removed, held in quarantine
+Row 5. 2025-04-14 22:14:03 +0000  RELEASE  body only, to mailbox "notices"
+Footer: Quarantined items are deleted 180 days after the hold.
+
+
+EX. 12. DEPOSITION OF GARRETT HARTE (August 20, 2025)
+14:2  Q. Where were you on April 3?
+14:3  A. At a trade show in Port Ellery. I left on the 1st and was
+14:4     back in the building on Monday the 7th.
+14:5  Q. Your April 14 email says "we first noticed it on April 3."
+14:6     Where did you get that date?
+14:7  A. From Dena, when I got back.
+14:8  Q. Did you ask anyone else when they first saw water?
+14:9  A. No. Dena runs the floor. I took it from her.
+ . . .
+21:5  Q. Was there any water in the suite before April?
+21:6  A. We had a drip in March, but that was the air
+21:7     conditioning. Corrigan came out and fixed it.
+21:8  Q. Did you see that drip yourself?
+21:9  A. I saw the invoice.
+21:10 Q. So as far as you know, nothing from the roof before April?
+21:11 A. Right. As far as I know.
+21:12 Q. And the invoice is the one marked as Exhibit 8?
+21:13 A. Yes.
+ . . .
+26:1  Q. What is the shift log?
+26:2  A. A bound book at the supervisor's desk. The pages are
+26:3     numbered. Every working day gets an entry.
+26:4  Q. Who worked nights this spring?
+26:5  A. Marcus Pell was the lead. Rosa Tillery ran the
+26:6     binder. She was with us four years and left in May,
+26:7     on good terms.
+ . . .
+31:3  Q. What was in the zip file?
+31:4  A. Phone pictures and a floor sketch. I circled
+31:5     Bay 6 on the sketch.
+31:6  Q. Does the text of the email say Bay 6?
+31:7  A. I don't think so. That was the point of the sketch.
+31:8  Q. Did anyone write back to say the file was missing?
+31:9  A. Not to me. Someone called about a week later to
+31:10    set up the roofer.
+
+
+EX. 13. DEPOSITION OF RAFE ODELL (August 27, 2025)
+9:4   Q. Did Ms. Okafor call you on April 3?
+9:5   A. She did call that Thursday morning, early.
+9:6   Q. What did she say?
+9:7   A. That there was water at Bay 6. My memory is she said
+9:8      a wet ceiling. I don't recall the word "roof."
+9:9   Q. Are you saying she didn't say it?
+9:10  A. I'm saying I don't recall it.
+9:11  Q. Did you write anything down?
+9:12  A. No. I was driving.
+9:13  Q. Did you tell anyone at Dunmore or Quillfeather?
+9:14  A. I meant to. I don't believe I did.
+ . . .
+12:1  Q. Look at the work order, Exhibit 9. Did you fill it in?
+12:2  A. No, Lena did. She opened it on the 15th from the email
+12:3     Ms. Voss sent over.
+12:4  Q. Did you see it before it went to the roofer?
+12:5  A. No. I was out that week.

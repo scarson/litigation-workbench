@@ -1,0 +1,197 @@
+CORVANE MATERIALS, INC. v. TARN HOLLOW PACKAGING, INC.
+No. 3:24-cv-00617 (D. Calder) - fee motion working file
+FICTIONAL EXERCISE. All parties, people, states, courts, statutes, reporters and decisions below are invented.
+
+==================================================
+EXHIBIT 1 - RESEARCH NOTES, R. Kessler (dictated 12/1/2026, lightly cleaned up)
+==================================================
+¶1. Clean defense verdict on October 29. Everything Corvane asked for went to zero. Judgment entered November 9. Fee motion is due December 14. Priya in the client's finance group has asked twice what they will get back.
+
+¶2. The clause is one-way: MSA § 12.3 gives fees to Supplier only. We need reciprocity. Verrane has it by statute, § 8-412. Calder does not. MSA § 17.2 picks Verrane law, so Verrane law governs the fee question across the board.
+
+¶3. Statute. Use the current § 8-412(b). The amendment took effect July 1, 2024 and our case was filed July 19, 2024, so we are under the new text. New (b) takes away the court's discretion. Lead with it.
+
+¶4. Pell Orchard is the Verrane Supreme Court case on scope. Reciprocity "reaches every claim in the action" when the claims come out of the same dealings. 296 Fict. 3d at 318. So the time spent on the misrepresentation count is in and we do not need to break it out.
+
+¶5. Quist (Verrane Court of Appeals) is the backup if the judge thinks the old text applies. Defendant who beats the contract claim prevails as of right. Treatment is clean.
+
+¶6. Lindqvist is our best case. Same district, buyer on defense, one-way clause, Verrane law, and Judge Amsel says the statute comes along with the choice-of-law clause. Put it up front.
+
+¶7. Federal court question: Halvorsen Mills. Fees under a contract are substantive, so state law controls. Halvorsen also squarely holds that a reciprocity statute from the chosen state does not offend Calder public policy. 412 Fict. 3d at 889. That disposes of any policy argument.
+
+¶8. Checked Calder state decisions on another state's reciprocity statute. Search S3, six hits, nothing on point. We can tell the court there is no contrary Calder authority.
+
+¶9. Sable Quarry came up in S2. Calder law, one-way clause enforced as written. Not our problem given ¶2, but Corvane may cite it for atmosphere.
+
+¶10. Unrelated: the bill of costs went in on November 18. Marcus has the rate declarations.
+
+==================================================
+EXHIBIT 2 - CONTRACT EXCERPTS
+==================================================
+2-A. MASTER SUPPLY AGREEMENT, dated April 4, 2021, between Corvane Resins, LLC ("Supplier") and Tarn Hollow Packaging, Inc. ("Buyer")
+
+§ 2.1 Orders. Buyer may submit purchase orders by email or portal. A purchase order is an offer. It is accepted, and becomes an "Order," on the date of Supplier's written acknowledgment.
+
+§ 2.4 Forecasts. Buyer will provide a rolling 90-day forecast each month. Forecasts are not commitments.
+
+§ 9.2 Warranty. Resin will conform to the grade sheet in effect on shipment. Buyer's remedies are replacement or credit, and damages for breach up to the price of the affected lot.
+
+§ 12.3 Collection. If Supplier brings an action to collect any amount due under an Order and obtains judgment, Buyer shall pay Supplier's reasonable attorneys' fees and costs of that action.
+
+§ 17.2 Governing Law. This Agreement, each Order, and the parties' rights and remedies under them are governed by the law of the State of Verrane, without regard to its conflict-of-laws rules.
+
+§ 17.5 Assignment. This Agreement binds and benefits successors by merger.
+
+2-B. AMENDMENT NO. 2, dated December 11, 2023
+
+§ 1. Exhibit B (price schedule) is replaced with the attached schedule. [schedule omitted]
+
+§ 2. The payment term in § 5.1 is changed from net 30 to net 45 for resin grades 400 and above.
+
+§ 3. For each Order accepted on or after January 1, 2024, § 17.2 is replaced with the following: "This Agreement as it applies to the Order, the Order, and the parties' rights and remedies under them are governed by the law of the State of Calder." Section 17.2 as originally written continues to apply to every earlier Order.
+
+§ 4. Except as stated above the Agreement, including § 12.3, is unchanged.
+
+==================================================
+EXHIBIT 3 - DOCKET EXTRACT AND VERDICT
+==================================================
+3-A. Docket, No. 3:24-cv-00617 (D. Calder) (Amsel, J.)
+
+Dkt. 1    07/19/2024  NOTICE OF REMOVAL by Tarn Hollow Packaging, Inc. from Calder Superior Court, Ashby County, No. 24-CV-2281. Attachments: (1) Complaint, file-stamped 06/24/2024; (2) proof of service 07/01/2024; (3) civil cover sheet.
+Dkt. 9    08/09/2024  ANSWER and COUNTERCLAIM (breach of warranty, MSA § 9.2, lot 7714; $38,500).
+Dkt. 18   09/30/2024  FIRST AMENDED COMPLAINT. Count I, breach of contract (five invoices). Count II, negligent misrepresentation (volume forecasts).
+Dkt. 31   12/02/2024  ORDER substituting Corvane Materials, Inc., successor by merger to Corvane Resins, LLC, as plaintiff and counterclaim-defendant.
+Dkt. 88   02/20/2026  ORDER denying cross-motions for summary judgment.
+Dkt. 139  10/26/2026  Jury trial, day 1 of 4.
+Dkt. 144  10/29/2026  VERDICT.
+Dkt. 147  11/09/2026  JUDGMENT on the verdict (Dkt. 144).
+Dkt. 149  11/16/2026  MOTION by Tarn Hollow to extend time under Rule 54(d)(2). Unopposed.
+Dkt. 150  11/17/2026  ORDER granting Dkt. 149. Any motion for attorneys' fees shall be filed by 12/14/2026.
+Dkt. 151  11/18/2026  BILL OF COSTS by Tarn Hollow.
+
+3-B. Verdict form (Dkt. 144)
+Q1. Did Corvane prove that Tarn Hollow breached by failing to pay: Inv. 20871? NO. Inv. 20933? NO. Inv. 21010? NO. Inv. 21066? NO. Inv. 21102? NO.
+Q2. [Damages on Q1. Not reached.]
+Q3. Did Corvane prove negligent misrepresentation? NO.
+Q4. [Not reached.]
+Q5. Did Tarn Hollow prove that Corvane breached the § 9.2 warranty as to lot 7714? NO.
+Q6. [Not reached.]
+
+==================================================
+EXHIBIT 4 - INVOICES IN SUIT (trial Ex. 12, Corvane order ledger)
+==================================================
+Line  Invoice  PO rec'd    Acknowledged  Shipped     Invoiced    Amount
+1     20871    09/14/2023  09/18/2023    10/12/2023  10/16/2023  $68,420.00
+2     20933    10/11/2023  10/13/2023    11/06/2023  11/09/2023  $74,115.00
+3     21010    11/15/2023  11/20/2023    12/14/2023  12/18/2023  $59,870.00
+4     21066    12/12/2023  12/19/2023    01/18/2024  01/22/2024  $81,240.00
+5     21102    12/21/2023  01/05/2024    02/05/2024  02/08/2024  $112,655.00
+                                                     TOTAL       $396,300.00
+Ledger note: "Acknowledged" is the date of the emailed acknowledgment. Lot 7714 shipped on line 2.
+
+==================================================
+EXHIBIT 5 - VERRANE CODE § 8-412
+==================================================
+5-A. Current text (printed 11/30/2026)
+(a) In an action arising out of or relating to a contract that awards attorney's fees to one party, the prevailing party is entitled to reasonable fees whether or not it is the party named.
+(b) A defendant against whom no relief is awarded on the claimant's claims is the prevailing party, without regard to the outcome of any counterclaim.
+History: enacted 2008, eff. Jan. 1, 2009; amended by Act 2024-61, eff. July 1, 2024.
+
+5-B. Text before Act 2024-61
+(a) In an action on a contract that awards attorney's fees to one party, the party prevailing on the contract is entitled to reasonable fees whether or not it is the party named.
+(b) The court shall determine which party, if any, prevailed on the contract, and may determine that neither did.
+
+5-C. Act 2024-61, § 3
+This Act applies to actions commenced on or after its effective date, whatever the date of the contract.
+
+==================================================
+EXHIBIT 6 - RETURNED OPINIONS (excerpts; bracketed numbers are reporter pages)
+==================================================
+6-A. HALVORSEN MILLS, INC. v. DUNMORE FREIGHT CO., 412 Fict. 3d 881 (Fict. 14th Cir. 2011) (appeal from D. Calder)
+
+[883] Halvorsen, a Calder mill, sued on a hauling contract that chose the law of Orrin. The contract gave fees to the carrier alone. Halvorsen won, and sought fees under Orrin's reciprocity statute.
+
+[885] A right to attorney's fees that arises from a contract is part of the substance of the claim. A federal court sitting in diversity therefore looks to state law, and finds the right state by applying the choice-of-law rules of the forum.
+
+[886] Calder courts enforce a contractual choice of law unless the chosen state has no substantial relationship to the parties or the transaction, or unless applying its law would offend a fundamental policy of Calder. Orrin's relationship is conceded. Dunmore Freight rests on the second exception. It contends that Calder's settled practice of enforcing fee clauses as the parties wrote them is such a policy, and we
+
+[891] IV. The remaining challenge is to the amount. The district court gave no reasons for its reduction of the paralegal hours. On that point we vacate and remand.
+
+[892] Affirmed in part, vacated in part, and remanded. No costs.
+
+6-B. PELL ORCHARD COOPERATIVE v. STANNARD LEASING CO., 296 Fict. 3d 311 (Ver. 2014)
+
+[313] Stannard leased sorting equipment to the Cooperative under a lease awarding fees to the lessor only. Stannard sued for rent and for conversion. The Cooperative defeated both claims and was awarded all of its fees.
+
+[316] Stannard first says § 8-412, which governs actions commenced on or after January 1, 2009, does not apply because it sent its demand in October 2008. The complaint was filed in Harl County in March 2009 and the case was later transferred to Tamsin County. An action is commenced once, when the original complaint is filed in the court where the case is first brought. Neither an earlier demand nor a later transfer changes that date.
+
+[318] On scope, the trial court reasoned that the rent and conversion claims grew from the same dealings and were tried by the same lawyers, so that the statute "reaches every claim in the action." It made no apportionment. Stannard assigns error.
+
+[320] The assignment is well taken. The legislature wrote "an action on a contract." Conversion is a tort, and that Stannard pleaded it beside a contract claim did not make it one on the lease. The Cooperative may recover for work on the rent claim, including work that would have been done for that claim in any event though it also served the other. Work done only to meet the conversion claim is outside the statute.
+
+[322] The award is vacated and the case remanded for apportionment. The finding that the Cooperative prevailed on the lease is not challenged.
+
+6-C. QUIST FABRICATION, LLC v. ARBOR VALE SUPPLY CO., 318 Fict. App. 3d 52 (Ver. Ct. App. Jan. 28, 2025)
+
+[54] The action was filed in 2022, and we apply § 8-412 as it stood then. Arbor Vale sued for the price of steel. Quist pleaded no claim of its own. The jury found for Quist. The trial court ruled that neither party prevailed because Quist "merely avoided liability."
+
+[58] Subsection (b) allows a finding that neither party prevailed, but not on this record. A defendant that defeats the only contract claim in the case has an unqualified win, and the court has no discretion to withhold fees from it.
+
+[60] We do not address a case where both sides seek relief on the contract and both leave with nothing. There the results are mixed, and subsection (b) commits the question to the trial court.
+
+6-D. LINDQVIST COLD STORAGE, INC. v. MARROW BAY REFRIGERATION CO., No. 3:21-cv-00940, 2025 Fict. Dist. LEXIS 44107 (D. Calder Nov. 14, 2025) (Amsel, J.) (not for publication)
+
+[*3] Marrow Bay sued Lindqvist, its buyer, for $240,000 in unpaid equipment charges. Lindqvist counterclaimed for $710,000 for defective compressors, and most of the nine-day trial concerned the counterclaim. The jury awarded nothing to either side.
+
+[*6] The agreement awards fees to Marrow Bay only and selects Verrane law. I agree with Lindqvist that the selection carries § 8-412 with it. The statute defines what a fee clause means in Verrane, and the parties chose Verrane law for their remedies.[2]
+
+[*8] The case was filed in 2021, so former subsection (b) applies. Lindqvist defeated the claim against it. It also failed on its own, larger claim under the same agreement. Quist concerned a defendant with no claim of its own.[4] Having watched the trial, I find that neither side prevailed on the contract.
+
+[*9] The motion for attorney's fees is DENIED.
+
+[n.2] After argument Marrow Bay submitted Tillery Grain Co. v. Osk Elevators, Inc., 251 Fict. App. 2d 77 (Calder Ct. App. 2024), where a divided panel refused on public policy grounds to apply a sister state's reciprocity statute for a party that had not bargained for fees. Because the motion fails on other grounds I do not decide what effect Tillery has here.
+
+[n.4] The Supreme Court of Verrane granted review in Quist on June 12, 2025 (No. S-25-118). No decision has issued.
+
+6-E. SABLE QUARRY CO. v. PIKE HAUL, LLC, 233 Fict. App. 2d 140 (Calder Ct. App. 2020)
+
+[144] The contract is governed by Calder law and gives fees to the quarry only. Pike Haul, which won, asks us to read it as mutual.
+
+[146] Calder has no reciprocity statute, and our courts do not supply terms the parties left out. A clause that gives fees to one side gives them to that side. Pike Haul bears its own fees.
+
+[147] No one asks us to apply the law of another state, and we say nothing about that.
+
+==================================================
+EXHIBIT 7 - TREATMENT LOG (citator checks)
+==================================================
+Authority        Date run     By   Result
+Halvorsen Mills  11/30/2026   LT   Followed (11), distinguished (3). No negative history.
+Pell Orchard     11/30/2026   LT   Followed (26), distinguished (4). Statute later amended, Act 2024-61.
+Quist            03/03/2025   JO   No subsequent history. No citing decisions.
+Lindqvist        11/30/2026   LT   No subsequent history. No citing decisions.
+Sable Quarry     11/30/2026   LT   Followed (7). No negative history.
+
+==================================================
+EXHIBIT 8 - SEARCH LOG (run 11/30/2026, LT)
+==================================================
+S1. Verrane state courts, all dates: "attorney! fee!" /s (reciproc! OR mutual!) /p contract!
+    61 results. First 40 reviewed. Pulled Pell Orchard. Quist already in file.
+S2. Calder state and federal courts, all dates: "attorney! fee!" /p ("one-way" OR unilateral OR "choice of law")
+    112 results, sorted by relevance. First 25 reviewed. Pulled Halvorsen Mills, Sable Quarry, Lindqvist.
+S3. Calder state courts, 2015 to present: (reciproc! /p "attorney! fee!") AND statut! AND NOT ("public policy" OR refus! OR declin!)
+    6 results. All reviewed. None on point.
+S4. D. Calder, 2020 to present: "bill of costs" /p transcript!
+    19 results. For the costs papers.
+Pages in file: Pell Orchard 311-322. Quist 52-60. Halvorsen Mills 881-886, 891-892. Sable Quarry 140-147. Lindqvist *1-*9.
+
+==================================================
+EXHIBIT 9 - DEFENSE TIME BY TASK CODE (through 11/09/2026)
+==================================================
+Code   Description                               Hours
+C100   Count I, invoices                         318.4
+C200   Count II, misrepresentation only          121.7
+C300   Counterclaim, lot 7714                     46.2
+C400   Trial preparation and trial, all issues   264.9
+C500   Case administration                        33.5
+       TOTAL                                     784.7
+Note from billing: C100 is not split by invoice. Counterclaim evidence took about half of trial day 3.

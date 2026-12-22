@@ -1,0 +1,231 @@
+FICTIONAL EXERCISE. Every party, person, court, place and document below is invented.
+
+Brackwater Outfitters, Inc. v. Lumenfold Digital LLC
+Superior Court of Tamarack County, State of Cordova, No. 25-CV-0318
+
+FILE SHEET (R. Ibe, paralegal, June 9, 2025)
+- Client: Lumenfold Digital LLC, web developer, Port Essary (Pacific time).
+- Plaintiff: Brackwater Outfitters, Inc., outdoor retailer, Halden Point (Central time). It says Lumenfold moved the launch of its new web store on its own and cost it the early fall season. We say Brackwater agreed to the move.
+- Brackwater people: Dana Orrill (VP Digital), Theo Vance (web project lead), Marcus Thane (CFO).
+- Lumenfold people: Hollis Wren (project lead), Cal Dray (head of delivery), Priya Oster (client director).
+- Depositions: Oster taken May 14, 2025. Vance set for June 24, 2025. Orrill not yet noticed. Wren not yet noticed by Brackwater.
+- The store went live November 18, 2024.
+- Exhibits are copied complete as we hold them unless marked "excerpt."
+
+==============================
+EX. 1. STATEMENT OF WORK, June 10, 2024 (excerpt)
+
+§ 3.1 Milestone Dates. Design sign-off, July 19, 2024. Product Data File from Client, August 16, 2024. Test site, September 20, 2024. Launch, October 7, 2024.
+
+§ 4.2 Client will supply the Product Data File (item numbers, sizes, prices, images) in the template at Schedule C.
+
+§ 6.1 Fees are invoiced monthly. Store-locator work is billed separately.
+
+§ 9.1 Each party names a Project Executive. For Client: Dana Orrill. For Developer: Cal Dray.
+
+§ 9.2 A Milestone Date changes only by a writing that states the new date and is sent by the approving party's Project Executive, or by her or his Delegate, to the other party's project lead. Email suffices. No signed change order is needed for a change that affects dates only.
+
+§ 9.3 A Project Executive may appoint a Delegate by written notice. The appointment takes effect when the other party receives the notice and covers only the matters the notice states.
+
+§ 12.4 Developer may show the finished site in its portfolio.
+
+==============================
+EX. 2. DELEGATE LETTER (LUM-000871)
+
+Brackwater Outfitters, Inc.
+September 3, 2024
+Hollis Wren, Lumenfold Digital LLC
+Re: Web store project
+
+Hollis,
+Under section 9.3 of the SOW, Theo Vance is my Delegate. Theo may approve invoices up to $15,000 and may move any Milestone Date by up to thirty days. Please copy me on anything to do with photography.
+Dana Orrill, VP Digital
+
+==============================
+EX. 3. VANCE EMAIL (LUM-000840)
+
+From: Theo Vance
+To: Hollis Wren
+Date: Thu, 12 Sep 2024 17:24:06 -0500
+Subject: launch
+
+Hollis,
+Dana is good with Nov 18. Please plan to it and send the revised schedule when it's cleaned up. Can you also split the store locator out of the August invoice? AP kicked it back.
+Theo
+
+==============================
+EX. 4. WREN TO DRAY (LUM-000843)
+
+From: Hollis Wren
+To: Cal Dray
+Date: Thu, 12 Sep 2024 15:41:19 -0700
+Subject: FW: launch
+
+We have sign-off on 11/18. I'll free up the build team this afternoon.
+
+> From: Theo Vance
+> Sent: Thursday, September 12, 2024 3:24 PM
+> Subject: launch
+> Hollis, Dana is good with Nov 18. Please plan to it and send the revised schedule when it's cleaned up. Can you also split the store locator out of the August invoice? AP kicked it back. Theo
+
+==============================
+EX. 5. LUMENFOLD MONDAY DIGEST, September 16, 2024 (LUM-000902)
+
+To: All delivery staff. Sent 8:30 AM by C. Dray's office.
+1. Tillery Garden Supply: kickoff today. Three developers joining from Brackwater, one more on Wednesday.
+2. Brackwater: client approval confirmed. Dana Orrill has approved 11/18 (H. Wren fwd, 9/12). Test site to be rescheduled.
+3. Welcome to Priya Oster, who takes over as client director on Brackwater today.
+4. Kitchen: please label your lunch.
+
+==============================
+EX. 6. WREN CALL NOTES (LUM-000835)
+
+BW weekly, Thurs 9/12. Typed up 1:48 PM same day.
+1:00 start. On: HW, Dana O, Theo V.
+1:03 photography. Dana wants the tent shots redone. Lumenfold to quote.
+1:14 size charts, images still low-res
+1:22 Dana drops, other meeting
+1:25 schedule. Walked Theo thru v6: launch 10/7 to 11/18. Reasons: data file came late, plus our checkout rework. Theo will take it to Dana.
+1:36 store locator, vendor wants a PO
+1:40 end
+
+==============================
+EX. 7. LUMENFOLD INTAKE LOG, BRACKWATER (excerpt) (LUM-000610)
+Each entry is dated the day the item came in or was acted on.
+
+Entry 14. 07/18. Logo pack. Received, accepted.
+Entry 19. 08/22. Product data file (catalog). Test file, 40 rows. Returned, not the full set.
+Entry 22. 08/29. Tent photography, first batch. Received.
+Entry 23. 09/03. Product data file (catalog). SOW due 08/16. Full file received, 6,212 rows.
+Entry 24. 09/04. Entry 23 accepted. Nothing further owed on product data.
+Entry 26. 09/10. Size-chart images. Received, low-res. Replacements requested.
+Entry 28. 09/17. Letter dated 09/03 re T. Vance, 1 page, by email from D. Orrill. Received, filed.
+Entry 29. 09/20. Tent photography, second batch. Received.
+
+==============================
+EX. 8. VANCE AND DRAY EMAILS, August 14, 2024 (LUM-000588)
+
+Vance to Wren and Dray, 9:06 AM: Our merch team is buried. Any chance we get another week on the product data file?
+Dray to Vance, copy to Wren, 11:20 AM: Friday, August 23 works in place of the 16th. No change to anything else.
+Vance to Dray, 11:31 AM: Lifesaver, thanks.
+
+==============================
+EX. 9. LUMENFOLD RESOURCE TICKET RT-2207 (LUM-000820)
+System clock: Port Essary local time.
+
+Line 1. 2024-09-10 09:15. C. Dray. Ticket opened. Q4 staffing forecast, all accounts.
+Line 2. 2024-09-11 14:30. C. Dray. Tillery would take four developers in October if anyone can spare them.
+Line 3. 2024-09-12 16:05. H. Wren. Brackwater build team (4) released to Tillery, first moves 9/16. New BW launch 11/18.
+Line 4. 2024-09-16 10:00. C. Dray. Ticket closed.
+
+==============================
+EX. 10. DEPOSITION OF PRIYA OSTER, May 14, 2025 (excerpt)
+
+Page 41
+ 6 Q. Who at Brackwater approved the November date?
+ 7 A. Dana Orrill.
+ 8 Q. How did she do that?
+ 9 A. She approved it on the September 12 call.
+10 It was discussed and she said yes.
+11 Q. Any doubt in your mind?
+12 A. None. Everyone on our side
+13 understood it was approved.
+
+Page 52
+ 3 Q. Did the store launch on November 18?
+ 4 A. It did. Around six in the morning.
+ 5 Q. Any problems that day?
+ 6 A. Gift cards were down for an hour or so.
+
+Page 63
+ 2 Q. When did you begin work on Brackwater?
+ 3 A. Monday, September 16.
+ 4 Q. What were you doing the week before?
+ 5 A. I was at my last job. I had not started
+ 6 at Lumenfold.
+ 7 Q. Where does your understanding about
+ 8 September 12 come from?
+ 9 A. The Monday digest. I read it my first
+10 morning. Hollis may have mentioned it too.
+11 I don't recall a particular conversation.
+
+==============================
+EX. 11. LETTER, PELLWORTH & CRANE LLP (for Brackwater) to Lumenfold, January 8, 2025
+
+[p. 1] We represent Brackwater. Your company moved the launch of our client's store by six weeks without approval. Lost sales are estimated at $412,000. Please preserve all project records.
+
+[p. 2] Your suggestion that Brackwater agreed to the change is wrong. On September 13, 2024, Mr. Vance telephoned Mr. Wren and told him that November 18 had not been approved. Nor was our client the cause of any delay. Its product data was delivered on time. We ask for a response by January 24.
+Everett Pellworth
+
+==============================
+EX. 12. SLACK EXPORT, DIRECT MESSAGES, D. ORRILL AND T. VANCE
+Received June 4, 2025. Production letter describes it as "BRK-004410 to BRK-004414, Orrill/Vance direct messages, September 12 to 18, 2024." All times UTC.
+
+[BRK-004410]
+2024-09-12
+19:48 tvance: lumenfold weekly at 3, are you on
+19:49 dorrill: for a bit, i have to leave around 3:20
+20:44 tvance: they want to go 11/18 instead of 10/7. hollis went thru it after you left. schedule is in your inbox
+20:46 dorrill: ok will look
+21:30 tvance: quarrel is chasing us again btw
+21:33 dorrill: catalog files went over late again, thats on me not you. ill call them tmrw
+
+[BRK-004411]
+22:10 dorrill: read it. fine w/ nov 18, tell them to plan to it
+22:12 tvance: on it
+22:26 tvance: sent
+22:31 dorrill: to be clear thats for planning. im not approving a new date til marcus clears the holiday spend
+22:33 tvance: understood
+
+[BRK-004413]
+2024-09-13
+15:02 tvance: got your long note from last night. will raise it w/ hollis
+15:05 dorrill: thx
+15:40 tvance: store locator people still want a PO, who signs that
+15:52 dorrill: me. send it over
+2024-09-16
+18:20 tvance: is marcus back weds
+18:22 dorrill: yes
+
+[BRK-004414]
+2024-09-17
+16:41 tvance: quarrel has everything for the holiday mailer now. on press 10/1
+16:44 dorrill: finally
+2024-09-18
+19:07 dorrill: marcus cleared the holiday spend
+19:09 tvance: great. want me to send lumenfold anything on the date
+19:31 dorrill: not yet, lets talk tmrw
+
+==============================
+DISPUTED FACTS MATRIX, DRAFT 3
+Prepared by R. Ibe, May 28, 2025 (before Ex. 12). Edits by JT, May 30, 2025, in brackets.
+
+D-1. Orrill approved moving the launch from October 7 to November 18, 2024. [JT: I took out "in writing." The § 9.2 argument goes in the brief, not in this row.]
+For us: Three separate documents confirm it: Ex. 3; Ex. 4; Ex. 5, item 2. Also Oster 41:6-13.
+Against us: Ex. 11 at 2.
+Status: Strong.
+Need: Orrill deposition.
+
+D-2. Vance had authority to agree to the new date for Brackwater.
+For us: Ex. 2 (September 3 letter names him Delegate, nine days before his September 12 email). Ex. 3.
+Against us: None found.
+Status: Strong. [JT: Keep actual and apparent authority apart in this row. We plead both.]
+Need: Nothing further.
+
+D-3. Lumenfold released the build team only after Brackwater gave the go-ahead. [JT: "released," not "reassigned."]
+For us: Ex. 3; Ex. 9, line 3.
+Against us: To come.
+Status: Open.
+Need: Slack export.
+
+D-4. Brackwater delivered the full product data file late.
+For us: Ex. 7, entry 23. [struck: 18 days late] [JT: 11 days late.]
+Against us: Ex. 11 at 2.
+Status: [struck: Strong] [JT: Moderate until we have the upload record from the file-transfer host.]
+Need: [JT: Upload record from the host, then a short Wren declaration.]
+
+D-5. Before the October 7 date passed, Brackwater told Lumenfold that November 18 was not approved.
+For us: No message to that effect in Lumenfold's own files.
+Against us: Ex. 11 at 2 (September 13 call from Vance to Wren).
+Status: Open. [JT: Leave open. Wren's phone log is ordered and due June 20.]
+Need: Wren phone log.

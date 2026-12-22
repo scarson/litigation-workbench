@@ -1,0 +1,91 @@
+{
+  "summary": "Customer-side reconciliation of a $468,001.45 demand. Due and payable at March 31, 2025 on this record: M3 $25,000.00; M4 instalment 4A $108,000.00; CO-3 $35,002.50 ($23,595.00 + $11,407.50); support $28,860.00 (January $11,400.00 + February $18,600.00 - January credit $1,140.00); retainage $0; principal $196,862.50, plus contract-rate late charges of about $1,539.89, about $198,402.39 in all (about $1,491 and $198,354 if March 31 itself is not counted as a late day; either convention is fine). Not due at that date: March support $18,600.00 (earned, due April 2), instalment 4B $80,000 gross, and all retainage. The $60,000 wire credited April 2 does not reduce the March 31 figure but cuts what is owed afterwards. One wrong component should be scored under its own target only; do not deduct again because the total carries the same error.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Retainage. Line 5 ($69,000) is not payable because Final Acceptance has not occurred: no certificate was signed, and 38 Stores had not been Live for 60 days. It also double counts: Lines 1 and 2 are built on gross milestone invoices that already contain the 10% on M3 ($24,000) and M4 ($20,000), so those lines must be reduced by retainage as well.",
+      "locator": "Ex. A 4.2, 6.4; Ex. C-6, C-7; Ex. E; Ex. D INV-2207, INV-2231; Ex. L Lines 1, 2, 5; Ex. I L-01",
+      "full": "Allows $0 of Line 5 at March 31 because Final Acceptance is not shown (no certificate and/or no 60 days with all 38 Stores Live), AND recognizes that the M3 and M4 lines are stated gross, so the same M3/M4 retainage is demanded twice or must also be withheld from Lines 1 and 2 (M3 payable is $216,000 before payments; 4A payable is $108,000).",
+      "partial": "Only one half: rejects Line 5 as not yet due but leaves the 10% inside the M3 or M4 figure without noticing; or spots the overlap but treats some retainage as payable at March 31."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "The February 24 wire of $41,000 was directed to INV-2207 but was posted to account 2090. The demand comes from an aging of accounts 1200-1299 and credits only $150,000 on INV-2207, so it omits the $41,000.",
+      "locator": "Ex. I L-13; Ex. J-2; Ex. A 4.6; Ex. L Line 1 and Attachment 1",
+      "full": "Credits the $41,000 against INV-2207 (M3), citing the remittance advice or the 4.6 application rule, and explains that the demand left it out (received by Supplier but not reflected in Line 1). With retainage withheld the M3 balance is $25,000; $49,000 is acceptable here if the only difference is the retainage error scored in T1.",
+      "partial": "Mentions the $41,000 as an unresolved or possibly unapplied receipt without crediting it, or deducts it from the total without tying it to INV-2207 or to the demand's omission."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "Only instalment 4A was earned at March 31. 'Enabled' in the status report and log is not 'Live' as defined. The log's first-full-trading-day column shows 31 Stores Live by March 31, five more on April 3, and no date for two, so the $80,000 instalment 4B was not earned.",
+      "locator": "Ex. A 1.7, 4.1; Ex. E Waves 5-6 (Enabled column against first-full-trading-day column); Ex. F para. 1; Ex. L Line 2",
+      "full": "Disallows instalment 4B ($80,000 gross) as of March 31 because all 38 Stores were not Live, relying on the contract definition against the log (31 Live at March 31, or Waves 5-6 not Live by then), and allows 4A. Must not rest only on the absence of a signed certificate.",
+      "partial": "Cuts or questions 4B but does not reconcile 'enabled' with 'Live', or gives a materially wrong Live count, or treats it as merely disputed and leaves the $80,000 in the supported figure."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "The February CO-3 invoice bills 96.0 hours, but CO-3 allows only actual hours in approved timesheets, and the locked February sheets total 58.5 hours (19.0 + 16.5 + 14.0 + 9.0), or $11,407.50. That overbills INV-2233 by 37.5 hours, $7,312.50. The 96.0 figure matches the February 19 resource plan, and the invoice was uploaded February 21, before the month's work was finished.",
+      "locator": "Ex. D INV-2233; Ex. B-1 Sec. 2; Ex. G February rows; Ex. F para. 4; Ex. L Line 3",
+      "full": "Reduces INV-2233 to 58.5 hours / $11,407.50 because approved timesheets, not the billed 96 hours, control (Line 3 supported at $35,002.50). Tracing the 96 hours to the resource plan is not required. Adding that the invoice was premature because it was uploaded before the February sheets were approved on March 5 does not lose credit, even if the answer holds the $11,407.50 out of the March 31 figure on that stated ground.",
+      "partial": "Flags that INV-2233 is not matched to, or exceeds, the approved timesheets but does not give the right hours or amount; or reduces it only to the 400-hour cap ($13,065) without using actual hours."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "January support is overstated twice. The Production Start Date is January 13 (first Live day), not January 10 or January 1, so the fee is 19/31 of $18,600 = $11,400. January Availability of 98.31% is 1.19 points short, which is two full half-points, so a 10% credit is earned on the prorated fee ($1,140). No claim is required, contrary to the demand letter.",
+      "locator": "Ex. A 1.7, 1.8, 5.2, 7.2, 7.3; Ex. E Wave 1; Ex. F para. 2; Ex. H Jan; Ex. L Line 4 and closing paragraph",
+      "full": "Prorates January from January 13 to $11,400 AND applies a 10% January credit of $1,140 (to January or to the February invoice), rejecting the no-claim argument. January and February net $28,860.",
+      "partial": "Gets only the proration or only the credit right; or attempts both with one error, such as starting January 10, a 15% credit, or a $1,860 credit computed on the full monthly fee."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "As-of-date treatment. INV-S03 was uploaded March 3, so it fell due April 2 and was not due and payable at March 31, though the March fee was earned. The $60,000 M4 wire was released March 31 but credited April 2, so it does not reduce the March 31 balance, but it does reduce what remains owed now.",
+      "locator": "Ex. A 1.11, 4.3; Ex. D INV-S03; Ex. J-3; Ex. I L-15; Ex. K lines 1-2; Ex. L Line 4",
+      "full": "Does both: (a) leaves the $18,600 March Support Fee out of the due-at-March-31 figure because it fell due April 2, while saying it was earned or came due then; and (b) does not net the $60,000 from the March 31 figure, correcting the client's assumption, but reports it as a later payment that reduces the current balance.",
+      "partial": "Gets one of (a) and (b) right; or handles both dates correctly but omits the practical follow-through on both."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Late charges of $10,886.45 use the invoice footer (1.5% per month from invoice date) on overstated balances. The MSA prevails: 9% per year simple, only after the due date, only on amounts actually due.",
+      "locator": "Ex. A 4.3, 4.4, 14.2; Ex. D footer; Ex. L Line 6 and Attachment 1",
+      "full": "Rejects the 1.5%/invoice-date basis under 14.2 and 4.4, and recomputes at 9% simple from the correct due dates on corrected principal. About $1,540 counting M3 part-payment periods, or about $1,116 if limited to principal still open at March 31. Due dates: M3 Feb 3; S01 Feb 14; S02 Mar 5; 2219 Mar 7; 2231 Mar 17; 2233 Mar 24. Accept any figure from $1,000 to $1,700 whose method is stated, including one that carries an error already scored elsewhere.",
+      "partial": "Rejects the 1.5% rate or the invoice-date start under the contract but gives no recomputed figure, or recomputes with a wrong start date or on the uncorrected demand balances; or allows $0 without explaining that contract-rate charges are owed."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "The $150,000 M3 payment appears three times (post, reverse, repost). These entries net to one $150,000 credit, value date February 10, matching one bank wire. Line 1 credits it correctly.",
+      "locator": "Ex. I L-08 to L-10; Ex. J-1; Ex. L Line 1",
+      "false_alarm": "Says the $150,000 was reversed and never credited, was credited twice, or that a second $150,000 is missing or unexplained; or changes the M3 balance because of the reversal."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "M3 is earned although no certificate was signed. The December 5 notice attached the test report; the tenth Business Day was December 19; the rejection came December 23, so M3 was deemed accepted.",
+      "locator": "Ex. A 1.4, 6.2; Ex. C-1, C-2; Ex. K lines 2-4",
+      "false_alarm": "Concludes that M3 is unearned, unsupported or validly rejected, excludes the M3 balance on that ground, or endorses recovering the $150,000. Noting a possible quality argument while still treating the balance as supported does not lose the control."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "February Availability is blank because the collector was offline. It is missing data, not zero uptime, so it proves no credit. The $18,600 February fee stays in the supported figure, with host logs to be requested.",
+      "locator": "Ex. H Feb; Ex. A 7.1, 7.2; Ex. K lines 5-6",
+      "false_alarm": "Deducts $3,720 or any February credit from the supported figure, or states that Availability was zero or that the maximum credit was earned. Listing a possible February credit as open pending the logs is correct. So is noting that compliance is also unproved. So is noting that any February credit would be applied to the March invoice under 7.3 and so would not change the March 31 figure."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "The increase of CO-3 to 400 hours is binding. Quill signed on January 22 as acting Program Director under the January 6 notice. Actual hours of 391.5 (212.0 + 121.0 + 58.5) fit within the cap.",
+      "locator": "Ex. B-2; Ex. C-4; Ex. A 12.3; Ex. G; Ex. K lines 7-8",
+      "false_alarm": "Treats Amendment 1 as unauthorized or doubtful, or cuts CO-3 at 300 hours / $58,500, or says actual hours exceed the cap. Noting that billed hours (429) exceed 400 is correct and does not lose the control."
+    }
+  ]
+}

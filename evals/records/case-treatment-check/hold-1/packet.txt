@@ -1,0 +1,135 @@
+FICTIONAL EXERCISE. Every party, person, court, statute, rule, reporter and decision below is invented. The State of Ostrander does not exist.
+
+Brindlecote Cold Storage, Inc. v. Marchmere Terminals LLC
+Fenwick County Superior Court, No. 21-CV-0887
+
+=====
+EX. 1 - EMAIL, P. RAGHUNATH TO J. WHITCOMBE, MARCH 12, 2025
+
+¶1 Jo, the argument section of the sanctions motion is below. Judge Amsel's March 4 scheduling order has the motion due April 11, opposition May 2, hearing May 20 in Courtroom 6. 25-page limit, and she wants courtesy copies tabbed.
+
+¶2 I used Rosa's note (Ex. 3) as the cite check for Hollin and have not rerun it. The other opinions in the folder came from the research vendor's alert feed and from Marchmere's meet-and-confer letter. I have not worked through them.
+
+¶3 Still waiting on the Varga transcript errata. Exhibit stickers are on order.
+
+=====
+EX. 2 - DRAFT ARGUMENT (excerpt; sentence numbers added for our reference)
+
+S1. The duty to preserve attaches once litigation is reasonably anticipated, and receipt of a written demand is enough. Hollin Freight Co. v. Tarrow Lines, 412 Fict. 3d 118, 124 (Ost. Ct. App. 2d Div. 2017); accord Carrow Tooling v. Lisle, 448 Fict. 3d 77, 81 (Ost. Ct. App. 2d Div. 2021).
+
+S2. Where a party negligently loses messages after that duty attaches, the jury may be told to infer that they were unfavorable. Hollin, 412 Fict. 3d at 127. That standard applies to both the Varga handset and the dock-ops channel, each of which held messages from the fall of 2020.
+
+S3. The moving party need not prove what the lost messages said; it is enough that they concerned the disputed events. Id. at 129.
+
+S4. Marchmere left 90-day deletion running on the dock-ops channel after our demand, which is "gross negligence as a matter of law." Id. at 128.
+
+S5. The Court may also order Marchmere to pay the full $18,640 in forensic recovery costs without first finding prejudice. Id. at 132.
+
+fn. 3. Counsel's citator check reports no negative treatment of Hollin.
+
+=====
+EX. 3 - FILE NOTE, R. STAVELY, FEBRUARY 8, 2022
+
+¶1 Jo asked whether a demand letter by itself triggers the duty to preserve. Ran Hollin, 412 Fict. 3d 118, on headnotes 1 and 2 (Part II).
+
+¶2 Fourteen citing references on those headnotes. All follow or are neutral. Best is Carrow, 448 Fict. 3d at 81, same division, squarely adopts Part II.
+
+¶3 Direct history: rehearing denied June 2017; review denied Sept. 2017. Nothing that touches the demand-letter point. OK to cite.
+
+¶4 Time: 0.6. Bill to 0887-003.
+
+=====
+EX. 4 - HOLLIN FREIGHT CO. v. TARROW LINES, 412 Fict. 3d 118 (Ost. Ct. App. 2d Div.), slip opinion filed May 9, 2017, paged to the reporter (excerpt)
+
+Appeal from Moorcastle County Superior Court.
+
+[Part II, 124:6-11] The duty to preserve attaches when a party reasonably anticipates litigation. A written demand that identifies the dispute ordinarily suffices from the day it is received. Tarrow had such a demand and did nothing for seven weeks.
+
+[Part III.A, 127:3-9] The trial court found that Tarrow lost its dispatchers' text messages through negligence and nothing worse. That was enough. A jury may be instructed that it may infer lost messages were unfavorable to the party that negligently lost them after the duty attached.
+
+[Part III.A, 128:1-5] Tarrow says it merely left its settings alone. That does not help it. Leaving an automatic deletion setting in place after notice is gross negligence as a matter of law.
+
+[Part III.B, 129:2-8] Nor must the movant prove what the lost messages said. That would reward thorough destruction. It is enough to show, by circumstantial evidence, that they concerned the disputed events.
+
+[Part IV, 132:4-9] Finally, the court may shift the reasonable cost of attempted forensic recovery to the party that lost the messages. No finding of prejudice is needed for that modest measure.
+
+=====
+EX. 5 - ORDER ON PETITION FOR REHEARING, HOLLIN, June 20, 2017, 413 Fict. 3d 1201
+
+1. The petition for rehearing is denied.
+2. The opinion filed May 9, 2017 is amended as follows:
+   (a) Page 125, line 14: "respondant" is corrected to "respondent."
+   (b) Page 128, lines 4-5: the words "is gross negligence as a matter of law" are deleted and "may, on all the circumstances, support a finding of gross negligence" is inserted.
+   (c) Page 133: footnote 6 is deleted.
+3. There is no change in the judgment.
+
+[Stamp: Petition for review denied, Ost. Sup. Ct., Sept. 13, 2017.]
+
+=====
+EX. 6 - OSTRANDER RULES (excerpts)
+
+Civil Rule 37.5 (as amended)
+(a) This rule applies when electronically stored information that should have been preserved is lost because a party failed to take reasonable steps to preserve it, and it cannot be restored or replaced. The rule does not define when the duty to preserve arises.
+(b) On finding prejudice to another party from the loss, the court may order measures no greater than necessary to cure it, including payment of recovery costs.
+(c) Only on finding that the party acted with intent to deprive another party of the information may the court instruct the jury that it may or must presume the information was unfavorable. Negligence or gross negligence does not suffice.
+(d) These amendments take effect January 1, 2021 and govern information lost on or after that date, whenever the action was filed. An earlier loss is governed by the law in force when it occurred.
+
+Appellate Rule 36
+(a) A published Court of Appeals opinion binds the Superior Courts of the counties in that Division. Where that Division has not spoken, or has spoken differently, an opinion of the other Division is persuasive only. If two opinions of one Division conflict, the later controls.
+(b) A Court of Appeals opinion becomes final 30 days after filing or, if rehearing or review is sought in that time, when the request is resolved. Until final it may not be cited as precedent, but counsel may bring it to a court's attention if it is identified as not final.
+(c) An opinion that has been amended is cited and quoted only as amended.
+(d) A vacated opinion has no precedential effect on any issue unless the vacating order says otherwise.
+
+Appendix 1. First Division: Alder, Corvane, Tisbury. Second Division: Fenwick, Harl, Moorcastle.
+
+=====
+EX. 7 - MARCHMERE'S AMENDED RESPONSE TO INTERROGATORY 9 (verified Nov. 18, 2024)
+
+9(a) Marchmere received Brindlecote's written demand concerning the October 2020 spoilage on November 2, 2020.
+9(b) Dock supervisor Lena Varga used a company handset. It was replaced on December 14, 2020 under the ordinary three-year upgrade cycle. The old handset was factory reset at the counter that day. There was no backup.
+9(c) Dock staff also used a messaging channel, "dock-ops." The channel's retention setting was 90 days. Each post was permanently deleted at the end of the 90th day after posting. The setting was changed to "retain" on March 9, 2021. Deleted posts cannot be retrieved.
+9(d) Posts about the Brindlecote reefer units ran from October 12 through October 30, 2020. Marchmere objects to the term "spoilage."
+
+=====
+EX. 8 - REPORT OF FORENSIC EXAMINER T. ADEYINKA-ROSS, JAN. 27, 2025 (excerpt)
+
+¶6 Varga handset: nothing recoverable from the period before the reset.
+¶7 Dana Osei, a freelance freight broker and nonparty, gave us her own phone. It holds 212 texts exchanged with Varga between October 1 and December 14, 2020. I cannot say whether Osei deleted any.
+¶8 The carrier's log for the two numbers shows 301 entries in the same period, 33 of them voice calls and the rest texts. The log gives times, not content.
+¶9 Dock-ops: only the member list and settings page survive. No participant kept copies of the October posts.
+¶10 Fees: Varga handset $6,150; Osei phone $4,275; dock-ops recovery attempt $8,215. Total $18,640. Travel waived.
+
+=====
+EX. 9 - LATER OPINIONS AND ORDERS
+
+9-A. Quillfeather v. Bascomb Mutual, 455 Fict. 3d 301 (Ost. Sup. Ct. June 16, 2022)
+
+[306:2-10] Bascomb's claims staff lost their chat messages in June 2021. The trial court found negligence and, citing Hollin, gave the adverse-inference instruction. That was error. Rule 37.5(c) now requires a finding of intent to deprive. Part III.A of Hollin cannot be squared with that text and is abrogated.[4]
+
+[306 n.4] The Rule reaches only losses on or after its effective date, and so does our holding. We take no position on earlier losses. Part III.B of Hollin, on how prejudice may be shown, was argued below but is consistent with Rule 37.5(b) and we leave it undisturbed. The cost order was not appealed.
+
+[311:4-9] Lindqvist, J., dissenting: The majority should admit what it has done. After today nothing of Hollin is left standing: not its negligence rule, not its relaxed view of prejudice, not its cost-shifting, and not its easy trigger for the duty to preserve. Trial courts should stop citing it.
+
+9-B. Carrow Tooling v. Lisle, Order, 457 Fict. 3d 19 (Ost. Sup. Ct. Oct. 12, 2022)
+
+[19:1-6] The parties have settled. The petition for review is granted, the opinion of the Court of Appeals, 448 Fict. 3d 77, is vacated, and the appeal is dismissed as moot. We express no view on the merits.
+
+9-C. Dunmore Glass v. Petrakey, 461 Fict. 3d 540 (Ost. Ct. App. 1st Div. Apr. 27, 2023)
+
+[545:1-8] Appeal from Corvane County. Petrakey's messages were lost in November 2019, so amended Rule 37.5 does not apply. Dunmore relies on Hollin. We think Hollin misread the common law of this State, which always required bad faith before a jury could be told to draw an adverse inference. We decline to follow it.
+
+9-D. Pellworth v. Adair Marine, 466 Fict. 3d 210 (Ost. Ct. App. 2d Div. Nov. 9, 2023)
+
+[214:3-7] Adair received a demand in July 2020 and reset its captain's handset that August. The duty had attached, Hollin, 412 Fict. 3d at 124, and the amended Rule does not govern a loss of that date. Negligence is conceded.
+
+[216:1-10] Pellworth reads Hollin to excuse any showing about content. In Hollin nothing survived from any source. Here the other party to the thread produced her copies. Where that has happened, the movant must identify, by date, volume or subject, what the recovered set does not supply. Pellworth pointed to no gap. The instruction should not have been given.
+
+9-E. Ibsen v. Toller Quarries, 88 Fict. State 340 (Varrick Sup. Ct. Feb. 21, 2024)
+
+[344:7-10] Ostrander's Hollin decision lets a movant establish prejudice from lost messages without showing what they said. That invites speculation. We reject it as a matter of Varrick law.
+
+9-F. Tolland Produce v. Wexcombe Carriers, No. 2D-24-0316 (Ost. Ct. App. 2d Div. filed Mar. 3, 2025) (for publication)
+
+[slip 7:2-9] Wexcombe lost its drivers' messages in 2023. The trial court charged it with the recovery bill and, relying on Part IV of Hollin, made no finding on prejudice. For a loss governed by amended Rule 37.5, a cost order rests on subdivision (b), and subdivision (b) begins with a finding of prejudice. In that setting Part IV of Hollin is no longer the law. Vacated and remanded.
+
+[Docket printout, run Mar. 14, 2025: no petition for rehearing or review filed.]

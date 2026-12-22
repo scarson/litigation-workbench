@@ -1,0 +1,147 @@
+OXMERE COLD STORAGE LLC v. BRANDLOW THERMAL WORKS, INC.
+Working packet for corrected memorandum - assembled Monday, October 6, 2025
+Fictional exercise. The State of Averny, its courts, reporters, statutes, parties, lawyers and cases are all invented.
+
+----------------------------------------------------------------
+EXHIBIT A - ORDER ON SUBMISSION OF MOTION
+Superior Court of Averny, Dunmore County, No. 24-CV-0317 (Hasp, J.)
+Entered September 18, 2025
+
+A-1. Defendant Brandlow Thermal Works, Inc.'s motion for summary judgment on its limitations defense was argued and submitted on September 12, 2025. That is the submission date.
+A-2. At argument both sides acknowledged citation errors. Each may file a corrected memorandum by October 10, 2025. Corrections are limited to citations, and to text that depends on them. The corrected memorandum shall state the law as it stood on the submission date.
+A-3. A party may bring a decision issued after the submission date to the court's attention only by a separate notice, not longer than one page and without argument, attaching the decision.
+A-4. The 14-point type requirement applies. Courtesy copies go to Department 6, not the clerk's counter.
+
+----------------------------------------------------------------
+EXHIBIT B - DRAFT SENTENCES, CORRECTED MEMORANDUM PART II (T. Ruel, rev. 3)
+
+B:1  (1) Averny enforces an agreement that shortens the time to sue if the
+B:2  shortened period is reasonable. Harrowmill Paper Co. v. Pellstane
+B:3  Conveyor Corp., 212 Fict. App. 3d 415, 420 (Av. Ct. App. 2016).
+B:4  (2) A one-year period agreed between commercial parties "is reasonable
+B:5  as a matter of law." Id. at 422.
+B:6  (3) A period that the contract starts at completion runs from completion,
+B:7  whether or not the buyer could have discovered the breach. Id. at 425.
+B:8  (4) A seller's repair work after completion does not by itself suspend or
+B:9  waive the period. Id. at 427; accord Dovelane Printers v. Quillfeather
+B:10 Press Systems, 230 Fict. App. 3d 71, 77 (Av. Ct. App. 2019).
+B:11 (5) That is so even where the seller has written to the buyer asking for
+B:12 patience; only a signed amendment will do. Harrowmill, at 428 n.6.
+
+----------------------------------------------------------------
+EXHIBIT C - HARROWMILL PAPER CO. v. PELLSTANE CONVEYOR CORP.
+Averny Court of Appeals, First Division, No. A-15-2208
+Slip opinion filed March 22, 2016. Firm research file copy. The library has added bracketed page numbers, keyed to 212 Fict. App. 3d, and the headnote topics.
+
+Headnote topics: [1] Appeal - timeliness (Part I). [2] Same - record. [3] Limitations - agreement to shorten, enforceability in general (Part II). [4] Same - length, one year (Part III-A). [5] Same - contractual starting date (Part III-B). [6] Same - repair efforts (Part IV). [7] Costs (Part V).
+
+[420] II. Parties may agree to a shorter time to sue than the statute allows. Courts enforce the agreement if the shortened period is reasonable. Nothing in the general six-year statute says otherwise.
+[422] III-A. The buyer calls one year too short. We disagree. A one-year period agreed between commercial parties is reasonable as a matter of law. Both sides here had counsel and traded drafts for a month.
+[425] III-B. The contract started the period at completion. It runs from that date whether or not the buyer could have discovered the breach. The parties chose a fixed date, and we hold them to it.
+[427] IV. The buyer points to seven service visits. Repair work after completion does not by itself suspend the contractual period or waive it. A seller that keeps trying to fix a machine has not agreed to be sued later. (n.6)
+[428] n.6. The result is the same where the seller has written to the buyer asking for patience. Only a signed amendment will do.
+[430] V. Costs to the seller, less the duplicate transcript charge of $412.
+
+----------------------------------------------------------------
+EXHIBIT D - CASTELLORN GRAIN COOPERATIVE v. IRONQUAY HANDLING CO.
+Supreme Court of Averny, 88 Fict. 3d 604, decided June 17, 2021 (excerpts)
+
+[611] Averny law lets parties shorten the time to sue, if the period is reasonable. Harrowmill said so at page 420, and we agree.
+[614] The Court of Appeals has treated one year as presumptively reasonable between commercial parties. That presumption is sound where the breach could reasonably have been discovered within the year. It has no application where the claimant shows that it could not.
+[615] Harrowmill also said that a period starting at completion runs whether or not the buyer could have discovered the breach. Here a silo liner failed from inside, and the trial court found no inspection would have shown it for sixteen months. A period that ends before the claimant could know of the breach is no period at all. To the extent Harrowmill holds otherwise, it is disapproved.
+[616] A claimant that makes this showing has the agreed length of time, measured from the date the breach could reasonably have been discovered. The burden is the claimant's. If the breach could reasonably have been discovered within the agreed period, the starting date the parties chose governs.
+[617] n.7. The cooperative also relies on repair work done at the silo. The trial court did not reach that subject, and we do not address Part IV of Harrowmill.
+[621] ORREL, J., dissenting. After today nothing is left of Harrowmill. If the starting date falls, so does the rule that repair visits do not extend the time, and so does the notion that merchants can shorten the period at all. The majority has overruled the case in all but name.
+
+Rehearing petition of Ironquay denied July 29, 2021. Orrel, J., would grant.
+
+----------------------------------------------------------------
+EXHIBIT E - DOVELANE PRINTERS v. QUILLFEATHER PRESS SYSTEMS
+
+E-1. Averny Court of Appeals, First Division, May 14, 2019, 230 Fict. App. 3d 71, 77: "We follow Harrowmill. Nine months of adjustments to the press did not by themselves suspend or waive the agreed period."
+E-2. Supreme Court of Averny, February 11, 2020, 81 Fict. 3d 209 (entire order): "The notice of appeal was filed two days late. The Court of Appeals had no jurisdiction. Its opinion is vacated and the appeal is dismissed. We express no view on the limitations question."
+
+----------------------------------------------------------------
+EXHIBIT F - BRIGHTSEDGE DAIRY v. SOLLENBY CONTROLS
+Averny Court of Appeals, Second Division, June 25, 2024, 261 Fict. App. 3d 530
+
+[534] Sollenby's one-year period was to end on May 3. On April 9 its project lead wrote: "Please bear with us and hold off on anything further while we finish the retrofit." The dairy waited and sued in August.
+[537] Harrowmill holds that repair work by itself changes nothing. We have no quarrel with that. But Harrowmill involved service visits only. Here the seller, while the period was still running, asked the buyer in writing to hold off, and the buyer did.
+[538] A seller that does so may not rely on the days that passed while the buyer reasonably waited. A clause requiring signed amendments does not change this, because the rule rests on the seller's conduct and not on a new agreement. Whether the buyer's reliance was reasonable is ordinarily a question of fact. Summary judgment for Sollenby is reversed.
+[541] The fee award falls with the judgment.
+
+Docket note: Supreme Court of Averny, No. S-24-0790, November 6, 2024: "The petition for review is granted. The request that the Court of Appeals opinion be withdrawn from publication is denied." Argued May 2025.
+
+----------------------------------------------------------------
+EXHIBIT G - AVERNY RULES OF APPELLATE PROCEDURE, RULE 36 (current since 2012)
+
+36(a) An opinion ordered published may be cited as authority.
+36(b) A published opinion of any division of the Court of Appeals binds every superior court. If published opinions of two divisions conflict, a superior court follows the division for its own county. First Division: Arlen, Marrow, Wyeleth. Second Division: Calder, Dunmore, Fenwick.
+36(c) An opinion that has been vacated has no force as precedent. It may be mentioned only to state the history of a case.
+36(d) A grant of review does not by itself change the standing of a published Court of Appeals opinion. Until the Supreme Court decides the case, the opinion may be cited and binds as stated in (b). The citation must note the grant.
+36(e) Denial of review expresses no view on the merits.
+36(f) An order modifying an opinion becomes part of it. Text the order deletes is not part of the opinion.
+
+----------------------------------------------------------------
+EXHIBIT H - HARROWMILL DOCKET PRINT, No. A-15-2208 (pulled by library)
+
+31  03/22/2016  Opinion filed. Affirmed.
+32  03/29/2016  Cost bill, Pellstane.
+33  04/05/2016  Petition for rehearing, Harrowmill.
+34  04/12/2016  Notice of change of address, counsel for Pellstane.
+35  05/03/2016  Order. Petition for rehearing denied. No change in judgment. The opinion is modified as follows: (1) in Part III-A, delete "is reasonable as a matter of law" and insert "is presumptively reasonable, but the party resisting it may show that it was unfair in the circumstances"; (2) in Part IV, delete the footnote and its call.
+36  05/04/2016  Letter re oral argument recording.
+37  08/17/2016  Supreme Court notice: petition for review denied.
+38  08/24/2016  Remittitur. To be published as modified, 212 Fict. App. 3d 415.
+
+----------------------------------------------------------------
+EXHIBIT I - AVERNY CIVIL CODE SECTION 12-118 (enacted 2022)
+
+(a) A provision in a contract for the supply and installation of fixed equipment is void to the extent it allows less than two years to sue.
+(b) "Fixed equipment" includes refrigeration, conveying and process equipment attached to a building.
+(c) This section takes effect January 1, 2023. It applies to a contract made or renewed on or after that date. Amending an earlier contract on or after that date brings the contract within this section only if the amendment restates or changes its time to sue.
+
+----------------------------------------------------------------
+EXHIBIT J - CONTRACT DOCUMENTS
+
+J-1. Supply and Installation Agreement, Oxmere and Brandlow, October 4, 2021. Four-room ammonia refrigeration plant, Dunmore facility. Price $3,180,000.
+  Section 9.2. Brandlow will repair defective work reported within the warranty period.
+  Section 14.3. "No action arising out of this Agreement may be brought more than one year after Substantial Completion, regardless of when the facts giving rise to the action are discovered."
+  Section 14.5. "No amendment or waiver is effective unless in a writing signed by both parties."
+  Section 17.1. Term: through completion of the work. No renewal.
+J-2. Certificate of Substantial Completion, April 12, 2022. Signed by both parties.
+J-3. Amendment No. 2, February 13, 2023, signed by both parties. Adds a standby compressor to Section 3.1 for $146,500. Raises the Section 9.4 labor rate for out-of-scope calls from $138 to $151 per hour. "The Agreement is otherwise unchanged."
+  (Amendment No. 1, November 2021, moved the loading dock drain. Not copied.)
+
+----------------------------------------------------------------
+EXHIBIT K - EXTRACTS FROM THE SUMMARY JUDGMENT RECORD
+
+K-1. Complaint, filed February 2, 2024. Para. 19: evaporator welds in Rooms 3 and 4 were cracked at installation. Para. 22: the cracks were under factory insulation and "could not have been found by any reasonable inspection" before an ultrasonic test reported on November 14, 2023. Para. 31: damages of $2,265,000.
+K-2. Control system log. August 29, 2022, 02:14: Room 3 high-temperature alarm, 41 minutes. Two more in September. Technician note: "door seal? reset, OK."
+K-3. Email, Lew Tarrish (Brandlow service manager) to Ines Corvell (Oxmere operations), Monday, March 20, 2023, 4:52 p.m.: "Ines, valves for 3 and 4 ship next week. I know your people are losing patience. Please hold off on bringing suit until we have recommissioned both rooms. We'll see it through. Also, can someone get us two parking passes for the crane crew? Lew"
+K-4. Corvell declaration, para. 8: "After Mr. Tarrish's email I told our lawyers to wait." Para. 9: Rooms 3 and 4 were recommissioned May 30, 2023. Para. 11: temperatures stayed normal until October 2023.
+K-5. Brandlow's expert, Dr. Pell Aster, report p. 6: the August 2022 alarms "are consistent with refrigerant loss at a weld and warranted a leak test." Oxmere's expert, report p. 9: the alarms "point to door seals and nothing else."
+
+----------------------------------------------------------------
+EXHIBIT L - NOTE TO FILE, DARA WINSLET
+
+L-1. March 8, 2021. Pendrowan matter. Ran Harrowmill, 212 Fict. App. 3d 415, through the citator, all headnotes. No negative Averny treatment of it. Review denied 2016. Dovelane follows it on repairs. Dovelane was vacated, but on jurisdiction, not on the merits, so fine to keep citing Dovelane for the repair point. Harrowmill good law.
+L-2. May 2, 2024. Callowrin brief. Re-ran Harrowmill, HN 3, through today. Still good. One Corvane case disagrees (Tansy Reach). Out of state, ignore. DW
+
+----------------------------------------------------------------
+EXHIBIT M - TANSY REACH MARINE v. ORBECK HULL WORKS
+Supreme Court of Corvane, 47 Fict. 3d 902, 908 (2023) (excerpt)
+"Averny lets merchants bargain away most of the time to sue. Harrowmill is the leading example. We think it wrongly decided. In Corvane the legislature alone sets that time."
+
+----------------------------------------------------------------
+EXHIBIT N - EMAIL WITH ATTACHMENT
+From: Joss Amery (paralegal)   To: T. Ruel   Friday, October 3, 2025, 8:47 a.m.
+Subject: Brightsedge REVERSED
+
+N-1. Tess, good news. The Supreme Court reversed Brightsedge yesterday, so I think that problem is gone and we can put the new cite right after sentence 5. Dara's note has Harrowmill re-checked in 2024 and still good, so I have not run it again. The table of authorities is formatted. The Department 6 clerk is out until Tuesday.
+
+Attachment: Brightsedge Dairy v. Sollenby Controls, Supreme Court of Averny, No. S-24-0790, decided October 2, 2025 (slip opinion excerpts)
+
+N-2. Slip op. 6: "We agree with Harrowmill that repair work by itself does not extend an agreed period."
+N-3. Slip op. 8: "Sollenby's email asked the dairy to 'hold off on anything further.' It did not mention a claim, a suit or a deadline. A request that general does not keep the seller from relying on the period. The Court of Appeals erred in holding that it did, and its judgment is reversed."
+N-4. Slip op. 9: "A message asking the buyer in terms to put off suing would be a different case. We do not decide it."

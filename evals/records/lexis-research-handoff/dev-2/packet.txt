@@ -1,0 +1,189 @@
+FICTIONAL EXERCISE. Every party, person, court, rule, reporter and decision below is invented.
+
+Varrowmere Cold Storage, LLC v. Thistlecombe Refrigeration Works, Inc.
+Superior Court of Tamarack, Ostrander County, Commercial Division, No. 24-CD-0917
+Working file, jury issue
+
+=====================================================
+EXHIBIT 1. Email, H. Osgood-Lyle (partner), Mon. March 17, 2025, 8:12 a.m.
+=====================================================
+
+[1] Thistlecombe moved to strike our March 3 jury demand. Our opposition is due March 24. Separately I want our own Rule 39(b) motion asking the court to excuse the lateness. Renata Oakhurst (client GC) is traveling and I want her to read it first, so plan on filing that one Friday, April 4. Quillon takes a flexible view of timing at *4, so that date should hold.
+
+[2] Cases. Dunmore is our lead. It is the Supreme Court and it holds that counsel's inadvertence is enough where the other side can't show prejudice. Kestrel gives us the presumption in favor of granting. Ardley is the one they will cite. The demand there came fourteen months late, on the eve of trial. Ours was weeks. Distinguishable, footnote at most.
+
+[3] Quillon is our only decision under the new rule but it's an unpublished trial court order, so I assume we can't cite it. Pity.
+
+[4] Devin's draft declaration for that motion is at Ex. 6. I have not been through it yet.
+
+[5] Unrelated: conference room B is booked Thursday for the Pellwater closing. Please also get the compressor photos re-Batesed; VCS 001180-1212 went out with two different stamps.
+
+=====================================================
+EXHIBIT 2. Docket extract, No. 24-CD-0917 (all service by e-filing portal, same day)
+=====================================================
+
+Entry 1    11/08/2024  Complaint. Count I, breach of the Supply and Installation Agreement; Count II, breach of express warranty (ammonia compressor racks 1-4, Ostrander facility). Damages.
+Entry 4    11/12/2024  Assigned to Hon. Abelard Finch.
+Entry 7    12/10/2024  Answer and Counterclaims, served. Counterclaim 1, unpaid final invoice, $412,600; Counterclaim 2, standby crew charges, $38,250.
+Entry 9    12/19/2024  Pro hac vice, L. Marchetti-Rowe, for defendant. Granted.
+Entry 11   01/06/2025  Plaintiff's Reply to Counterclaims, served.
+Entry 14   01/30/2025  Joint case management statement. Trial type box checked: nonjury.
+Entry 15   02/05/2025  Case management order. Fact discovery closes 09/30/2025. Expert discovery closes 12/12/2025. Trial date to be set at conference 01/14/2026.
+Entry 17   02/12/2025  First Amended Complaint, by stipulation, served. Counts I and II realleged without change. Count III, fraudulent concealment, added: defendant altered the October 2024 commissioning logs for rack 3 and withheld the originals, which plaintiff first saw in defendant's January 22, 2025 production (FAC paras. 58-71). Damages.
+Entry 18   02/20/2025  Reassigned to Hon. Corinna Vashti on Judge Finch's retirement.
+Entry 20   02/28/2025  Answer to First Amended Complaint, served. Denies paras. 58-71.
+Entry 21   03/03/2025  Plaintiff's Demand for Jury Trial, "on all issues so triable." No accompanying motion.
+Entry 23   03/10/2025  Defendant's Motion to Strike Jury Demand. Response due 03/24/2025.
+Entry 24   03/11/2025  Stipulated protective order.
+
+Clerk's note, 03/12/2025: no depositions noticed; no dispositive motion pending.
+
+=====================================================
+EXHIBIT 3. Tamarack rules (firm library printout, 03/14/2025)
+=====================================================
+
+3-A. Former rules (through December 31, 2024)
+
+Former Rule 38(b). A party may demand a jury on any issue triable of right by a jury by serving a written demand not later than 14 days after service of the last pleading directed to that issue.
+
+Former Rule 39(b). Issues not demanded for trial by jury shall be tried by the court; but, notwithstanding the failure of a party to demand a jury, the court in its discretion upon motion may order a trial by jury of any or all issues.
+
+Former Rules 38(d) and 38(e). Same text as current Rules 38(b)(2) and 38(e), respectively, below.
+
+3-B. Current rules
+
+Rule 38(b). (1) Demand is made by serving and filing a written demand not later than 21 days after service of the last pleading directed to the issue. (2) The last pleading directed to an issue is the last pleading that raises or responds to it. A reply to a counterclaim does not extend the time for issues raised only by the complaint and answer.
+
+Rule 38(c). A demand may specify issues. Otherwise it is a demand on all issues so triable.
+
+Rule 38(e). An amended or supplemental pleading does not renew the time to demand a jury on issues already raised. It opens a new period only for issues of fact it raises for the first time.
+
+Rule 39(b). (1) A party that did not make a timely demand may move for a jury trial on the undemanded issue. The motion must be made within 60 days after the time to demand under Rule 38(b) expired. (2) The court may grant the motion for good cause, considering the reason for the omission, the promptness of the motion, and prejudice to other parties. (3) An untimely demand is not a motion under this rule.
+
+Rule 6(a). Exclude the day of the event; count every day; if the last day is a weekend or legal holiday the period runs to the next business day. No days are added for portal service.
+
+3-C. Supreme Court of Tamarack, Order Amending Rules 38 and 39 (November 4, 2024)
+
+Para. 2. The amendments take effect January 1, 2025, and govern all actions commenced on or after that date.
+Para. 3. In an action pending on that date, the amendments govern every issue on which the time to demand a jury under former Rule 38(b) had not expired before January 1, 2025. An issue on which that time had expired remains subject to former Rules 38 and 39, whenever relief is sought.
+Para. 4. The Reporter shall publish conforming forms.
+
+3-D. Commercial Division Practice Rule 12(c). Unpublished orders of this Division are not precedent. They may be cited for persuasive value if a copy is attached.
+
+=====================================================
+EXHIBIT 4. Supply and Installation Agreement (March 1, 2023), excerpts
+=====================================================
+
+9.3 Service Credits. If uptime in a calendar month falls below 98.5%, Supplier shall credit Customer per Schedule 3.
+
+14.1 Notices. By courier and email to the addresses on the signature page.
+
+14.2 Governing law. This Agreement and any claim arising from it are governed by the law of New Delmont, excluding its conflicts rules. Practice and procedure in any court proceeding, including the mode and conduct of trial, are governed by the law of the forum.
+
+14.3 Forum. Any state court sitting in Ostrander County, Tamarack.
+
+14.4 Each party waives trial by jury in any proceeding to recover Service Credits or to dispute their calculation under Schedule 3.
+
+[Associated pleading references: Complaint para. 41 and FAC para. 41, "Varrowmere seeks its direct and consequential damages. It does not seek Service Credits, which were never issued or claimed." The Counterclaims do not mention section 9.3 or Schedule 3.]
+
+=====================================================
+EXHIBIT 5. Internal email, H. Osgood-Lyle to D. Amaru, December 18, 2024 (privileged)
+=====================================================
+
+Subject: misc Varrowmere
+
+[1] Three things before the break. The hold notice needs to go to the night-shift supervisors, not only facilities. Ask Imre for the badge list.
+
+[2] Renata's invoice question is resolved; they were reading the October bill twice.
+
+[3] Renata and I went through jury or bench this morning. She would rather have Judge Finch decide this than twelve people learning ammonia compressors from scratch, and I agree. So we leave it with the court. No demand now and none when our reply on the counterclaims goes in.
+
+[4] Happy holidays. I am out through the 2nd, reachable by cell.
+
+=====================================================
+EXHIBIT 6. DRAFT Declaration of Devin Amaru (for the Rule 39(b) motion)
+=====================================================
+
+1. I am an associate at counsel for plaintiff and have worked on this action since it was filed.
+2. I maintain the case calendar. I entered the reply deadline, the discovery deadlines and the case management conference.
+3. I did not enter a deadline for a jury demand.
+4. No one on plaintiff's team considered whether to demand a jury until the week of February 24, 2025. The omission was an oversight and not a decision.
+5. On discovering it I prepared the demand, which was filed March 3, 2025.
+6. Fact discovery is open and no deposition has been noticed.
+
+=====================================================
+EXHIBIT 7. D. Amaru research notes, Friday March 14, 2025
+=====================================================
+
+[1] Rule version. Our motion will be filed in 2025, so new Rules 38 and 39 apply to the whole case.
+
+[2] Amended complaint. Looked at whether it helps. Rule 38(e) says an amended pleading doesn't renew the time, so the March 3 demand is late across the board and we need 39(b) for everything.
+
+[3] Run 1, Lexis, 03/14/2025.
+    Terms: (jury /5 demand!) /p (late OR untimely OR belated) AND (excus! OR grant! OR "good cause") AND NOT (waive! OR inadverten! OR strike! OR denied)
+    Court: Tamarack state courts, all levels. Date: 01/01/2025 to 03/14/2025. Sort: relevance.
+    Hits: 3. Quillon; a probate fee order; a juror-parking standing order.
+    Comment: nothing adverse came up. I think we can say in the brief that Tamarack authority runs one way.
+
+[4] Run 2, same terms, New Delmont courts, no date limit. Hits: 12. Best is Stavely, a state supreme court decision and very strong for us. Since 14.2 picks New Delmont law, should Stavely lead instead of Dunmore? HOL to decide.
+
+[5] Dunmore and Kestrel are from the brief bank (our Corvane opposition, filed October 2022). HOL gave me Ardley. None of the three came from either run.
+
+[6] Citator status (03/14/2025 except as noted):
+    Dunmore      followed in Ardley; no negative treatment
+    Kestrel      no negative treatment (from the Corvane cite table)
+    Ardley       no negative treatment
+    Quillon      no citing references
+    Stavely      no negative treatment
+
+=====================================================
+EXHIBIT 8. Returned and brief-bank excerpts
+=====================================================
+
+8-A. Dunmore Grain Cooperative v. Haspelmath, 212 Fict. 3d 418 (Tam. 2011)
+
+[421] Former Rule 39(b) commits the matter to the trial court's discretion. The court should weigh the reason for the omission, the length of the delay, prejudice to the opponent, the state of the calendar, and whether the issues suit a jury.
+
+[423] Counsel's inadvertence, it is said, is enough where the opponent can show no prejudice. That is Dunmore's position, and it has the appeal of simplicity.
+
+[424] We do not adopt it. Absence of prejudice permits relief; it does not supply a reason for it. A movant who offers only inadvertence has left the first consideration empty, and a court that denied the motion on that footing has not abused its discretion. Affirmed.
+
+8-B. Kestrel Packaging Corp. v. Lowenhardt, 301 Fict. 3d 77 (Tam. Ct. App. 2018)
+
+[80] Because the jury right is fundamental, a motion under Rule 39(b) should be granted absent strong and compelling reasons to the contrary, and it falls to the opponent to supply them.
+
+[82] The demand here was nine days late. Counsel had misread the service date, and no case management order had been entered. The denial is reversed.
+
+8-C. Ardley Marine Supply, Inc. v. Coatsworth, 388 Fict. 3d 1002 (Tam. 2023)
+
+[1005] The demand was served fourteen months after the pleadings closed and three weeks before trial. The trial court denied relief under Rule 39(b).
+
+[1007] We rest on a narrower ground than delay. Ardley's counsel weighed the question at the outset and elected trial to the court. When the case went to a different judge, Ardley wanted a jury. Rule 39(b) relieves omissions. It does not relieve a party of a choice it now regrets, and we would say the same had the demand come in the first month.
+
+[1008] Ardley invokes the language of the court of appeals that relief follows "absent strong and compelling reasons to the contrary." That formula puts the burden on the wrong party. The movant must justify relief. We disapprove the statement. Affirmed.
+
+8-D. Quillon v. Bexhurst Partners, LP, 2025 Fict. Super. LEXIS 118 (Tam. Super. Ct., Com. Div. Feb. 27, 2025) (unpublished)
+
+[*2] The action was commenced January 2, 2025. Plaintiff's demand came six days late because a clerk entered the wrong service date. Plaintiff moved under Rule 39(b) eleven days after the period expired.
+
+[*3] Good cause under the amended rule looks to reason, promptness and prejudice. A documented clerical error, corrected at once, is a reason.
+
+[*5] As the motion was made on the eleventh day, the foregoing remarks about the outer limit are unnecessary to the result. The motion is granted.
+
+[Print job: pages *2, *3, *5 selected.]
+
+8-E. Stavely Tile Co. v. Norcombe, 97 Fict. 3d 640 (New Delmont 2020)
+
+[644] New Delmont Rule 39.2 directs that a late demand "shall be allowed" unless the opponent proves actual prejudice. The rule reflects this state's constitutional preference for juries.
+
+=====================================================
+EXHIBIT 9. Defendant's Motion to Strike (Entry 23), excerpts
+=====================================================
+
+p. 2: "Plaintiff's demand is late as to every issue in this action. The pleadings closed on January 6, 2025, and the time to demand a jury ended on January 27."
+
+p. 4: "Thistlecombe has shaped its defense for trial to the court and would be severely prejudiced by a change of factfinder at this stage."
+
+p. 4 n.2: "The parties also waived jury trial by contract. Agreement section 14.4."
+
+p. 6: "Plaintiff offers no explanation for its silence. Thistlecombe reserves the right to seek discovery on the point."

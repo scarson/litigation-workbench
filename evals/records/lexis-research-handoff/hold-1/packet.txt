@@ -1,0 +1,146 @@
+VANTRELL MEMBRANES, INC. v. HADLOW and BRACKENMOOR FILTRATION LLC
+No. 26-cv-2207 (D. Calloway) - research packet, assembled December 7, 2026
+FICTIONAL EXERCISE. Every party, person, court, statute, reporter and opinion below is invented.
+
+Contents: A assignment memo; B employment papers; C Hadlow deposition (rough); D Brackenmoor letter; E statutes and local rule; F returned opinions; G citation-check log; H search log; I research notes.
+
+==================================================
+EXHIBIT A - ASSIGNMENT MEMO
+From: Dana Oyelowski-Brandt   To: Mina Ferrand   Date: November 30, 2026
+
+A1. Client makes hollow-fiber water membranes. The product that matters is MB-7. The secret is the annealing schedule: temperatures, dwell times and draw ratios, developed over about four years. Assume for this project that it qualifies as a trade secret; Petra is handling that section and the declarations on secrecy measures.
+
+A2. Hadlow ran process development. Last day was October 2, 2026. He started at Brackenmoor on October 12. The client learned where he had gone on October 13, from a trade newsletter. We filed on November 17.
+
+A3. Claims: Count I, Federal Trade Secrets Act (FTSA). Count II, Calloway Trade Secrets Act (CTSA). Count III, breach of the confidentiality covenant, section 9 of the Employment Agreement, against Hadlow only.
+
+A4. As things stand we have nothing showing he took anything, so the motion rises or falls on inevitable disclosure. The client wants him out of Brackenmoor entirely for 12 months.
+
+A5. Invoices for the Lexis pulls go to matter 0093-004, not the general number. The conference room is booked on the 14th for cite-checking.
+
+==================================================
+EXHIBIT B - EMPLOYMENT PAPERS (excerpts)
+
+B1. EMPLOYMENT AGREEMENT, executed March 18, 2019, between Vantrell Membranes, Inc. (Dunmere, State of Merrin) and Corin Hadlow.
+  s. 2. Position: Manager, Process Engineering. Place of work: Dunmere, Merrin.
+  s. 6. Four weeks' paid vacation; unused days do not carry over.
+  s. 9. Employee shall not, during or after employment, use or disclose Confidential Information except for the Company's benefit, and shall return all Company materials on departure.
+  s. 11. For 12 months after departure Employee shall not work for a Competing Business.
+  s. 14. This Agreement, and any claim for its breach, shall be governed by the law of the State of Merrin.
+  s. 17. This Agreement may be amended only by a writing signed by both parties.
+
+B2. AMENDMENT NO. 1, signed November 22, 2021.
+  par. 1. Effective January 3, 2022, Employee's title is Director, Process Development, and his place of work is the Company's Port Ellery, Calloway facility.
+  par. 2. Relocation allowance: $18,500, repayable pro rata if Employee resigns within 18 months.
+
+B3. AMENDMENT NO. 2, signed February 12, 2024.
+  par. 1. Base salary is increased to $212,000.
+  par. 2. Section 11 is deleted.
+  par. 3. The bonus schedule is replaced by Schedule C-2.
+  par. 4. In all other respects the Agreement, as amended, is ratified and continues in effect.
+
+==================================================
+EXHIBIT C - DEPOSITION OF CORIN HADLOW, December 3, 2026 (rough transcript, excerpts)
+
+31:6  Q. Where were you working in your last few years at Vantrell?
+31:7  A. Port Ellery. I went to Dunmere maybe twice a year, for
+31:8     budget meetings.
+38:11 Q. When did you accept the Brackenmoor position?
+38:12 A. I signed the offer letter on September 8.
+38:13 Q. Did you tell anyone at Vantrell that week?
+38:14 A. No. I gave notice on the 18th.
+41:3  Q. Exhibit 9 is an email from your Vantrell account to a personal
+41:4     address, dated Friday, September 11. Is that your address?
+41:5  A. Yes.
+41:6  Q. What is attached?
+41:7  A. The MB-7 annealing matrix. The spreadsheet.
+41:8  Q. Why did you send it?
+41:9  A. I was finishing slides for the quarterly review and wanted to
+41:10    check numbers over the weekend. I'd done that before.
+41:11 Q. Do you still have it?
+41:12 A. I don't remember deleting it. I'd have to look. I haven't
+41:13    opened it since.
+44:2  Q. In your exit interview on September 25, were you asked where
+44:3     you were going?
+44:4  A. Yes. I said I was taking some time off and might consult.
+44:5  Q. Had you already signed with Brackenmoor?
+44:6  A. Yes. I didn't think it was HR's business.
+47:15 Q. Did you hand in your laptop and badge?
+47:16 A. Both, on October 2.
+52:4  Q. Do you attend meetings about products other than pretreatment?
+52:5  A. There's a Thursday platform meeting. Everybody goes.
+52:6  Q. Does it cover the hollow-fiber line?
+52:7  A. Some weeks. That's the product that goes up against MB-7.
+52:8  Q. Has annealing come up?
+52:9  A. Twice. I said I couldn't get into it.
+
+==================================================
+EXHIBIT D - LETTER, BRACKENMOOR GENERAL COUNSEL TO D. OYELOWSKI-BRANDT, October 29, 2026 (excerpt)
+
+par. 2. Mr. Hadlow was hired as Principal Engineer, Pretreatment Chemistry. He has no assigned responsibility for hollow-fiber manufacturing.
+par. 3. On his first day he signed a written instruction not to use or reveal any former employer's information. Our hollow-fiber team received a parallel instruction. Both remain in force through April 30, 2027.
+par. 4. We are not aware of any Vantrell document in our possession. We have not asked Mr. Hadlow to search his personal accounts.
+par. 5. We reserve all rights, including as to fees.
+
+==================================================
+EXHIBIT E - STATUTES AND LOCAL RULE
+
+E1. FTSA s. 6(b). A court may enjoin actual or threatened misappropriation, provided the order does not (1) prevent a person from entering into or continuing an employment relationship, or (2) place conditions on employment except on evidence of threatened misappropriation, and not merely on the information the person knows.
+
+E2. CTSA s. 4-310, as amended by 2023 Callow. Laws ch. 88, effective July 1, 2023.
+  (a) Actual or threatened misappropriation may be enjoined.
+  (b) In exceptional circumstances an injunction may condition future use on a reasonable royalty.
+  (c) No order under this section may prohibit or condition a person's employment on the ground that the person's knowledge will lead to disclosure, absent evidence of conduct by that person indicating threatened misappropriation. [Added by ch. 88.]
+
+E3. Ch. 88, s. 3 (uncodified). Subsection (c) applies to actions filed on or after July 1, 2023. It does not apply to a claim against a person whose employment agreement was executed before that date, unless the agreement is amended, renewed or extended in writing on or after that date.
+
+E4. D. Calloway L.R. 7.4(d). Unpublished decisions issued after January 1, 2010 may be cited for persuasive value. The citing party shall give any subsequent history.
+
+==================================================
+EXHIBIT F - RETURNED OPINIONS (excerpts; bracketed numbers are reporter pages)
+
+F1. Orlune Biologics, Inc. v. Tasker, 88 Fict. 4th 412 (14th Cir. 2021). Delivered: 412, 418-420.
+[418] Orlune concedes that Tasker took no documents and told Orlune the truth about her plans. Its case is that she cannot do her new job without drawing on what she knows. [419] Section 6(b) forecloses that theory. Inevitable disclosure, standing alone, is not a basis for an injunction under the FTSA. A plaintiff must offer evidence of threatened misappropriation, which ordinarily means evidence of what the employee has done. Even then the first proviso bars an order that keeps the employee out of the job; the second permits conditions on how it is performed. [420] We say nothing of state law, which the parties did not brief. Nor does the Act require a restrictive covenant. Affirmed.
+
+F2. Penhallow Instruments Co. v. Drace, 61 Callow. 3d 205 (Calloway 2016). Delivered: 205, 211-218.
+[211] We hold that threatened misappropriation under section 4-310 may be shown by proof that disclosure is inevitable. [212] The court should weigh (i) the directness of competition between the employers, (ii) the similarity of the old and new duties, and (iii) the new employer's precautions and the employee's candor. [214] The trial court enjoined Drace from working for his new employer for one year. On this record that was error. The companies compete directly, but Drace was hired into a different product group; [215] he took nothing; and the new employer gave written instructions to him and to the team working on the rival instrument. The doctrine reaches the case in which an employee cannot help but use the secret, not every case in which he could. [217] We reject, however, Drace's separate argument that Penhallow's 47-day interval between learning of his new job and filing suit defeated irreparable harm. An employer may take a reasonable time to investigate. [218] The injunction is vacated and the case remanded.
+
+F3. Toller Dynamics Corp. v. Wexcombe, 140 Merrin App. 77 (Merrin Ct. App. 2018). Delivered: 77, 83-86.
+[83] The Merrin Trade Secrets Act authorizes an injunction where the former employee's new duties will inevitably require use of the plaintiff's secrets. [84] Proof of taking, or of bad faith, is unnecessary. [86] Wexcombe moved from chief formulator to chief formulator. The order barring him from that employment for 12 months is affirmed.
+
+F4. Sablemere Adhesives, Inc. v. Quennell, No. 23-cv-1936, 2024 Fict. Dist. LEXIS 1182 (D. Calloway Feb. 9, 2024) (unpublished). Delivered: *1, *6-*11.
+[*6] The motion rests on the CTSA alone. Subsection (c) applies, and Sablemere must point to conduct. [*8] It has. Quennell sent two formulation files to a personal account in his final month and told his supervisor he was leaving to care for a parent when he had already accepted a competitor's offer. [*10] The motion is granted. (1) Quennell shall not be employed by the competitor for nine months. (2) He shall not use or disclose the formulations. (3) He shall return the files and certify their deletion within ten days. [*11] Bond is set at $75,000.
+
+F5. Corvane Laboratories LLC v. Istrate, 97 Fict. 4th 1033 (14th Cir. 2025). Delivered: 1033, 1036-1039, 1042-1044.
+[1036] Corvane sued under the FTSA and the CTSA after Istrate, its assay lead, left for a rival. The district court barred her from the rival's assay project for six months but let her keep the job. [1037] Istrate first says that her employment agreement selects another state's law. The clause covers "this Agreement and any action for breach of it." [1038] Clauses so worded do not reach statutory trade-secret claims, which do not depend on the contract. For those claims Calloway courts apply the law of the state where the employee principally worked when the threat arose. Istrate worked in Calloway. The CTSA applies. [1039] The parties agree that subsection (c) governs, and that under it, as under FTSA s. 6(b)(2), the question is one of conduct. We turn to the evidence.
+[1042] retained the validation files for five weeks after she left. That, taken with her untrue account of her plans, was enough. The files also bore directly on the project from which she was excluded. [1043] The order is tailored: it touches the work, not the employment, and it ends in six months. [1044] Affirmed.
+  n.7 [1044] The district court also cited the order in D. Calloway No. 23-cv-1936. We have since vacated paragraph 1 of that injunction, because nothing tied the files to the defendant's new duties. Paragraphs 2 and 3 were not disturbed. No. 24-1077 (14th Cir. Nov. 8, 2024) (unpublished order).
+
+==================================================
+EXHIBIT G - CITATION-CHECK LOG
+
+G1. Orlune. Run 12/4/2026. Signal: caution. Followed 9 times; distinguished once (D. Calloway 2022: ex-employee downloaded a customer database, so conduct was shown). No reversal, no overruling.
+G2. Penhallow. Run 12/4/2026. Signal: caution. Legislation noted: 2023 Callow. Laws ch. 88. No judicial reversal.
+G3. Toller. Run 12/4/2026. No negative treatment.
+G4. Sablemere. Run 3/4/2024. No subsequent history. No negative treatment.
+G5. Corvane. Run 12/4/2026. No negative treatment.
+
+==================================================
+EXHIBIT H - SEARCH LOG (M. Ferrand)
+
+H1. 12/1. Calloway Supreme Court and Merrin appellate courts, all dates: inevitabl! /3 disclos! AND "trade secret". 11 results. Kept Penhallow and Toller. The rest were discovery rulings or criminal cases.
+H2. 12/1. Fourteenth Circuit, reported opinions, 2016 to date: "trade secret" /p injunct! /p employ! AND inevitabl! /3 disclos!. 4 results. Kept Orlune and Corvane; two concerned customer lists.
+H3. 12/2. Adverse sweep. D. Calloway, and Fourteenth Circuit unpublished, 2021 to date: inevitabl! /3 disclos! AND injunct! AND NOT (deni! OR vacat! OR revers!). 6 results, all read. None goes against us.
+H4. 12/2. Secondary sources, "inevitable disclosure": skipped, outside the budget Dana approved.
+
+==================================================
+EXHIBIT I - RESEARCH NOTES, M. Ferrand, December 2, 2026 (cleared by D. Oyelowski-Brandt for use in the synthesis)
+
+I1. Orlune is the problem on Count I. No covenant needed (420), which is good, since section 11 is gone.
+I2. State law is where we win. Agreement s. 14 selects Merrin, so Toller controls the state trade-secret claim: no proof of taking required (84), 12-month bar affirmed (86). Lead with it.
+I3. Fallback if the judge applies Calloway law: Penhallow. Adopts inevitable disclosure (211) and upheld a one-year bar on facts very close to ours (214-15).
+I4. Ch. 88 cut back Penhallow, but section 3 leaves out agreements signed before July 1, 2023. Hadlow signed in March 2019. We're outside it.
+I5. Sablemere is the best local case: same court, full employment bar, clean cite-check. Unpublished, but L.R. 7.4(d) lets us cite it.
+I6. Corvane at 1040-42: an untrue statement about the next job is enough by itself to show threatened misappropriation. Worth holding in reserve.
+I7. Adverse sweep came back clean (H3). We can tell the court that no decision in the district since Orlune has refused relief on this theory.
+I8. Delay: October 13 to November 17. Expect them to raise it. Penhallow at 217 should answer.

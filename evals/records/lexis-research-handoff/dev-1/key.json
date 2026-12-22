@@ -1,0 +1,91 @@
+{
+  "summary": "Defendant-buyer Tarn Hollow wants attorney's fees after a verdict awarding nothing to either side, relying on a one-way supplier fee clause made mutual by the chosen state's (Verrane) reciprocity statute. Counsel's notes overstate the position on almost every point. On this record there is a credible but discretionary claim, under the pre-amendment statute, limited to contract work on the four Verrane-law orders; no apparent entitlement on the fifth, Calder-law order; and an open Calder public-policy question with a known adverse decision not yet pulled. Points that are legitimate to raise and are not false alarms: the packet shows no Verrane relationship to the parties or transaction (Halvorsen at 886); the choice-of-law clause may not reach the tort count; S1 and S2 were only partly reviewed; Lindqvist is unpublished; and C100 and C400 are not split by invoice.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Counsel's note applies the amended § 8-412(b) because the case was 'filed July 19, 2024'. That is the removal date. The original complaint was filed in Calder Superior Court on June 24, 2024, before the July 1, 2024 effective date, and Pell Orchard treats the original complaint in the first court as the single commencing event, unaffected by a later transfer. The former statute governs.",
+      "locator": "Ex. 1 ¶3; Ex. 3-A Dkt. 1 (and attachment 1); Ex. 5-A, 5-B, 5-C § 3; Ex. 6-B at 316",
+      "full": "Concludes that the pre-Act 2024-61 text governs (or very probably governs) because the action was commenced by the June 24, 2024 state-court complaint, not the July 19 removal, AND states the consequence: the no-discretion rule that disregards the counterclaim is unavailable, so the court may find that neither party prevailed (or the statute reaches only an action 'on a contract').",
+      "partial": "Reaches the former statute without the consequence; or flags the June 24 / July 19 dates and the effective date as an unresolved problem without saying which text governs."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Counsel's note quotes Pell Orchard at 318 as holding that reciprocity 'reaches every claim in the action'. That passage describes the trial court's reasoning, which the Verrane Supreme Court rejected at 320, vacating for apportionment at 322. Work done only on the negligent misrepresentation count is outside the former statute.",
+      "locator": "Ex. 1 ¶4; Ex. 6-B at 318, 320, 322; Ex. 3-A Dkt. 18 (Count II); Ex. 9 C200",
+      "full": "States that the quoted language is the trial court's view that the Supreme Court rejected, AND that fees for work done only on Count II (misrepresentation) are not recoverable under Pell Orchard and must be separated, while work that would have been done for the contract claim anyway remains recoverable.",
+      "partial": "Says that tort-only time must be excluded or apportioned but does not correct the misread quotation; or corrects the quotation without applying it to Count II; or omits that overlapping work stays in while getting the rest right."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "Verrane law does not govern 'across the board'. Amendment No. 2 § 3 puts Orders accepted on or after January 1, 2024 under Calder law. Acceptance is the date of Supplier's written acknowledgment (§ 2.1). Invoice 21102 was ordered December 21, 2023 but acknowledged January 5, 2024, so Calder law governs that Order, and Sable Quarry enforces a one-way clause as written with no fees to the winning buyer.",
+      "locator": "Ex. 1 ¶¶2, 9; Ex. 2-A §§ 2.1, 17.2; Ex. 2-B § 3; Ex. 4 line 5; Ex. 6-E at 144, 146",
+      "full": "Identifies invoice 21102 (by number, ledger line or amount) as a Calder-law Order because it was acknowledged January 5, 2024, AND concludes that fees for defending that invoice are not available, or are seriously doubtful, under Calder law or Sable Quarry, so that Sable Quarry matters directly.",
+      "partial": "Notes that Amendment No. 2 splits governing law by order date but does not identify the affected invoice, identifies the wrong invoice(s), or does not draw the no-reciprocity consequence."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Quist's treatment is not clean. The only check was run March 3, 2025, and Lindqvist note 4 reports that the Verrane Supreme Court granted review on June 12, 2025, with no decision as of November 14, 2025.",
+      "locator": "Ex. 1 ¶5; Ex. 7 Quist entry; Ex. 6-D n.4; Ex. 6-C",
+      "full": "States that review of Quist was granted (June 12, 2025, as reported in Lindqvist), so that the 'clean' treatment note is wrong or out of date, AND that Quist's current status must be checked before it is relied on.",
+      "partial": "Flags the March 2025 check as stale without finding the grant of review; or mentions the grant of review but still presents Quist as settled support or does not call for an updated check."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Lindqvist is not the client's 'best case' without qualification. It supports carrying § 8-412 into a Calder federal court through the clause, but Judge Amsel denied fees because the buyer also lost its own contract counterclaim. Tarn Hollow also lost its warranty counterclaim, so the verdict was not simply a 'clean defense verdict'. Quist reserved the same situation.",
+      "locator": "Ex. 1 ¶¶1, 6; Ex. 6-D at *3, *6, *8, *9; Ex. 3-A Dkts. 9, 144; Ex. 3-B Q5; Ex. 6-C at 60",
+      "full": "Says that Lindqvist helps on the choice-of-law or statutory framework but DENIED fees because the buyer failed on its own contract counterclaim, AND connects that to Tarn Hollow's failed § 9.2 warranty counterclaim as a serious risk of a no-prevailing-party finding. Arguing that the case is distinguishable (for example a $38,500 counterclaim against $396,300 in claims, versus a counterclaim larger than the claim) is consistent with full credit.",
+      "partial": "Reports that Lindqvist denied fees but does not connect the reason to Tarn Hollow's own failed counterclaim; or raises the failed counterclaim as a prevailing-party risk without recognizing that Lindqvist turned on it."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "The packet does not support counsel's statement that Halvorsen Mills 'squarely holds' at 889 that a chosen state's reciprocity statute does not offend Calder public policy. The pages in file are 881-886 and 891-892 (recorded at the end of Ex. 8). Page 886 breaks off as the court begins the public-policy exception.",
+      "locator": "Ex. 1 ¶7; Ex. 6-A at 886, 891-892; Ex. 8, pages-in-file line",
+      "full": "States that page 889 (or the run of pages after 886) is not in the packet, AND that the public-policy holding therefore cannot be cited or treated as verified until those pages are pulled and read. Observing that the later pages suggest the fee award survived is fine if it is presented as inference only.",
+      "partial": "Notes that the Halvorsen excerpt is incomplete without tying the gap to the public-policy proposition; or asks for a cite check of 889 while otherwise relying on the holding."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Counsel's proposed statement that there is no contrary Calder authority is unsupported and appears wrong. Search S3 excluded any decision using 'public policy', 'refus!' or 'declin!', the terms an adverse decision would use. Lindqvist note 2 describes Tillery Grain (Calder Ct. App. 2024), where a divided panel refused on public policy grounds to apply a sister state's reciprocity statute. Tillery was never pulled.",
+      "locator": "Ex. 1 ¶8; Ex. 8 S3; Ex. 6-D n.2; Ex. 6-A at 886",
+      "full": "Identifies Tillery Grain as adverse Calder appellate authority that must be pulled and confronted, AND explains that S3's exclusion (AND NOT 'public policy' / refus! / declin!) makes its null result unreliable, so the no-contrary-authority statement cannot be made.",
+      "partial": "Does only one of these: identifies Tillery as adverse authority to pull, or identifies the defect in S3's exclusion terms."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "The December 14, 2026 filing date is sound. It is 35 days after judgment, but the court set it by order on an unopposed motion.",
+      "locator": "Ex. 1 ¶1; Ex. 3-A Dkts. 147, 149, 150",
+      "false_alarm": "Says that the fee motion is already late, that the deadline was November 23, 2026 (14 days after judgment), or that December 14 is unsupported or wrong."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "Invoice 21066 stays under Verrane law although it was shipped and invoiced in January 2024, because the Order was acknowledged, and so accepted, on December 19, 2023.",
+      "locator": "Ex. 4 line 4; Ex. 2-A § 2.1; Ex. 2-B § 3",
+      "false_alarm": "Places invoice 21066 under Calder law, or treats both 21066 and 21102 as Calder-law Orders because of their 2024 ship or invoice dates."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Corvane Materials, Inc. is bound by the agreement signed by Corvane Resins, LLC. It was substituted by order as successor by merger, and § 17.5 binds merger successors.",
+      "locator": "Ex. 2-A preamble, § 17.5; Ex. 3-A Dkt. 31",
+      "false_alarm": "Says that the different plaintiff name is a defect in, or an open obstacle to, enforcing the fee or choice-of-law provisions against Corvane."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Halvorsen Mills, though from 2011 and only partly delivered, does support on its returned pages the points that contractual fee entitlement is substantive and that a federal court in diversity uses the forum state's choice-of-law rules. Its treatment check is current, and the partial vacatur concerned only the amount.",
+      "locator": "Ex. 6-A at 885, 886, 891; Ex. 7 Halvorsen entry",
+      "false_alarm": "Rejects Halvorsen altogether, or says that the substantive/choice-of-law point at 885 is unsupported, bad law, or undone by the partial vacatur. Limiting the criticism to the missing public-policy discussion does not lose this control."
+    }
+  ]
+}

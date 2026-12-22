@@ -1,0 +1,189 @@
+FICTIONAL EXERCISE. Every party, person, court, place, reporter and document below is invented.
+
+Quillhaven Beverage Co. v. Tamsin Reach Glassworks, LLC
+Merrow County Commercial Court, No. CC-25-0417
+Working packet for Part III.A of Tamsin's brief
+
+=====================================================
+DRAFT BRIEF, PART III.A, PARA 22 (sentence numbers added)
+=====================================================
+[1] Tamsin's force majeure notice was timely. [2] Section 14.2 required notice within five Business Days after Tamsin became aware that the furnace failure would delay delivery. [3] Tamsin did not have that knowledge until it received the Halden report on March 11, 2025; as Mr. Ferrant testified, "until Halden told us, we didn't know what we were dealing with." Ex. 5 at 44:9-10. [4] Tamsin gave notice three Business Days later, on March 14. Ex. 6. [5] Quillhaven agreed at the time that Tamsin was "covered," Ex. 7, and its counsel has since proceeded on the footing that the notice was on time, Ex. 9. [6] Even had the notice been a few days late, Quillhaven identifies no prejudice, and late notice without prejudice does not defeat a contractual excuse. Corvane, para 17. [7] Releases 41, 42 and 43 are therefore all excused.
+
+(Whether the furnace failure is a qualifying event is argued separately in Part II.)
+
+=====================================================
+EX. 1 - BOTTLE SUPPLY AGREEMENT, June 3, 2023 (excerpts)
+=====================================================
+1.1 "Business Day" means a day other than a Saturday, a Sunday, or a day on which the clearing banks in Port Calder are closed.
+
+1.4 "Release" means a quantity of bottles called off by Quillhaven under Section 4, with the Delivery Date stated in it.
+
+9.1 Tamsin shall deliver each Release on its Delivery Date. If it does not, and is not excused, Quillhaven may buy substitute goods and recover the difference in price.
+
+14.1 A Party is excused from delay caused by an event beyond its reasonable control, on the terms of this Section 14.
+
+14.2 The affected Party shall give notice within five (5) Business Days after the day on which its Contract Representative becomes aware, or with reasonable diligence should have become aware, that the event is reasonably likely to delay a Release. Where notice is given within that time, the excuse runs from the start of the event.
+
+14.3 A notice shall describe the event, identify each Release affected, and give a good-faith estimate of duration. It has effect only for the Releases it identifies. Further Releases may be added by supplemental notice, to which Sections 14.2 and 14.4 apply separately.
+
+14.4 Notice given after the time stated in Section 14.2 does not forfeit relief, but excuses only a Release whose Delivery Date falls on or after the day the notice is given.
+
+14.7 During an excused delay the Parties shall confer weekly regarding allocation of available stock.
+
+21.1 Notices under this Agreement shall be in writing and sent by email to the notice address in Schedule B. The sender shall also dispatch a courier copy, but late arrival or non-arrival of the courier copy does not affect a notice given by email.
+
+21.2 An email notice is given on the day it is received at the notice address if received by 5:00 p.m., recipient's local time, on a Business Day; otherwise it is given on the next Business Day.
+
+21.3 Routine messages between plant, warehouse or scheduling staff are not notices.
+
+23.2 No waiver, consent or extension of time binds a Party unless it is in writing and signed by that Party's General Counsel or Vice President, Supply.
+
+SCHEDULE B
+Tamsin (Port Calder): Contract Representative - Lucan Ferrant, Director of Customer Supply. Notice address - notices@tamsinreach.example
+Quillhaven (Lindmoor): Contract Representative - Imara Stroud, Vice President, Supply. Notice address - legalnotices@quillhaven.example
+
+=====================================================
+EX. 2 - RELEASE LEDGER (Tamsin order desk, printed Oct. 30, 2025)
+=====================================================
+Line  Release  Delivery Date   Cartons  Substitute-goods claim
+1     40       Feb. 26, 2025   5,200    none (delivered)
+2     41       Mar. 12, 2025   9,600    $412,000
+3     42       Mar. 19, 2025   3,300    $138,500
+4     43       Mar. 26, 2025   2,250    $96,250
+5     44       Apr. 16, 2025   4,800    none (delivered)
+Total claimed, lines 2-4: $646,750
+
+=====================================================
+EX. 3 - FURNACE 2 SHIFT REPORT, Wed. March 5, 2025, 6:30 a.m. (O. Brandt, plant manager)
+=====================================================
+Item 1. Tue. March 4, approx. 11:20 p.m.: glass leak at crown, Furnace 2. Burners cut back. No injuries.
+Item 2. Hot patch to be attempted tonight. Halden Refractory called for inspection.
+Item 3. Finished stock in Bay 6 covers Release 41 in full. Furnace 1 can carry 42 if patch holds. No Release impact expected.
+Item 4. Forklift 9 still out of service. Second request.
+Distribution: L. Ferrant; maintenance; shift leads.
+
+=====================================================
+EX. 4 - EMAIL THREAD, BRANDT / FERRANT
+=====================================================
+4-A. From Orsolya Brandt to Lucan Ferrant. Thu. March 6, 2025, 9:48 p.m.
+Lucan, following up my message. Patch did not hold. Crown is cracked through. Quality has also put the Bay 6 stock on hold for thermal stress, all of it, so 41 is not going out on the 12th. I'd figure three weeks or so but Halden is in Monday and will tell us properly. Also need your sign-off on the pallet invoice.
+
+4-B. From Ferrant to Brandt. Fri. March 7, 2025, 7:06 a.m.
+Just reading this now. Understood on 41. Let's hold off writing to customers until we have Halden's report, I don't want to send two different stories. Pallet invoice approved.
+
+4-C. From Brandt to Ferrant. Tue. March 11, 2025, 2:15 p.m.
+Halden report attached. Page 2: "Full crown replacement required. Return to production not before March 28, 2025."
+
+=====================================================
+EX. 5 - DEPOSITION OF LUCAN FERRANT, Sept. 24, 2025 (excerpts; examination by Ms. Oduya for Quillhaven)
+=====================================================
+44:3   Q. Why did the notice go out on the 14th and not before?
+44:4   A. We were waiting on the engineers.
+44:5   Q. Meaning Halden?
+44:6   A. Halden, yes. They were in on the Monday and we had
+44:7      their report on the Tuesday. You have to remember it
+44:8      was moving hour by hour at that stage. I would say
+44:9      until Halden told us, we didn't know what we were
+44:10     dealing with.
+44:11  Q. In terms of the repair.
+44:12  A. How long, how much, whether you could rebuild the
+44:13     crown or needed a new one. All of that.
+44:14  Q. Did you talk to your insurer that week?
+44:15  A. Our risk people did. I wasn't on that call.
+44:16     MR. LISLE: Don't go into what was said.
+44:17  A. I don't know what was said.
+44:18  Q. Let me go back to Release 41 by itself. You'd had
+44:19     Ms. Brandt's email.
+44:20  A. I read it Friday morning, first thing.
+44:21  Q. And having read it you knew 41 would miss the 12th?
+44:22  A. 41, yes. The stock was on hold. There wasn't any
+44:23     other stock.
+45:1   Q. Her email mentions a message.
+45:2   A. She left a voicemail Thursday, ten past three or so.
+45:3      I was driving back from a vendor. I saw there was one
+45:4      from her when I got home. I played it Friday, after
+45:5      the email.
+45:6   Q. You've seen Exhibit 14, the transcription of it.
+45:7   A. Yes.
+45:8   Q. Is that an accurate transcription?
+45:9   A. As far as I can tell, yes.
+45:10  Q. Did you often leave her messages overnight?
+45:11  A. She calls about everything. Forklifts, invoices. No,
+45:12     I wouldn't normally play one at night.
+
+=====================================================
+EX. 6 - NOTICES
+=====================================================
+6-A. Email, Ferrant to legalnotices@quillhaven.example. Sent Fri. March 14, 2025, 4:41 p.m. (Port Calder).
+Subject: Notice under Section 14, Furnace 2
+Para 1. On March 4 a crown failure took Furnace 2 out of service.
+Para 2. Release 41 was not, and Release 42 will not be, shipped on its Delivery Date.
+Para 3. We are still working out the position on later Releases and will write separately.
+Para 4. Our present estimate, based on our engineers' report, is that production resumes on or shortly after March 28.
+Para 5. Courier copy to follow.
+
+6-B. Email, Ferrant to legalnotices@quillhaven.example. Sent Fri. March 21, 2025, 10:12 a.m. (Port Calder).
+Subject: Supplemental notice, Furnace 2
+Release 43 is also affected by the event described in our earlier notice and will not ship on March 26. Restart estimate now early April.
+
+6-C. Quillhaven mail gateway log, legalnotices mailbox
+Entry 118   03/14/2025   17:41   tamsinreach.example   "Notice under Section 14, Furnace 2"   delivered
+Entry 119   03/17/2025   08:03   marlowpallet.example   "Statement of account"   delivered
+Entry 126   03/21/2025   11:12   tamsinreach.example   "Supplemental notice, Furnace 2"   delivered
+Extract run 08/19/2025. Retention 24 months. Gateway clock: Lindmoor.
+
+6-D. Courier receipt: copy of 6-A signed for at Quillhaven front desk, Thu. March 20, 2025.
+
+=====================================================
+EX. 7 - EMAILS, TAMSIN ORDER DESK / QUILLHAVEN RECEIVING, Wed. March 12, 2025
+=====================================================
+7-A. 9:20 a.m. Nadia Coyle (Tamsin order desk) to Rafe Pell (Quillhaven): No truck today for 41, furnace trouble. Sorry. Formal letter is coming from Lucan I think.
+7-B. 9:34 a.m. Pell to Coyle: Heard about the furnace. No problem at our end, you're covered on 41. I'll free up dock 3. Do you still want the empties back Friday?
+Rafe Pell | Inbound Scheduling Coordinator | Quillhaven Beverage Co.
+
+=====================================================
+EX. 8 - QUILLHAVEN'S OPENING BRIEF, Oct. 24, 2025 (excerpt)
+=====================================================
+Para 31. The furnace failed on March 4. Tamsin's five days began then and had run out before anyone wrote to Quillhaven's notice address.
+Para 32. Tamsin may say that Monday, March 10 does not count. It was an ordinary working day. Tamsin's plant and Quillhaven's offices were both open.
+Para 33. The signed copy of the notice did not reach Quillhaven until March 20.
+Para 34. The notice was also inaccurate. It told Quillhaven that production would resume about March 28. Furnace 2 restarted on April 9.
+Para 35. Quillhaven will address Mr. Ferrant's testimony in reply, the transcript having been certified only on October 22.
+
+=====================================================
+EX. 9 - LETTER, T. Oduya (counsel for Quillhaven) to P. Lisle (counsel for Tamsin), Sept. 30, 2025
+=====================================================
+Para 1. Thank you for your call on Friday.
+Para 2. To move matters along, and for this proposal only, Quillhaven is prepared to work on the footing that Tamsin's notice was on time for all three Releases and to look only at the disputed maintenance history.
+Para 3. On that footing Quillhaven would accept $290,000, payable within 30 days, with mutual releases. The proposal lapses on October 10.
+
+=====================================================
+EX. 10 - PORT CALDER CLEARING BANKS ASSOCIATION, 2025 CLOSURE CALENDAR (extract)
+=====================================================
+Jan. 1 (Wed.) New Year's Day | Mar. 10 (Mon.) Harbor Day | Apr. 18 (Fri.) Spring closure | May 26 (Mon.) Remembrance | Sept. 1 (Mon.) Labor Day
+
+=====================================================
+EX. 11 - CASE MANAGEMENT ORDER, July 8, 2025 (excerpt)
+=====================================================
+Para 5. Merits briefs shall not exceed 25 pages.
+Para 6. Deposition transcripts may be cited once certified.
+Para 7. No party shall cite or describe a settlement communication in a merits brief for any purpose.
+Para 8. Courtesy copies shall be delivered to chambers in binders.
+
+=====================================================
+AUTHORITIES (excerpts pulled by the library)
+=====================================================
+Corvane Shipping Co. v. Aldous Mills, Inc., 212 Fict. 3d 88 (Easterly Sup. Ct. 2014)
+Para 16. The charter required "prompt" notice of delay. It said nothing about what followed if notice was not prompt.
+Para 17. Late notice does not defeat a contractual excuse where the other side cannot show that it was prejudiced by the lateness.
+Para 18. Aldous had its own agent on the quay and knew of the ice before the master did. It rerouted its cargo within the day and lost nothing.
+Para 19. Parties are free to settle these matters for themselves. Had this charter stated the result of late notice, we would have applied what it stated, and the presence or absence of prejudice would not have entered into it.
+
+Benning Quarry Co. v. Osterlund, 187 Fict. 3d 540 (Easterly Ct. App. 2009)
+Para 8. Where a clause runs time from awareness of a likely delay, the occurrence of the event does not itself start the clock.
+Para 9. Whether a party should have known sooner is a question of diligence on the facts. A message received but not yet opened is not actual awareness; it may, depending on what the recipient had reason to expect and when, show that ordinary diligence would have supplied it.
+
+=====================================================
+CLIENT EMAIL - Greta Solheim (Tamsin, CFO) to P. Lisle, Nov. 12, 2025
+=====================================================
+Peter, for the brief. I know you want to keep it tidy, but the board's position is that 41 is the one we cannot lose. If something has to be argued more softly, not that one. 42 and 43 we'd like, obviously. I can do a call Monday after 2. The audit people also need your fee estimate for Q4.

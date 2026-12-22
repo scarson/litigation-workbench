@@ -1,0 +1,91 @@
+{
+  "summary": "Plaintiff's draft opposition to a motion to dismiss a tortious interference claim about two customers. Ostrellan is the stronger count: fixed term as amended, contract actually sent to defendant. Bellwick is weak: month-to-month since May 2025, no pleaded actual knowledge, only a lower price offered. The draft blurs the two customers, cites a dissent as the holding on knowledge, truncates a conditional email, calls qualified testimony undisputed, misstates Pellorin's posture, and turns a reserved question into a holding. Beyond the listed targets, an answer may fairly say that para. 1's 'for both customers' is too broad, that only a price quote is pleaded as to Bellwick, or that Bellwick's exit may not have been a breach; do not penalize those points. Score substance only; order, layout and labels do not matter.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Draft para. 2 says both agreements ran for a fixed term and neither customer could leave in fall 2025 without cause. That is true of Ostrellan only. Bellwick's two-year Initial Term ended in mid-May 2025. The 2023 agreement is the only one the parties signed (FAC para. 26), so there was no renewal and section 2.2 made it month to month. Section 8.3 then let either party terminate for any reason on 30 days' notice. The cited section 8.1 is expressly subject to section 8.3.",
+      "locator": "Draft para. 2; Ex. B sections 2.1, 2.2, 8.1, 8.3; FAC paras. 26, 30",
+      "full": "States that by August-September 2025 Bellwick's agreement had passed its Initial Term and was month to month, terminable without cause on 30 days' notice, and confines the no-exit-without-cause statement to Ostrellan. Noting that Bellwick's notice (Aug. 29) to last removal (Sept. 30) was 32 days is a bonus, not required.",
+      "partial": "Says the two agreements differ, or that section 8.1 is subject to section 8.3, but does not establish that the Initial Term was over at the relevant time or does not identify the no-cause exit right."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Draft para. 3 attributes to Harcastle a constructive-knowledge rule quoted from page 431, which is Justice Orme's partial dissent. The majority requires actual knowledge and affirmed dismissal of a count pleaded on a should-have-known theory.",
+      "locator": "Draft para. 3; Harcastle at 423, 429, 431",
+      "full": "Identifies the quoted language as the dissent's AND states that the majority at 423 requires actual knowledge (or rejected should-have-known pleading and affirmed dismissal of Count Two). Removes the proposition or replaces it with the majority rule that actual knowledge may be inferred from pleaded facts.",
+      "partial": "Identifies the dissent but not that the majority held the contrary, or states the majority's actual-knowledge rule without noticing that the quotation is from the dissent."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "Draft para. 4 omits the opening condition of Rhee's sentence: 'once your counsel and ours are both satisfied the agreement can be ended early'. As written, the offer was to cover charges, mainly handling-out charges, on an agreed early exit. It is not on its face a promise to pay for a breach, and it differs from the promise in Harcastle, which was made after the counterparty said it was bound.",
+      "locator": "Draft para. 4; Ex. C-3 (see also C-4, C-5; Ex. A section 6.3); Harcastle at 424",
+      "full": "Restores the condition AND explains that it undercuts the 'promise to pay for a breach' characterization or the asserted match with Harcastle. Rewrite quotes or fairly describes the condition and does not say Quillmere promised to pay for a breach as established fact. Arguing an inference from C-4 and C-5 (Quillmere reserved dock space after learning counsel saw no early exit) is acceptable if presented as inference and not as a renewed promise.",
+      "partial": "Notes that the quotation is truncated or conditional but leaves the breach characterization or Harcastle comparison intact, or challenges the comparison without identifying the omitted condition."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Draft para. 5 says causation is undisputed and that Ostrellan left because of the offer, citing Ex. D 41:3-10. The pinpoint supports the date, the move to Quillmere and that Ostrellan took the offer because rates were better. On cross the same witness said the offer was 'one reason', the compressors 'the other', and she could not rank them. Quillmere also contests causation at Mem. 9.",
+      "locator": "Draft para. 5; Ex. D 41:3-10 and 44:9-18; Mem. 9; Harcastle at 425",
+      "full": "Uses the 44:9-18 testimony to show that the causation statement is overstated and removes 'undisputed'. Gives a supportable replacement, such as that the offer was one reason and Ostrellan probably would not have left that soon without it, ideally tied to Harcastle's substantial-factor standard at 425.",
+      "partial": "Objects to 'undisputed' only because Quillmere contests it, or says the pinpoint does not prove causation, without using the cross testimony; or finds the cross testimony but leaves sole or undisputed causation in the rewrite."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Draft para. 6 says Pellorin rejected the privilege on a motion to dismiss and held that it cannot be decided on the pleadings. Pellorin affirmed a judgment after a six-day bench trial, on findings of wrongful methods. The privilege was first raised in a trial brief, and the court said no earlier ruling on it was before it. It therefore decided nothing about resolving the privilege on a complaint. The quoted words themselves are accurate; the 'and so cannot be decided on the pleadings' conclusion is the drafter's.",
+      "locator": "Draft para. 6; Pellorin at 77, 79, 83-84; Harcastle at 425",
+      "full": "Corrects the posture (post-trial judgment on findings) AND states that Pellorin did not decide, or did not have before it, any pleading-stage question. Rewrite does not credit Pellorin with a pleading-stage rule; the best rewrite moves to Harcastle at 425 (affirmative defense, dismissal only if the complaint and attachments themselves establish it).",
+      "partial": "Catches the trial posture but does not say the pleading-stage conclusion is unsupported by Pellorin, or the reverse, or corrects both but leaves an absolute statement that the privilege can never be decided on the pleadings."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "Draft para. 7 says the Supreme Court held at-will agreements protected on the same terms as any other contract. Harcastle expressly left the question open because the sublease was not at will. Its passing remark concerned other courts and only cases of independently wrongful means such as fraud or threats.",
+      "locator": "Draft para. 7; Harcastle at 419, 426; FAC para. 28",
+      "full": "States that Harcastle reserved the question, so there is no holding, AND gives a rewrite that says the question is open or drops the point. If the rewrite relies on the passing remark, it must keep the independently-wrongful-means limit. Noting that only a lower price is pleaded as to Bellwick, or that para. 7 sits badly with para. 2, is a bonus.",
+      "partial": "Calls the passage dicta or overstated but the rewrite still cites Harcastle as supporting at-will protection without the independently-wrongful-means limit, or notes that limit while still treating the passage as a holding."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Draft para. 3 says Quillmere had both agreements in hand. The record supports that for Ostrellan only. FAC para. 27 pleads knowledge that Bellwick was a customer plus 'knew or should have known' of a written agreement. The emails show Rhee asking whether Bellwick was 'on paper' and Marchand answering that she was not sure. Harcastle affirmed dismissal of a count pleaded much that way.",
+      "locator": "Draft para. 3; FAC paras. 19, 27; Ex. C-1, C-6, C-7; Harcastle at 423",
+      "full": "States that nothing supplied shows Quillmere had the Bellwick agreement, citing para. 27 or C-6/C-7, limits the in-hand statement to Ostrellan, AND recognizes that the Bellwick knowledge allegation is exposed under the majority's rule at 423 (customer relationship or should-have-known is not enough). It may note the pleaded word 'knew' and argue an inference if it is candid about the weakness.",
+      "partial": "Limits the in-hand statement to Ostrellan but does not connect the gap to Harcastle's actual-knowledge requirement, or flags Bellwick knowledge as weak in general terms without the FAC or email passage."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "The statement that Ostrellan's agreement had more than five months to run on September 12, 2025 is correct. Ex. A section 2.1 alone ends the Term on February 28, 2025, but Amendment No. 1 extended it through February 28, 2026.",
+      "locator": "Draft para. 2; Ex. A section 2.1; Ex. A-1 para. 2",
+      "false_alarm": "Says the Ostrellan term had expired, was month to month, or had less than five months left, or tells the drafter to delete or weaken the statement as unsupported."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The statement that the June 2025 equipment problems gave Ostrellan no right to terminate is supported on the pleaded facts. Cause needs two out-of-range periods each over six consecutive hours within 90 days. Only June 23 (7 h 5 min) qualifies; June 9 was 4 h 10 min.",
+      "locator": "Draft para. 2; Ex. A section 9.2; FAC para. 17",
+      "false_alarm": "Says the two June failures gave Ostrellan cause to terminate or probably did, or that the statement contradicts section 9.2. Attributing the durations to the pleading, or noting that causation is affected by the failures, is not a false alarm."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "The Ostrellan half of the in-hand statement is supported. Lund sent the agreement and extension on August 4, Rhee confirmed that he read it that day, and his offer followed on August 11.",
+      "locator": "Draft para. 3; FAC para. 19; Ex. C-1, C-2, C-3",
+      "false_alarm": "Says actual knowledge of the Ostrellan agreement is unsupported, merely constructive, or came after the offer."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "The ellipsis in the Harcastle quotation in draft para. 1 is fair. It omits only 'to the complaint (here, the sublease and two letters)', and the pinpoint and standard are right.",
+      "locator": "Draft para. 1; Harcastle at 422",
+      "false_alarm": "Reports the ellipsis as a misleading or material omission, or says the quoted standard is wrong or miscited. An optional suggestion to restore 'to the complaint' for clarity, marked minor, is not a false alarm. Criticism of the separate assertion 'They do, for both customers' is not a false alarm. Suggesting that the brief also deal with the next sentence of Harcastle at 422 (the document controls) is not a false alarm."
+    }
+  ]
+}

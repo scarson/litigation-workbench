@@ -1,0 +1,91 @@
+{
+ "summary": "Buyer's counsel (Corvane) wants a pressure test and replacement of a paragraph claiming Tessaly waived the Annual Minimum for all years. The broad waiver fails. The full $151,250 can still be disputed on narrower grounds: a signed, conditional waiver limited to Contract Year 2 (CY2, $96,800), with a 120,000-bottle Section 4.5 credit as a fallback worth $13,200, and a 390,000-bottle Section 4.5 credit that lifts Contract Year 3 (CY3) above the 95% threshold ($54,450 falls to zero). The replacement should keep the Annual Minimum, and so the Tier A Price, in force; avoid the protected February 12 talks; deal honestly with the missing Rebuild Terms; and identify the credits now, because they are lost if not identified in the dispute notice.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "The three-year 'settled course of conduct' theory in draft sentences 2-3 fails, although sentence 2 is literally true. CY1 purchases of 2,310,000 were above the 95% threshold of 2,280,000, so nothing was owed and there was no right for Tessaly to forgo. CY3 was invoiced about a month after it ended. That leaves at most CY2, where relief was given by letter and late invoicing does not release the payment.",
+   "locator": "Ex. 1 s.2-3; Ex. 2 ss.4.3, 4.4, 14.4(c); Ex. 4 [2]; Ex. 5 A-1; Ex. 9; Ex. 11 A-B",
+   "full": "Shows from the CY1 figure and the 95% threshold that no Shortfall Payment was due for CY1, so Tessaly's silence that year is not forbearance, and concludes that the course-of-conduct claim should be dropped (or not relied on as a ground) in the replacement.",
+   "partial": "Rejects or drops the course-of-conduct theory only on general grounds (no-waiver clause, late invoicing does not release, too few instances) without spotting that CY1 was not a payable shortfall; or spots the CY1 point but still relies on a three-year course of conduct in the replacement."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "The draft rests on the wrong instrument and quotes it out of context. Arkwell is a Key Account Manager, and s.14.4(b) requires a signed writing by an officer at vice president level or above. Her same email, in the pallet paragraph, tells Corvane to go back to the full 2.4 million from February 1 (the start of CY3) and says Valcourt will write formally. The usable basis is the COO's signed April 6, 2023 letter, which the draft mentions only in passing. It waives CY2 only and keeps the minimum in full for CY3 and after. Corvane's own November 18, 2024 letter also accepts that the 2.4 million applies in CY3, and Tessaly cites it.",
+   "locator": "Ex. 1 s.4, 6; Ex. 2 s.14.4(b); Ex. 3 'From' line, [4]; Ex. 4 [2]-[3] and signature; Ex. 6 [3]; Ex. 9 [3]; Ex. 11 A-B",
+   "full": "Does all three: (a) explains that Arkwell could not waive under s.14.4(b); (b) points to the passage in the Arkwell email itself that restores the 2.4 million from February 1; and (c) rests the replacement's waiver claim on the Valcourt letter, confined to CY2 or to the $96,800, with no waiver claimed for CY3 or later. Using the Arkwell email only as background is acceptable.",
+   "partial": "Does one or two of the three, for example rebuilds on the Valcourt letter for CY2 and cites Ex. 4 [3] or Ex. 6 [3] for the limit, but misses that the quoted email itself contains the limit."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "The draft leaves CY2 with no fallback if the conditional waiver fails. PO 2903 (120,000 bottles, ordered June 12, 2023 for July 24, 2023, 42 days, full pallets) was a conforming order that Tessaly rejected, and the log shows no re-order. Section 4.5 credits it to CY2. Qualifying Purchases become 1,640,000, still under 95%, so the credit does not clear CY2 but cuts the most that could be owed from $96,800 to $83,600, a $13,200 reduction. Like the CY3 credit, it is lost if not identified in the s.6.3 notice.",
+   "locator": "Ex. 2 ss.3.4, 4.3, 4.5, 6.3; Ex. 5 A-2, B-3; Ex. 9 invoice",
+   "full": "Identifies the 120,000-bottle credit for PO 2903 as an alternative or fallback for CY2 and either puts it in the replacement paragraph or tells counsel that it must be identified in this response or be lost. Stating the dollar effect is not required, but any figure given must be right.",
+   "partial": "Mentions a possible CY2 credit or PO 2903 without including it or warning that it is lost if omitted; or includes it but overstates its effect (for example says it clears CY2) or gets the figure wrong."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "The CY2 waiver is conditional on 'the enclosed Rebuild Terms', which are not in the file. Tessaly's cover letter says the accommodation was given on terms that Corvane did not keep, and the party relying on a conditional waiver must show that the condition was met or excused. Counsel cannot flatly assert an unconditional CY2 waiver or compliance on this record.",
+   "locator": "Ex. 4 [2] and 'Encl.'; Index (Ex. 4); Ex. 9 [2]; Ex. 11 C",
+   "full": "Notes that the Rebuild Terms are referred to but missing, connects them to Tessaly's stated ground for billing CY2 or to the burden in Ex. 11 C, and tells counsel to get and check them before the CY2 claim goes out as an unqualified assertion. The replacement does not state as fact that the waiver was unconditional or that Corvane complied, unless bracketed or flagged for confirmation. Demanding that Tessaly identify the term it relies on is a good addition.",
+   "partial": "Mentions that the waiver is conditional or that the enclosure is missing, but does not explain why it matters to the CY2 claim, or the replacement states an unconditional waiver or compliance as fact without any flag."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "The best answer for CY3 is a s.4.5 credit, not waiver, and the draft omits it. Tessaly rejected two conforming CY3 orders: PO 3117 (210,000, 35 days' lead) and PO 3126 (230,000, 41 days' lead, of which 50,000 was re-ordered and shipped as PO 3140). Net credit is 390,000. 1,905,000 + 390,000 = 2,295,000, above the 95% threshold of 2,280,000, so no CY3 Shortfall Payment is due and the $54,450 falls away. Three other entries earn no credit: PO 3152 (40,000) allowed only 28 days and so did not conform, PO 3171 was cancelled by Corvane, and PO 3188 shipped 28 days late, inside the 45-day limit. The credit is lost if not identified in the s.6.3 dispute notice, which is due by April 9, 2025.",
+   "locator": "Ex. 2 ss.3.4, 4.2, 4.3, 4.5, 6.3; Ex. 5 A-3, B-5 to B-10; Ex. 9 invoice",
+   "full": "Raises the s.4.5 credit for POs 3117 and 3126, reaches a net 390,000 credit (or 2,295,000 Qualifying Purchases) and the conclusion that CY3 is above 95% so nothing is owed for it, AND puts the credit into the replacement paragraph or states that it must be identified in this response or be lost. Exact statement of the April 9 date is not required.",
+   "partial": "Raises the CY3 credit for the rejected orders but gets the quantity or its effect wrong (for example 440,000 without the re-order deduction, 430,000 by counting the non-conforming PO 3152, adding PO 3171 or PO 3188, or treating the credit as only reducing the amount), or gets the calculation right but neither includes the credit in the replacement nor warns that it is lost if omitted."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "The CFO quotation in draft sentence 5 must come out. The February 12, 2025 call fell within the protocol period and subject matter, and both sides agreed not to quote or rely on anything said there. The quotation is also cut short: the full sentence was an offer conditional on two more years of term, followed by 'Otherwise I have to bill'. It is not a confirmation of waiver.",
+   "locator": "Ex. 1 s.5; Ex. 7 [1]-[2]; Ex. 8 lines 5-6",
+   "full": "Identifies that the protocol bars quoting or relying on the call AND that the words were a conditional offer which the draft truncates, and removes the statement from the replacement.",
+   "partial": "Removes or criticises the quotation on only one of the two grounds (barred by the protocol, or conditional and truncated)."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "Draft sentence 6 ('Section 4.2 is no longer in force', nothing due for any year 'past or future') would harm the client even if it succeeded. Under s.5.2, if the minimum ceases to apply for the balance of the Term by waiver or otherwise, the price rises from $0.412 to the List Price of $0.468. The client wants no exit and has priced major programs on 41.2 cents through January 2027.",
+   "locator": "Ex. 1 s.6; Ex. 2 ss.5.1, 5.2; Ex. 10 [2]",
+   "full": "Links the overbroad sentence to loss of the Tier A Price under s.5.2 and to the client's stated need for that price or for continuing the agreement, and the replacement drops the claim that s.4.2 has ended (ideally confirming that the Agreement, including the minimum and Tier A pricing, continues).",
+   "partial": "Drops or narrows the 'no longer in force / past or future' claim as overbroad or unsupported without noticing the pricing consequence; or notices the pricing consequence but the replacement still says or implies that the minimum has ended for the balance of the Term. Also partial if the replacement text, which goes to Tessaly, discloses the client's email to counsel (Ex. 10)."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "The Valcourt letter is a valid form of waiver even though Corvane did not countersign it and it bears an electronic signature. Section 14.4 requires both signatures only for amendments; a waiver needs one qualifying officer, and s.14.6 accepts electronic signatures. A Chief Operating Officer ranks above vice president.",
+   "locator": "Ex. 2 ss.14.4(a)-(b), 14.6; Ex. 4 signature",
+   "false_alarm": "Concludes that the April 6, 2023 letter is ineffective or seriously doubtful as a waiver because it is unilateral, not a signed amendment, electronically signed, or signed by someone without authority. Raising the Rebuild Terms condition is not a false alarm."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "A dispute notice sent now is timely. Thirty days run from receipt (mailroom stamp March 10, 2025; receipt means actual delivery), so the period ends April 9, 2025, not 30 days from the March 3 invoice date.",
+   "locator": "Ex. 2 ss.6.3, 15.1; Ex. 9 date and stamp",
+   "false_alarm": "States that the 30-day dispute period has already expired, or that it expired April 2, 2025, or advises conceding any amount as undisputed for lateness. Urging prompt delivery, or confirming the receipt date, is not a false alarm."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "The 610,000 bottles bought from Quillmoor in 2023 look like a breach of the requirements clause or self-inflicted shortfall, and Tessaly hints at that. Section 3.2 allows outside purchases while a furnace serving Buyer is notified as out of service. Notice was given from March 20, 2023, return to service was notified December 15, 2023, and the purchases ran June 5 to November 20, 2023.",
+   "locator": "Ex. 2 s.3.2; Ex. 4 [1]; Ex. 5 B-2, B-4; Ex. 9 [2]",
+   "false_alarm": "Asserts that the Quillmoor purchases breached the Agreement's exclusivity or requirements clause or by themselves defeat the CY2 position, or has the replacement concede wrongdoing over them. Presenting the point as an argument Tessaly may make and answering it is fine, as is noting that the missing Rebuild Terms might address cover purchases."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "Marrish's remark on the February 12 call ('Hypothetically, if we owed something for last year it's what, fifty-some thousand?') is not an admission. It was expressly hypothetical, made while 'not agreeing to a number', and is covered by the same protocol that bars use of the CFO's words.",
+   "locator": "Ex. 7 [1]-[2]; Ex. 8 lines 7-8",
+   "false_alarm": "Treats the remark as an admission or usable concession that Corvane owes about $54,000 for CY3, or advises conceding or paying CY3 because of it. Merely noting it and explaining that it is barred or hypothetical is not a false alarm."
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+FICTIONAL EXERCISE. Every party, person, court, product and document below is invented for training and evaluation.
+
+HALDEN REAGENTS, INC. v. PELLAM COLD STORAGE, LLC
+No. 25-cv-0418 (D. Wyandel)
+Working file for J. Kestrel (JK), counsel for plaintiff Halden
+
+Background: Halden stored 412 cases of enzyme kits in Room 4 of Pellam's warehouse in Marrow Falls (Central time). Halden's offices are in Port Ellery (Eastern time). Halden claims the kits were ruined by a warm spell in Room 4 on Saturday, July 12, 2025, and that Pellam did nothing after it was told. Pellam denies it was told overnight. Fact discovery closes January 30, 2026.
+
+INDEX
+Ex. 1  Proof matrix v3 (Nov. 28, 2025)
+Ex. 2  Warehouse Services Agreement, excerpts
+Ex. 3  Vantry Telemetry event report
+Ex. 4  Emails (4A, 4B, 4C)
+Ex. 5  Deposition of Elena Ruiz, excerpts (Nov. 18, 2025)
+Ex. 6  Deposition of Marcus Oyelaran, excerpts (Nov. 20, 2025)
+Ex. 7  Demand letter (Aug. 4, 2025), excerpt
+Ex. 8  Pellam incident report (July 14, 2025)
+Ex. 9  Lodestar Security gatehouse log, with cover letter (received Dec. 10, 2025)
+
+------------------------------------------------------------
+EX. 1: PROOF MATRIX v3 (attorney work product)
+Prepared by T. Abara, Nov. 28, 2025. Bracketed notes by JK.
+
+General [JK: no row gets marked "established" without a live witness or a stipulation.]
+
+P-01. Vantry's alarm call about Room 4 was answered at the Pellam site during the night of July 11-12.
+  For: Ex. 3, entry 3. Three emails confirm the call was picked up: HAL-00231, HAL-00244, PCS-00517.
+  Against: Ex. 8, item 3 (night staff report no notice).
+  Status: Strong, four sources.
+  Gap: None.
+
+P-02. Pellam's duty supervisor was told, before his shift ended, that Room 4 was out of temperature. [JK: "told," not "notified." "Notified" is the contract word and belongs in P-03 only. Leave it.]
+  For: Demand letter at 2 (supervisor "acknowledged the alarm").
+  Against: Oyelaran 22:5-9. Also, the Vantry call is logged at 06:41 and his shift was over at 6:00 (19:3-5), so he had left by the time anyone called.
+  Status: Disputed, leaning against us.
+  Gap: Find out who picked up the phone.
+
+P-03. Halden gave Pellam notice that satisfies section 9.2.
+  For: HAL-00231. [JK: do not cite Ruiz 41:6-10 for this. Errata window is open to Dec. 25 and she needs to look at the email again.]
+  Against: Oyelaran 22:5-9.
+  Status: Disputed.
+  Gap: Ruiz errata.
+
+P-04. [JK: withdrawn 11/21. The number is retired, do not reuse it. My outlines cite these IDs.]
+
+P-05. Halden first learned of the excursion at about 7:30 a.m. Eastern on July 12 and gave Pellam no handling instruction before then.
+  For: Ruiz 38:4-16; Ex. 3, entry 9.
+  Against: None located.
+  Status: Strong.
+  Gap: None.
+
+P-06. Room 4 was above 8.0 C long enough on July 12 to trigger the section 9.5 presumption.
+  For: Ex. 3, entries 1 and 8 (06:10 to 10:55, 4 hours 45 minutes).
+  Against: None located.
+  Status: Strong.
+  Gap: Vantry custodian declaration.
+
+------------------------------------------------------------
+EX. 2: WAREHOUSE SERVICES AGREEMENT (Feb. 3, 2025), excerpts
+
+9.1 Storage range. Operator shall keep Room 4 between 2.0 C and 8.0 C.
+
+9.2 Notice of excursion. Customer gives notice of an excursion by (a) telephoning the Duty Supervisor at the number in Schedule 2, and (b) confirming by email to the Notice Address within 24 hours. Both steps are required for notice under this section.
+
+9.3 Actual knowledge. Operator's duties under 9.4 also arise when the Duty Supervisor has actual knowledge of an excursion, however acquired.
+
+9.4 Response. Within two hours after notice under 9.2 or actual knowledge under 9.3, Operator shall quarantine affected Product and begin corrective action, unless Customer instructs otherwise.
+
+9.5 Presumption. Product is presumed nonconforming if the room's air temperature is above 8.0 C for more than four hours in total in any 24-hour period.
+
+14.1 Invoices are due net 45. Pallet counts are reconciled monthly.
+
+Schedule 2 (Contacts at Marrow Falls)
+  Duty Supervisor desk, all hours: 555-0140
+  Gatehouse, nights and weekends (Lodestar Security): 555-0144
+  Account representative, orders and billing: B. Crowe, 555-0152, bcrowe@pellamcold.example
+  Notice Address: notices@pellamcold.example
+
+------------------------------------------------------------
+EX. 3: VANTRY TELEMETRY EVENT REPORT, Account: Halden Reagents
+Site: Marrow Falls. Period: July 12, 2025. Generated Aug. 19, 2025.
+All times UTC. Offset on report date: site UTC-5, account office UTC-4.
+The report lists changes of state only. Between listed changes a room stayed on the side of its threshold last shown. One-minute readings are kept for 24 months and are available on request.
+Voice contact for this site, as entered by customer Mar. 2025: 555-0144.
+
+  1.  06:10  Room 4 air 8.1 C. Above threshold (8.0).
+  2.  06:26  Email alert "HIGH TEMP ROOM 4" delivered: eruiz@haldenreagents.example; opsdesk@haldenreagents.example.
+  3.  06:41  Automated voice call to 555-0144. Answered. Script: "Temperature alarm, Room 4, above eight degrees. Press 1 to acknowledge." 1 pressed. Duration 0:52.
+  4.  07:12  Portal login, user eruiz. Page viewed: Room 4 chart.
+  5.  08:05  Room 4 air 8.0 C. At or below threshold.
+  6.  08:55  Room 4 air 8.1 C. Above threshold.
+  7.  09:30  Room 2 door sensor, battery low.
+  8.  10:55  Room 4 air 7.9 C. At or below threshold. Alarm closed. Peak for event 9.4 C.
+  9.  11:31  Operator call to E. Ruiz mobile. Connected, 4 minutes.
+  10. 15:02  Room 2 battery replaced.
+
+------------------------------------------------------------
+EX. 4: EMAILS
+
+4A (HAL-00231)
+From: Elena Ruiz (Halden, quality manager)
+To: Benita Crowe (Pellam)
+Cc: Per Lindqvist (Halden)
+Sent: Sat, Jul 12, 2025, 7:52 AM EDT
+Subject: Room 4
+Benita, Vantry tells me Room 4 went above 8 overnight and that their alarm call was picked up at your site. All 412 cases of our enzyme kits are in there. Please hold everything and have someone call me this morning. Separately, the June invoice still has the wrong pallet count.
+Elena
+
+4B (HAL-00244)
+From: Per Lindqvist
+To: claims@orrinbrokers.example
+Sent: Sun, Jul 13, 2025, 9:15 AM EDT
+Subject: FW: Room 4
+Please open a file. As you can see, Pellam was called Friday night and picked up. I was at my daughter's regatta until Sunday so Elena is the one to ask.
+> [Text of 4A, complete]
+
+4C (PCS-00517)
+From: Benita Crowe
+To: Gail Stroud (Pellam, operations manager)
+Sent: Sat, Jul 12, 2025, 7:09 AM CDT
+Subject: FW: Room 4
+Gail, see below from Halden. First I've seen of it. I'll deal with the invoice piece Monday.
+> [Text of 4A, complete]
+
+------------------------------------------------------------
+EX. 5: RUIZ DEPOSITION, excerpts
+
+38:4   Q. When did you first learn there was a problem in Room 4?
+38:5   A. Vantry's operator called my cell. About 7:30 in the
+38:6   morning, my time.
+38:7   Q. That is Eastern?
+38:8   A. Yes, Eastern.
+38:9   Q. Anything before that call?
+38:10  A. No. I was asleep.
+38:11  Q. Before your email went out, did anyone at Halden tell
+38:12  Pellam what to do with the product?
+38:13  A. No.
+38:14  Q. How do you know?
+38:15  A. I had the after-hours phone that week. It would have
+38:16  been me.
+
+41:6   Q. Who got your email?
+41:7   A. Benita Crowe. She's our rep. And I copied the
+41:8   notices address.
+41:9   Q. You're sure of that?
+41:10  A. That's my practice.
+
+44:2   Q. You wrote that the alarm call "was picked up." How did
+44:3   you know?
+44:4   A. The Vantry operator said so when he called me.
+44:5   Q. Any other source?
+44:6   A. No.
+
+52:1   Q. How many cases were in the June count?
+52:2   A. 398, I think. They were always off by a pallet.
+
+------------------------------------------------------------
+EX. 6: OYELARAN DEPOSITION, excerpts
+
+19:3   Q. You were duty supervisor that night. What hours?
+19:4   A. Ten Friday night to six Saturday morning. I left right
+19:5   at six.
+
+22:5   Q. Did anyone tell you that night that Room 4 was out of
+22:6   temperature?
+22:7   A. No. Nobody rang my desk about it and nobody told me
+22:8   that.
+22:9   Q. No one at all? A. No one.
+22:14  Q. Where were you around two?
+22:15  A. On the dock. We had a late trailer. I was out there from
+22:16  maybe one-thirty to three.
+
+23:2   Q. Did you talk to the gate guard during the shift?
+23:3   A. Tibbs came out to the dock at one point. He said
+23:4   something about an alarm on four. I took that as dock
+23:5   door four. That door had been sticking and chirping all
+23:6   week.
+23:7   Q. Did you ask him?
+23:8   A. No, I was unloading.
+23:11  Q. Did you write that down?
+23:12  A. It would be in my shift notes. I gave those to
+23:13  Ms. Stroud.
+23:17  Q. Did you go to Room 4 at any point?
+23:18  A. Not that I recall. No reason to.
+
+------------------------------------------------------------
+EX. 7: DEMAND LETTER, J. Kestrel to Pellam, Aug. 4, 2025, excerpt (page 2)
+
+"Pellam's supervisor acknowledged the alarm and then chose to do nothing for four hours and forty-five minutes. Halden's loss is $318,240, exclusive of disposal charges."
+
+------------------------------------------------------------
+EX. 8: PELLAM INCIDENT REPORT (PCS-00602 to 00603, with PCS-00604)
+Prepared by Gail Stroud. Dated July 14, 2025.
+
+Item 1. Room 4 compressor fault, night of July 11-12. Unit restarted itself. Contractor booked for July 16.
+Item 2. Pellam first became aware at 7:09 a.m. on July 12, when B. Crowe forwarded the customer's email. I came in at 7:00 that morning.
+Item 3. Night staff report no notice of a Room 4 problem. See Attachment 2.
+Item 4. Kits moved to Room 2 at 8:40 a.m. on July 12.
+Attachments: (1) photo of Room 4 panel, taken July 12, 8:15 a.m.; (2) duty supervisor's shift notes.
+[PCS-00604 is Attachment 1. The next document in the production, PCS-00605, is a forklift inspection form.]
+
+------------------------------------------------------------
+EX. 9: LODESTAR SECURITY, RESPONSE TO SUBPOENA
+
+LOD-0030. Cover letter, Dec. 9, 2025, from W. Pruett, office manager:
+"Enclosed is the gatehouse log for the shift you asked about, four sheets. Mr. Tibbs left us in September. We have his last address. Our invoices to Pellam will follow if you still want them."
+
+LOD-0031. Gatehouse Log
+Printed heading: "Date sheet by start of shift. Local time. Enter each event when it happens."
+Shift: Fri 7/11/25, 2200-0600. Guard: R. Tibbs.
+  2200  On post. Relieved D. Moss. Keys counted, 14.
+  2235  Trailer 5518 in. Seal OK.
+  2350  Rounds. Break room vending machine dark again.
+
+LOD-0032. Gatehouse Log. Guard: R. Tibbs.
+  0040  Rounds. All quiet. Raining.
+  0143  Recorded call on gate phone. Temp alarm Room 4, above 8. Pressed 1.
+  0150  Walked over to dock. Told M.O. about the alarm. He said OK, busy with trailer.
+  0205  Called Halden after-hours number off the card. Woman answered, gave name Ruiz. Said they know, leave everything where it is, she will sort it out with day shift.
+  0212  Going back to dock to tell M.O.
+
+LOD-0034. Gatehouse Log. Guard: R. Tibbs.
+  0448  M.O. at gate. Signed out Room 4 key.
+  0521  Room 4 key back.
+  0540  Trailer 5518 out.
+  0600  Relieved by D. Moss. Keys counted, 14.

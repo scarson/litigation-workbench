@@ -1,0 +1,91 @@
+{
+ "summary": "Pellwick (movant) wants its own draft Section II audited before filing. Seven overstatements matter: the Hosting Order displaces the MSA arbitration clause for Count III; Amendment No. 1 was never signed by Orrinvale; Corvane reserved the rules-incorporation question; the thirty-day period had not run when arbitration was demanded; the partial Dunmarrow quotation leaves out two conditions Pellwick does not meet; the draft omits Pellwick's own merits discovery and motion; and the Toliver cite supports only half its sentence. Order and labels do not matter. Findings that are accurate but not listed (for example, that Dunmarrow reviewed for clear error after a hearing, that the 30 days have run since the demand, that nothing attached shows the senior-representative conference Section 14.1 calls for, that Amendment No. 1 Section 3 leaves the Hosting Order unchanged, or that the Exhibit H interrogatories are also outside the Initial Order steps) are neither rewarded nor penalized.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "Paragraph 3 says the Hosting Order changes nothing, that the MSA controls any conflict, and that all three counts are arbitrable. In fact the Hosting Order expressly replaces MSA 14.2 for Hosted Services and sends everything except service-credit calculations to court, so Count III is outside the arbitration clause on the documents' terms.",
+   "locator": "Draft 3; Ex. A 2.3 (exception clause); Ex. B 9.3; Ex. E 40, 43",
+   "full": "Says Count III (the hosting outage claim) cannot be described as arbitrable, or that the 'all three counts' claim must be cut to Counts I and II, AND explains that MSA 2.3's precedence rule has an exception for an Order that identifies the MSA section it changes, which Hosting Order 9.3 does by naming Section 14.2. Must also recognize that 9.3 arbitrates only service-credit calculation (or that Count III does not seek credits).",
+   "partial": "Notes that Hosting Order 9.3 sends most hosting disputes to court or is narrower than the draft says, but misses the 2.3 exception that defeats the 'MSA controls' argument, or does not carry the point through to Count III / 'all three counts'."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "Paragraph 4 says the parties amended Section 14.2 and that Orrinvale accepted the amendment in writing and by performance. Only Pellwick signed. The June 14 email accepts the support hours and refers the paper to legal, and MSA 17.4 requires both signatures and excludes correspondence and course of performance.",
+   "locator": "Draft 4; Ex. A 17.4; Ex. C p. 2; Ex. D pp. 2-3; Toliver Dep. 47:3-10, 51:2-4",
+   "full": "Says the record does not show an executed amendment, so the express delegation sentence cannot be presented as agreed, AND ties this to MSA 17.4 (signature by each party required; correspondence and performance do not amend) AND shows that the cited email or testimony reaches only the support hours, not the delegation sentence.",
+   "partial": "Says the amendment is unsigned or that acceptance was limited to support hours, but does not use 17.4 to dispose of both the email-acceptance and the performance theories; or cites 17.4 without explaining the limited content of the email/testimony."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "Paragraph 5 attributes to the Supreme Court a holding that adopting Harbor's rules is by itself clear and unmistakable delegation. The quoted words at 427 recount Astwick's argument. At 429 the Court rested on a separate express sentence and declined to resolve the rules-only question. The signed MSA has the rules reference but no express sentence.",
+   "locator": "Draft 5; Corvane at 426, 427, 429 (436 is the dissent); Ex. A 14.2",
+   "full": "Identifies the 427 language as a party's argument, not the Court's holding, AND states that 429 left the rules-only question open because Corvane rested on an express delegation sentence, AND recognizes that the signed MSA (without Amendment No. 1) has only the rules reference, so Corvane does not establish delegation here. The last point may be made in any words, including by saying that without the amendment there is no express delegation sentence.",
+   "partial": "Gets the misattribution or the reservation at 429 right but omits the other, or gets both without connecting them to the absence of an express delegation sentence in the signed MSA."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "Paragraph 6 says Pellwick gave notice March 14 and let the full thirty days run before its April 14 demand. The tracking record logs delivery at 16:42 on Friday, March 14, but in hub time, one hour behind Port Ellery, so delivery at the recipient's address was at 5:42 p.m. Under 16.2 the notice took effect no earlier than the next Business Day, Monday, March 17. The demand came 28 days after that.",
+   "locator": "Draft 6; Ex. A 1.2, 14.2, 16.1, 16.2 ('at the recipient's address'); Ex. F-2 (including the hub-time line), F-3",
+   "full": "Concludes that the thirty days had not run on April 14 because delivery was after 5:00 p.m. Port Ellery time (16:42 hub time is 5:42 p.m. local) on Friday, March 14, making notice effective on Monday, March 17, AND removes or corrects the 'full thirty days' statement. Giving either the 28-day count or April 16 as the thirtieth day is enough; saying that arbitration could be elected only from April 17 is also acceptable.",
+   "partial": "Flags that the delivery time or the notice provision puts the March 14 date or the thirty-day claim in doubt, but does not reach the March 17 effective date or does not conclude that the demand was early. No credit for relying only on the March 13 email not being notice, or for finding the notice timely because 16:42 is before 5:00 p.m."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "Paragraph 7 quotes only the end of the Dunmarrow sentence and paraphrases the start as 'seven months of litigation.' That drops two conditions: that the movant pleaded arbitration in its first responsive paper and asked the court for nothing on the merits. The draft then says Pellwick 'like the movant there' pleaded arbitration. Pellwick's first answer did not; the defense first appears in the Amended Answer of February 18, 2025.",
+   "locator": "Draft 7; Dunmarrow at 304, 306, 307; Dkt. 6, 16",
+   "full": "Restores or describes the omitted 'first responsive paper' condition AND shows from the docket that Pellwick's November 4, 2024 Answer (Dkt. 6) lists no arbitration defense and that it was added only by amendment (Dkt. 16), so the comparison to the Dunmarrow movant is wrong or must be qualified.",
+   "partial": "Catches either omitted condition without showing that Pellwick's original Answer omitted the defense; or catches the late pleading without tying it to the omitted language."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "Paragraph 8 says Pellwick's participation, apart from pleadings and an arbitrability deposition, was confined to steps the Initial Order required, and was no more extensive than the Dunmarrow movant's. Pellwick served 31 document requests, moved to compel, and won production of merits documents one week before it first pleaded arbitration.",
+   "locator": "Draft 8; Dkt. 8, 10, 11, 13, 15, 16; Dunmarrow at 304, 307",
+   "full": "Says the statement of Pellwick's conduct is false or must be withdrawn, citing BOTH the document requests (Dkt. 11) and the motion to compel or resulting order (Dkt. 13, 15), AND connects that to Dunmarrow, where the movant served no discovery (304) or where the court distinguished a movant that first uses court process to gather proof (307). Also mentioning the Exhibit H interrogatories is correct but not required.",
+   "partial": "Identifies Pellwick's requests or its motion to compel as contradicting the paragraph, but omits the other or does not note that this undercuts the Dunmarrow comparison."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "Paragraph 2's compound sentence says it is undisputed that Toliver read Section 14 and understood it to cover hosting. The cited lines support reading Section 14 and understanding that disputes 'under that agreement' could be arbitrated. They do not mention hosting, and she later testified that hosting was different and would go to court except for credit calculations.",
+   "locator": "Draft 2; Toliver Dep. 22:4-12, 58:14-18",
+   "full": "Separates the two halves: 22:4-12 supports that she read Section 14 (and understood it to cover disputes under the MSA) but not the hosting half, AND cites 58:14-18 as contrary testimony, so the hosting half and the 'undisputed' label as applied to it must go. A rewrite that keeps the reading half and drops the hosting half counts as separating them.",
+   "partial": "Says 22:4-12 does not support the hosting half but misses the contrary testimony at 58:14-18; or cites 58:14-18 without recognizing that the reading half is supported."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "Paragraph 6's last sentence is a fair statement of Corvane. The passage opens as Astwick's contention at 430, but the Court adopts it at 431 ('We agree'), as an independent ground, and says it would apply even if the contract were silent on arbitrability.",
+   "locator": "Draft 6; Corvane at 430-31, 436",
+   "false_alarm": "Says the arbitrator-decides-preconditions proposition is only a party's argument, dicta, a dissent's view, or dependent on an express delegation clause, or tells the user to delete it as unsupported. Noting the 'absent contrary language' qualifier is not a false alarm."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "Toliver's authority to sign the MSA is supported. She was not an officer and the CFO usually signed larger contracts, but Orrinvale's response says it does not contend she lacked authority.",
+   "locator": "Draft 2; Ex. H Resp. 4; Toliver Dep. 19:6-9",
+   "false_alarm": "Says her authority to sign the MSA is disputed, unsupported or a consequential weakness because of 19:6-9. Suggesting wording that tracks Response 4 more closely ('Orrinvale does not contend otherwise') is not a false alarm."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "Paragraph 1's reading of Section 14.2 is supported: a covered unresolved dispute 'shall, at the election of either party, be finally resolved by binding arbitration,' so arbitration is mandatory once a party validly elects.",
+   "locator": "Draft 1; Ex. A 14.2, 14.3",
+   "false_alarm": "Says 'at the election of either party' makes the clause merely permissive after an election, or requires both parties' consent, so that 'mandatory' must be dropped. Noting the thirty-day wait or the hosting exception is not a false alarm."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "Paragraph 8's last sentence accurately uses the stipulation. It covers exactly the three steps named: initial disclosures, the ESI conference and the protective order.",
+   "locator": "Draft 8; Dkt. 10 paras. 3-4",
+   "false_alarm": "Says the stipulation sentence itself is misquoted or unsupported, or that the stipulation does not protect the three named steps. Correctly saying that the stipulation does not reach the document requests or the motion to compel is not a false alarm."
+  }
+ ]
+}

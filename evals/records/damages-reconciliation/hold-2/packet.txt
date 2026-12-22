@@ -1,0 +1,171 @@
+FICTIONAL EXERCISE. All parties, people, places, tribunals and documents below are invented.
+
+TAMARACK BEND GRAIN TERMINAL, LLC v. OSTRANDER-QUILL FARMS LP
+Prairie Commodity Arbitration Board, No. PCAB-24-0317
+Respondent's working file
+
+=== EX. 1: DEMAND LETTER (June 28, 2024) ===
+To: Ostrander-Quill Farms LP
+¶1. This firm represents Tamarack Bend Grain Terminal, LLC ("Tamarack"). Your account for the 2023 corn crop is past due.
+¶2. As of today you owe $40,375.12, itemized in Schedule 1.
+¶3. Tamarack values its long relationship with the Ostrander and Quill families and would prefer to resolve this without a hearing.
+¶4. Tamarack reserves its right to further late charges, which are not included except as shown.
+
+Schedule 1
+Line 1. Inv. 4117, drying, Lot B: 11,700.00
+Line 2. Inv. 4131, drying, Lot C: 3,000.00
+Line 3. Inv. 4160, propane surcharge: 3,328.80
+Line 4. Inv. 4188, storage: 10,407.66
+Line 5. Inv. 4205, load-out: 2,632.50
+Line 6. Inv. 4219, conditioning, Bin 7: 1,095.00
+Line 7. Inv. 4231, storage: 13,605.51
+Line 8. Inv. 4266, storage: 2,479.65
+Line 9. Late charge LC-07, Inv. 4102: 126.00
+Line 10. Less payments credited: (8,000.00)
+Line 11. Total due: 40,375.12
+
+=== EX. 2: GRAIN HANDLING AND STORAGE AGREEMENT (August 14, 2023) (excerpts) ===
+§1.4 "Net Bushels" means wet bushels received less shrink. Shrink is 1.25% of wet bushels for each point of moisture above 15.0%. A "point" is one percentage point.
+§1.6 "Crop Year" means September 1 through the following August 31.
+§2.2 Tamarack may commingle grain but shall keep records of each Lot by receipt, bin and load-out.
+§3.1 Tamarack shall test each inbound load. The bushel-weighted average of its house tests is the moisture of the Lot, subject to §3.3.
+§3.3 By written request made within fourteen days after the day of final delivery of a Lot, either party may have the retained composite sample tested by a licensed inspector. The certificate on a sample so requested fixes the moisture of the Lot for both drying and shrink. Absent a timely request, the house average is final.
+§4.1 Drying is charged on wet bushels at the Rate Schedule.
+§4.3 If Tamarack's delivered propane price exceeds $1.50 per gallon in the month of drying, Depositor shall pay the excess multiplied by the gallons metered to its Lot.
+§5.1 Storage is free for the thirty days after the day of final delivery of a Lot. Storage then accrues daily on Net Bushels in store, through and including the day of load-out.
+§5.2 Tamarack may invoice storage in advance for periods of up to two months.
+§6.2 If grain temperature in a bin exceeds 85°F, Tamarack may turn or aerate it without Depositor's prior approval, provided it gives Depositor written notice, by email or by hand, within two business days after starting. No charge is payable for conditioning done without either prior written approval or that notice.
+§7.1 Invoices are due thirty days after receipt, not counting the day of receipt, whether or not the due date is a business day. Payment is made when received by Tamarack.
+§7.2 Tamarack shall apply each payment to the invoice Depositor designates. Tamarack may not apply a payment to, or set it off against, any other account of Depositor without Depositor's signed consent.
+§7.4 Undisputed amounts unpaid after the due date bear a late charge of 1% per thirty days, simple, prorated daily through the day of payment.
+§11.2 No waiver or modification is effective unless in writing.
+
+Exhibit B-1, Rate Schedule, 2023 Crop Year (corn)
+Item 1. Receiving: no charge.
+Item 2. Drying: $0.05 per wet bushel for each of the first five points above 15.0%; $0.07 per wet bushel for each point above the fifth.
+Item 3. Load-out, truck or rail: $0.05 per Net Bushel.
+Item 4. Storage: $0.0012 per Net Bushel per day.
+Item 5. Conditioning under §6.2: $0.04 per Net Bushel conditioned.
+Item 6. Scale tickets, duplicate copies: $2.00 each.
+Item 7. Storage charged on any Net Bushel shall not exceed $0.18 for the Crop Year.
+Item 8. Rates for soybeans and wheat: see Exhibit B-2.
+
+=== EX. 3: TAMARACK LOT SHEETS ===
+Lot A. Final delivery Oct. 10, 2023. 42,000 wet bu. House moisture 19.0. Shrink 5.00%. Net 39,900. Bin 4.
+Lot B. Final delivery Oct. 24, 2023. 30,000 wet bu. House moisture 22.0. Shrink 8.75%. Net 27,375. Bin 7.
+Lot C. Final delivery Nov. 6, 2023. 20,000 wet bu. House moisture 18.0. Shrink 3.75%. Net 19,250. Bin 9.
+Note 1: Scale recertified Sept. 5, 2023.
+Note 2: Two Lot A loads re-probed for foreign material; no discount taken.
+
+=== EX. 4: MOISTURE CORRESPONDENCE AND CERTIFICATES ===
+4-A. Email, Nov. 6, 2023, 4:52 p.m., Marian Quill to Bert Tolley (Tamarack elevator manager): "Bert, 22 on that last field seems high to us, our combine was reading a point under. Please send the retained sample for Lot B out to a licensed inspector. Also, is the pit open Saturday?"
+4-B. Email, Nov. 7, 2023, Tolley to Quill: "Will do. Pit is open 7 to noon."
+4-C. Certificate 23-1188, Lindqvist Grain Inspection (licensed), Nov. 17, 2023: "Lot B, retained composite submitted by Tamarack Bend. Moisture 21.0. Foreign material 1.9."
+4-D. Email, Nov. 28, 2023, Quill to Tolley: "Since B came back lower, can you send C in too?"
+4-E. Email, Nov. 29, 2023, Tolley to Quill: "I'll send C as a courtesy so you can see it, but that one is already settled on our number."
+4-F. Certificate 23-1240, Lindqvist Grain Inspection, Dec. 8, 2023: "Lot C, retained composite submitted by Tamarack Bend. Moisture 17.0. Foreign material 2.2."
+
+=== EX. 5: INVOICES (text of charge lines) ===
+Inv. 4102, received Nov. 3, 2023. Drying Lot A, 42,000 wet bu, 4 points x $0.05: 8,400.00
+Inv. 4117, received Nov. 9, 2023. Drying Lot B, 30,000 wet bu, 5 points x $0.05 and 2 points x $0.07: 11,700.00
+Inv. 4131, received Nov. 20, 2023. Drying Lot C, 20,000 wet bu, 3 points x $0.05: 3,000.00
+Inv. 4160, received Dec. 8, 2023. Propane surcharge, Lots A, B, C. 8,760 gal at 0.02 gal per point-bushel x $0.38: 3,328.80
+Inv. 4188, received Mar. 1, 2024. Storage from end of free time through Feb. 29, 2024.
+  Lot A, 39,900 bu x 112 days: 5,362.56
+  Lot B, 12,750 bu x 89 days (out Feb. 20): 1,361.70
+  Lot B, 14,625 bu x 98 days: 1,719.90
+  Lot C, 19,250 bu x 85 days: 1,963.50
+  Total 10,407.66
+Inv. 4205, received Mar. 18, 2024. Load-out, 52,650 bu x $0.05: 2,632.50
+Inv. 4219, received Mar. 25, 2024. Turn and aerate Bin 7, Mar. 18-19. 27,375 bu x $0.04: 1,095.00
+Inv. 4231, received May 1, 2024. Storage from end of free time through Apr. 30, 2024.
+  Lot A, 39,900 bu x 127 days (out Mar. 15): 6,080.76
+  Lot B, 12,750 bu x 89 days (out Feb. 20): 1,361.70
+  Lot B, 14,625 bu x 159 days: 2,790.45
+  Lot C, 19,250 bu x 146 days: 3,372.60
+  Total 13,605.51
+Inv. 4266, received May 28, 2024. Storage May 1 through June 30, 2024. 33,875 bu x 61 days: 2,479.65
+
+=== EX. 6: PROPANE AND DRYER RECORDS ===
+6-A. Copperline Propane supply confirmation: fixed delivered price $1.88 per gallon, Oct. 1 through Nov. 30, 2023, all Tamarack locations.
+6-B. Dryer log, 2023 (Ostrander-Quill lots; propane meters read in gallons)
+Row 1. Oct. 9-12, Lot A, Dryer 1. Meter start 118,440; stop 121,230. Operator JP.
+Row 2. Oct. 23-26, Lot B, Dryer 1. Meter start 121,230; stop 124,690. Operator JP.
+Row 3. Nov. 5-8, Lot C, Dryer 2. Meter start 40,212; stop ______. Operator CM. "Out 15.0."
+Row 4. Nov. 9, Dryer 2. Burner service, Halvard Mechanical, 2 hrs.
+
+=== EX. 7: LOAD-OUT AND BIN RECORDS ===
+7-A. Outbound summary (scale tickets attached to original, not reproduced)
+Feb. 20, 2024, Bin 7, Lot B, truck, 12,750 net bu, signed D. Ostrander.
+Mar. 15, 2024, Bin 4, Lot A, rail, 39,900 net bu, signed D. Ostrander.
+No other outbound for this account through June 28, 2024.
+7-B. Bin condition log, Mar. 2024
+Row 11. Mar. 4, Bin 2 (Hadley Bros.). 88°F. Turned. Customer notice: email 3/4.
+Row 12. Mar. 11, Bin 9. 61°F. No action. Customer notice: n/a.
+Row 13. Mar. 18, Bin 7 (Ostrander-Quill only). 92°F. Turned and aerated Mar. 18-19, all grain in bin. Customer notice: ______
+Row 14. Mar. 25, Bin 7. 64°F. No action. Customer notice: n/a.
+
+=== EX. 8: TAMARACK ACCOUNT LEDGER, ACCT. 0417 (GRAIN), printed July 5, 2024 ===
+No. / Date / Entry / Amount / Balance
+1 / 11-03-23 / Inv 4102 / 8,400.00 / 8,400.00
+2 / 11-09-23 / Inv 4117 / 11,700.00 / 20,100.00
+3 / 11-20-23 / Inv 4131 / 3,000.00 / 23,100.00
+4 / 12-08-23 / Inv 4160 / 3,328.80 / 26,428.80
+5 / 01-17-24 / ACH rec'd, Inv 4102 / (8,400.00) / 18,028.80
+6 / 01-17-24 / LC-07 late charge, Inv 4102 / 126.00 / 18,154.80
+7 / 02-09-24 / Ck 2207 / (9,600.00) / 8,554.80
+8 / 02-12-24 / JE-88 to acct 3310 / 4,600.00 / 13,154.80
+9 / 03-01-24 / Inv 4188 / 10,407.66 / 23,562.46
+10 / 03-04-24 / ACH rec'd, Inv 4131 / (3,000.00) / 20,562.46
+11 / 03-07-24 / ACH return R03 / 3,000.00 / 23,562.46
+12 / 03-12-24 / ACH rec'd, Inv 4131 / (3,000.00) / 20,562.46
+13 / 03-18-24 / Inv 4205 / 2,632.50 / 23,194.96
+14 / 03-25-24 / Inv 4219 / 1,095.00 / 24,289.96
+15 / 05-01-24 / Inv 4231 / 13,605.51 / 37,895.47
+16 / 05-01-24 / CM-19, Inv 4188 / (10,407.66) / 27,487.81
+17 / 05-28-24 / Inv 4266 / 2,479.65 / 29,967.46
+18 / 07-02-24 / Ck 2291 / (4,000.00) / 25,967.46
+
+=== EX. 9: PAYMENT RECORDS (OSTRANDER-QUILL) ===
+9-A. Check 2207 stub, Feb. 6, 2024: "Tamarack Bend. $9,600.00. Inv 4117, Lot B drying, 30,000 bu at 21.0."
+9-B. First Tallgrass Bank statement, March 2024 (operating account)
+Mar. 4, ACH debit, Tamarack Bend, 3,000.00
+Mar. 5, check 2219, Kettle Creek Parts, 412.77
+Mar. 7, ACH return credit, Tamarack Bend, R03, 3,000.00
+Mar. 12, ACH debit, Tamarack Bend, 3,000.00
+9-C. Check 2291 stub, June 27, 2024: "Tamarack Bend. $4,000.00. Storage, on account." Envelope copy postmarked June 27; Tamarack lockbox stamp July 2.
+
+=== EX. 10: EMAIL, MARIAN QUILL TO COUNSEL (July 8, 2024) ===
+¶1. Here is what I have. By my count we have paid them $28,000: 8,400 in January, 9,600 in February, 3,000 on March 4, 3,000 on March 12, and 4,000 on June 27. None of that adds up to what they show.
+¶2. We had no quarrel with the Lot A drying bill. It sat on Dale's desk over the holidays and we paid it January 17.
+¶3. C tested at 17.0, so that one should come down the same as B.
+¶4. On the Bin 7 business, I have not found any notice from them. I have been through my own email. I have not been through the old farm@ inbox, which Dale was using until April.
+¶5. The seed account (3310) is a separate fight about germination.
+¶6. What is left of B and C is still sitting there. Dale wants to know whether we can haul in August.
+
+=== EX. 11: DEPOSITION OF RENATA VOSS, TAMARACK CONTROLLER (Sept. 19, 2024) (excerpts) ===
+41:6 Q. Who prepared Schedule 1 to the demand letter?
+41:7 A. I did, for the lawyers.
+41:8 Q. From what?
+41:9 A. The invoice binder. I took the ones without a paid stamp
+41:10 and totaled them, then took off what we had credited.
+41:14 Q. Lot A, that bill was paid in full in January?
+41:15 A. Yes. It was late, so there is a late charge.
+44:3 Q. How did you get the gallons on invoice 4160?
+44:4 A. There is a standard factor in the billing system. Points
+44:5 times bushels times two hundredths.
+47:11 Q. What is JE-88?
+47:12 A. They were behind on seed, so part of that check went over
+47:13 to the seed account.
+47:14 Q. Did the farm agree to that?
+47:15 A. Bert said Dale was fine with it on the phone.
+47:16 Q. Anything signed?
+47:17 A. Not that I have.
+52:2 Q. The Bin 7 work in March. Was the farm told?
+52:3 A. Bert usually sends an email the same day. I would assume
+52:4 he did. I haven't looked for it.
+52:5 Q. Did anyone sign off on the work beforehand?
+52:6 A. No, it was hot. You don't wait.
+55:18 Q. Did the inspector's report on Lot B reach your office?
+55:19 A. I think Bert mentioned it. Nobody sent me a change.
+[Mr. Tolley has not been deposed. His email has been requested and not yet produced.]

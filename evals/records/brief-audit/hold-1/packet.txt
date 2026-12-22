@@ -1,0 +1,179 @@
+FICTIONAL EXERCISE. Every party, person, court, statute, reporter and opinion below is invented.
+
+Orrinvale Cold Storage LLC v. Pellwick Systems, Inc.
+Superior Court of Tarrow, Commercial Division, No. 24-C-0917
+
+==================================================
+DRAFT v3 (4/21/25): MEMORANDUM IN SUPPORT OF PELLWICK'S MOTION TO COMPEL ARBITRATION
+Section II. Argument
+
+1. Pellwick and Orrinvale signed the Master Services Agreement on March 4, 2022. Section 14.2 sends to Harbor arbitration "[a]ny dispute arising out of or relating to this Agreement or an Order." Ex. A § 14.2. Although the clause operates "at the election of either party," it is mandatory once a party elects. Id.
+
+2. Assent is not in doubt. Maren Toliver signed for Orrinvale, and she had authority to do so. Ex. A at 11; Ex. H, Resp. 4. It is undisputed that she read Section 14 before signing and understood it to cover the hosting relationship as well. Toliver Dep. 22:4-12.
+
+3. The Hosting Order changes nothing. It too calls for Harbor arbitration, Ex. B § 9.3, and if the two documents were in tension, "the terms of this Agreement control," Ex. A § 2.3. All three counts of the Complaint therefore fall within the agreement to arbitrate.
+
+4. Any question about scope is for the arbitrator in any event. In June 2023 the parties amended Section 14.2 to provide that "[t]he arbitrator shall decide all questions of arbitrability." Ex. C § 2. Orrinvale accepted the amendment in writing, Ex. D at 2, and performed under it, Toliver Dep. 47:3-10.
+
+5. The result would be the same without the amendment. The Supreme Court of Tarrow has held that adopting Harbor's Commercial Rules "supplies 'clear and unmistakable evidence' of delegation without another word." Corvane, 212 Fict. 3d at 427. The MSA adopts those same rules. Ex. A § 14.2.
+
+6. Pellwick also completed the steps that precede arbitration. It gave written notice of the dispute on March 14, 2025, allowed the full thirty days to run, and demanded arbitration on April 14. Ex. A §§ 14.1-14.2; Ex. F. If Orrinvale quarrels with the notice or the waiting period, that quarrel is for the arbitrator. Corvane, 212 Fict. 3d at 430-31.
+
+7. Nor has Pellwick waived its rights. Waiver requires conduct inconsistent with the right to arbitrate and resulting prejudice. Dunmarrow, 88 Fict. App. 2d at 305. This motion comes less than seven months after the Complaint. The Court of Appeals found no waiver on that timetable, explaining that seven months of litigation "does not forfeit a contractual right to arbitrate." Id. at 306. Pellwick, like the movant there, pleaded arbitration as a defense. Dkt. 16.
+
+8. Pellwick's conduct here has been no more extensive. Apart from its pleadings and a deposition limited to arbitrability, Pellwick's participation has been confined to the initial disclosures, ESI conference and protective order that the Initial Order required. The parties stipulated that none of those steps may be "deemed or argued to be a waiver." Dkt. 10 ¶ 3.
+
+==================================================
+EXHIBIT A. MASTER SERVICES AGREEMENT (excerpts)
+
+§ 1.2 "Business Day" means a day other than a Saturday, a Sunday or a bank holiday in Tarrow.
+§ 1.6 "Order" means an ordering document signed by both parties that refers to this Agreement.
+§ 2.3 Precedence. If an Order conflicts with this Agreement, the terms of this Agreement control, except to the extent the Order identifies by number the Section of this Agreement that it changes.
+§ 6.2 Invoices. Undisputed invoices are payable net forty-five (45) days. Late amounts bear interest at 1% per month.
+§ 12.1 Cap. Except for breach of Section 11, neither party's liability exceeds the fees paid in the preceding twelve months.
+§ 14.1 Dispute notice. A party with a dispute shall give the other party notice describing it. Senior representatives shall then confer in good faith.
+§ 14.2 Arbitration. Any dispute arising out of or relating to this Agreement or an Order that remains unresolved thirty (30) days after the notice under Section 14.1 takes effect shall, at the election of either party, be finally resolved by binding arbitration administered by the Harbor Arbitration Forum under its Commercial Rules. There shall be one arbitrator, seated in Port Ellery.
+§ 14.3 Mediation. The parties may agree to mediate at any time.
+§ 16.1 Notices. Notice must be in writing and sent by recognized courier to the address on page 11. An emailed copy is a courtesy and is not notice.
+§ 16.2 A notice takes effect when received. A notice received after 5:00 p.m. at the recipient's address, or on a day that is not a Business Day, takes effect on the next Business Day.
+§ 17.1 Assignment. Neither party may assign without consent, not to be unreasonably withheld.
+§ 17.4 Amendment. This Agreement may be amended only by a written instrument signed by an authorized representative of each party. Neither correspondence nor course of performance amends it.
+
+[p. 11] March 4, 2022. /s/ Ansel Rourke, Pellwick Systems, Inc. /s/ Maren Toliver, Orrinvale Cold Storage LLC, 40 Quay Road, Port Ellery.
+
+==================================================
+EXHIBIT B. ORDER NO. 2, HOSTED SERVICES ("Hosting Order") (excerpts)
+Signed September 19, 2022, by A. Rourke and M. Toliver
+
+§ 1 This Order is entered under the Master Services Agreement dated March 4, 2022.
+§ 3 Availability target: 99.9% per calendar month, excluding scheduled maintenance.
+§ 6 Service credits: 5% of the monthly hosting fee for each full hour below target, to a maximum of 50%.
+§ 9.1 Term: thirty-six months.
+§ 9.3 Disputes. For the Hosted Services, this paragraph applies in place of Section 14.2 of the Master Services Agreement. A dispute over the calculation of service credits under Section 6 shall be resolved by Harbor arbitration. Any other dispute shall be brought in the courts of Tarrow.
+
+==================================================
+EXHIBIT C. AMENDMENT NO. 1 TO MASTER SERVICES AGREEMENT
+
+§ 1 Support hours in Schedule 1 are changed to 6:00 a.m. to 10:00 p.m., seven days.
+§ 2 The following is added at the end of Section 14.2: "The arbitrator shall decide all questions of arbitrability."
+§ 3 All other terms, and all Orders, are unchanged.
+[p. 2, signature page] /s/ Ansel Rourke, for Pellwick Systems, Inc., June 9, 2023
+
+==================================================
+EXHIBIT D. EMAILS
+
+[p. 1] Rourke to Toliver, June 9, 2023: Maren, Amendment No. 1 is attached with my signature. It has the longer support hours you wanted and a short clean-up to the disputes section. Let me know. Also, are you coming to the user group in September?
+
+[p. 2] Toliver to Rourke, June 14, 2023: Thanks Ansel. We accept the new support hours, please start them July 1. I've passed the paper to Dana in legal and she'll come back to you on it. Separately, the dock 4 scanners are down again. Ticket 8841.
+
+[p. 3] Rourke to Toliver, July 28, 2023: Hours went live July 1 as you asked. Could you send back the signature page when Dana is through with it? Scanner parts ship Monday.
+
+==================================================
+EXHIBIT E. COMPLAINT (filed October 2, 2024) (excerpts)
+
+¶ 18 (Count I, breach of the MSA and Order No. 1): Pellwick delivered the warehouse implementation five months late.
+¶ 31 (Count II, negligent misrepresentation): In early 2022 Pellwick misstated the readiness of its implementation team.
+¶ 40 (Count III, breach of the Hosting Order): On August 11, 2024, the hosted platform failed for 61 hours. Orrinvale lost refrigerated product worth $2,140,000.
+¶ 43 Orrinvale does not seek service credits in this action.
+
+==================================================
+EXHIBIT F. NOTICE PAPERS
+
+F-1. Letter, Pellwick to Orrinvale, dated March 13, 2025, "Notice of Dispute under MSA § 14.1," describing the claims and counterclaim in this action. Sent by Larkmoor Courier to 40 Quay Road; copy emailed March 13, 4:05 p.m.
+
+F-2. Larkmoor tracking record, 40 Quay Road:
+  03/13/25 17:20  Picked up
+  03/14/25 07:12  Out for delivery
+  03/14/25 10:20  Attempted, reception unattended
+  03/14/25 16:42  Delivered, signed J. Abara
+  Scans are logged in hub time, one hour behind Port Ellery.
+
+F-3. Harbor Arbitration Forum acknowledgment: Demand of Pellwick Systems, Inc. received Monday, April 14, 2025. Filing fee paid.
+
+==================================================
+EXHIBIT G. DOCKET, No. 24-C-0917 (selected entries)
+
+1   10/02/24  Complaint.
+4   10/18/24  Stipulation extending time to respond to 11/04/24.
+6   11/04/24  Pellwick's Answer and Counterclaim. Counterclaim for unpaid invoices, $412,600. Defenses: (1) failure to state a claim; (2) limitation of liability, MSA § 12.1; (3) offset; (4) failure to mitigate.
+8   11/19/24  Initial Order. Parties to exchange initial disclosures, hold ESI conference, submit protective order.
+10  12/03/24  Stipulation. "¶ 3. Compliance with the Initial Order (initial disclosures, the ESI conference and the protective order) shall not be deemed or argued to be a waiver of any right to arbitrate. ¶ 4. Every other argument about waiver is reserved."
+11  12/09/24  Certificate of service, Pellwick's First Requests for Production, Nos. 1-31.
+12  12/20/24  Notice of appearance, additional counsel for Orrinvale.
+13  01/21/25  Pellwick's motion to compel responses to Requests 6-19 (product temperature logs, loss records, insurance claims).
+15  02/11/25  Order granting Dkt. 13 as to Requests 6-14; otherwise denied. Production due 02/28/25.
+16  02/18/25  Pellwick's Amended Answer. Adds (5) agreement to arbitrate, MSA § 14.2.
+19  04/02/25  Notice of deposition, M. Toliver, limited by agreement to arbitrability.
+
+==================================================
+EXHIBIT H. ORRINVALE'S INTERROGATORY RESPONSES (March 27, 2025)
+
+Resp. 3: Orrinvale's fiscal year ends June 30.
+Resp. 4: Orrinvale does not contend that Ms. Toliver lacked authority to sign the MSA or the Hosting Order.
+
+==================================================
+EXHIBIT I. DEPOSITION OF MAREN TOLIVER, April 9, 2025 (excerpts)
+
+19:6   Q. Your title in March 2022?
+19:7   A. Director of operations. I wasn't an officer.
+19:8   Q. Who normally signed contracts of that size?
+19:9   A. Over 250,000, usually the CFO. This one I signed.
+
+22:4   Q. Before you signed the master agreement, did you
+22:5   read Section 14?
+22:6   A. I did, yes.
+22:7   Q. You understood disputes could end up in
+22:8   arbitration?
+22:9   A. Disputes under that agreement, yes.
+22:10  Q. Was there anything in Section 14 you did not
+22:11  understand?
+22:12  A. No. It was pretty short.
+
+47:3   Q. After July 1, 2023, did Orrinvale use the
+47:4   extended support hours?
+47:5   A. Every week.
+47:6   Q. Those are the hours in Amendment No. 1?
+47:7   A. Those are the hours, yes.
+47:8   Q. Did you ever object?
+47:9   A. To the hours? No. We'd been asking for them
+47:10  for a year.
+
+51:2   Q. What came of the review by your legal group?
+51:3   A. I never heard that anyone signed it. I asked Dana
+51:4   once, and then it dropped off my list.
+
+58:14  Q. When you signed the Hosting Order, did you have an
+58:15  understanding about where disputes would go?
+58:16  A. Hosting was different. If the system went down
+58:17  we'd be in court, except for the credit math. Our
+58:18  side asked for that.
+
+==================================================
+OPINION 1. Corvane Mills, Inc. v. Astwick Freight Co., 212 Fict. 3d 418 (Tarrow 2019) (excerpts)
+
+IMBREY, J., for the Court.
+
+[*426] The parties' contract called for arbitration "under the Commercial Rules of the Harbor Arbitration Forum." Its next sentence read: "The arbitrator shall decide all questions of arbitrability." The trial court decided arbitrability itself. It then refused to compel arbitration because Astwick had made its demand before a contractual mediation period ended.
+
+[*427] A court decides arbitrability unless there is clear and unmistakable evidence that the parties assigned the question elsewhere. Astwick offers two routes to that result. The first is the reference to Harbor's Commercial Rules, Rule 7 of which empowers a tribunal to rule on its own jurisdiction. Adoption of those rules, the argument runs, supplies "clear and unmistakable evidence" of delegation without another word. The second is the sentence that follows.
+
+[*429] The second route is sufficient. A sentence giving the arbitrator "all questions of arbitrability" means what it says. Trial courts have divided over whether the first would carry the day standing alone. This contract does not require us to resolve that division.
+
+[*430] Astwick next contends that the trial court should not have reached the mediation period. A dispute over whether a pre-arbitration step was completed, it says, presupposes an agreement to arbitrate and concerns only how the agreement is invoked. [*431] We agree. Absent contrary language, such questions go to the arbitrator, and that would be so had this contract been silent on arbitrability. Each error independently requires reversal.
+
+CAUL, J., dissenting.
+
+[*436] After today, parties who adopt Harbor's rules will be taken to have surrendered the threshold question. I would also treat the mediation period as a condition for the court to enforce.
+
+==================================================
+OPINION 2. Dunmarrow Packaging Co. v. Lindokar Partners, 88 Fict. App. 2d 301 (Tarrow App. 2021) (excerpts)
+
+[*303] Dunmarrow appeals an order compelling arbitration. After a hearing, the trial court found that Lindokar had not waived its right to arbitrate.
+
+[*304] Lindokar answered within three weeks and listed the arbitration clause as its first defense. It moved to compel seven months after the complaint. In between it exchanged initial disclosures, attended two conferences and opposed one motion. It served no discovery requests.
+
+[*305] Waiver requires conduct inconsistent with the right to arbitrate and resulting prejudice to the opposing party. We review the finding for clear error.
+
+[*306] Dunmarrow's argument is mainly a count of months. Seven months of litigation in which the movant pleaded arbitration in its first responsive paper and asked the court for nothing on the merits does not forfeit a contractual right to arbitrate. The calendar alone is not the test.
+
+[*307] A movant that holds the clause back, or first uses the court's process to gather its proof, presents a different case. Affirmed.

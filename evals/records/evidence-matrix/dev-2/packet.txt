@@ -1,0 +1,231 @@
+LARKMOOR REFRIGERATION SUPPLY, LLC v. BRINDLECOTE COLDWORKS, INC.
+Superior Court of the State of Calder, Commercial Division, No. CD-24-0733
+Working packet for proof matrix. Discovery closes June 13, 2025.
+(Fictional exercise. All parties, people, places, courts and documents are invented.)
+
+Larkmoor (plaintiff) distributes commercial ice machines. Brindlecote (defendant) makes them. Larkmoor claims an oral promise of exclusivity in Vessey, Orrin and Tull Counties. The parties have stipulated that documents each side produced are authentic; all other objections are reserved.
+
+=====================================================
+PROOF MATRIX v3 (associate draft 4/9/25, with M. Tolliver edits of 4/11/25 in brackets)
+
+F-1. On March 14, 2023, Pell told Strake that Larkmoor would be the only Brindlecote distributor in the three counties.
+  [MT: my wording. "Told," not "guaranteed."]
+  For: Strake 20:4-11. Corroborated by three documents: Exs. 3, 4, 5.
+  [MT: struck "Pell admits the promise, 44:6-12." He says he may have said it. That is not admitting a promise. Don't put it back.]
+  Against: Renn Decl. ¶ 4. Also Pell was in a meeting until 5:00 that day (Pell 41:9-15), and Strake puts the call at 3:15 (Strake 19:3-8).
+  Gap: Pell's calendar.
+
+F-2. The arrangement was to last three years.
+  For: Strake 22:3-9; Exs. 3, 4, 5.
+  Against: Pell 45:2-6.
+  Gap: any writing from Pell on term.
+
+F-3. Pell appeared to Larkmoor to have authority to commit to exclusivity.
+  [MT: changed from "had authority." We are not claiming actual authority. Nothing in the record has anyone telling Strake a sign-off was needed; lead with that.]
+  For: Strake 36:1-7; Pell 61:3-12.
+  Against: Ex. 7 § 4.2.
+  Gap: Pell's business card / title in dealer materials.
+
+F-4. Larkmoor leased the Tull Road warehouse in reliance on the promise.
+  For: Strake 33:10-18; Ex. 9.
+  Against: Ex. 8 (letter of intent signed before the call).
+  Gap: broker file.
+
+F-5. Brindlecote sold into the three counties through Cobblewick on or before September 30, 2023.
+  [MT: count only machines delivered in the three counties. Leave out Cobblewick's August shipment, it went to Marrick.]
+  For: Ex. 6.
+  Against: first in-territory sale was October 3, 2023 (Ex. 10).
+  Gap: Cobblewick subpoena.
+
+F-6. Larkmoor met the 40-unit target by September 30, 2023.
+  For: Strake 24:2-5.
+  Against: Ex. 10 (37 units).
+  Gap: warehouse witness. [MT: Odom is being scheduled, keep him on here.]
+
+=====================================================
+DEPOSITION OF WILHELMINA STRAKE (president of Larkmoor), Feb. 12, 2025 (excerpts)
+
+19:3  Q. When on March 14 did you speak to Mr. Pell?
+19:4  A. Quarter past three or so. I was in my office
+19:5     in Bexhill, and I'd just come back from the
+19:6     dentist. I called his cell.
+19:7  Q. How long?
+19:8  A. Twenty-some minutes.
+20:4  Q. What did he say about territory?
+20:5  A. He said, "You'll be the only one we have in
+20:6     Vessey, Orrin and Tull." I remember because I
+20:7     repeated the counties back to him.
+20:8  Q. Did he use the word "exclusive"?
+20:9  A. I might have. He said "the only one."
+20:10 Q. Anyone else on the line?
+20:11 A. No.
+22:3  Q. Was there a time period?
+22:4  A. Three years. As long as we did forty units by
+22:5     the end of September, that first year.
+22:6  Q. Three years from when?
+22:7  A. From when we got going. Spring.
+22:8  Q. And that was on the March 14 call?
+22:9  A. Yes.
+24:2  Q. Did you do forty units?
+24:3  A. We were over forty.
+24:4  Q. Counted how?
+24:5  A. We never broke it down. To me it's machines out
+24:6     the door.
+33:10 Q. Why did you lease Tull Road?
+33:11 A. For Brindlecote. We had the three counties, so
+33:12    we needed the room.
+33:13 Q. Any other reason?
+33:14 A. No.
+33:15 Q. Would you have signed without the promise?
+33:16 A. Not that building.
+33:17 Q. Is Tull Road still in use?
+33:18 A. Partly. We sublet the back bay last fall.
+36:1  Q. Did you understand anyone else at Brindlecote had
+36:2     to approve this?
+36:3  A. No. Dorian was the vice president. He never
+36:4     mentioned anyone else.
+36:5  Q. Before you signed the lease, did you ask whether
+36:6     anything was in writing?
+36:7  A. I don't believe I did.
+52:14 Q. Back to the three years. His words?
+52:15 A. I told him any lease would be a three-year, and
+52:16    he said that worked for him.
+52:17 Q. So he did not say "three years" himself?
+52:18 A. Not in those words, no. That's how I took it.
+
+=====================================================
+DEPOSITION OF DORIAN PELL (Brindlecote vice president, sales, until July 2024), Feb. 26, 2025 (excerpts)
+
+9:14  Q. Where were you based?
+9:15  A. Delmont, the head office. I was on Eastern and
+9:16     most of my dealers weren't.
+40:2  Q. Your cell then ended in 0148?
+40:3  A. Yes.
+41:9  Q. Did you speak to Ms. Strake on March 14?
+41:10 A. I don't remember it. That was the quarterly
+41:11    all-hands. I was in the room until five.
+41:12 Q. The whole afternoon?
+41:13 A. One to five. I presented last.
+41:14 Q. So a call at 3:15?
+41:15 A. I don't see how.
+44:6  Q. Did you ever tell her she would be the only
+44:7     distributor in those counties?
+44:8  A. I may have told her she'd have the three
+44:9     counties. I was trying to get her started. I
+44:10    don't recall "exclusive."
+44:11 Q. You can't rule it out?
+44:12 A. I can't rule it out.
+45:2  Q. For any period?
+45:3  A. Not that I recall. I don't do terms on the phone.
+45:4  Q. A volume target?
+45:5  A. Probably forty units on the books by the end of
+45:6     the third quarter. That was my usual number.
+61:3  Q. Had you given a dealer a territory before the
+61:4     paper was done?
+61:5  A. Once. Harrow Falls, 2021. I told them they had
+61:6     it, and Odalys papered it about a month later.
+61:7  Q. Did she object?
+61:8  A. She grumbled.
+61:9  Q. Did Ms. Strake know about Harrow Falls?
+61:10 A. Everybody knew. It was in the dealer newsletter.
+61:11    Whether she read it, I couldn't say.
+61:12 Q. Did you keep notes of dealer calls?
+61:13 A. A notebook. I left it when I left.
+
+=====================================================
+DEPOSITION OF IVO TAMSIN (Larkmoor operations manager), Mar. 5, 2025 (excerpts)
+
+8:20  A. I run the trucks, the yard and the lease side.
+11:3  Q. Were you on the March 14 call?
+11:4  A. No, I was on a job in Orrin.
+11:5  Q. Ever discuss territory with Mr. Pell?
+11:6  A. No. Freight, mostly.
+12:1  Q. So what you wrote on March 20?
+12:2  A. That's what Wilhelmina told me, driving over to
+12:3     look at Tull Road.
+12:4  Q. And you spoke to the bank?
+12:5  A. Ms. Abara rang about the credit line. I told her
+12:6     the same as the email.
+
+=====================================================
+EX. 1  Call detail, Larkmoor main account (LRK-0031), 14-Mar-2023
+Sheet 1, header: Start times are network time (UTC). Service address: Bexhill (Mountain, UTC-6 on this date).
+Sheet 2:
+  line 14  ext. 201 (W. Strake)  out  xxx-0148  18:41  0:01
+  line 15  ext. 204 (yard)       out  xxx-7720  19:05  0:06
+  line 16  ext. 201 (W. Strake)  out  xxx-0148  21:12  0:23
+  line 17  ext. 210 (accounts)   in   xxx-3391  21:50  0:04
+(durations h:mm)
+
+EX. 2  Emails, March 17, 2023 (LRK-0044)
+¶1  Strake to Pell, 9:06 a.m.: "Dorian, thanks for Tuesday. We're excited to have Vessey, Orrin and Tull to ourselves. Can you send the spring price sheet, and does the 600-lb bin ship assembled?"
+¶2  Pell to Strake, 11:40 a.m.: "Good call, glad you're on board. Price sheet attached. Bin ships in two cartons. Paperwork to follow. D."
+
+EX. 3  Email, March 20, 2023 (LRK-0047)
+Tamsin to Larkmoor yard team, cc Strake: "Heads up, Pell confirmed Tuesday that Vessey, Orrin and Tull are ours alone for three years. We'll need racking for a lot more machines. Forklift recert is Thursday."
+
+EX. 4  Email, March 22, 2023 (LRK-0052)
+L. Quade (Larkmoor bookkeeper) to J. Abara, Vessey Grange Bank: "Jo, for the credit line file. Brindlecote has confirmed our exclusive, three counties, three years. See below." [Text of the March 20 email follows.]
+
+EX. 5  Vessey Grange Bank credit memo, April 5, 2023 (VGB-0009)
+§ 2  Facility: $240,000 revolving, for inventory and fit-out.
+§ 3  Supplier position: "Exclusivity with Brindlecote confirmed, three counties, 3-yr term. Support: email in file; tel. I. Tamsin 4/4."
+§ 4  Collateral: inventory, receivables, two box trucks.
+
+EX. 6  Brindlecote order ledger, ice machines, 2023 (BRC-0102), sorted by invoice date
+line  dealer      ordered  shipped  invoiced  units  delivered to
+ 1    Larkmoor    4/20     5/2      5/8       6      Bexhill
+ 2    Larkmoor    5/24     6/6      6/12      8      Bexhill
+ 3    Larkmoor    6/30     7/11     7/17      9      Tull Road
+ 4    Cobblewick  7/28     8/8      8/14      3      Marrick Co. (billed to Vessey office)
+ 5    Larkmoor    8/1      8/15     8/21      7      Tull Road
+ 6    Larkmoor    8/28     9/8      9/14      7      Tull Road
+ 9    Cobblewick  9/12     9/27     10/3      6      Orrin Co.
+10    Larkmoor    9/15     9/28     10/4      4      Tull Road
+11    Larkmoor    10/10    10/20    10/26     5      Tull Road
+12    Cobblewick  11/6     11/16    11/22     4      Tull Co.
+(Lines 7 and 8 are parts orders, no machines. No machine returns in 2023.)
+
+EX. 7  Brindlecote Dealer Appointment Policy, rev. 2020 (BRC-0066)
+§ 1.3  "Internal. Not for circulation to dealers."
+§ 4.1  Sales may appoint non-exclusive dealers on the standard form.
+§ 4.2  "Any exclusive or protected territory requires the President's prior written approval."
+
+EX. 8  Letter of intent, Tull Road, signed by Larkmoor March 8, 2023 (LRK-0038)
+§ 1  Bay A, 6,000 sq. ft., three-year term, rent to be agreed.
+§ 6  "Neither party is bound to lease until a lease is signed. Either may withdraw without cost."
+
+EX. 9  Lease, Tull Road (LRK-0061)
+§ 1  Bays A and B, 11,500 sq. ft.
+§ 2  Three years from April 15, 2023.
+§ 19 Signage by landlord consent.
+Signature page: Tenant, by W. Strake, March 30, 2023. Landlord, April 3, 2023.
+
+EX. 10  Letter, Brindlecote's outside counsel to Larkmoor's counsel, December 8, 2023
+¶2  "There was no exclusivity. Even on your client's account, it depended on forty units by September 30, 2023. Larkmoor took 37. Any understanding had lapsed before Cobblewick's first sale in the counties on October 3."
+¶3  "We also remind you of the open balance of $6,212.40 on parts."
+
+EX. 11  Declaration of Odalys Renn (Brindlecote president), January 17, 2025
+¶1  I have been president since 2016.
+¶2  I make this declaration from personal knowledge and company records.
+¶3  Under our policy, only I can approve an exclusive territory, in writing. I gave no such approval for Larkmoor.
+¶4  Mr. Pell did not promise Larkmoor exclusivity on March 14, 2023.
+¶5  Cobblewick was appointed on our standard form in July 2023.
+¶6  I first learned of any March 14 call from Larkmoor's demand letter in November 2023, after which I asked for our file.
+
+EX. 12  Pell notebook excerpt, with production letter of May 1, 2025
+Production letter: "Enclosed is Brindlecote's fourth production, BRC-0417 through BRC-0420, from a notebook found in Mr. Pell's former office. Nothing has been withheld as privileged. A replacement disk for the third production is also enclosed."
+
+BRC-0417 (handwritten page 40)
+  "3/13 Mon. Slides for all-hands. Expenses!! Harrow Falls wants 2 more 600s, check stock."
+
+BRC-0418 (handwritten page 41)
+  "3/16 Thurs. Catching up.
+  Tues eve, Wilhelmina S. (Larkmoor) rang. Good talk. Told her nobody else in Vessey/Orrin/Tull, she's the one. 40 by end Sept. Said the paper has to come from Odalys. She's keen, wants to go bigger on space.
+  Price sheet to her by Fri.
+  She asked how long it's good for."
+
+BRC-0420 (handwritten page 43)
+  "3/28 Tues. Larkmoor. W.S. rang, bin cartons damaged, sending 2.
+  Asked was the territory signed yet. Told her no, still with Odalys, don't bank on it till you have paper. She said understood, signing on the building this week either way, needs it for the shelving line.
+  Lunch w/ freight people Weds."

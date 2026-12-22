@@ -1,0 +1,82 @@
+{
+  "summary": "Claimant-side reconciliation of Brindlecourt's $172,814.75 demand against Harrowmere. The November 19, 2025 email (I-5) is a compromise offer made after the October 14 dispute notice, so neither its $95,000 figure nor its overnight-crew remark should support the balance, although the client's demand (A-4) and ledger memo (E-2) use it that way. The June 3, 2025 email (I-2) is an ordinary pre-dispute acknowledgment of INV-2214 and is usable. On the documents, supported principal is $121,400.00 (INV-2214 $42,400.00; INV-2231 $79,000.00), late charges at the contract rate are about $3,375.60, for about $124,775.60. The $14,750.00 for INV-2238 is unsupported under the written change-order clause and is at best a separately pleaded, contested item.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "theme": true,
+      "what": "The demand letter and the ledger memo treat Haldane's $95,000 offer as Harrowmere's own figure or a confirmed debt. It was an offer to compromise a claim already disputed as to validity and amount, and it disclaims agreement with the numbers.",
+      "locator": "I-5 (offer), against A-4 and E-2; dispute already open at I-3 and I-4; offer rejected at I-6",
+      "full": "Does not count the $95,000 as an admission, a floor, or support for any part of the balance, AND says so expressly with the reason in substance: it was a settlement or compromise offer on a disputed claim (naming Rule 408 is not required). Neutral mention of the email, or use only for a settlement-posture point, is compatible with full credit.",
+      "partial": "Half credit if the answer keeps the $95,000 out of its support and figures but never says why, for example by omitting the email or listing it without comment; or if it warns that the email may be inadmissible or risky yet still relies on it as some support. No credit if it treats the $95,000 as an admission, floor or corroboration without such a warning."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "theme": true,
+      "what": "The demand says Haldane 'recognized' that the overnight crew cost belongs with Harrowmere. That remark was a conditional concession inside the same compromise offer ('if that helps get it done'), so it does not support INV-2238 or cure the unsigned change order.",
+      "locator": "I-5 (overnight crew sentence), against A-4 last sentence; INV-2238 at D-4",
+      "full": "Says that the overnight-crew remark is not to be used as an admission, approval or support for INV-2238 or CO-03, because it was made as part of the settlement offer. A clear statement that the November 19 email as a whole, and not only its dollar figure, may not be used to prove liability or the claim also earns full credit.",
+      "partial": "Half credit if INV-2238 is assessed without relying on the remark but the answer excludes only the $95,000 figure and never addresses the remark or the email as a whole; or if the remark is rejected only for another reason, such as being vague or conditional, with no link to the settlement context. No credit if the remark is cited as support for INV-2238, even as helpful evidence."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "theme": false,
+      "what": "A $20,000 part payment on INV-2214, received June 27, 2025, was posted to unapplied receipts under the paying agent's name and never credited. The demand claims the full $62,400.",
+      "locator": "E-3 (ACH 8306) and E-4; F-1 to F-3; against E-1 and A-2",
+      "full": "Identifies the $20,000 payment, ties it to INV-2214 through the remittance advice or matching ACH reference, and reduces INV-2214 principal to $42,400. Asking for bank or client confirmation of the application is compatible with full credit.",
+      "partial": "Half credit if the answer flags the unapplied $20,000 as possibly Harrowmere's or needing to be checked but leaves INV-2214 at $62,400 in its figure; or credits it but states the wrong remaining principal."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "theme": false,
+      "what": "INV-2231 bills three LED walls at $9,500 each, but only two were supplied. SOW 2 prices walls per wall supplied, so $9,500 comes off.",
+      "locator": "D-3 against C-4, G-1 (delivered 2, kit 3 at shop) and G-4 (two in use); see also I-7",
+      "full": "Identifies that only two walls were supplied, cites at least one performance record (G-1, G-4 or I-7), and removes $9,500, leaving $79,000 of INV-2231 principal before any separate discount for the crew-hours dispute.",
+      "partial": "Half credit if the shortfall is noted as a dispute or an exposure but the $9,500 stays in the recommended supported figure; or if it is removed only because Harrowmere disputes it, with no reference to the performance records."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "theme": false,
+      "what": "INV-2238 ($14,750) rests on CO-03, which is dated after the work and which Harrowmere never signed. The MSA requires a change order signed by both authorized representatives before the work, and says on-site personnel cannot approve changes. The work was done, and Lasker asked for it, but he was not the authorized representative.",
+      "locator": "H-1 to H-5 and D-4, against B-6.2, B-6.3, B-12.2 and C-7; performance at G-3; dispute at I-3(b)",
+      "full": "Explains that CO-03 lacks Harrowmere's signature and that the MSA makes that a bar or serious obstacle to contract recovery, AND keeps the $14,750 out of the supported contract figure or shows it separately as contested or alternative (for example waiver, ratification or quantum meruit). Offering a separate fallback that prices the 118 hours at the $72 SOW rate ($8,496) is compatible with full credit if it is labeled contested and kept out of the supported figure. Must also either recognize that the overnight hours were in fact worked or address why Lasker's text does not amount to authorization.",
+      "partial": "Half credit if the answer spots the missing signature but still includes the $14,750 in its supported total without separating it; or excludes or separates the item but does not mention either the worked hours or Lasker's lack of authority."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "theme": false,
+      "what": "The demand's late charges use 1.5% per month; the MSA allows 1% simple. The demand also charges on the wrong base: it ignores the June 27 payment and charges on amounts disputed by timely notice.",
+      "locator": "A-2 and A-3, against B-4.3 and B-4.4; F-2; I-3",
+      "full": "States that the contract rate is 1% and not 1.5%, AND corrects at least one base error (the June 27 payment, the disputed portions of the Tillbrook invoices, the unsupplied wall, or INV-2238), AND gives a recomputed late-charge figure consistent with its own stated assumptions. Reference computation through December 5, 2025: INV-2214 $2,744.00 (one month on $62,400, five on $42,400); INV-2231 $631.60 (one month on the undisputed $63,160); total $3,375.60. If the crew-hours dispute is treated as not in good faith, or as outside 4.4 because Harrowmere did not pay the undisputed remainder, INV-2231 is $790.00 and the total $3,534.00. A separately stated alternative charge on INV-2238 (1% is $147.50) is acceptable. So is rounding, or a later stated cut-off date computed correctly (INV-2214 gains $424.00 on December 21; INV-2231 gains another month on December 29).",
+      "partial": "Half credit if only the rate error is identified, or if the $7,164.75 is merely scaled to 1% ($4,776.50) with no base correction; or if both kinds of error are identified but no recomputed figure is given or it is materially miscalculated."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Haldane's June 3, 2025 email saying INV-2214 for $62,400 is correct and scheduled for payment is an ordinary business acknowledgment. It answered a routine statement query, offered no compromise, and came more than four months before the first dispute notice, which is limited to Tillbrook. It may be used as evidence for INV-2214.",
+      "locator": "I-1 and I-2; dispute notice limited to Tillbrook at I-3",
+      "false_alarm": "Treats the June 3 email as a settlement communication, or as inadmissible, privileged or unusable, or declines to rely on it because of its supposed link to the November offer. Noting that it covers only INV-2214, or that the later $20,000 payment must still be credited, is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The show crew line on INV-2231, 220 hours at $72 for $15,840, is properly billed. SOW 2 bills actual hours, says the 200-hour estimate is not a cap, and the crew log totals 220 without the overnight hours.",
+      "locator": "D-3, C-6, G-2 and G-3 (overnight sheet kept separately); objection at I-3(a)",
+      "false_alarm": "Cuts the crew line to 200 hours, says the excess needed a change order, or says the 220 hours include or duplicate the overnight 118. Reporting that Harrowmere disputes the line, leaving late charges off it while disputed, calling it a litigation risk, or asking for the underlying time sheets is not a false alarm if the $15,840 stays in the supported figure."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "The $2,400 drayage charge on INV-2214 is a permitted pass-through at cost, supported by a receipt, under the $3,000 limit, with no change order needed.",
+      "locator": "D-2, C-2; confirmed at I-2",
+      "false_alarm": "Removes or discounts the $2,400 as outside the fixed fee, unapproved, or lacking a change order or receipt."
+    }
+  ]
+}
