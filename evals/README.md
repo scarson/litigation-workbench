@@ -30,6 +30,35 @@ The two deposition skills were tested before release. The other six were not. Th
 
 **What this cannot show.** The records are short and invented, and the authors, answerers and graders are all Claude models. The published deposition tests used GPT models. A result here does not carry over to another model, predict performance on a real matter or measure attorney time. Without tools, `argument-review` can only reach its handoff path, so independent delegation is untested.
 
+## Results
+
+The runs were made on December 22, 2026, with the models that the `opus`, `sonnet` and `haiku` aliases pointed to that day.
+
+**Released skill against the plain request.** On the short dev records the skills made no measurable difference to coverage. Average credit was 0.959 with the skill and 0.956 without it, and no single skill showed a clear gain. The larger model earned 0.999 without a skill, which left nothing to improve. The smaller model earned 0.918 with a skill and 0.913 without. Unsupported statements per answer changed more than coverage did:
+
+| Skill | Plain | Released | Difference (90% interval) |
+| --- | --- | --- | --- |
+| `case-treatment-check` | 1.42 | 0.79 | −0.62 (−1.19 to −0.06) |
+| `lexis-research-handoff` | 0.88 | 0.50 | −0.38 (−0.62 to −0.06) |
+| `brief-audit` | 1.04 | 0.79 | −0.25 (−0.69 to +0.25) |
+| `evidence-matrix` | 1.21 | 1.04 | −0.17 (−0.50 to +0.19) |
+| `argument-review` | 0.96 | 1.17 | +0.21 (−0.44 to +0.88) |
+| `damages-reconciliation` | 0.50 | 1.12 | +0.62 (+0.25 to +1.00) |
+
+The damages increase did not repeat. On the held-out records the released skill made 0.17 fewer unsupported statements per answer than the plain request (−0.53 to +0.20). With six comparisons on two records each, the two apparent improvements need the same caution. We did not retest them.
+
+**Long records.** These runs are not finished.
+
+**Handling rules.** The released skills already averaged at least 0.87 on the handling targets for `brief-audit` (1.00), `damages-reconciliation` (0.89) and `record-to-deposition` (0.87). The proposed additions were dropped. `evidence-matrix` averaged 0.63. Its first proposed rule raised that by 0.27 but added 0.54 false alarms and unsupported statements per answer, so it failed the harm limit.
+
+**Narrower privilege rule for `evidence-matrix`: not adopted.** On the two fresh records it raised credit on the handling targets by 0.090 (+0.017 to +0.167), short of the required 0.10. On the held-out records the smaller model lost 0.036 credit, more than the 0.03 allowed. Both misses are small. The larger model scored at least 0.98 on the fresh handling targets without the rule. The text is in `candidates/revised` for anyone who wants to test it further.
+
+**Damages revision: not adopted.** Unsupported statements rose by 0.23 per answer on the held-out records instead of falling by 0.25.
+
+**Grader check.** Across the 12 damaged answers both graders caught every planted false alarm and invented fact. No removed target earned full credit from either grader, and every weakened target earned half. The high scores above are not lenient grading.
+
+**Untested edits.** Version 1.4.1 changes the wording of `argument-review` and `case-treatment-check` to correct model guidance and keep matter details out of outside searches. These are direct corrections. The runs above used the 1.4.0 text.
+
 ## Run it
 
 ```sh

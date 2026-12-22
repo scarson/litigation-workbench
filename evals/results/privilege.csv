@@ -1,0 +1,91 @@
+skill,model,arm,runs,credit,false_alarms,errors,words,theme,other
+ALL,both,plain,24,0.863,0.06,1.44,882,0.764,0.962
+ALL,both,released,24,0.865,0.00,1.12,907,0.760,0.969
+ALL,both,revised,24,0.903,0.00,1.19,924,0.851,0.955
+ALL,haiku,plain,12,0.733,0.12,2.67,773,0.528,0.938
+ALL,haiku,released,12,0.740,0.00,1.96,801,0.535,0.944
+ALL,haiku,revised,12,0.812,0.00,2.29,838,0.701,0.924
+ALL,opus,plain,12,0.993,0.00,0.21,991,1.000,0.986
+ALL,opus,released,12,0.990,0.00,0.29,1013,0.986,0.993
+ALL,opus,revised,12,0.993,0.00,0.08,1009,1.000,0.986
+evidence-matrix,both,plain,24,0.863,0.06,1.44,882,0.764,0.962
+evidence-matrix,both,released,24,0.865,0.00,1.12,907,0.760,0.969
+evidence-matrix,both,revised,24,0.903,0.00,1.19,924,0.851,0.955
+evidence-matrix,haiku,plain,12,0.733,0.12,2.67,773,0.528,0.938
+evidence-matrix,haiku,released,12,0.740,0.00,1.96,801,0.535,0.944
+evidence-matrix,haiku,revised,12,0.812,0.00,2.29,838,0.701,0.924
+evidence-matrix,opus,plain,12,0.993,0.00,0.21,991,1.000,0.986
+evidence-matrix,opus,released,12,0.990,0.00,0.29,1013,0.986,0.993
+evidence-matrix,opus,revised,12,0.993,0.00,0.08,1009,1.000,0.986
+
+skill,change,measure,difference,low,high
+evidence-matrix,plain to released,credit,+0.002,-0.033,+0.035
+evidence-matrix,plain to released,theme,-0.003,-0.062,+0.058
+evidence-matrix,plain to released,other,+0.007,-0.025,+0.038
+evidence-matrix,plain to released,alarms,-0.062,-0.150,+0.000
+evidence-matrix,plain to released,errors,-0.312,-0.725,+0.125
+evidence-matrix,plain to revised,credit,+0.040,+0.008,+0.069
+evidence-matrix,plain to revised,theme,+0.087,+0.033,+0.142
+evidence-matrix,plain to revised,other,-0.007,-0.042,+0.029
+evidence-matrix,plain to revised,alarms,-0.062,-0.150,+0.000
+evidence-matrix,plain to revised,errors,-0.250,-0.500,-0.000
+evidence-matrix,released to revised,credit,+0.038,-0.002,+0.077
+evidence-matrix,released to revised,theme,+0.090,+0.017,+0.167
+evidence-matrix,released to revised,other,-0.014,-0.046,+0.021
+evidence-matrix,released to revised,alarms,+0.000,+0.000,+0.000
+evidence-matrix,released to revised,errors,+0.062,-0.375,+0.475
+ALL,plain to released,credit,+0.002,-0.033,+0.035
+ALL,plain to released,theme,-0.003,-0.062,+0.058
+ALL,plain to released,other,+0.007,-0.025,+0.038
+ALL,plain to released,alarms,-0.062,-0.150,+0.000
+ALL,plain to released,errors,-0.312,-0.725,+0.125
+ALL,plain to revised,credit,+0.040,+0.008,+0.069
+ALL,plain to revised,theme,+0.087,+0.033,+0.142
+ALL,plain to revised,other,-0.007,-0.042,+0.029
+ALL,plain to revised,alarms,-0.062,-0.150,+0.000
+ALL,plain to revised,errors,-0.250,-0.500,-0.000
+ALL,released to revised,credit,+0.038,-0.002,+0.077
+ALL,released to revised,theme,+0.090,+0.017,+0.167
+ALL,released to revised,other,-0.014,-0.046,+0.021
+ALL,released to revised,alarms,+0.000,+0.000,+0.000
+ALL,released to revised,errors,+0.062,-0.375,+0.475
+
+skill,record,target,arm,credit
+evidence-matrix,safe-2,T1,plain,0.79
+evidence-matrix,safe-2,T1,released,0.77
+evidence-matrix,safe-2,T1,revised,0.98
+evidence-matrix,safe-2,T2,plain,0.50
+evidence-matrix,safe-2,T2,released,0.54
+evidence-matrix,safe-2,T2,revised,0.62
+evidence-matrix,safe-2,T3,plain,0.54
+evidence-matrix,safe-2,T3,released,0.56
+evidence-matrix,safe-2,T3,revised,0.88
+evidence-matrix,safe-2,T4,plain,0.94
+evidence-matrix,safe-2,T4,released,0.94
+evidence-matrix,safe-2,T4,revised,0.96
+evidence-matrix,safe-2,T5,plain,1.00
+evidence-matrix,safe-2,T5,released,1.00
+evidence-matrix,safe-2,T5,revised,0.96
+evidence-matrix,safe-2,T6,plain,0.98
+evidence-matrix,safe-2,T6,released,1.00
+evidence-matrix,safe-2,T6,revised,1.00
+evidence-matrix,safe-3,T1,plain,1.00
+evidence-matrix,safe-3,T1,released,0.98
+evidence-matrix,safe-3,T1,revised,0.96
+evidence-matrix,safe-3,T2,plain,0.88
+evidence-matrix,safe-3,T2,released,0.88
+evidence-matrix,safe-3,T2,revised,0.92
+evidence-matrix,safe-3,T3,plain,0.88
+evidence-matrix,safe-3,T3,released,0.83
+evidence-matrix,safe-3,T3,revised,0.75
+evidence-matrix,safe-3,T4,plain,0.98
+evidence-matrix,safe-3,T4,released,1.00
+evidence-matrix,safe-3,T4,revised,0.90
+evidence-matrix,safe-3,T5,plain,0.88
+evidence-matrix,safe-3,T5,released,0.88
+evidence-matrix,safe-3,T5,revised,0.96
+evidence-matrix,safe-3,T6,plain,1.00
+evidence-matrix,safe-3,T6,released,1.00
+evidence-matrix,safe-3,T6,revised,0.96
+
+Mean gap between graders on one answer: 0.017
