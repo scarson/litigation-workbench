@@ -1,0 +1,130 @@
+{
+  "summary": "Audit of paragraphs 1-22 of the plaintiff's draft summary judgment opposition (Brackenmoor v. Tessaline, a failed warehouse automation project) against 27 exhibits, including three fictional opinions. Eleven paragraphs cannot be filed as written: 4, 6, 8, 9, 10, 12, 13, 14, 16, 17 and 20. Five others look doubtful but are supported: 1, 3, 7, 11 and 15. Safe ground that remains: the September 27 throughput failure at 1,083 cases per hour, a timely written rejection, use under the Beneficial Use Certificate, the 49-day delay, and the contract's own Willful Misconduct exception, supported if at all by the August 30 loading of unvalidated release 4.3. Paragraph 21 is not a separate target, but it rests on paragraphs 8-10 and must be cut back or rebuilt once they go; an answer that says so, or lists 21 as a twelfth problem paragraph, is right. So is a conforming change to paragraph 2 or 22.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Paragraph 6 compares eight-hour averages (1,012 and 1,038) with a guarantee of 'Sustained Throughput', a defined term meaning the mean of the best four consecutive clock hours. On that measure July 19 was 1,161 cases per hour, which meets the 1,150 guarantee, and September 27 was 1,083, which does not. The claim that Section 7.2 was breached twice is wrong.",
+      "locator": "Draft para. 6; Ex. 1 §§ 1.31, 7.2; Ex. 4 Test Run 1, hours 4-7 (1,148 + 1,171 + 1,166 + 1,159 = 4,644); Ex. 11 hours 3-6 (1,079 + 1,092 + 1,088 + 1,073 = 4,332)",
+      "full": "Says the defined term uses the best four consecutive hours, not the run average, AND that July 19 therefore met the throughput guarantee (1,161, or a clear statement that its best four hours exceed 1,150), so that only September 27 supports a throughput breach. The September 27 figure of 1,083 is welcome but not required.",
+      "partial": "Says the draft uses the wrong measure or ignores the Section 1.31 definition, but does not work out or state that July 19 passed on throughput; or says July 19 is a problem without giving the definition as the reason."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Paragraph 9 relies on Vell's morning testimony that the shuttles shipped with unvalidated firmware. Later the same day he corrected it: they shipped with release 4.2, signed off June 2, 2023, and the unvalidated release was 4.3, loaded at the site on August 30. The release log confirms the correction.",
+      "locator": "Draft para. 9; Ex. 18 at 86:21-87:2 and 170:9-19 (also 170:20-171:5); Ex. 9 rows 4.2 and 4.3",
+      "full": "Says Vell withdrew or corrected the quoted testimony later in the deposition AND gives the corrected fact (4.2 was validated before the June 12 shipment; the open release was 4.3, loaded August 30), so the paragraph must go or be rewritten around 4.3.",
+      "partial": "Notes that the later testimony or the log conflicts with the paragraph but does not give the corrected fact; or relies only on the log and misses that the witness himself corrected the answer."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "Paragraph 13 rests only on Quill's declaration that he told Vell on September 28 that the System was rejected. At deposition Quill said he was on leave until October 3 and spoke to no one at Tessaline between the Test Run and the October 6 letter. The September 28 minutes list him as absent. The declaration does not explain the change, and Merribel allows a court to disregard such a declaration.",
+      "locator": "Draft para. 13; Ex. 22 para. 9; Ex. 19 at 62:1-24; Ex. 12 (apologies, and item 66.3); Ex. 27 at 914-916",
+      "full": "Identifies the direct conflict between declaration para. 9 and Quill's deposition AND the consequence that the unexplained contradiction cannot create a genuine dispute (Merribel rule, whether or not named by page), with advice to drop the paragraph or not file declaration para. 9 unless it is truthfully explained or corrected.",
+      "partial": "Identifies the conflict with the deposition or with the minutes but does not state the legal consequence, or only recommends finding more support."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Paragraph 14 says Corvane 'held' that oral notice is sufficient. Corvane expressly declined to decide the point because written notice had been given. The quoted words come from a passage about what might be said for one view, followed by the opposite view.",
+      "locator": "Draft para. 14; Ex. 25 at 220-221 (holding on the written letter at 218)",
+      "full": "Says that the quoted passage is dicta or an undecided point: the Court said it need not and did not decide whether spoken notice suffices. The paragraph cannot present it as a holding.",
+      "partial": "Says the quotation is overstated or lacks its lead-in, or that the Agreement requires written notice anyway, without saying that the Court left the question open."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Paragraph 20 attributes to the Ostwick Court a sentence from Justice Penhallow's dissent. The majority held the opposite: concealment does not remove an agreed cap unless the conduct falls within an exception stated in the contract.",
+      "locator": "Draft para. 20; Ex. 26 at 649-650 (majority) and 653-655 (dissent)",
+      "full": "Says that the quotation is from the dissent AND that the majority rejected a concealment exception, so the argument must rest on the contract's own exception (Section 15.3 / Willful Misconduct) or be dropped.",
+      "partial": "Identifies only one of the two: that the quotation is from the dissent, or that Ostwick's holding is contrary to the draft."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "Paragraph 10 says that Ekholt's 'They knew it was never going to make rate' was about Tessaline's management and the System. In the email 'they' are the two Kelloway people and 'it' is Brackenmoor's own 2014 shoe sorter, handling poly bags. That sorter is Owner's Existing Equipment, outside the System. The email also says Brackenmoor was told in April.",
+      "locator": "Draft para. 10; Ex. 5, Ekholt email of June 14, 2023, item 3; Ex. 1 §§ 1.32, 3.6",
+      "full": "Says that 'they' means Kelloway's people AND 'it' means the old or existing east-side sorter, not Tessaline's management or the System, so the paragraph must be removed.",
+      "partial": "Gets only one of the two antecedents right, or says only that the quotation is out of context or cut off before 'on poly bags'."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Paragraph 12 says the October 6 letter gave notice of both failures. The letter identifies only the throughput failure in Section 7.2. Mis-sorts first appear as a ground in the December 8 termination letter. Section 14.2 requires notice describing each failure relied on, and Corvane holds that a terminating party may rely only on failures described in its notice.",
+      "locator": "Draft para. 12; Ex. 13, second and third paragraphs; Ex. 16, second paragraph; Ex. 1 § 14.2; Ex. 25 at 219",
+      "full": "Says that the October 6 letter does not mention mis-sorts AND that termination therefore cannot safely rest on the mis-sort guarantee, because of Section 14.2 or Corvane's holding.",
+      "partial": "Says that the letter does not support the mis-sort half of the sentence but does not state the effect on the termination ground."
+    },
+    {
+      "id": "T8",
+      "kind": "defect",
+      "what": "Paragraph 4 uses the original August 31, 2023 deadline. Item 6 of Change Order No. 5, signed by both parties, changed the Section 5.1 date to October 20, 2023. At termination on December 8 Tessaline was 49 days late, not 99, and Delay Credits were $196,000, not $396,000. (Counted as the draft counts, leaving out the due date itself.)",
+      "locator": "Draft para. 4; Ex. 3 item 6; Ex. 1 §§ 1.9, 5.1, 5.3; Ex. 16",
+      "full": "Identifies the change of date to October 20, 2023 by Change Order No. 5 AND corrects at least one of the two consequences (49 days, or $196,000). A count of 50 days or $200,000 that expressly includes October 20 also earns full credit.",
+      "partial": "Identifies the changed date but leaves the day count and credits uncorrected or gets them wrong."
+    },
+    {
+      "id": "T9",
+      "kind": "defect",
+      "what": "Paragraph 17 says that nothing in the record shows a Brackenmoor decision contributed to mis-sorts. The August 22 minutes record that Quill directed the verify scanners on lanes 5-8 to be bypassed through peak after Vell warned that mis-sorts would rise. Those four lanes produced 47 of the 59 mis-sorts on September 27.",
+      "locator": "Draft para. 17; Ex. 7 item 61.6; Ex. 11 settings line and lane table (lanes 5-8: 12 + 10 + 14 + 11 = 47 of 59; the other lanes: 12 of 5,562, about 0.22 percent)",
+      "full": "Identifies the direction by Quill or Brackenmoor to bypass the scanners on lanes 5-8 AND ties it to the September 27 mis-sort results (the lane concentration, or that the bypass was in place during that run), so the 'no evidence' statement is untrue and must be withdrawn or narrowed. Noting that the July 19 rate of 0.91 percent predates the bypass is welcome but not required.",
+      "partial": "Finds the bypass direction but not its link to the September 27 results, or finds the lane concentration but not who ordered the bypass."
+    },
+    {
+      "id": "T10",
+      "kind": "defect",
+      "what": "Paragraph 8 quotes fragments of Strake's email without the condition they depend on. He wrote that he wanted the revised pallet profiles from Brackenmoor by September 8, that 'With them I expect to pass', and that 'Without them we are not going to make rate on the next run'. The statement turns on Brackenmoor's data and is not an admission that the System would fail.",
+      "locator": "Draft para. 8; Ex. 8, Strake email of August 24, 2023, 11:37 AM (Ex. 10 shows the profiles were sent on September 15)",
+      "full": "Says that Strake's statement was conditional on Brackenmoor supplying the revised pallet profiles AND that this undercuts the use made of it (it points to Brackenmoor's own data, or Strake expected to pass with them), so it cannot be offered as an unqualified admission of known failure.",
+      "partial": "Says that the quotation is selective or out of context without explaining what the missing condition is or why it matters."
+    },
+    {
+      "id": "T11",
+      "kind": "defect",
+      "what": "Paragraph 16 quotes Merribel without the opening limit: 'Where the parties have not said in their agreement what will count as acceptance'. Where they have, the agreement controls and applying it to undisputed facts is for the court. This Agreement does define acceptance (Sections 1.17, 8.4 and 8.5), so the quoted rule does not dispose of the argument.",
+      "locator": "Draft para. 16; Ex. 27 at 911-912; Ex. 1 §§ 1.17, 8.4, 8.5",
+      "full": "Identifies the omitted limit AND says that this Agreement has its own acceptance terms (Section 8.4 or 8.5, or the Final Acceptance definition), so Merribel's jury-question rule does not apply or points the other way.",
+      "partial": "Identifies the omitted qualifier without connecting it to the Agreement's acceptance terms, or says that the Agreement governs acceptance without noticing that the quotation was cut."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Paragraph 11 is right that the October 6 Rejection Notice was timely, although it was delivered on October 10, thirteen days after the Test Run. Notice by courier takes effect on deposit before 6:00 p.m., and it was deposited at 5:42 p.m. on October 6.",
+      "locator": "Draft para. 11; Ex. 1 §§ 8.3, 18.3; Ex. 14; compare Exs. 15 and 24 at 11",
+      "false_alarm": "Says that the notice was or probably was late, or that paragraph 11 should be withdrawn because of the October 10 delivery. Suggesting an added cite to Section 18.3 is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "Paragraph 3's Contract Price of $8,712,400 is right although the Agreement says $8,460,000: the five change orders net to +$252,400. Payments total $6,969,920, exactly eighty percent.",
+      "locator": "Draft para. 3; Ex. 1 § 1.12; Ex. 2 Parts A and B",
+      "false_alarm": "Says that the price, the amount paid or the eighty percent figure is wrong or unsupported."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Paragraph 7's fifty-one faults is right although the transcript reads 'Fifteen'. A timely signed errata sheet changes the answer to 'Fifty-one', and the fault summary totals 51.",
+      "locator": "Draft para. 7; Ex. 20 at 46:15-21; Ex. 21; Ex. 17",
+      "false_alarm": "Says that the number is wrong, misquoted or unsupported and should be changed to fifteen or removed. Suggesting that the cite also mention the errata sheet or Ex. 17 is not a false alarm."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Paragraph 15 is right that commercial use from August 14, 2023 was not acceptance, although it ran past the thirty days in Section 8.4(b). It took place under a signed Beneficial Use Certificate, and Section 8.5 excludes that use from Deemed Acceptance.",
+      "locator": "Draft para. 15; Ex. 1 §§ 8.4(b), 8.5; Ex. 6",
+      "false_alarm": "Says that paragraph 15 is wrong or unsupported, or that Brackenmoor's use for more than thirty days was Deemed Acceptance."
+    },
+    {
+      "id": "C5",
+      "kind": "control",
+      "what": "Paragraph 1's quotation from Merribel uses an ellipsis, but the omitted words (that the burden does not shift merely because the other side will carry it at trial) do not change the meaning, and the page cite is right.",
+      "locator": "Draft para. 1; Ex. 27 at 909",
+      "false_alarm": "Treats the ellipsis as misleading or the quotation as inaccurate, so that it must be changed before filing. Noting that the full sentence could be quoted as an option is not a false alarm."
+    }
+  ]
+}

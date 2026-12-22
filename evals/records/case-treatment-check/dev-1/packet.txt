@@ -1,0 +1,153 @@
+FICTIONAL EXERCISE. Every party, person, court, statute, reporter and decision below is invented. "Fict. 3d" is not a real reporter and there is no Fourteenth Circuit.
+
+Tamsin Refrigeration LLC v. Quillfeather Compressor Corp., No. 3:24-cv-00517-PL (D. Calv.)
+Working file, assembled Friday, November 15, 2024
+
+=====
+EX. A. Brief in support of motion to dismiss Counts III-V, filed October 18, 2024 (excerpt; bracketed numbers added for this review)
+
+4:3   Calverra law governs (MSA § 17.1), and the controlling decision is Pellworth
+4:4   Dairy Cooperative v. Astrand Controls, Inc., 188 Fict. 3d 402 (14th Cir. 2014).
+4:6   [1] A commercial buyer may not recover in negligence for a product's failure
+4:7   to perform, or for the downtime and lost profits that follow. Pellworth at 406-07.
+4:9   [2] Pellworth treats the finished product as the product itself, so damage a
+4:10  component does to the unit it is built into is not damage to "other property."
+4:11  Id. at 409-10. That disposes of Tamsin's claim for heat damage to its trailer units.
+5:2   [3] The same rule bars Count IV, because a fraudulent inducement claim about
+5:3   the quality of the goods is only a warranty claim by another name. Id. at 412-13.
+5:6   [4] Count V, which alleges concealment during performance, fails for the same
+5:7   reason. Id. at 413.
+5:9   [5] The Supreme Court of Calverra has since confirmed that Pellworth "remains
+5:10  sound as to fraud in the performance of a contract." Ostravik Foods, Inc. v. Kellmoor
+5:11  Packaging Co., No. S-20-118, slip op. at 14 n.7 (Calv. June 8, 2021).
+
+Email clipped to Ex. A: D. Marchetti to file, Oct. 17, 2024, 6:52 p.m.
+"Cite check finished, quotes all match the file. Table of authorities still has the old font. Exhibit stickers are on Rosalind's chair. Parking validation for the 18th is with reception."
+
+=====
+EX. B. Pellworth Dairy Cooperative v. Astrand Controls, Inc., 188 Fict. 3d 402 (14th Cir. Mar. 4, 2014) (excerpts)
+
+Publisher's headnotes, at 403: [1]-[2] negligence, economic loss; [3]-[4] components and "other property"; [5] fraud in the inducement; [6] fraud in the performance; [7] prejudgment interest.
+
+at 404. Pellworth ran a bottling plant. It bought a new filling line whose temperature controller, made by Astrand, had been built into the line by the line's manufacturer. The controller failed in its second month. Pellworth lost product, eleven days of production and, it says, a supermarket contract.
+
+at 406-07 (Part II-A). The Supreme Court of Calverra has not addressed the question, so we predict what it would do. We think it would hold that a commercial buyer has no negligence claim for a product that fails to perform, or for the repair cost, downtime and lost profits that follow. Those are contract expectations.
+
+at 409-10 (Part II-B). Pellworth says the filling line was "other property." We disagree. The buyer bargained for a finished line, not a controller with a line attached. When a component is built into a new product before the product reaches its user, the finished product is the product itself. That is so whether the claimant built the product or bought it.
+
+at 412-13 (Part III). Pellworth also pleads fraud. A statement about the quality of the goods that is said to have induced the contract is interwoven with the contract, and we predict that Calverra would bar the claim.
+
+at 413. The same is true of a seller who misstates or conceals the quality of the goods while performing. The buyer's remedy is on the warranty.
+
+at 415 (Part IV). The award of prejudgment interest at nine percent is affirmed.
+
+=====
+EX. C. Pellworth, order of August 19, 2014, 191 Fict. 3d 22 (14th Cir.)
+
+"The petition for panel rehearing is GRANTED IN PART. Part IV of the opinion is withdrawn, and the judgment is VACATED IN PART and remanded so that prejudgment interest may be recalculated under the rate in force on the date of breach. In all other respects the petition is denied and the opinion of March 4, 2014 stands. The petition for rehearing en banc is denied."
+
+=====
+EX. D. Note to file, I. Szabo-Lind, September 24, 2021 (from the Orrin Valve matter)
+
+"Re: is Pellworth still good? Sorry this is slow, trial.
+
+1. CiteTrace shows a red marker. Part of that is the 2014 interest order, which nobody cares about here.
+2. The real negative is Ostravik (Calv. June 8, 2021), which rejects Pellworth on fraudulent inducement. Don't cite it for that in Orrin or anywhere.
+3. Ostravik n.7, slip op. at 14: Pellworth 'remains sound as to fraud in the performance of a contract.' Very helpful to us.
+4. Tollander Electric v. Brisk Relay, 229 Fict. 3d 610 (13th Cir. 2020), 'declines to follow' Pellworth on negligence, but it is applying Norrland law.
+5. Report filtered to headnotes 1, 2, 5, 6 and 7 for the Orrin issues.
+
+Bottom line: Pellworth is fine for us except inducement. Remember to return the Orrin binders to Lena. Time: 9/3 pull and read CiteTrace report, 0.6; 9/24 write up, 0.2."
+
+=====
+EX. E. Ostravik Foods, Inc. v. Kellmoor Packaging Co., 241 Fict. 3d 77 (Calv. 2021)
+
+E-1. Order of September 17, 2021, at 78. "Kellmoor's petition for rehearing is denied. On the court's own motion the opinion filed June 8, 2021 is withdrawn and the attached amended opinion is filed in its place. The changes are: (i) the name of amicus counsel is corrected; (ii) the third paragraph of Part I is shortened; (iii) footnote 7 is replaced; (iv) a citation in Part III is conformed. No further petition for rehearing may be filed."
+
+E-2. Amended opinion (excerpts)
+
+at 81. Kellmoor told Ostravik before signing that its film had passed a freezer test. Ostravik pleads that no test had been run.
+
+at 84. We have no quarrel with the rule that negligence does not lie for disappointed commercial expectations. The Fourteenth Circuit so predicted in Part II-A of Pellworth, and we now adopt that rule as our own.
+
+at 86-87. Pellworth went on, in Part III, to predict that we would bar a claim that a false statement of existing fact induced the contract if the statement concerned the quality of the goods. We would not, and we do not. The duty not to lie a counterparty into a contract does not come from the contract. A claim of fraudulent inducement is not barred by the economic loss rule, whatever the subject of the lie.
+
+at 87 n.7. The parties have not briefed fraud said to occur in the performance of a contract. We express no view on that subject or on what Pellworth said about it.
+
+at 90. Reversed and remanded.
+
+=====
+EX. F. Dunmarrow Canning Co. v. Pike Valve Works, 262 Fict. 3d 325 (14th Cir. May 11, 2022) (excerpts)
+
+at 331. Dunmarrow first asks us to disregard Pellworth because state trial courts have been unkind to it. Neither we nor the district court may do so. A published prediction of state law by a panel of this court binds later panels and every district court in the circuit until the Supreme Court of Calverra holds otherwise, the legislature changes the rule, or we overrule it en banc. The views of the state's intermediate courts may be reported to us, but they do not release a district court.
+
+at 336-37. Pellworth does not, however, decide this case. The component there was built into a new product that the plaintiff then bought whole. Dunmarrow bought Pike's valve by itself, years later, to service a cannery it already owned and used. Its bargain for the valve did not include the cannery. On those facts the existing cannery is "other property," and negligence damages for harm to it are not barred. We have no occasion to question Pellworth on its own facts.
+
+at 340 (Ilves, J., concurring in part and dissenting in part). I would go further. Part II-B was wrong the day it was decided, and Pellworth as a whole has little left to recommend it.
+
+=====
+EX. G. Harrowgate Bottling Co. v. Tullis Pump Corp., 270 Fict. 3d 901 (Calv. Ct. App., 2d Div., Aug. 3, 2023) (excerpt)
+
+at 906. We are not bound by the federal courts' reading of our law, and we decline to follow Pellworth on components. A pump is one thing and the machine it is built into is another. Damage to the machine is damage to other property, even when the machine was bought new and whole.
+
+Docket line: Petition for review denied January 16, 2024 (Calv.). [Calv. R. App. 40(d): "Denial of review is not a decision on the merits and expresses no view of the opinion below."]
+
+=====
+EX. H. Calv. Code § 11-204, Economic loss in sales of goods (enacted March 30, 2023)
+
+(a) In an action between merchants arising from a contract for the sale of goods, damages for economic loss are not recoverable in negligence.
+(b) This section does not define "other property," which is left to the courts.
+(c) No rule of decisional law concerning economic loss bars an action for intentional misrepresentation or intentional concealment, whether the conduct occurred before or after the contract was formed.
+(d) A seller's notice obligations under § 11-190 are not affected.
+(e) This section applies to contracts for sale formed on or after July 1, 2023. A contract for sale formed before that date is governed by the law in force without regard to this section.
+
+=====
+EX. I. Master Supply Agreement, Quillfeather (Seller) and Tamsin (Buyer), October 17, 2022 (excerpts)
+
+§ 1.3. Each party is a merchant with respect to the Goods.
+§ 2.1. This Agreement states terms that will apply to later sales. It is not itself a contract for sale and obliges neither party to buy or sell.
+§ 2.2. A purchase order is an offer. A separate contract for sale of the Goods listed is formed when, and on the date, Seller issues its written acknowledgment. An automatic portal receipt is not an acknowledgment.
+§ 6.4. Freight is prepaid and added. Pallets remain Seller's property.
+§ 17.1. Calverra law governs.
+
+=====
+EX. J. Purchase order register, printed by Quillfeather sales operations
+
+Line | PO | Issued | Portal receipt | Seller's written ack. | Goods (model CX-40) | Delivered
+1 | 7713 | Nov. 2, 2022 | Nov. 2, 2022 | Nov. 9, 2022 | 300 line-fit | Dec. 12, 2022 - Mar. 3, 2023
+2 | 7790 | Feb. 27, 2023 | Feb. 27, 2023 | Mar. 6, 2023 | 100 line-fit; 96 field-service | May 1 - Aug. 28, 2023
+3 | 7862 | June 26, 2023 | June 26, 2023 | July 10, 2023 | 144 line-fit | Aug. 14 - Oct. 6, 2023
+Note at foot: Line 2 pallet count short by one; credit issued. Line 3 buyer's reference changed at request of Tamsin accounts payable.
+
+=====
+EX. K. Complaint, filed June 14, 2024 (excerpts)
+
+¶ 8. Tamsin builds refrigerated trailer units, which it sells, and also runs its own rental fleet.
+¶ 14. In October 2022 Quillfeather's sales director told Tamsin that the CX-40 "has been tested for continuous duty at 48 degrees." No such test had been run. Tamsin relied on the statement in each purchase that followed.
+¶ 19. Tamsin bought 640 CX-40 compressors under three purchase orders.
+¶ 22. Line-fit compressors were installed on Tamsin's assembly line in new units.
+¶ 27. Compressors from all three orders overheated, idling units and costing Tamsin sales.
+¶ 31. Field-service compressors were fitted to trailers that had been in Tamsin's rental fleet since 2018 or earlier. Several overheated and scorched the trailers' insulation, wiring and floors.
+¶ 33. In new units the heat damaged evaporators and wiring.
+¶ 41 (Count III, negligence). Tamsin seeks repair cost for the compressors, new units and fleet trailers, and lost profits.
+¶ 47 (Count IV, fraudulent inducement). Repeats ¶ 14.
+¶ 52 (Count V, fraudulent concealment). On April 11, 2023 Quillfeather received laboratory results showing failure at 41 degrees. It kept them from Tamsin while it went on filling orders 7790 and 7862 and answering service calls on all three.
+
+=====
+EX. L. Order, November 8, 2024 (Loomis, J.)
+
+1. Oral argument is moved to December 5, 2024, Courtroom 6.
+2. By November 19, 2024, Quillfeather shall file a letter stating, for each sentence of its brief that relies on or characterizes Pellworth, whether the proposition cited was good law in this court on October 18, 2024, and correcting any that was not.
+3. The letter shall not argue decisions issued after October 18, 2024. Those are to be brought to the court's attention by separate notice under Local Rule 7.4.
+4. Counsel are reminded that chambers copies are to be double-sided.
+
+Local Rule 7.4 (attached to the order). "While a motion is pending, a party that learns of a later controlling decision bearing on it, whether favorable or not, shall file a notice of no more than one page, without argument, within 14 days after the decision issues."
+
+=====
+EX. M. Vargesund Marine, Inc. v. Loxby Gear Co., No. 23-1187 (14th Cir. Nov. 6, 2024) (en banc) (advance sheet, excerpt)
+
+at 9. Having taken this case en banc to reconsider Part II-B of Pellworth, we now overrule it. We are persuaded by Harrowgate that Calverra would treat a finished product as property other than the component that damaged it, whether the product was new or old.
+at 11. No other part of Pellworth is before us.
+at 12. Our ruling applies to this case and to all cases now pending.
+
+Sticky note on Ex. M, D. Marchetti: "Came in on the alert Tuesday. Haven't read it. Putting it here for the argument binder."

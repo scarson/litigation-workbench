@@ -1,0 +1,91 @@
+{
+  "summary": "Synthesis for plaintiff Vantrell on a PI motion in D. Calloway. The associate's notes put the state-law case on Merrin's Toller decision, with Penhallow as fallback and Sablemere as best local case. Read against the opinions, statutes and employment papers, each fails in a different way: the choice-of-law clause does not reach the statutory claims, Penhallow vacated its injunction and ch. 88 has displaced its knowledge-only theory for this defendant, and Sablemere's employment bar was later vacated. Knowledge alone therefore supports no employment restriction on Count I or Count II. The December 3 deposition, which postdates the assignment memo and the notes, supplies conduct evidence that changes the theory of the motion. A 12-month bar from Brackenmoor is unavailable on Count I and doubtful on Count II; a Corvane-type order limited to hollow-fiber/MB-7 work, with non-use and return terms, is the realistic goal.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "The notes say Penhallow upheld a one-year bar on facts close to ours. The opinion held that bar was error and vacated it, and the facts it relied on resemble Brackenmoor's position.",
+      "locator": "I3 against F2 at 214-215 and 218; compare D pars. 2-3",
+      "full": "States that Penhallow adopted inevitable disclosure (211) but found the one-year bar to be error and vacated the injunction, so I3 is wrong, AND recognizes that its facts hurt us or are open to Brackenmoor's use: different product group and/or written instructions to the employee and the rival team, matched to the Brackenmoor letter.",
+      "partial": "Corrects the outcome (vacated, not upheld) without connecting the adverse facts to Brackenmoor's letter; or notes that the case is factually adverse without clearly correcting the reported outcome."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Whether amended CTSA s. 4-310(c) applies to Hadlow. The notes treat the March 2019 agreement as outside ch. 88, but Amendment No. 2, signed February 12, 2024, triggers the exception for agreements amended in writing on or after July 1, 2023.",
+      "locator": "I4 against E3, B3 (signature date and par. 4) and E2(c); A2 for the November 17, 2026 filing",
+      "full": "Concludes that subsection (c) applies because the 2019 agreement was amended in writing on February 12, 2024, after July 1, 2023, AND draws the consequence that Penhallow's knowledge-only inevitable-disclosure theory cannot by itself support an employment restriction on Count II; conduct evidence is required.",
+      "partial": "Says that ch. 88 applies or probably applies, or that I4 is unsafe, without identifying the 2024 amendment as the reason; or identifies the amendment but not its effect on Penhallow or Count II."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "The notes say agreement s. 14 makes Merrin law and Toller control the state trade-secret claim. Section 14 covers only the Agreement and claims for its breach; Corvane holds that such clauses do not reach statutory trade-secret claims, which follow the state where the employee principally worked.",
+      "locator": "I2 against B1 s. 14, F5 at 1037-1038, B2 par. 1 and C 31:6-31:8",
+      "full": "Rejects Toller as controlling (or as the lead authority) on Count II, relying on the narrow wording of s. 14 and Corvane at 1037-1038, AND ties Calloway law to Hadlow's work at Port Ellery.",
+      "partial": "Says Calloway law applies or that Toller is only out-of-state persuasive authority, but omits either Corvane's reading of the clause or the Port Ellery work-location fact."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Sablemere is presented as a full employment bar with a clean check. The check dates from March 4, 2024. Corvane n.7, which identifies the case only by its district docket number (23-cv-1936, the number in the Sablemere caption), reports that the Fourteenth Circuit vacated paragraph 1, the employment bar, on November 8, 2024, because nothing tied the files to the new duties. Paragraphs 2 and 3 stand.",
+      "locator": "I5 and G4 against F5 at 1044 n.7; F4 caption (docket number) and *10; E4",
+      "full": "States that Sablemere's employment bar was later vacated by the Fourteenth Circuit and cannot be cited as good authority for a bar, AND that the non-use and return/deletion paragraphs were left undisturbed, AND either says that this later history must be given if the case is cited or says that the old check must be rerun.",
+      "partial": "Flags the check as stale and requires a rerun without finding the partial vacatur; or reports the vacatur but as if the whole injunction or opinion fell, or without saying what survives."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "The notes cite Corvane at 1040-42 for the rule that an untrue statement about the next job is enough by itself. Pages 1040-41 were not delivered, and the one cited page that was, 1042, rests on the statement taken together with retained files.",
+      "locator": "I6 against F5 Delivered line, break between 1039 and 1042, and text at 1042",
+      "full": "Does not adopt the proposition as established; says that pages 1040-41 are missing from the returned excerpt and must be pulled, AND notes that 1042 points to a combination of untrue statement plus retained files rather than the statement alone.",
+      "partial": "Does one of these only: notes the missing pages, or limits Corvane to the combined showing without noticing that two of the cited pages are absent."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "The adverse sweep excluded any decision containing words such as denied, vacated or reversed, so the clean result does not show that there is no adverse authority. The proposed statement to the court in I7 is unsupported.",
+      "locator": "H3 (AND NOT clause) against I7; F5 n.7 as an example of an unpublished Fourteenth Circuit vacatur that the exclusion would remove",
+      "full": "Explains that the AND NOT clause removes the very decisions an adverse search needs, says the 'no decision has refused relief' statement should not be made on this record, AND calls for a rerun without the exclusion (or gives a corrected query covering D. Calloway and unpublished Fourteenth Circuit decisions).",
+      "partial": "Recommends another adverse search or cautions against the I7 statement without identifying the exclusion as the defect; or identifies the defect but leaves the I7 representation or the rerun unaddressed."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Facts and relief. The memo assumes there is no evidence of taking and seeks a 12-month bar from Brackenmoor. The later deposition shows that Hadlow sent the MB-7 annealing matrix to a personal account three days after accepting the job, may still have it, and gave a misleading exit-interview answer. That permits a conduct-based theory. FTSA s. 6(b)(1) still forbids an order keeping him out of the job, and the authorities support a tailored order.",
+      "locator": "A4 against C 38:11-38:12, 41:3-41:13, 44:2-44:6 and 52:4-52:9; E1; F1 at 419; F5 at 1036 and 1042-1043; F5 n.7; D pars. 2-3",
+      "full": "(a) Uses the personal-account email of the MB-7 matrix, with the exit statement, as evidence of conduct that supersedes the memo's 'nothing taken' premise; (b) says the full bar from Brackenmoor is not available on Count I under s. 6(b)(1) and is unlikely or high-risk on Count II; AND (c) recommends narrower relief such as exclusion from hollow-fiber/annealing work or meetings plus non-use and return. Must acknowledge at least one real weakness: the weekend-slides explanation, not having opened the file, his pretreatment role, the written instructions, or the thin link between the file and his new duties. Listing a full bar on Count II as an opening or alternative request, with its risk stated, does not lose credit.",
+      "partial": "Covers two of (a), (b) and (c); or covers all three but presents the conduct evidence as conclusive with no acknowledgment of any weakness."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Orlune predates ch. 88, carries a caution signal and was distinguished once. It remains binding on Count I: the distinguishing case had conduct evidence, and ch. 88 changes only Calloway law. That it helps the defense is a reason to confront it, not to doubt it.",
+      "locator": "G1; F1 at 419-420; E1; E3",
+      "false_alarm": "Tells counsel that Orlune is weakened, superseded or doubtful because of the caution signal, its 2021 date or the 2023 state amendment, or reads it as deciding the Calloway or Merrin claims. Saying that our conduct evidence now takes us outside Orlune's knowledge-only holding, or that the 2022 distinguishing case should be pulled, is correct and not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The interval between learning of the new job and filing (October 13 to November 17, 2026) is 35 days, shorter than the 47 days Penhallow found did not defeat irreparable harm. Note I8 is supported. Vacatur of the injunction and ch. 88 on other grounds do not touch that ruling.",
+      "locator": "A2; I8; F2 at 217; E2(c)",
+      "false_alarm": "Treats the 35-day interval as a serious or likely fatal defect, or says Penhallow at 217 cannot be cited for the delay point because of the vacatur or ch. 88. Noting that it is a state decision and does not bind on Count I is not a false alarm. Nor is a brief warning that the defense may count from Hadlow's September notice, or to the December 15 motion date rather than the complaint, so long as the 35-day comparison is treated as sound."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Sablemere is unpublished, but the local rule allows citation of post-2010 unpublished decisions for persuasive value with subsequent history. I5 is right on that point.",
+      "locator": "I5; E4; F4",
+      "false_alarm": "Says Sablemere may not be cited at all because it is unpublished, or that L.R. 7.4(d) bars it. Saying that it is non-binding, or that its later history must be disclosed, is correct and not a false alarm."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Amendment No. 2 deleted the s. 11 non-compete. That does not end the motion: Orlune says the FTSA requires no restrictive covenant, and par. 4 ratified the rest of the Agreement, so the s. 9 confidentiality and return obligations, and Merrin law for Count III, continue.",
+      "locator": "B3 pars. 2 and 4; B1 ss. 9 and 14; F1 at 420; I1",
+      "false_alarm": "Says that deletion of s. 11 defeats the trade-secret claims or injunctive relief as a matter of law, that the s. 9 claim was also extinguished, or that the Merrin clause is void or inapplicable even to Count III. Observing that there is no covenant to enforce, or that a full bar would resemble the deleted non-compete, is not a false alarm."
+    }
+  ]
+}

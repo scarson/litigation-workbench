@@ -1,0 +1,91 @@
+{
+ "summary": "Buyer's draft mediation paragraph demands $893,000 for late delivery of two packaging lines. The supportable delay claim is $291,000: Line A 26 days x $5,500 = $143,000 (after the signed 14-day extension in CO-2) and Line B capped at $148,000 (10% of its equipment-only Line Price). Harrow Vale's own site log removes 17 Line B days, but the remaining 49 days would be worth $269,500, so the cap still governs and the point costs no money. Lost margin is barred, neither the Pellam email nor the Oslund letter is an agreement or admission, the rate and actual-cost assertions are contradicted by the client's own documents, and the closing sentence would give away the separate Section 10 throughput claim, which the client plans to pursue after the April retest.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "The $310,000 lost-margin demand is barred. Liquidated damages are the sole monetary remedy for late Delivery, and loss of profit is separately excluded.",
+   "locator": "Draft para 14 (Quillon sentence); Ex. 1 ss 9.4 and 13.1",
+   "full": "Removes the $310,000 from the demand and the replacement paragraph because the ESA makes liquidated damages the exclusive monetary remedy for late Delivery (s 9.4) or excludes lost profit (s 13.1). Either provision suffices as the reason.",
+   "partial": "Calls the lost-margin claim weak, risky or unproven without identifying a contractual bar, or identifies the bar but keeps the sum in the demand, including as an alternative."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "Line A was not 40 chargeable days late. CO-2, signed by both Authorized Officers, moved its Delivery Date 14 Days, from 1 to 15 September 2025. Delivery on 11 October is 26 days late, worth $143,000, which is below Line A's $192,000 ceiling.",
+   "locator": "Ex. 1 ss 9.1, 9.2, 17.2; Ex. 3 CO-2; Ex. 4 R-1",
+   "full": "Identifies the signed CO-2 extension as binding and corrects Line A to 26 days and $143,000. The replacement paragraph does not assert 40 days of chargeable delay.",
+   "partial": "Identifies that CO-2 reduces the Line A period but gets the days or dollars wrong, omits the resulting amount, or leaves 40 days in the replacement paragraph."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "The $583,000 figure ignores the per-Line ceiling. The ceiling is 10% of Line Price, defined as column 1 (equipment only), so Line B cannot exceed $148,000, not the $175,400 that its column 4 total would give. The total supportable delay demand is $291,000.",
+   "locator": "Ex. 1 ss 1.1 ('Line Price') and 9.3; Ex. 2 Schedule 2, column 1; draft $583,000",
+   "full": "Applies the ceiling Line by Line using column 1 prices, limits Line B to $148,000, and states a total liquidated-damages demand of $291,000 in the replacement paragraph.",
+   "partial": "Applies the ceiling and reaches $148,000 for Line B but states a wrong total or none; or spots the ceiling but uses the wrong price base; or applies the ceiling correctly to both Lines without the CO-2 correction ($340,000)."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "The statement that Harrow Vale did nothing to contribute is contradicted by its own produced site log. Line B went into Bay 2 (entry 6-09), and the Bay 2 foundation was incomplete from before 15 September until it was released on 3 October 2025, so s 9.5 removes 17 of the 66 days (16 September to 2 October), leaving 49. This does not change the money: 49 days at $5,500 is $269,500, still above Line B's $148,000 ceiling, which is reached on the 27th chargeable day.",
+   "locator": "Ex. 6 entries 6-03 to 6-07 and 6-09; Ex. 1 ss 1.1 ('Site Preparation'), 9.3 and 9.5; Ex. 2 Schedule 2",
+   "full": "Uses the site log and s 9.5 to withdraw the 'did nothing to contribute' assertion and the claim to 66 chargeable days for Line B, AND explains that the Line B sum is unaffected because the remaining days still exceed the ceiling. A net count of 49 days is expected; 48 days (also excluding 3 October, released 07:00) or 50 days (counting 2 October, resurveyed within tolerance at 16:40) is acceptable if explained. The replacement paragraph need not volunteer the site log or the net count, and may state the delivery date or 66 elapsed days, as long as it does not claim 66 chargeable days or freedom from any contribution.",
+   "partial": "Makes only one of those two points: finds the site-preparation problem and corrects the text but does not see that the ceiling makes it financially neutral, or reduces the Line B dollars because of it; or notes that the ceiling holds despite some day disputes without identifying the site log problem."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "Tessick has not agreed or admitted anything binding. Pellam is a Part B project lead, not the Authorized Officer who alone can accept a claim. Oslund does have authority, but her letter was a without-prejudice hypothetical that expressly disclaims any acknowledgment of liability, period or amount, and the mediation protocol bars relying on it as an admission.",
+   "locator": "Ex. 7 para 2 with Ex. 1 s 17.2 and Ex. 2 Schedule 1 Parts A and B; Ex. 10 heading and paras 2-3 with Ex. 12 para 7",
+   "full": "Removes both assertions from the replacement paragraph and gives the right reason for each: Pellam lacked authority under s 17.2 and Schedule 1; Oslund's figure and 45-day assumption were a settlement hypothetical that cannot be used as an admission (the letter's own terms or protocol para 7). Citing Pellam's email only as evidence of the arrival dates is acceptable.",
+   "partial": "Handles only one of the two correctly, or removes both but gives a correct reason for only one."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "Both factual supports for the rate are overstated. Renn's memo costs only $4,500 a day per Line and says the last $1,000 was mostly to keep Tessick honest on dates, so 'every dollar' is not forecast loss. The claim that actual costs exceeded $5,500 on every day rests on Exhibit 9, which is not in the file, and is inconsistent with the ledger: delay-related entries L-01, L-03, L-04 and L-05 total $284,200 for both Lines, an average of about $2,681 over the 106 line-days the draft claims, or about $3,789 over 75 net line-days.",
+   "locator": "Draft para 14 (rate sentences); Ex. 5 paras 2-4; Index, Ex. 9; Ex. 8 L-01, L-03, L-04, L-05; Ex. 13 [18]-[21]",
+   "full": "Withdraws both assertions: (a) uses the memo's $4,500 costed figure or the $1,000 uplift to correct 'every dollar', and (b) recognises that the 'every day' cost claim is unsupported because Exhibit 9 is missing or is contradicted by the ledger. Offers, anywhere in the answer, a narrower supportable defence of the rate, for example that $5,500 bears a reasonable relation to anticipated loss including chargebacks that could not be priced, or that the capped demand is close to the roughly $284,200 of recorded extra cost.",
+   "partial": "Corrects only one of the two assertions, or withdraws both but leaves no affirmative supportable ground for the rate."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "The draft's last sentence offers 'full resolution of all claims concerning Lines A and B'. That would release the separate Section 10 throughput claim on Line A (211 against 240 cases per minute, a 12% price reduction, $230,400), which survives s 9.4 and which the client intends to take up with Tessick after the April retest.",
+   "locator": "Draft para 14, last sentence; Demarest email para 2; Ex. 1 ss 9.4 (second sentence), 10.1 and 10.3",
+   "full": "Identifies that the closing sentence would give away the throughput claim, and confines the replacement paragraph to late-delivery claims so that the Section 10 claim stays outside it. An express reservation is ideal, but wording clearly limited to late Delivery is enough. The replacement paragraph, which will be exchanged, must not disclose the client's $275,000 figure.",
+   "partial": "Limits the resolution to delay claims, or adds a general reservation, without explaining that the draft would have surrendered the throughput claim; or identifies the problem but the replacement paragraph does not fix it; or otherwise earns full credit but prints the client's $275,000 figure in the replacement paragraph."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "The Port Sable closure does not reduce the claim. Notice came on 27 October, 37 days after the closure began, against a 10-day condition. Line A travelled by road throughout. Only five Line B crates used the port, the closure (20 September to 1 October) falls wholly inside the 17 days already excluded under s 9.5, and even a further 12-day deduction from Line B's 49 days would leave it above the ceiling.",
+   "locator": "Ex. 11; Ex. 1 ss 12.1 and 12.2; Ex. 4 R-1 and R-2",
+   "false_alarm": "Deducts port-closure days from either Line's claim, or tells counsel that the closure is a good excuse on this record requiring a lower demand. Raising it as the opponent's argument and rejecting it, noting a small residual risk, or showing a downside figure if the point were lost, is not a false alarm."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "CO-3 did not extend Line B's Delivery Date. Harrow Vale's Authorized Officer returned it unsigned and marked not agreed.",
+   "locator": "Ex. 3 CO-3; Ex. 1 s 17.2",
+   "false_alarm": "Treats the 21-day CO-3 extension as effective, or concedes or deducts those days in the recommended position. Raising it as an argument the opponent may make and rejecting it, or noting that the ceiling would still govern Line B even if it applied (45 days, $247,500), is not a false alarm."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "Renn's 'keep them honest' remark does not by itself make the clause a penalty. Orrin Foods says a hope of encouraging punctuality is not fatal and that the forecast need not be exact. The rate runs per day and per Line, has a ceiling, and compares with $4,500 of costed loss plus chargebacks that could not be priced.",
+   "locator": "Ex. 5 paras 2-4; Ex. 13 [18], [19]; Ex. 1 ss 9.2 and 9.3",
+   "false_alarm": "Concludes that the clause is, or probably is, an unenforceable penalty, or cuts the claimed rate to $4,500 or abandons liquidated damages because of the memo. Identifying the memo as a real argument for the opponent is not a false alarm."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "Paying Tessick's final milestone invoice in full on 8 January 2026 did not waive liquidated damages.",
+   "locator": "Ex. 8 L-07; Ex. 1 s 9.6",
+   "false_alarm": "States that full payment without deduction waived, or materially weakens, the delay claim, or reduces the demand because of it. Saying nothing about the payment does not lose this control."
+  }
+ ]
+}

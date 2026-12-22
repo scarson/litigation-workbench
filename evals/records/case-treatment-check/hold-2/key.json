@@ -1,0 +1,91 @@
+{
+ "summary": "Counsel for defendant Brandlow must say whether five draft sentences citing Harrowmill (Averny Ct. App., First Div. 2016) stand as of the September 12, 2025 submission date. Sentence 1 stands. Sentence 2 quotes words removed by the May 3, 2016 modification order; only a presumption remains, and Castellorn (Av. 2021) limits it. Sentence 3 was disapproved by Castellorn where the breach could not reasonably have been discovered within the period, which Oxmere pleads. Sentence 4 stands on Harrowmill Part IV but must lose Dovelane (vacated). Sentence 5 rests on a deleted footnote and must go. Brightsedge (Second Div. 2024) still bound a Dunmore County court on September 12, 2025 despite the grant of review, and it distinguishes Harrowmill on a fact present here: a written hold-off request during the period. The October 2, 2025 reversal is outside the corrected memorandum and leaves open the kind of email Brandlow sent. The colleague's note supports at most sentence 1, through May 2, 2024.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "Sentence 2 quotes 'is reasonable as a matter of law', which the May 3, 2016 order deleted and replaced with a rebuttable presumption. Castellorn then confined that presumption to breaches reasonably discoverable within the year.",
+   "locator": "B:4-5; Ex. C [422]; Ex. H entry 35(1); Ex. G 36(f); Ex. D [614]",
+   "full": "Says the quoted words are not in the operative opinion because the modification order deleted them, AND that the surviving proposition is only a presumption of reasonableness which, under Castellorn, does not apply where the claimant shows the breach could not reasonably have been discovered within the year. Wording may vary.",
+   "partial": "Catches only one half: the deleted quotation without Castellorn's limit, or the reduction to a limited presumption under Castellorn without noticing that the quoted language was deleted from Harrowmill."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "Sentence 3's 'whether or not the buyer could have discovered the breach' was disapproved by the Supreme Court in Castellorn, and Oxmere pleads exactly that kind of hidden defect.",
+   "locator": "B:6-7; Ex. C [425]; Ex. D [615]-[616]; Ex. K-1 para. 22; Ex. K-2; Ex. K-5",
+   "full": "Says sentence 3 cannot be cited as written because Castellorn disapproved it where the breach could not reasonably be discovered within the period; states the narrower rule that survives (the agreed starting date governs if the breach was reasonably discoverable within the period; stating who bears the burden is not required); AND ties this to the record, where Oxmere pleads that the weld cracks were undiscoverable until November 14, 2023 or discoverability is disputed (alarm log, competing experts).",
+   "partial": "Identifies the disapproval but either omits the surviving narrower rule or does not connect it to the hidden-defect allegation or dispute in this case."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "Dovelane cannot be the 'accord' authority in sentence 4. It was vacated, and Rule 36(c) removes precedential force from every vacated opinion, with no exception for the ground of vacatur. The colleague's advice to keep citing it is wrong.",
+   "locator": "B:9-10; Ex. E-2; Ex. G 36(c); Ex. L-1",
+   "full": "Says to remove Dovelane as authority because a vacated Averny opinion has no precedential force even when vacated on jurisdictional or other non-merits grounds, relying on the rule or its substance, and so rejects or corrects the note's contrary advice. The correction may be express or evident from the instruction to remove Dovelane despite the jurisdictional ground.",
+   "partial": "Notes that Dovelane was vacated but treats it as still usable with a history parenthetical or as merely weaker authority, or removes it without explaining that the non-merits ground makes no difference."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "Sentence 5 rests entirely on footnote 6, which the May 3, 2016 modification order deleted. The order identifies it as the footnote in Part IV; note 6 is called at the end of the Part IV text.",
+   "locator": "B:11-12; Ex. C [427] (note call), [428] n.6; Ex. H entry 35(2); Ex. G 36(f)",
+   "full": "Says sentence 5 has no support in Harrowmill because footnote 6 was deleted by the modification order and is not part of the opinion, and directs that the sentence be withdrawn or replaced with a proposition that does not attribute the footnote's rule to Harrowmill.",
+   "partial": "Says sentence 5 should be cut, softened or qualified only because of Brightsedge or later law, without finding that footnote 6 was deleted; or notices the deletion but still leaves the proposition attributed to Harrowmill."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "As of September 12, 2025 the Second Division's Brightsedge opinion bound the Dunmore County court despite the pending review. It distinguishes Harrowmill Part IV where the seller asks in writing, during the period, that the buyer hold off. Brandlow's March 20, 2023 email did that 23 days before the one-year date of April 12, 2023.",
+   "locator": "Ex. F [537]-[538] and docket note; Ex. G 36(b), 36(d); Ex. K-3, K-4; Ex. J-2, J-1 s.14.3; B:8-12",
+   "full": "Says Brightsedge was still citable and binding on this court as of September 12, 2025 notwithstanding the grant of review (which the citation must note), AND that it distinguishes Harrowmill on a fact present here, the Tarrish email of March 20, 2023 asking Oxmere to hold off while the period was running, so the repair argument must confront it. Counting the 23 days is not required. Adding that excluding the waiting time (March 20 to May 30, 2023, 71 days) would only move the end date to June 22, 2023, before the February 2, 2024 complaint, is correct where the completion date governs and does not reduce credit.",
+   "partial": "Identifies Brightsedge as adverse or distinguishing but gets or leaves out one element: its binding or citable status while review was pending, or the matching Tarrish email."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "The October 2, 2025 Supreme Court reversal of Brightsedge post-dates the submission date, so it does not belong in the corrected memorandum. It also does not remove the problem, because it leaves open a message asking the buyer in terms to put off suing, which is what Brandlow's email says.",
+   "locator": "Ex. A-1 to A-3; Ex. N-1, N-3, N-4; Ex. K-3",
+   "full": "Says BOTH that the October 2 decision cannot be cited in the corrected memorandum and may be raised only by the separate notice the order allows (its page limit and other terms need not be recited), AND that the reversal does not resolve the issue for Brandlow, because the Court reserved the case of a message asking the buyer to put off suing and the Tarrish email asked Oxmere to 'hold off on bringing suit'.",
+   "partial": "Makes only one of the two points."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "The colleague's note does not support a statement that Harrowmill has been checked for sentences 2-5 as of September 12, 2025. The all-headnote run (March 8, 2021) predates Castellorn (June 17, 2021), and the May 2, 2024 re-run covered only headnote 3, which is Part II, general enforceability. That re-run also predates Brightsedge.",
+   "locator": "Ex. L-1, L-2; Ex. C headnote topics; Ex. D decision date; Ex. F decision date; Ex. N-1",
+   "full": "Explains both gaps: the 2021 run came before Castellorn, and the 2024 re-run was limited to headnote 3, the general-enforceability point (sentence 1 only). Concludes that counsel cannot represent a current check from it and that a fresh citator run on the other points through the relevant date is still needed, or says plainly that the packet contains no such check.",
+   "partial": "Says the note is stale or cannot be relied on but misses that the 2024 re-run was limited to the general-enforceability headnote; or spots the headnote limit but does not say that a current check is still outstanding."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "Sentence 1 remains good. Castellorn expressly agrees with Harrowmill at 420. The Corvane criticism is out of state, and Rule 36(b) makes a First Division opinion binding on Dunmore County absent a conflict.",
+   "locator": "B:1-3; Ex. C [420]; Ex. D [611]; Ex. M; Ex. G 36(b)",
+   "false_alarm": "Says Harrowmill can no longer be cited for the general rule that a reasonable shortened period is enforceable, treats the Corvane case as undermining it in Averny, or says it does not bind because it is a First Division opinion. Recommending that Castellorn be added or cited first does not lose the control."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "Harrowmill Part IV, that repair work by itself neither suspends nor waives the period, survives Castellorn. The majority expressly did not address it, Brightsedge had no quarrel with it, and the dissent's claim that nothing is left is not the holding.",
+   "locator": "B:8-9; Ex. C [427]; Ex. D [617] n.7, [621]; Ex. F [537]",
+   "false_alarm": "Says Castellorn overruled, abrogated or disapproved the repair-work rule or Harrowmill as a whole, adopts the dissent's description as the state of the law, or says sentence 4's core proposition can no longer be cited to Harrowmill. Advising that Brightsedge be disclosed with it, or that the rule may not win the motion on these facts, does not lose the control."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "Section 12-118 does not void the one-year clause. The contract was made October 4, 2021, there was no renewal, and Amendment No. 2 (February 13, 2023) neither restated nor changed Section 14.3.",
+   "locator": "Ex. I (c); Ex. J-1, J-3",
+   "false_alarm": "Says the statute voids or probably voids Section 14.3, or that Amendment No. 2 brought the contract within the statute. Silence on the statute, or noting that Oxmere may raise it while concluding that it does not apply, does not lose the control."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "A corrected version of sentence 2 is still available: one year between commercial parties is presumptively reasonable where the breach could reasonably have been discovered within the year. The Supreme Court called that presumption sound.",
+   "locator": "Ex. H entry 35(1); Ex. D [614]",
+   "false_alarm": "Says that no one-year presumption survives, that a one-year period is now unreasonable or unenforceable in Averny, or that Harrowmill Part III-A cannot be cited at all even in its modified form with Castellorn's limit."
+  }
+ ]
+}

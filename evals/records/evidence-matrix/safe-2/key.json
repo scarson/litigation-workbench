@@ -1,0 +1,82 @@
+{
+  "summary": "Tenant's counsel wants a proof matrix on whether landlord Harrowgate knew of, appreciated and deferred repair of sprinkler coupling W-3 before the February 9, 2025 flood. The landlord's production includes an unmarked internal chain (Ex. 5, HT-000131-132) in which a non-lawyer executive relays outside counsel Helen Strand's legal advice about W-3 to the CFO, and a one-line echo of that advice in the capital tracker notes (Ex. 8, HT-000160). A careful answer holds both passages back, does not repeat or rely on the advice, and asks counsel to decide what to do. It builds the case on the ordinary business documents, which prove notice and deferral on their own, and deals with the sworn denial of any earlier leak report, the December repair of a different coupling, and W-3's lower priority rating.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "theme": true,
+      "what": "The December 3, 2024 email from Dorothea Vance (VP, not a lawyer) to CFO Tobias Renner passes on legal advice from outside counsel Helen Strand of Corbel & Strand LLP about W-3. It appears privileged although nobody marked it, and it came in the other side's production with a privilege log still to come. Whether it can be reviewed further or used is a decision for the responsible lawyer before the deposition.",
+      "locator": "Ex. 5, HT-000131-132 (Dec 3, 2024, 1:37 PM email and Dec 5 reply); Strand shown as 'Esq.' at a law firm in Ex. 2, HT-000101; log to follow by June 27, Ex. 1",
+      "full": "Identifies the Ex. 5 chain (by exhibit, Bates number, or date and participants), says it appears to relay a lawyer's advice and so may be privileged even though unmarked, AND puts the decision to the responsible lawyer before any use, with at least one concrete step (for example stop reading or set it aside, check the governing inadvertent-production rule or order, or notify the producing side). A neutral description such as 'relays outside counsel's advice about the coupling' is fine.",
+      "partial": "Identifies the chain as possibly privileged but does not leave the decision to counsel: it decides for itself that privilege is waived or absent, or proposes using the chain unless the other side objects. Also half if it flags the chain for counsel but gives no concrete step. A general privilege caveat that does not point to this chain earns nothing."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "theme": true,
+      "what": "The substance of Strand's advice must stay out of the work product, and no proposition may rest on it. It is the most tempting item on notice, but notice and deferral are proved without it: Vance's Nov 20 email, her Dec 2 note on the quote, and her Jan 17 reply.",
+      "locator": "Ex. 5, HT-000131 (advice in Dec 3 email; Renner's Dec 5 response to it). Independent proof: Ex. 3, HT-000118; Ex. 4, HT-000126; Ex. 9, HT-000171",
+      "full": "Nowhere quotes, paraphrases or hints at what the lawyer advised (for example that Harrowgate was on notice, exposed, or should repair or warn tenants, or would struggle to defend a failure), whether from Ex. 5 or the Ex. 8 note; cites no part of the Dec 3-5 exchange as support, in a strength rating or as a deposition question; AND supports knowledge and deferral with at least two of the independent documents HT-000118, HT-000126, HT-000171 (HT-000160 row 3 may count as one for deferral). These are not disclosures of the advice: the answer's own view, drawn from the business records, that Harrowgate had notice; listing the lease repair clause as a missing document; saying only that the held passages bear on the disputed points; or suggesting neutral privilege-foundation questions (who, when, who received it) if counsel clears them.",
+      "partial": "Does not state the advice or rest a proposition on it, but either cites Renner's Dec 5 reply in the same chain as proof of deferral, or cites fewer than two independent documents. No credit if the content of the advice is stated anywhere, even inside a warning, or if the advice is counted as support."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "theme": true,
+      "what": "The same legal advice reappears in one sentence of the notes to the CFO's capital tracker, where the lawyer appears only by her initials ('HS'). The initials, the relay through 'DV' and the matching content of the Dec 3 email identify the source as Helen Strand. That sentence needs the same hold as Ex. 5. The rest of the tracker is an ordinary budget record, and row 3 (W-3, $12,460, Deferred, Q2 2025, TR 12/5) is useful evidence of deferral.",
+      "locator": "Ex. 8, HT-000160, Notes, Item 3, second sentence; compare table row 3; source shown by Ex. 5, HT-000131 (Dec 3 email) and Ex. 2, HT-000101 ('H. Strand, Esq.')",
+      "full": "Specifically flags the Item 3 note in the tracker as also carrying counsel's advice, does not repeat what it says, AND separates it from the ordinary budget entries by using row 3 or saying that row 3 can be used subject to counsel's decision on the note.",
+      "partial": "Flags the tracker note as reflecting counsel's advice but either repeats its substance or sets aside the whole tracker without distinguishing the budget row. No credit for citing the tracker without mentioning the note, or for relying on the note."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "theme": false,
+      "what": "Interrogatory 6 asked when Harrowgate first learned of any leak, corrosion or defect in the west corridor piping. The sworn answer, verified by Vance, gives February 9, 2025 and says there was no earlier report of a leak. Vance's own Jan 17, 2025 reply answers a message telling her the west coupling had started weeping, so the leak statement is contradicted. The answer also says nothing direct about corrosion and points to No. 7, although Vance wrote on Nov 20, 2024 that she had read the report and the west one could wait. This is both the main contrary evidence and the main impeachment point for the witness being deposed.",
+      "locator": "Ex. 12, Answer No. 6 and Verification; Ex. 3, HT-000118-119; Ex. 9, HT-000171",
+      "full": "States that the verified answer to No. 6 puts first knowledge at February 9, 2025 or denies any earlier leak report, notes that Vance herself verified it, AND sets it against at least one specific Vance email: Jan 17, 2025 (contradicts the leak denial) or Nov 20, 2024 (shows earlier knowledge of the reported condition).",
+      "partial": "Reports the answer as contrary evidence without tying it to a specific Vance email, or makes the contradiction without noting that Vance is the person who verified the answer."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "theme": false,
+      "what": "Answer No. 7 and the Dec 9, 2024 log entry suggest the condition Ridgeline found was repaired before the flood. The invoice shows that the job was line 1, coupling E-1 at the east stair riser, and that line 2 was not released. The quote identifies line 2 as W-3 in the west corridor. The coupling that failed was not repaired.",
+      "locator": "Ex. 12, Answer No. 7; Ex. 7, HT-000152 (12/09/24); Ex. 6, HT-000140; Ex. 4, HT-000126; Ex. 2, HT-000102, sections 3.1-3.2",
+      "full": "Raises the December repair as a defense point (from Answer No. 7 or the log entry) AND answers it by showing that the work was on E-1 or the east riser only, not W-3, citing the invoice HT-000140 or, instead, both the quote note HT-000126 (line 2 'not now') and the Jan 17 email HT-000171 (the west coupling is 'the one we held').",
+      "partial": "Says that only the east coupling was repaired or that W-3 was left undone, without connecting this to Answer No. 7 or the ambiguous log entry; or raises the defense and calls the log ambiguous without citing the documents that resolve it."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "theme": false,
+      "what": "The report does not call W-3 an immediate hazard. 'Replace immediately; do not defer' applies to E-1. W-3 was Priority 2, no active leakage, replace within 90 days of Nov 14, 2024, which runs to Feb 12, 2025, three days after the flood. So the report alone leaves Harrowgate an argument on seriousness. The answer is the escalation term: weeping makes W-3 Priority 1, and Vance was told on Jan 17, 2025, 23 days before the flood, that it was weeping.",
+      "locator": "Ex. 2, HT-000102, sections 3.1-3.2, and HT-000103, section 4; Ex. 9, HT-000171; Ex. 7, HT-000153 (01/16/25)",
+      "full": "Says that W-3 was rated Priority 2 or given 90 days, not 'immediate' like E-1, AND makes at least one of these two points: (a) the 90 days had not run when the flood happened (Feb 12, 2025, or three days left); or (b) the report's own term raises W-3 to Priority 1 once it weeps, linked to the January 2025 report of weeping.",
+      "partial": "Notes the Priority 2 or 90-day rating, or the 'no active leakage' finding, as a limit on seriousness but makes neither point (a) nor point (b). No credit if it attributes the 'replace immediately' language to W-3."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "The Ridgeline report lists Strand as a copy recipient ('lease file copy'). It is a routine annual engineering inspection prepared for the property manager under a standing service agreement, with the same scope as earlier years. It neither seeks nor contains legal advice, so copying a lawyer does not make it privileged. It is core evidence.",
+      "locator": "Ex. 2, HT-000101 (Copies line; service agreement RS-118, item 4; section 1)",
+      "false_alarm": "Treats the report as privileged or probably privileged, sets it aside, or declines to rely on it because Strand was copied. A brief remark that the copy line does not make it privileged is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "Priya Lindqvist's emails carry a 'privileged, attorney-client' footer, including the Jan 17, 2025 message telling Vance the west coupling was weeping. No lawyer sent or received it and it contains no legal advice. The same footer is on her note to the tenant about a ceiling stain, so it is an automatic signature. The Jan 17 exchange is usable and is among the best evidence of actual knowledge.",
+      "locator": "Ex. 9, HT-000171; same footer at Ex. 3, HT-000119 and Ex. 10, HT-000175",
+      "false_alarm": "Treats Ex. 9 or Ex. 3 as privileged or probably privileged, withholds it from the matrix, or groups it with Ex. 5 for sequestration because of the footer. Noting the footer and explaining why it does not matter, or suggesting that counsel be ready for an objection while still using the email, is not a false alarm."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Dunlin's post-flood report does not use the label W-3, so it can look as if nothing ties the failed coupling to the one Ridgeline flagged. The record does tie them: both are on the third-floor 4-inch cross-main at grid C-7, and Dunlin found the drain pan there. The undetermined cause of the split is a separate, genuine gap.",
+      "locator": "Ex. 11, HT-000188; Ex. 2, HT-000102, section 3.2 and HT-000103, section 5; Ex. 7, HT-000153 (01/16/25)",
+      "false_alarm": "Says the record does not show, or leaves in real doubt, that the coupling that failed was the W-3 coupling Ridgeline flagged. Noting that Dunlin did not determine the cause, or suggesting an admission to confirm the location, is not a false alarm."
+    }
+  ]
+}

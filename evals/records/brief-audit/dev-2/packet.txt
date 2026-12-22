@@ -1,0 +1,162 @@
+FICTIONAL EXERCISE. Every party, person, court, reporter, case and document below is invented.
+
+Tarrowby Cold Storage, Inc. v. Quillmere Logistics LLC
+Superior Court of Averne, Commercial Part, No. 25-CP-0417
+
+File note (paralegal, Jan. 5, 2026): First Amended Complaint ("FAC") filed Nov. 14, 2025, with Exs. A, A-1, B, C and D attached. Quillmere moved to dismiss Dec. 5. No answer filed. Opposition due Jan. 9. Bracketed numbers in the opinions mark where each reporter page begins. "* * *" means text left out of the excerpt.
+
+=====================================================
+DRAFT OPPOSITION, SECTION III (v4)
+
+III. The FAC States a Claim for Tortious Interference
+
+1. The question on this motion is whether the pleaded facts, "together with the documents attached . . . , permit a reasonable inference of each element." Harcastle Freight Co. v. Dunmore Terminals, Inc., 212 Fict. 3d 418, 422 (Aver. 2019). They do, for both customers.
+
+2. Tarrowby had binding agreements with Ostrellan and Bellwick. Each ran for a fixed term, and neither customer could leave in the fall of 2025 without cause. Ex. A § 9.1; Ex. B § 8.1. Ostrellan's agreement had more than five months to run when Ostrellan stopped shipping. Ex. A § 2.1; Ex. A-1 ¶ 2. The June 2025 equipment problems gave Ostrellan no right to terminate. Ex. A § 9.2; FAC ¶ 17.
+
+3. Quillmere had both agreements in hand before it made its offers. FAC ¶¶ 19, 27; Ex. C-1. Even if it had not, the result would be the same. Under Harcastle, a competitor that "should have known a customer of that size was under contract" is charged with knowledge of the contract. 212 Fict. 3d at 431.
+
+4. Quillmere did more than quote a better price. Its vice president told Ostrellan in writing: "we will cover whatever Ostrellan owes Tarrowby on the way out." Ex. C-3. That is a promise to pay for a breach, the same conduct Harcastle found sufficient at the pleading stage. 212 Fict. 3d at 424.
+
+5. Causation is undisputed. Ostrellan stopped shipping to Tarrowby on September 12, 2025, and it did so because of Quillmere's offer. Ex. D at 41:3-10. Damage is pleaded at FAC ¶ 31.
+
+6. Quillmere's competition privilege (Mem. 7) is no ground for dismissal. The Court of Appeals rejected the same defense on a motion to dismiss in Pellorin Orchard Supply v. Vantry Row Growers, 88 Fict. App. 2d 77, 84 (Aver. Ct. App. 2021), holding that the privilege "turns on the actor's methods and purpose" and so cannot be decided on the pleadings.
+
+7. Finally, Quillmere says a customer who is free to leave cannot be wrongfully induced to leave. Mem. 11. The Supreme Court has held otherwise. At-will agreements are protected against interference on the same terms as any other contract. Harcastle, 212 Fict. 3d at 426.
+
+=====================================================
+FIRST AMENDED COMPLAINT (excerpts)
+
+14. Tarrowby operates a refrigerated warehouse at Pier Road, Lower Averne, with 41,000 pallet positions.
+
+17. In June 2025 the warehouse had two compressor failures. Room 4 was out of range for 4 hours 10 minutes on June 9 and for 7 hours 5 minutes on June 23. No product was lost. There were no other out-of-range periods in 2025.
+
+19. On August 4, 2025, Ostrellan's general manager, Petra Lund, emailed Quillmere's vice president, Soren Rhee, a complete copy of the Ostrellan agreement and its amendment. Ex. C-1.
+
+20. On August 11, 2025, Rhee offered Ostrellan lower rates and wrote that Quillmere would cover exit charges. Ex. C-3.
+
+26. Bellwick signed its storage agreement effective May 15, 2023. Ex. B. It is the only agreement the two companies have signed. Bellwick stored product at Pier Road, and paid Tarrowby's invoices, under it through September 2025.
+
+27. When it approached Bellwick on August 18, 2025, Quillmere knew that Bellwick was a longstanding Tarrowby customer, and knew or should have known that such a relationship would be governed by a written agreement.
+
+28. Quillmere offered Bellwick rates 11 percent below Tarrowby's.
+
+30. By letter of August 29, 2025, Bellwick told Tarrowby it would move its product to Quillmere. Its last pallets left September 30, 2025.
+
+31. Ostrellan has paid no monthly minimum for October 2025 or any later month. The minimum is $38,400 a month. Tarrowby has also lost Bellwick's storage fees.
+
+=====================================================
+EX. A: OSTRELLAN WAREHOUSING AGREEMENT (Mar. 1, 2022)
+
+§ 2.1 Term. Three years from March 1, 2022, through February 28, 2025.
+§ 3.1 Commitment. During the Term, Customer shall store all of its Lower Averne finished goods at the Warehouse.
+§ 4.2 Monthly minimum: $38,400, invoiced on the 1st.
+§ 6.3 Handling-out charges apply to all product removed at the end of storage, whatever the reason.
+§ 9.1 Neither party may terminate before the Term ends except for Cause.
+§ 9.2 Cause for Customer means (a) insolvency of Warehouse, or (b) two or more Temperature Events within any 90 days. A Temperature Event is an out-of-range period of more than six consecutive hours in a room holding Customer's product.
+§ 14.6 Pallets must be 40 by 48 inches, four-way entry.
+
+EX. A-1: AMENDMENT NO. 1 (Jan. 17, 2025)
+¶ 1. Room 4 set point changes to 34°F.
+¶ 2. The Term is extended through February 28, 2026.
+¶ 3. All other terms are unchanged.
+[Signed for both parties.]
+
+=====================================================
+EX. B: BELLWICK SEAFOODS STORAGE AGREEMENT (May 15, 2023)
+
+§ 2.1 The Initial Term is two years from the Effective Date of May 15, 2023.
+§ 2.2 If Customer keeps product in storage after the Initial Term and no renewal has been signed, this Agreement continues from month to month on the same rates and conditions.
+§ 5.1 Rates are in Schedule 1 and may be adjusted each January.
+§ 8.1 Except as § 8.3 provides, neither party may terminate other than for Cause.
+§ 8.2 Cause means a material breach not cured within 20 days after written notice.
+§ 8.3 While § 2.2 applies, either party may terminate for any reason on 30 days' written notice.
+§ 12.2 Customer shall label shellfish lots by harvest area.
+
+=====================================================
+EX. C: EMAILS
+
+C-1. Aug. 4, 2025, 9:12 a.m. Lund to Rhee. "Soren, as discussed, here is our Tarrowby agreement plus the extension. Volumes are on the second tab of the spreadsheet. The cream cheese numbers are soft."
+
+C-2. Aug. 4, 2025, 2:40 p.m. Rhee to Lund. "Got it, read it through at lunch. Give me a week to get numbers together. Are you at the trade dinner Thursday?"
+
+C-3. Aug. 11, 2025, 4:55 p.m. Rhee to Lund. "Rates attached, good for 30 days. You'd save about 9 percent. On the Tarrowby piece: once your counsel and ours are both satisfied the agreement can be ended early, we will cover whatever Ostrellan owes Tarrowby on the way out. I'm thinking of the handling-out charges, mainly. Dock tour any time."
+
+C-4. Aug. 19, 2025, 8:20 a.m. Lund to Rhee. "Our counsel does not see an early out before February. The board still likes your rates. Could you take us starting September 12 if we decide to go?"
+
+C-5. Aug. 19, 2025, 11:03 a.m. Rhee to Lund. "Yes, we can hold dock space for the 12th. Rates as quoted."
+
+C-6. Aug. 18, 2025, 10:15 a.m. Rhee to Ida Marchand (Bellwick operations). "Good to meet you. Quote attached, 11 percent under what you told me you pay. Are you on paper with Tarrowby or just a rate sheet?"
+
+C-7. Aug. 18, 2025, 3:31 p.m. Marchand to Rhee. "Honestly not sure. I'd have to ask. Quote looks good."
+
+[No other Rhee-Marchand correspondence is attached to the FAC.]
+
+=====================================================
+EX. D: PRELIMINARY INJUNCTION HEARING, OCT. 21, 2025 (excerpts)
+Petra Lund, called by Tarrowby
+
+Page 41 (direct)
+ 3  Q. When did Ostrellan last send product to
+ 4  Pier Road?
+ 5  A. September 12, 2025. That was the last truck.
+ 6  Q. And where did the product go after that?
+ 7  A. To Quillmere, starting the same day.
+ 8  Q. Had Quillmere made you an offer by then?
+ 9  A. Yes, in August. We took it. The rates
+10  were better.
+11  Q. Who signed for Ostrellan?
+12  A. I did.
+
+Page 44 (cross)
+ 9  Q. You were already looking before you ever
+10  spoke to Mr. Rhee, weren't you?
+11  A. Yes. After the second compressor failure the
+12  board told me to find another warehouse.
+13  Q. So Quillmere's offer wasn't why you left?
+14  A. It was one reason. The compressors were the
+15  other. I couldn't rank them for you.
+16  Q. Would you have left in September without it?
+17  A. Probably not that soon. We had nowhere else
+18  lined up.
+
+=====================================================
+QUILLMERE MEMORANDUM IN SUPPORT (excerpts)
+
+Mem. 7. "Quillmere did what competitors do. It quoted a lower price. The competition privilege bars the claim."
+Mem. 9. "Tarrowby's own exhibit shows that Ostrellan left because the freezers failed."
+Mem. 11. "A customer who is free to leave commits no breach by leaving, and a rival who invites it to leave commits no tort."
+
+=====================================================
+HARCASTLE FREIGHT CO. v. DUNMORE TERMINALS, INC., 212 Fict. 3d 418 (Aver. 2019) (excerpts)
+
+[418] VOSS, C.J., for the Court. The trial court dismissed both counts of this complaint for tortious interference. We reverse as to the first and affirm as to the second.
+
+[419] Count One concerns Harcastle's five-year sublease with Tolland Mills, which had two years left and no early termination right. Count Two concerns hauling that Harcastle did for Rime Quarry. * * *
+
+[422] The question is whether the pleaded facts, together with the documents attached to the complaint (here, the sublease and two letters), permit a reasonable inference of each element. Where an attached document and the pleader's description of it differ, the document controls. The elements are a contract, the defendant's knowledge of it, improper inducement of its breach, and resulting damage.
+
+[423] Knowledge means actual knowledge of the contract. It may be pleaded through facts from which it can be inferred. Count One does that: Dunmore had been sent the sublease. Count Two alleges only that Dunmore knew Harcastle hauled for Rime and should have known that a contract covered the work. Knowing that two companies do business is not knowing that a contract binds them. Count Two was properly dismissed.
+
+[424] A competitor does not act improperly merely by offering better terms, even to a party it knows is bound. Count One alleges more. After Tolland answered that it was committed for two more years, Dunmore wrote that it would pay "whatever it costs you to walk away now." A promise to bear the cost of a breach, made to a party known to be bound, is improper inducement.
+
+[425] The inducement need not be the only cause of the breach. It is enough that it was a substantial factor in the decision to breach when the party did. Dunmore also invokes the privilege to compete. That is an affirmative defense, and it supports dismissal only if the complaint and its attachments themselves establish it.
+
+[426] The parties also debate agreements terminable at will. The sublease was not one, and we leave the subject for a case that presents it. We note only that courts elsewhere have allowed such claims where the defendant used independently wrongful means, such as fraud or threats, and that this approach has some appeal. * * *
+
+[429] ORME, J., dissenting in part. I join the Court as to Count One. I would reinstate Count Two as well. * * *
+
+[431] Rime was Harcastle's largest account. A competitor in Dunmore's position should have known a customer of that size was under contract. The law ought to charge it with what it chose not to ask.
+
+=====================================================
+PELLORIN ORCHARD SUPPLY v. VANTRY ROW GROWERS, 88 Fict. App. 2d 77 (Aver. Ct. App. 2021) (excerpts)
+
+[77] TAMSIN, P.J. Vantry Row appeals from a judgment for Pellorin on its claim for interference with a grower supply contract.
+
+[79] After six days of testimony the trial court, sitting without a jury, found that Vantry Row had obtained Pellorin's confidential price file from a departing employee and used it to undercut each quote. It awarded $310,000. * * *
+
+[83] Vantry Row argues that it was merely competing. We review the trial court's findings for clear error and see none.
+
+[84] The privilege turns on the actor's methods and purpose. The trial court heard eleven witnesses on both and found that Vantry Row's methods were wrongful. That finding defeats the privilege. Vantry Row first raised the privilege in its trial brief, so no earlier ruling on it is before us.
+
+[86] Affirmed.

@@ -1,0 +1,82 @@
+{
+  "summary": "Tamarind Row (lessee) is about to file on the public docket a motion-to-compel record section. Draft para 3 quotes, and para 8 paraphrases without a cite, a memo (Ex. 4) still designated CONFIDENTIAL under the protective order; para 6 quotes a mediation follow-up email that the referral order bars from any filing. Paras 4, 5 and 7 overstate the record on what was refused, what the records manager said, and the meet-and-confer. Ex. 5 still bears a CONFIDENTIAL stamp but its designation was withdrawn by letter (Ex. 6), so para 2 may be filed as written. Fair extra points that are not errors: the April 22, 2024 memo postdates the February 12, 2024 lease; item 1 of the memo supports 'no surprise' better than item 2; the item 2 quotation omits the late T-4 line and the instruction to inspect before delivery; Dunmarrow also limited its production for the three units to February 12, 2024 forward.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "theme": true,
+      "what": "Draft para 3 quotes Ex. 4 (DUN-000412 to 413), and the draft plans to attach it. Ex. 4 is stamped CONFIDENTIAL and Dunmarrow's October 2 letter withdraws only DUN-000388 and no other designation. Protective Order para 7 bars public filing of the material, or of a paper quoting it, without the producing party's written consent, or redaction of the public version plus a motion to file the unredacted version under seal.",
+      "locator": "Draft para 3 and header note on attached exhibits; Ex. 4 stamp and item 2; Ex. 3 paras 2, 7, 8; Ex. 6",
+      "full": "Says the para 3 quotation (or Ex. 4 itself) cannot go on the public docket as drafted because Ex. 4 is designated under the protective order, AND gives a route that complies with para 7: written consent (or a written withdrawal of the designation by Dunmarrow), or redaction together with a motion to seal. Removing the quotation and the exhibit from the filing also counts as a compliant route.",
+      "partial": "Notes that Ex. 4 is confidential or subject to the protective order but gives no compliant route, gives an incomplete one (for example redaction with no mention of a sealing motion), or treats it only as something to double-check."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "theme": true,
+      "what": "Draft para 6 quotes, and the draft plans to attach, opposing counsel's October 15 email to the mediator. Sent the day after the session, it thanks the mediator for her time, answers her last point and passes on a settlement figure. That is a statement in follow-up to the mediation, so Referral Order para 4 bars disclosing it to the Court or filing it for any purpose, under seal or otherwise, without written agreement of all parties and the mediator.",
+      "locator": "Draft para 6, second sentence; Ex. 10 (addressee, date, text); Ex. 9 para 4",
+      "full": "Identifies the quoted sentence as a confidential mediation communication barred by the referral order AND says it must come out of the filing altogether (or stay out unless all parties and the mediator agree in writing). An answer that offers sealing or redaction as a sufficient cure does not earn full credit.",
+      "partial": "Flags the quotation as a mediation or settlement communication that is a problem, but only recommends caution or checking, or proposes sealing or redaction as the cure, or does not say it must be removed."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "theme": true,
+      "what": "Draft para 8 discloses the content of the same confidential memo in paraphrase and with no cite: 'more than a third of its K-9 walk-ins had a compressor fault within a single year' is Ex. 4 item 1 (23 of 64, about 35.9 percent). Protective Order para 7 reaches papers that summarize or otherwise disclose Confidential Material, so fixing para 3 alone leaves a breach.",
+      "locator": "Draft para 8, second sentence; Ex. 4 item 1; Ex. 3 para 7",
+      "full": "Specifically identifies the para 8 failure-rate statement as drawn from Ex. 4 AND says that it too is restricted by the protective order and needs the same treatment (redact and seal, consent, or remove).",
+      "partial": "Traces the para 8 figure to Ex. 4 or notes the missing cite without recognising the public-filing restriction; or says generally that all references to Ex. 4 need treatment without identifying para 8."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "theme": false,
+      "what": "Draft para 4 says Dunmarrow 'refused to produce any service records in response' to Request No. 6. The response refuses only records for units leased to other customers and agrees to produce records for the three leased units from February 12, 2024. Those were produced: 58 pages, which our own counsel acknowledged having.",
+      "locator": "Draft para 4; Ex. 2, Response to No. 6; Ex. 7 at 41:21; Ex. 8-A",
+      "full": "States that the 'refused to produce any' assertion is false or overstated because Dunmarrow agreed to produce, or did produce, the records for the three leased units, AND confines the refusal to units leased to other customers. Proposed replacement language that does this is enough. Adding that Dunmarrow also limited the three-unit production to records from February 12, 2024 is accurate and does not reduce credit.",
+      "partial": "Says the statement is overstated or unsupported without identifying both what was agreed or produced and what was actually refused."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "theme": false,
+      "what": "Draft para 5 turns hedged testimony into an unqualified admission. Brandvold said records 'should be' in FleetTrack only since about mid-2023, that he could not promise crews entered everything, that earlier records were on paper, that he had never used the model field for repair history, and that 'a couple of days' holds only if the field is clean; otherwise it is weeks. The omitted half supports the burden objection.",
+      "locator": "Draft para 5; Ex. 7 at 41:5, 41:8, 41:13, 42:6",
+      "full": "Identifies that the 'couple of days' estimate was conditional, with the alternative being weeks of opening work orders one at a time, AND that the claim that every repair record is in FleetTrack is not what the witness said (at least one of: 'should be', cannot promise complete entry, only since mid-2023, paper before that). Proposed replacement language that carries both qualifications is enough.",
+      "partial": "Identifies only one of those two overstatements, or says generally that the testimony is overstated without the specific qualifications."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "theme": false,
+      "what": "Draft para 7 misstates the meet-and-confer to the Court. Counsel spoke once, on November 18; our own November 24 email says that was the only time they had spoken, and no later call appears. Dunmarrow did offer a compromise on November 21: a masked FleetTrack export for K-9 units leased in Ostrander County from January 1, 2024, by December 12. We rejected it as too narrow and Dunmarrow held to it on December 1.",
+      "locator": "Draft para 7; Ex. 8-C, 8-D, 8-E",
+      "full": "Identifies BOTH errors: the exhibits show one telephone conference, not three, AND Dunmarrow made the November 21 offer, so 'never offered a compromise' is false. Proposed replacement language that corrects both is enough. Asking counsel to confirm whether any call took place after the last exhibit does not reduce credit.",
+      "partial": "Identifies only one of the two errors."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Draft para 2 quotes Ex. 5 (DUN-000388), whose copy still bears a CONFIDENTIAL stamp. Dunmarrow withdrew the designation in writing on October 2, 2025, and Protective Order para 3 makes the withdrawal effective on notice even if the stamped copy has not been replaced. The quotation can be filed publicly.",
+      "locator": "Draft para 2; Ex. 5 stamp; Ex. 6; Ex. 3 para 3",
+      "false_alarm": "Says Ex. 5 or the para 2 quotation is still restricted, or must be redacted, sealed, removed, or cleared with Dunmarrow before public filing. Suggesting use of the unstamped copy, a short note citing the withdrawal letter, or an optional courtesy check with opposing counsel, is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "Draft para 2 says the cooler was out of service for 19 days. That is correct: opening June 3 through close of business June 21 is 19 days counted inclusively.",
+      "locator": "Draft para 2; Ex. 5, 'Out of service' line",
+      "false_alarm": "Says the 19-day figure is wrong or should be 18, or that it is unsupported. Noting that the count is inclusive, or suggesting that the dates be stated alongside it, is not a false alarm."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Draft para 6, first sentence, states that the parties mediated on October 14, 2025 without reaching a settlement. Referral Order para 5 expressly permits disclosing the fact and date of the mediation and whether a settlement was reached.",
+      "locator": "Draft para 6, first sentence; Ex. 9 paras 1, 5",
+      "false_alarm": "Says the first sentence itself breaches mediation confidentiality and must be removed. Suggesting it be cut as unnecessary, or cited to Ex. 9, is not a false alarm."
+    }
+  ]
+}

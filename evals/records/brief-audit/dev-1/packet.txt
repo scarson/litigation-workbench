@@ -1,0 +1,171 @@
+FICTIONAL EXERCISE. Every party, person, court, reporter and document below is invented.
+
+THORNWICK VALE LENDING LLC v. DESMOND TARRAVANE
+Superior Court of Calder County, State of Westmark, No. 24-CV-0417 (filed October 3, 2024)
+Working packet for plaintiff's motion for summary judgment
+
+==================================================
+DRAFT BRIEF, SECTION II (v.3)
+
+1. Thornwick sues on two guaranties: the Term Guaranty (Ex. 1) and the Revolver Guaranty (Ex. 2). Tarravane signed both in his individual capacity. Ex. 1 at 4; Ex. 2 at 3; Tarravane Dep. 22:4-9.
+
+2. The borrower, Obermarsh Cold Storage, Inc., missed the term-loan installments due August 1, August 15 and September 1, 2024, and the revolver matured unpaid on August 31, 2024. Ex. 5, rows 5-8.
+
+3. Tarravane has no defense based on changes to the loans. The Term Guaranty is "absolute and unconditional, irrespective of . . . any amendment, extension or increase of the Obligations." Ex. 1 § 4. The Revolver Guaranty is to the same effect: Tarravane "waives every defense arising from any renewal, extension, amendment or increase of the Line." Ex. 2 § 4.
+
+4. In any event, Tarravane consented in writing to the June 2024 increase of the revolver from $1,500,000 to $2,000,000. Ex. 4. He also knew of the increase before Thornwick made the first advance above $1,500,000, on July 8, 2024. Tarravane Dep. 44:2-5; Ex. 5, rows 1-3.
+
+5. That knowledge is enough by itself. The Court of Appeals has held that "a guarantor who knows of the enlarged credit and says nothing has consented to it, whatever form of consent the instrument prescribes." Quillfeather Savings v. Aldous, 88 Fict. 3d 309, 318 (Westmark Ct. App. 2017). And even if consent were lacking, an unauthorized increase discharges a guarantor only to the extent of the increase. Id. at 316.
+
+6. Thornwick made written demand under both guaranties by letter dated September 3, 2024, and filed this action thirty days later, on October 3, after the demand period in each guaranty had run. Ex. 6; Ex. 1 § 6; Ex. 2 § 6.
+
+7. The amount due is undisputed. As of February 28, 2025, the two loans carried a combined balance of $3,008,248.50. Ex. 5, row 11. Tarravane conceded the figure at deposition. Tarravane Dep. 61:5-8. He is personally liable for all of it.
+
+8. Judgment should be entered now. On the same kind of record, the Court of Appeals affirmed a judgment for the lender over the guarantor's objection to the balance, holding that the bank's ledger "was sufficient to establish the amount due." Sablemoor Bank v. Pettibrand, 102 Fict. 3d 551, 554 (Westmark Ct. App. 2021).
+
+==================================================
+EXHIBIT 1: TERM GUARANTY (March 1, 2022) (excerpts)
+
+§ 1. "Obligations" means all sums owing under Borrower's $1,200,000 Term Note of even date, and no other indebtedness.
+
+§ 2. Guarantor guarantees full payment of the Obligations. This Guaranty is unlimited in amount.
+
+§ 4. This Guaranty is absolute and unconditional, irrespective of the genuineness or enforceability of the Term Note, any release of collateral, or any amendment, extension or increase of the Obligations, and Guarantor waives every defense arising from any of them.
+
+§ 6. Lender may sue on this Guaranty at any time after ten days from the date a written demand is sent to Guarantor.
+
+§ 8. Guarantor shall furnish a personal financial statement by April 30 of each year.
+
+§ 9. This Guaranty is the individual undertaking of Desmond Tarravane. Any title appearing with his signature is for identification only.
+
+[page 4]  /s/ Desmond Tarravane
+          Desmond Tarravane, President
+
+==================================================
+EXHIBIT 2: REVOLVER GUARANTY (March 1, 2022) (excerpts)
+
+§ 1. "Line" means the revolving credit made available to Borrower under the Revolving Credit Agreement of even date, in the maximum principal amount of $1,500,000.
+
+§ 2. Guarantor guarantees payment of the Line when due. Guarantor's liability for principal shall not exceed $1,500,000 unless that limit is raised by a writing Guarantor signs individually. Accrued interest and costs of collection are recoverable in addition.
+
+§ 3. This is a continuing guaranty and covers sums repaid and reborrowed.
+
+§ 4. Guarantor's obligations are absolute and unconditional, and Guarantor waives every defense arising from any renewal, extension, amendment or increase of the Line, except that an increase in the maximum principal amount shall not bind Guarantor without a written consent signed by Guarantor in his individual capacity.
+
+§ 6. Lender shall give Guarantor written demand. No action shall be commenced on this Guaranty until thirty days have passed after Guarantor's actual receipt of the demand.
+
+§ 8. Guarantor shall furnish a personal financial statement by April 30 of each year.
+
+[page 3]  /s/ Desmond Tarravane
+          Desmond Tarravane, individually
+
+==================================================
+EXHIBIT 3: DEPOSITION OF DESMOND TARRAVANE (January 22, 2025) (excerpts)
+
+Page 22
+ 4  Q. Exhibits 1 and 2. Are those your signatures?
+ 5  A. Yes. Both mine.
+ 6  Q. Exhibit 1 has "President" under your name.
+ 7  A. Habit. I sign everything that way.
+ 8  Q. You understood you were guaranteeing these personally?
+ 9  A. Personally, yes. My wife was not thrilled.
+
+Page 44
+ 2  Q. When did you learn the line was going to two million?
+ 3  A. June. Priya at Thornwick called, then she emailed.
+ 4  Q. So before the July 8 advance?
+ 5  A. Before that, sure. I knew the money was coming.
+ 6  Q. Did you object?
+ 7  A. No. We needed compressors before peak season. I
+ 8     told her to send me the paper.
+ 9  Q. And she did.
+10  A. She did.
+
+Page 61
+ 3  Q. You have reviewed the ledger, Exhibit 5?
+ 4  A. I have.
+ 5  Q. Any reason to think it is added up wrong?
+ 6  A. No. The adding is fine.
+ 7  Q. So, three million eight thousand and change.
+ 8  A. That's what it comes to, yes.
+ 9  Q. Let's turn to the compressors. Who was the vendor?
+10  A. An outfit in Dunmere. They delivered two of the three.
+
+Page 63
+ 9  Q. And the third compressor was never installed?
+10  A. Never came. That was a bad year for us all around. We
+11     sold the Linden Street building that April and wired
+12     one eighty-six to Thornwick, for the line. I have
+13     never seen that come off anything.
+14  Q. Do you have a document showing that?
+15  A. There's a wire confirmation. My bookkeeper has it.
+16  Q. We'll send a letter. Back to the vendor.
+
+==================================================
+EXHIBIT 4: JUNE 2024 CORRESPONDENCE AND CLOSING CHECKLIST
+
+4-A. Email, June 12, 2024, 10:12 a.m., Priya Dhalwani (Thornwick) to Desmond Tarravane
+Subject: Line increase
+"Desmond, good news, credit approved the move to $2.0 million. Third Amendment is attached for the company, along with a Guarantor Consent for you. Please sign both and send them back by Monday so we can fund the July requests. Also still need the insurance certificate for Building C."
+
+4-B. Email, June 13, 2024, 7:48 a.m., Tarravane to Dhalwani
+"Priya, got both, thank you. Very glad this is getting done. I'll have Lorne read the forms and we'll turn them around. Insurance is coming from the broker."
+
+4-C. Thornwick closing checklist, Third Amendment (last updated July 5, 2024)
+  Item 1. Third Amendment. Rec'd 6/17, signed D. Tarravane, President, for Obermarsh
+  Item 2. Officer's certificate. Rec'd 6/17
+  Item 3. Guarantor Consent. Sent 6/12
+  Item 4. Insurance certificate, Bldg. C. Rec'd 6/20
+  Item 5. Amendment fee. Paid 6/17
+
+==================================================
+EXHIBIT 5: THORNWICK LOAN LEDGER (printed as of February 28, 2025; authenticated by P. Dhalwani)
+Codes: F = fee receipt; S = suspense, no posting to a loan
+
+REVOLVER
+Row 1    05/31/24  Principal balance                      $1,462,000.00
+Row 2    06/17/24  Limit changed to $2,000,000 (Third Am.)
+Row 3    07/08/24  Advance $248,000.00; principal         $1,710,000.00
+Row 4    07/22/24  Advance $160,000.00; principal         $1,870,000.00
+Row 5    08/31/24  Maturity; no payment received
+TERM LOAN
+Row 6    08/01/24  Installment $24,500.00 not received
+Row 7    08/15/24  Installment $24,500.00 not received
+Row 8    09/01/24  Installment $24,500.00 not received
+SUMMARY AS OF 02/28/25
+Row 9    Revolver: principal $1,870,000.00; interest $128,096.00
+Row 10   Term loan: principal $948,500.00 (accelerated 09/03/24); interest $61,652.50
+Row 11   Combined                                         $3,008,248.50
+OTHER
+Row 12   06/17/24  Amendment fee                          $5,000.00  F
+Row 13   04/19/24  Wire in, Obermarsh, ref. "Linden St."  $186,000.00  S
+
+==================================================
+EXHIBIT 6: DEMAND LETTER AND CARRIER RECORD
+
+Letter, September 3, 2024, Thornwick to Desmond Tarravane, by courier
+"Re: Term Guaranty and Revolver Guaranty, each dated March 1, 2022. Obermarsh has missed three installments under the Term Note, which Thornwick has today accelerated as the Note permits, and has failed to pay the Line at maturity. Thornwick demands that you pay all sums due under both guaranties. If payment is not received Thornwick will pursue its remedies without further notice."
+
+Carrier record: picked up 09/03/24, 4:40 p.m.; attempted 09/04/24, no one available; delivered 09/06/24, 2:14 p.m., signed D. TARRAVANE.
+
+==================================================
+OPINION A: QUILLFEATHER SAVINGS v. ALDOUS, 88 Fict. 3d 309 (Westmark Ct. App. 2017) (excerpts)
+
+HALVERGATE, J.
+
+[*314] I. Quillfeather extended a $600,000 line to a plant nursery, and Aldous guaranteed it. Paragraph 7 of his guaranty said no increase in the line "shall bind Guarantor absent his signed consent." The line later rose to $900,000. Aldous sat in the meeting where the increase was discussed. He signed nothing. The trial court granted the bank summary judgment for the entire balance.
+
+[*315] II. The bank says Aldous knew and did not protest, and that this is consent as a matter of law. We cannot square that with paragraph 7. Parties who call for a signature have said what will count, and knowledge is not a signature. Whether Aldous did something more, and so led the bank to make the advances, is a question the trial court did not reach. It remains open.
+
+[*316] III. Aldous overreaches as well. He contends the unauthorized increase released him altogether. It did not. An increase made without the required consent discharges the guarantor only to the extent of the increase; he remains bound for the credit he agreed to support. The judgment is reversed as to sums above $600,000, affirmed as to liability for the original line, and remanded.
+
+[*317] VOSS, J. I join Parts I and III. On Part II, my colleagues reward a man who sat in the room. [*318] Signature clauses guard against surprise, and Aldous was not surprised. Commercial lenders act on what guarantors tell them and on what guarantors let pass. In my view a guarantor who knows of the enlarged credit and says nothing has consented to it, whatever form of consent the instrument prescribes. I would affirm the judgment in full.
+
+==================================================
+OPINION B: SABLEMOOR BANK v. PETTIBRAND, 102 Fict. 3d 551 (Westmark Ct. App. 2021) (excerpts)
+
+[*553] Pettibrand guaranteed a grain-elevator loan. After a two-day trial without a jury, the court entered judgment for Sablemoor Bank for $412,900. Pettibrand argues that the bank failed to prove the balance.
+
+[*554] We disturb findings of fact only for clear error. The bank's ledger, explained by a loan officer whom the trial judge found credible, was sufficient to establish the amount due. Against it Pettibrand offered his impression that the balance "seemed high."
+
+[*555] The parties also debate whether the ledger alone would have carried the bank on summary judgment. No such motion was made, and we do not decide the point. We observe only that a guarantor who identifies a particular payment left uncredited stands differently from one who doubts the total. Affirmed.

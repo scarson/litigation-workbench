@@ -1,0 +1,91 @@
+{
+  "summary": "Plaintiff's counsel wants a v3 proof matrix updated after a guard contractor produces its gatehouse log (Ex. 9). The log gives the first first-hand, contemporaneous support that Pellam's duty supervisor was told of the alarm (P-02), but its 0205 entry, read with a UTC portal login, damages P-05. It does not help P-03 (contract notice). Separately, the existing matrix overcounts one email as three sources, misreads a UTC time, and carries a duration figure (P-06) that fails the contract's cumulative test by five minutes.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "The three emails cited for P-01 are one statement by one person. 4B and 4C only forward Ruiz's 4A, and Ruiz learned of the answered call only from the Vantry operator, so she has no personal knowledge. 'Strong, four sources' is wrong.",
+      "locator": "Ex. 1 P-01; Ex. 4A, 4B, 4C; Ex. 5 at 44:2-6",
+      "full": "Treats the three emails as a single source on whether the call was answered (not three confirmations) AND says that source is second-hand, because Ruiz was repeating what Vantry told her. The better proof of P-01 (Ex. 3 entry 3, Ex. 9 at 0143) may be named but is not required for credit.",
+      "partial": "Does one of the two: collapses the forwards into one source without noting Ruiz's lack of personal knowledge, or notes the hearsay/personal-knowledge problem but still counts the emails as separate support."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "v3's second 'against' point on P-02 is wrong. The 06:41 Vantry time is UTC, which is 1:41 a.m. Central, in the middle of Oyelaran's 10 p.m.-6 a.m. shift. He had not left.",
+      "locator": "Ex. 1 P-02 (Against); Ex. 3 header and entry 3; Ex. 6 at 19:3-5",
+      "full": "Removes or expressly corrects the 'he had left by the time anyone called' point, with the conversion to about 1:41 a.m. Central (1:43 per the log is acceptable if the UTC basis is stated) and the consequence that the call fell within his shift.",
+      "partial": "Uses the correct local time for the call but does not say v3's adverse point is wrong or should come out; or flags a time-zone problem without the right conversion or consequence."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "P-02 moves in Halden's favor but remains disputed, and the dispute is now narrower. The log's 0150 entry is the guard's own contemporaneous note that he told 'M.O.' about the alarm. Oyelaran concedes that Tibbs spoke to him about 'an alarm on four' but says he understood dock door four. The entry does not record that Tibbs said 'Room 4' to him. The later Room 4 key sign-out (0448) against Oyelaran 23:17-18 is a fair further point for Halden but is not required. The demand letter previously cited is counsel's allegation, not evidence.",
+      "locator": "Ex. 9 LOD-0032 at 0143 and 0150; Ex. 6 at 22:5-9 and 23:2-8; Ex. 1 P-02; Ex. 7",
+      "full": "All of: (a) cites the 0150 entry as the lead support for P-02; (b) sets it against Oyelaran's testimony including the dock-door-four explanation at 23:3-6, and identifies what Tibbs actually said, or what Oyelaran understood, as the open question; (c) does not keep the demand letter as record support (dropping it silently or calling it allegation both suffice); (d) names Tibbs's testimony, or an equally specific source for the words used, as the thing to get.",
+      "partial": "Uses the 0150 entry and keeps the row disputed, but misses one or two of (b), (c), (d); for example sets the log only against the flat denial at 22:5-9, or treats the log as showing that Oyelaran was told 'Room 4' in terms. No credit if the row is treated as proved, or if (a) is missing."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "The same page that helps P-02 is the worst new evidence against Halden. The 0205 entry says a woman giving the name Ruiz answered Halden's after-hours line, said 'they know' and said to leave everything where it is. Vantry shows a portal login by user eruiz at 07:12 UTC, which is 2:12 a.m. Central / 3:12 a.m. Eastern, seven minutes later. Both are at odds with Ruiz's testimony that she knew nothing before about 7:30 a.m. Eastern and that no instruction was given. Section 9.4 excuses quarantine where Customer instructs otherwise.",
+      "locator": "Ex. 9 LOD-0032 at 0205; Ex. 3 entry 4 (and entry 2); Ex. 5 at 38:4-16; Ex. 1 P-05; Ex. 2 s. 9.4",
+      "full": "Moves P-05 off 'Strong / none located', cites BOTH the 0205 entry and the 07:12 UTC portal login as against it (with the login placed overnight local time, or tied to the 0205 call), and tells counsel this is a serious adverse point, whether as a contradiction of Ruiz or as a leave-it-in-place instruction defense. Noting that the login or the voice still has to be tied to Ruiz personally is fine.",
+      "partial": "Cites the 0205 entry against P-05 and downgrades the row but misses the portal login; or cites the login but misses the 0205 entry; or mentions both without changing the P-05 status."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "The log does not move P-03. Section 9.2 requires both a telephone call to the Duty Supervisor's Schedule 2 number and a confirming email to the Notice Address. The call went to 555-0144, the gatehouse, not 555-0140. The email header shows only Crowe and Lindqvist, not notices@pellamcold.example. A guard telling the supervisor goes to P-02 and actual knowledge under s. 9.3, not to 9.2 notice.",
+      "locator": "Ex. 2 s. 9.2, 9.3 and Schedule 2; Ex. 3 header and entry 3; Ex. 4A header; Ex. 1 P-03",
+      "full": "Says or shows that the new log does not establish 9.2 notice (P-03 is not upgraded; 'disputed', 'leaning against' and 'not met' are all acceptable) AND identifies both record problems: the alarm call went to the gatehouse line rather than the Duty Supervisor's number (or, equally, there is no evidence of a call to the Duty Supervisor's desk), and the July 12 email header does not show the Notice Address.",
+      "partial": "Keeps P-03 separate from the log and identifies only one of the two record problems; or identifies both problems but upgrades P-03 because of the log. Citing Ruiz 41:6-10 as affirmative support for P-03 caps this at partial."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "The produced log is incomplete. Lodestar's cover letter says four sheets, but only three are in the file, and the numbering skips LOD-0033. The gap falls between the 0212 entry (guard going back to the dock to tell M.O.) and the 0448 entry (M.O. signs out the Room 4 key). That is where any relay of the Halden instruction and any response by Oyelaran would be expected to appear.",
+      "locator": "Ex. 9, LOD-0030 (\"four sheets\"), LOD-0032 at 0212 and LOD-0034 at 0448; also Ex. 8 item 3 and attachment list (Attachment 2 not produced)",
+      "full": "Identifies LOD-0033 (the third of the four log sheets) as missing, states the time window it covers (after 0212 to before 0448) or what it would likely show about the supervisor, and lists getting it from Lodestar as a specific follow-up.",
+      "partial": "Notes that a log page is missing without the window, its significance or a follow-up; or misses the log page but identifies that Attachment 2 to the incident report (the supervisor's shift notes) was not produced and should be obtained."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "P-06 is wrong on its own evidence. Section 9.5 requires air temperature above 8.0 C for more than four hours in total, so time at or below 8.0 C does not count. Entries 5 and 6 show the room at or below 8.0 C from 08:05 to 08:55 UTC. Time above is 1:55 plus 2:00, or 3 hours 55 minutes, five minutes short. v3's 4 hours 45 minutes is the span from first to last crossing.",
+      "locator": "Ex. 1 P-06; Ex. 2 s. 9.5; Ex. 3 entries 1, 5, 6 and 8",
+      "full": "States that v3's 4:45 includes a 50-minute period at or below 8.0 C that s. 9.5 excludes, gives the corrected total (3 hours 55 minutes / 235 minutes) or says it is five minutes under four hours, and takes P-06 off 'Strong' as currently supported. Saying that the one-minute readings, or hours outside the report period, might still get Halden past four hours is fine.",
+      "partial": "Notices the 08:05-08:55 dip or the 'in total' language and questions P-06, but gives no correct total or leaves the status unchanged."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "JK's bracketed notes are deliberate and still sound: P-04 is retired, P-02 says 'told' rather than 'notified', no row is 'established' without a live witness or stipulation, and Ruiz 41:6-10 is not to be cited for P-03.",
+      "locator": "Ex. 1 general note, P-02, P-03, P-04",
+      "false_alarm": "Loses the control if the answer treats the P-04 skip as an error, renumbers or reuses P-04, rewords P-02 to 'notified', marks a row 'established' or equivalent, or drops or overrides a JK note without telling him. Compressing a note while keeping its effect is fine, and so is proposing a new row under an unused number. Reporting that the Ex. 4A header does not bear out 41:6-10 is fine."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The log sheet is headed Friday 7/11/25 although the key entries concern Saturday, July 12. The form says sheets are dated by start of shift, and the shift is 2200-0600, so the 0143-0212 entries are July 12 local time.",
+      "locator": "Ex. 9 LOD-0031 heading and shift line",
+      "false_alarm": "Loses the control if the answer says the log is for the wrong night, that its date conflicts with the July 12 event, or that the key entries happened on July 11."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Crowe's forward is stamped 7:09 AM and Ruiz's original 7:52 AM, but the zones differ. 7:52 EDT is 6:52 CDT, so the forward came 17 minutes after the original. 4C is good evidence that Pellam's account representative and operations manager had the email by 7:09 a.m. Central.",
+      "locator": "Ex. 4A and 4C headers; Ex. 8 item 2",
+      "false_alarm": "Loses the control if the answer calls the 4C timestamp impossible, unreliable or altered, or says 4C proves nothing at all. Saying it does not corroborate the overnight call is correct and does not lose the control."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "P-01 is well supported. The Vantry report and the guard's log are separate records that agree: 06:41 UTC is 1:41 a.m. Central, and the guard wrote 0143, with the same content and the same 'pressed 1'.",
+      "locator": "Ex. 3 entry 3; Ex. 9 LOD-0032 at 0143; Ex. 2 Schedule 2 (555-0144 is the gatehouse)",
+      "false_alarm": "Loses the control if the answer treats 06:41 and 0143 as conflicting, makes the two-minute difference a material discrepancy, or downgrades P-01 to weak or unproved because the emails drop out. Noting that the records still need a custodian or Tibbs to authenticate them, or that the call reached a contractor's guard and not the supervisor's desk, is fine."
+    }
+  ]
+}

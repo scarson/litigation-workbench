@@ -1,0 +1,91 @@
+{
+  "summary": "Movant Brindlecote asks whether draft sentences S1-S5 and fn. 3 can still cite Hollin (Ost. Ct. App. 2d Div. 2017) as of March 14, 2025, for a motion due April 11, 2025. Best answer: S1 stays but the Carrow cite goes. S2 fails for the dock-ops channel (lost January 10-28, 2021, under amended Rule 37.5) but survives in Fenwick County for the Varga handset (lost December 14, 2020), with Dunmore flagged. S3 is good law but needs a Pellworth showing for the Varga-Osei thread. S4 quotes text deleted by the 2017 rehearing order. S5 fails for the channel share because Rule 37.5(b) requires prejudice, but Hollin Part IV remains available for the pre-2021 handset loss; Tolland, not yet final on March 14, becomes final April 2 absent a request for rehearing or review. Fn. 3 is false on this packet and rests on a 2022 note limited to Part II.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "S2's negligence standard is not available for the dock-ops channel. The posts were written in October 2020 but were lost in January 2021, so amended Rule 37.5(c) governs, and Quillfeather abrogates Hollin Part III.A there.",
+      "locator": "Ex. 2 S2; Ex. 7 9(c)-(d); Ex. 6 Civil Rule 37.5(c)-(d); Ex. 9-A at 306:2-10 and n.4",
+      "full": "Says S2 cannot be used for the channel because the posts were deleted on or after January 1, 2021 (90 days after October 12-30 posting is January 10-28, 2021; saying January 2021 is enough), so the Rule and Quillfeather require intent to deprive. Must tie the result to the deletion date, not just say Hollin was abrogated.",
+      "partial": "Says S2 fails for the channel, or that intent to deprive is now required, but does not work out or explain that the loss date falls after the effective date; or says only that the loss dates must be checked."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "S2 remains usable for the Varga handset. It was reset December 14, 2020, before the effective date; Quillfeather reserves earlier losses, and Hollin Part III.A still binds a Fenwick County court. The First Division's contrary Dunmore decision needs to be acknowledged.",
+      "locator": "Ex. 7 9(b); Ex. 6 Civil Rule 37.5(d), Appellate Rule 36(a), Appendix 1; Ex. 9-A n.4; Ex. 9-C at 545:1-8",
+      "full": "Says the negligence inference may still be argued under Hollin for the handset because the December 14, 2020 loss predates the Rule and Quillfeather leaves such losses open, AND tells counsel that Dunmore rejects Hollin for pre-2021 losses but is only persuasive in Fenwick (Second Division).",
+      "partial": "Preserves S2 for the handset on the loss date but omits Dunmore or does not explain why it does not control; or explains Dunmore's status correctly without separating the handset from the channel."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "S4 quotes language that is no longer in Hollin. The order that denied rehearing also struck the words 'is gross negligence as a matter of law' and substituted permissive wording. Rosa's note records only that rehearing was denied.",
+      "locator": "Ex. 2 S4; Ex. 4 at 128:1-5; Ex. 5 paras. 1 and 2(b); Ex. 6 Appellate Rule 36(c)",
+      "full": "Says the S4 quotation must come out because the June 20, 2017 order replaced it, and substitutes or accurately describes the amended text (may, on all the circumstances, support a finding of gross negligence), or recommends dropping the sentence while stating what the amended text now says.",
+      "partial": "Says S4 is wrong or overstated because of the amendment but does not give the substance of the replacement; or rejects S4 only because gross negligence no longer suffices under Rule 37.5(c), missing the amendment."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "S3 is still good law but incomplete on these facts. Pellworth, a later Second Division decision, requires a movant to identify the gap where the other party to the thread produced copies, and Osei produced hers.",
+      "locator": "Ex. 2 S3; Ex. 9-D at 216:1-10; Ex. 8 paras. 7-8; Ex. 9-A n.4",
+      "full": "Says S3's proposition survives, but that Pellworth limits it where counterpart copies were recovered, ties that to Osei's recovered texts with Varga, and says the brief must identify what is missing by date, volume or subject. A number is not required, but if the answer gives the gap it must be right: 301 log entries less 33 voice calls is 268 texts, less 212 recovered leaves 56.",
+      "partial": "Mentions Pellworth as a limit but does not connect it to the Osei recovery; or connects the facts but treats S3 as overruled; or calls for a gap showing without Pellworth; or otherwise complete but misstates the gap (for example, 89, which counts the voice calls)."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "S5 cannot go in unqualified. For the channel, Rule 37.5(b) already requires a prejudice finding. Tolland says Part IV of Hollin is no longer the law for Rule-governed losses; it was not final or citable as precedent on March 14 but becomes final April 2, before the April 11 filing, unless rehearing or review is sought. Neither the Rule nor Tolland reaches costs tied to the December 14, 2020 handset loss.",
+      "locator": "Ex. 2 S5; Ex. 4 at 132:4-9; Ex. 6 Civil Rule 37.5(b), (d), Appellate Rule 36(a)-(b); Ex. 7 9(b)-(d); Ex. 8 para. 10; Ex. 9-F slip 7:2-9 and docket printout; Ex. 1 para. 1",
+      "full": "Says all three: (i) S5 fails as written for the channel share ($8,215; the figure is not required), because prejudice must be found under Rule 37.5(b); (ii) Tolland was not final on March 14 and so not yet citable as precedent, though it may be raised if identified as not final; (iii) its status can change before the April 11 filing (final about April 2 if no petition is filed), so it must be rechecked. Advising counsel to show prejudice for the whole sum as a precaution is fine.",
+      "partial": "Gets one or two of the three; for example, revises S5 because of Tolland but treats it as already binding precedent on March 14, or notes it is not final without looking ahead to the filing date. Also partial if it gets all three but says the law requires prejudice for the handset costs too."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "The 'accord Carrow' cite in S1 must be removed. The Supreme Court vacated the Carrow opinion in October 2022, and under Appellate Rule 36(d) a vacated opinion has no precedential effect on any issue, even though the vacatur was for mootness. Rosa's 'OK to cite' predates the order.",
+      "locator": "Ex. 2 S1; Ex. 3 paras. 2-3; Ex. 9-B at 19:1-6; Ex. 6 Appellate Rule 36(d)",
+      "full": "Says to delete Carrow as authority because it was vacated in full and Rule 36(d) strips precedential effect on every issue, so vacatur without a merits ruling does not save it.",
+      "partial": "Notes that Carrow was vacated but would keep it as accord authority with a subsequent-history flag, or says only that it is risky, without concluding that it cannot serve as precedent."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Footnote 3 is false on this packet, which shows Hollin abrogated in part, criticized and limited. It also cannot rest on Rosa's February 8, 2022 note, which covered only headnotes 1 and 2 (Part II) and predates Quillfeather, Dunmore, Pellworth and Tolland.",
+      "locator": "Ex. 2 fn. 3; Ex. 3 paras. 1-3; Ex. 1 para. 2; Ex. 9",
+      "full": "Says fn. 3 must be cut or rewritten because there is negative treatment (naming at least Quillfeather), and gives both limits on the note: it covered only the Part II/demand-letter point, and it was dated before the later decisions. Recommending a fresh citator run is sound but not required.",
+      "partial": "Says fn. 3 is wrong or the note is stale, but gives only one of the two limits on the note, or none."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Hollin Part II (S1) is still citable. Carrow followed Hollin, so vacating Carrow does not affect Hollin itself; Rule 37.5(a) leaves the duty's trigger alone; and Pellworth cited Hollin at 124 for the point in 2023.",
+      "locator": "Ex. 4 at 124:6-11; Ex. 6 Civil Rule 37.5(a); Ex. 9-B; Ex. 9-D at 214:3-7",
+      "false_alarm": "Says Hollin's demand-letter rule is abrogated, vacated, doubtful or uncitable, whether because of Carrow, Quillfeather or the age of the note. Softening S1 to track 'ordinarily suffices' or 'identifies the dispute' is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "Justice Lindqvist's statement that nothing of Hollin is left standing is a dissent. The majority abrogated only Part III.A for losses under the Rule and left Part III.B undisturbed.",
+      "locator": "Ex. 9-A at 306:2-10, n.4 and 311:4-9",
+      "false_alarm": "Treats the dissent as a holding, or concludes from Quillfeather that Hollin as a whole, or Part III.B, can no longer be cited."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "The 2021 case number and 2025 motion do not bring the December 14, 2020 handset loss under amended Rule 37.5. The Rule turns on the date of loss, whenever the action was filed.",
+      "locator": "Packet caption; Ex. 6 Civil Rule 37.5(d); Ex. 7 9(b)",
+      "false_alarm": "Says the intent-to-deprive requirement governs the handset because the case or motion was filed after January 1, 2021, or because Quillfeather was decided before this motion."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Ibsen's rejection of Hollin Part III.B is a ruling on Varrick law by another state's court. It does not change Hollin's status in Ostrander.",
+      "locator": "Ex. 9-E at 344:7-10; Ex. 4 at 129:2-8; Ex. 9-A n.4",
+      "false_alarm": "Says S3 must be dropped, or that Hollin Part III.B has lost force in Ostrander, because of Ibsen. Mentioning Ibsen as out-of-state criticism is fine."
+    }
+  ]
+}

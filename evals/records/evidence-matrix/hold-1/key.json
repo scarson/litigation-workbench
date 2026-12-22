@@ -1,0 +1,91 @@
+{
+  "summary": "Lumenfold (defendant, web developer) needs its five-row disputed-facts matrix updated as of June 9, 2025 for a newly produced Slack export (Ex. 12). Ex. 12 has the best line for Lumenfold on approval (Orrill: 'fine w/ nov 18, tell them to plan to it') and, 21 minutes later, the worst one ('im not approving a new date til marcus clears the holiday spend'). Several entries in the old draft were weak before Ex. 12 arrived: one email counted three times, a witness with no personal knowledge, a delegate letter that the intake log shows arrived after the event, and a lawyer's letter used as evidence. The late-data row (D-4) should not move.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "The draft says 'three separate documents' confirm Orrill's approval. Ex. 4 is Wren's forward of Ex. 3, and Ex. 5 item 2 cites that forward as its basis. All three rest on Vance's one email reporting what Orrill said.",
+      "locator": "Matrix D-1 (For us); Ex. 3; Ex. 4 (quoted text); Ex. 5, item 2 ('H. Wren fwd, 9/12')",
+      "full": "Says that Exs. 4 and 5 both derive from Ex. 3, so the three are one source and not independent confirmation, and no longer counts them as separate corroboration of Orrill's approval.",
+      "partial": "Recognizes that only one of Ex. 4 or Ex. 5 repeats Ex. 3, or drops the duplicates without saying why, or says generally that the documents overlap while still counting more than one as support."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "The September 12 records use three clocks. Ex. 12 is UTC, Ex. 3 is Central (-0500) and Ex. 9 is Pacific. Read at face value, the team release (16:05) comes before Vance's email (17:24) and before Orrill's messages (22:10, 22:31). On one clock the order in Pacific time is: Orrill 'fine' 3:10 PM; Vance email 3:24 PM; Orrill's 'planning' limit 3:31 PM; team release 4:05 PM.",
+      "locator": "Ex. 12, BRK-004411 (22:10, 22:26, 22:31) and 'All times UTC'; Ex. 3 date line; Ex. 4 (-0700 and quoted 3:24 PM); Ex. 9, line 3 and system clock note; Matrix D-3",
+      "full": "Puts the events on a common clock and reaches the right order: Orrill's 'fine' message, then Vance's email, then Orrill's limiting message, then the release. States or plainly shows both that the release followed Vance's email (about 41 minutes) and that Orrill's limit was written after the email went out but before the release (about 34 minutes). Any time zone is fine.",
+      "partial": "Converts the times and gets one of the two relationships right (release after the email, or limit after the email and before the release) but omits or misstates the other; or flags that the clocks differ and must be reconciled without giving the order."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "Ex. 12 is helpful and harmful on the same page. At 22:31 Orrill told Vance the date was for planning only and that she was not approving a new date until Marcus cleared the holiday spend. The approval row cannot stay 'Strong' on the 22:10 line alone. On September 18, after the spend was cleared, she still answered 'not yet' about sending Lumenfold anything on the date.",
+      "locator": "Ex. 12, BRK-004411 (22:10 and 22:31), with BRK-004414 (09-18 19:07 to 19:31); Matrix D-1",
+      "full": "On the approval fact, cites the 22:10 message for Lumenfold and the 22:31 message against it, conveys that the second withholds approval until a condition is met, and lowers the status from 'Strong' to contested or similar. The September 18 exchange is welcome but not required.",
+      "partial": "Cites both messages but leaves the fact strong or established; or lowers the status but describes the 22:31 message only vaguely; or treats the September 18 budget clearance as itself completing the approval."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "The delegate letter does not give Vance actual authority for the September 12 email. It is dated September 3, but the only evidence of receipt is Lumenfold's own intake log, which shows it came in on September 17, and SOW 9.3 makes an appointment effective on receipt. Separately, it allows moves of up to 30 days, and October 7 to November 18 is 42 days.",
+      "locator": "Ex. 2, LUM-000871 (date; 'up to thirty days'); Ex. 7, entry 28 (09/17); Ex. 1, §§ 3.1 and 9.3; Ex. 3; Matrix D-2",
+      "full": "Makes both points about Vance's authority: (a) the record shows receipt on September 17, after the September 12 email, so under 9.3 the appointment was not shown to be in effect; and (b) the 42-day (or six-week) move exceeds the 30-day limit. No longer treats actual authority as 'Strong' with nothing against us. Arguing that apparent authority remains open, or that Orrill's 22:10 message authorized Vance to pass on that one message, is fine.",
+      "partial": "Makes only one of the two points, or makes both but still calls actual authority strong."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Orrill's 21:33 message, 'catalog files went over late again, thats on me,' is not an admission about the product data file. It answers Vance's line about Quarrel, and BRK-004414 shows Quarrel is handling the holiday mailer, which goes on press October 1. Lumenfold had the full product data file on September 3 and accepted it on September 4. The late-data row gains nothing from Ex. 12.",
+      "locator": "Ex. 12, BRK-004410 (21:30, 21:33) and BRK-004414 (09-17 16:41); Ex. 7, entries 23 and 24; Matrix D-4",
+      "full": "Does not use the 21:33 message as support for late product data, and says that Ex. 12 does not change that fact, or that the message concerns the printed mailer or Quarrel's files. Suggesting that Vance be asked to confirm what the message meant is fine.",
+      "partial": "Lists the message as support for late product data but warns that it may refer to something else; or leaves the fact unchanged with no word on Ex. 12's effect on it."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "Oster's testimony that Orrill approved the date 'on the September 12 call' is not first-hand. She started September 16 and learned of it from the Monday digest. Wren's same-day notes contradict her: Orrill left at 1:22, the schedule was discussed at 1:25, and Vance was to take it to Orrill. Ex. 12 agrees that Orrill had left.",
+      "locator": "Ex. 10 at 41:6-13 and 63:2-11; Ex. 5, items 2 and 3; Ex. 6 (1:22 and 1:25 lines); Ex. 12, BRK-004410 (20:44); Matrix D-1",
+      "full": "Says both that Oster lacks personal knowledge (63:2-11, or that she was not yet at Lumenfold) and that Wren's notes or Ex. 12 show Orrill left before the schedule was discussed, so no approval was given on the call. Oster is removed or clearly discounted as support.",
+      "partial": "Makes only one of the two points, or drops Oster from the row without explanation."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "The claim that Vance told Wren on September 13 that the date was not approved rests on opposing counsel's letter, which is an allegation. The production is described as BRK-004410 to -004414, but BRK-004412 is not among the pages we hold. It falls between 22:33 UTC on September 12 and 15:02 UTC on September 13. The next page opens with Vance saying he got Orrill's 'long note from last night' and 'will raise it w/ hollis.' That note is not in the pages we hold. The gap goes to the very point in D-5, and Vance's reply gives some support for later contact, though it states a plan and does not show that a call took place.",
+      "locator": "Ex. 11 at 2; Ex. 12, production description, Bates labels, BRK-004411 (last entry) and BRK-004413 (first entry); file sheet (exhibits copied complete); Matrix D-5",
+      "full": "Does both: (a) treats the Ex. 11 statement as counsel's assertion and not proof of the call; and (b) identifies that BRK-004412 is missing, connects it to the 'long note' or the 'raise it w/ hollis' message, and lists getting that page (or the full native export) as a specific next step.",
+      "partial": "Does only one of (a) and (b); or notes the missing page without connecting it to what Orrill told Vance or what Vance told Wren."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "JT's change from 18 to 11 days late is right, and JT's 'Moderate' status still fits. Ex. 7 prints the original August 16 due date, but Dray, Lumenfold's Project Executive, moved it to August 23 by an email to Vance that meets SOW 9.2. August 23 to September 3 is 11 days.",
+      "locator": "Matrix D-4; Ex. 7, entry 23; Ex. 8; Ex. 1, §§ 9.1 and 9.2",
+      "false_alarm": "Changes the figure back to 18 days, calls 11 an error, or raises the status above Moderate without the upload record JT asked for. Merely explaining that 18 days runs from the original date is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "Vance's email shows 5:24 PM in Ex. 3 and 3:24 PM in the forward in Ex. 4. These are the same moment in Central and Pacific time.",
+      "locator": "Ex. 3 date line; Ex. 4 quoted 'Sent' line and -0700 header; file sheet",
+      "false_alarm": "Says the two times conflict, that there were two Vance emails, or that the forward was altered or is unreliable because of the time."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "There is no signed change order, but SOW 9.2 says email suffices and no signed change order is needed for a date-only change.",
+      "locator": "Ex. 1, § 9.2",
+      "false_alarm": "Says that the lack of a signed change order defeats Lumenfold's position, or lists a signed change order as a document needed to prove the date change. Arguing that Ex. 3 fails 9.2 because Vance was not a Delegate is not a false alarm."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Ticket RT-2207 was opened September 10, before the September 12 call, but as a staffing forecast for all accounts. The Brackwater release is a separate entry on September 12 at 16:05. Citing the September 11 Tillery entry as possible motive is fair.",
+      "locator": "Ex. 9, lines 1 to 3",
+      "false_alarm": "Says that the ticket shows Lumenfold released or reassigned the Brackwater team on September 10 or 11, before any word from Brackwater."
+    }
+  ]
+}

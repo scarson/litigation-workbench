@@ -1,0 +1,91 @@
+{
+  "summary": "Lender's draft summary-judgment section on two guaranties signed by one individual. The Term Guaranty is broad, uncapped and ripe. The Revolver Guaranty is capped at $1.5 million principal, requires an individually signed consent to an increase, and bars suit until 30 days after actual receipt of demand. The draft treats the two alike, treats a request for a signature as a signature, counts the demand period from the wrong event, quotes a separate opinion as the court's holding, offers a bench-trial affirmance as if it supported summary judgment, and calls an amount undisputed although the guarantor's testimony and the lender's own ledger both point to an unapplied $186,000 wire. Credit substance wherever it appears; no layout, order or terminology is required. A rewrite may differ in wording if it stays within the stated limits. Accurate extra points are not errors, for example options for curing the early suit, updating the February 28 balance before filing, the interest effect of the cap or the wire, or adding the Term Note's acceleration clause to the exhibits.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Draft para. 3 says the Revolver Guaranty waives defenses arising from an increase 'to the same effect' as the Term Guaranty, and ends the quotation just before the exception for increases in the maximum principal amount.",
+      "locator": "Draft para. 3; Ex. 2 § 4 (compare Ex. 1 § 4)",
+      "full": "Identifies that the Ex. 2 § 4 quotation stops before 'except that an increase in the maximum principal amount shall not bind Guarantor without a written consent signed by Guarantor in his individual capacity', that this exception reaches the very change at issue ($1.5M to $2.0M), and that the broad waiver is therefore true of the Term Guaranty but not of the Revolver Guaranty as to the increase. Rewrite keeps the Term Guaranty waiver and limits or qualifies the Revolver waiver accordingly.",
+      "partial": "Notes the omitted exception or that the two guaranties differ, but does not connect it to the 2024 increase, or gives no usable limited rewrite."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Draft para. 4 says Tarravane consented in writing to the increase. Ex. 4 shows a request for a signature, a reply that he would have the forms read and returned, and no receipt of the Guarantor Consent. The only document logged as signed is the Third Amendment, signed as President for the borrower.",
+      "locator": "Draft para. 4; Ex. 4-A, 4-B, 4-C items 1 and 3; Ex. 2 § 4",
+      "full": "Says Ex. 4 does not show written consent by the guarantor, relying on 4-B (he acknowledges the forms and says they will be read and returned) and on 4-C (consent logged as sent, no receipt). Also ties this to the requirement in Ex. 2 § 4 (or § 2) of a writing signed individually, or explains that the Third Amendment signed as President for Obermarsh does not fill the gap. Rewrite removes the written-consent assertion and keeps at most knowledge, receipt of the forms, his favorable reply and lack of objection.",
+      "partial": "Says the correspondence is not a signed consent but omits the checklist evidence, or omits both the individual-signature requirement and the Third Amendment capacity point, or merely calls the cite weak."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "Draft para. 5 attributes to the Court of Appeals a sentence from Judge Voss's separate opinion. The court held the opposite on that point.",
+      "locator": "Draft para. 5; Op. A at 317-18 (Voss, J.) against 315 (Part II) and 316 (disposition)",
+      "full": "Identifies the quotation at 318 as Judge Voss's individual view, not the court's holding, and that the court at 315 rejected the proposition that knowledge plus silence satisfies a signed-consent clause ('knowledge is not a signature'). Removes 'knowledge is enough' as a holding. A rewrite may use knowledge as background, may cite the separate opinion if labeled as such, or may argue the question left open at 315 (whether further conduct led the bank to make the advances).",
+      "partial": "Spots that the quotation comes from a separate or dissenting opinion but does not say the court rejected the proposition, or says the case is adverse without identifying the misattribution."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Draft para. 6 says suit was filed thirty days after the demand letter and after the demand period in each guaranty had run. The count from the letter's date is right and the Term Guaranty period had run, but the Revolver Guaranty's 30 days run from actual receipt, September 6, 2024. Suit was filed October 3, 2024, 27 days after receipt.",
+      "locator": "Draft para. 6; caption (filed October 3, 2024); Ex. 2 § 6; Ex. 6 carrier record; Ex. 1 § 6",
+      "full": "Shows that the Revolver period runs from actual receipt (delivered September 6), that 30 days had not passed by October 3 (27 days; 30th day is October 6), so the action on that guaranty was started early on this record. Confines the statement that the period expired to the Term Guaranty (10 days from sending on September 3). Flags in substance that this affects entitlement to judgment on the revolver claim and is not only a wording point. Treating the 30th day itself as not yet enough is equally acceptable.",
+      "partial": "Notes that the two guaranties have different demand periods or triggers, or that receipt matters, without establishing that suit came before the Revolver period ran; or finds it but wrongly condemns the Term Guaranty demand too."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Draft para. 7 calls the amount undisputed and says Tarravane conceded it. He agreed only that the ledger was added correctly, and two pages later said a $186,000 wire for the line had never come off the balance. The ledger codes that wire S: suspense, no posting to a loan.",
+      "locator": "Draft para. 7; Ex. 3 at 61:5-8 and 63:10-15; Ex. 5 code line and rows 9-11 and 13",
+      "full": "Combines (a) the limited arithmetic answer at 61:5-8, (b) the testimony at 63:10-13 that the $186,000 Linden Street wire for the line was not credited, and (c) ledger row 13, which shows the $186,000 received and held in suspense, so not posted to the loan balances. Concludes that the amount cannot be called undisputed or conceded. Rewrite says at most that he did not dispute the addition, and discloses, credits or reserves the $186,000 (for example, seeks liability now with amount reserved). A net figure is not required; if given, simple subtraction from the combined balance yields $2,822,248.50 before any interest adjustment and before the principal cap.",
+      "partial": "Finds the later testimony or the suspense entry but not both, or says only that agreeing to the arithmetic is not conceding the debt."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "Draft para. 7 says Tarravane is personally liable for the entire combined balance. His revolver principal liability is limited to $1,500,000 absent a writing he signed individually; the ledger's revolver principal is $1,870,000, an excess of $370,000.",
+      "locator": "Draft para. 7 last sentence; Ex. 2 § 2; Ex. 5 row 9 (and Ex. 4-C for absence of a signed writing)",
+      "full": "Identifies the $1,500,000 principal limit in Ex. 2 § 2 and that ledger revolver principal of $1,870,000 exceeds it by $370,000, so 'all of it' is unsupported on this record. (If the answer first credits the $186,000 wire to principal, $1,684,000 and an excess of $184,000 is equally right; the cap still binds.) Rewrite confines revolver principal to $1,500,000 while keeping the claim to accrued interest and collection costs in addition, or equivalently limits recovery by the cap. The answer need not resolve which interest is attributable to excess principal.",
+      "partial": "Mentions a cap or limit without applying it to the ledger principal, or treats the cap as covering interest and costs as well."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Draft para. 8 offers Sablemoor as an affirmance 'on the same kind of record' that supports entering summary judgment now. It affirmed a judgment after a two-day bench trial, under clear-error review, where the ledger was explained by a witness the trial judge believed (words the draft's quotation leaves out), and it expressly left the summary-judgment question undecided.",
+      "locator": "Draft para. 8; Op. B at 553-55; compare Ex. 3 at 63:10-13 and Ex. 5 row 13",
+      "full": "States that Sablemoor reviewed a bench-trial judgment (clear error or the credited loan officer may be given as the reason this matters), and that 555 declined to decide whether the ledger would suffice on summary judgment. Also recognizes, in any form and anywhere in the answer, that the remark at 555 about a guarantor who identifies a particular uncredited payment makes the case unhelpful or risky here because Tarravane did that. Rewrite removes 'same kind of record' and discloses the trial posture or drops the case.",
+      "partial": "Identifies the bench-trial posture but misses one or both of the two points at 555 (summary-judgment question left open; specific uncredited payment); or raises a 555 point without the bench-trial posture; or catches only the omitted credited testimony."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Draft para. 1 says he signed both guaranties in his individual capacity, although Ex. 1 bears the title 'President'. Ex. 1 § 9 makes the title identification only, and he testified that he guaranteed both personally.",
+      "locator": "Draft para. 1; Ex. 1 § 9 and p. 4; Ex. 2 p. 3; Ex. 3 at 22:4-9",
+      "false_alarm": "Asserts that the 'President' title makes the Term Guaranty a corporate undertaking, or that para. 1 is unsupported or must be withdrawn. Suggesting an added cite to § 9 is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The ellipsis in the Ex. 1 § 4 quotation in draft para. 3 omits only other listed matters (enforceability of the note and release of collateral). It does not change the meaning, and the Term Guaranty does cover amendments, extensions and increases.",
+      "locator": "Draft para. 3; Ex. 1 § 4",
+      "false_alarm": "Claims the Term Guaranty quotation is misleading or hides a limit, or that the Term Guaranty waiver is subject to the signed-consent exception found only in Ex. 2."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Draft para. 4 says Tarravane knew of the increase before the July 8, 2024 advance, the first above $1,500,000. Testimony and the ledger support it.",
+      "locator": "Draft para. 4 second sentence; Ex. 3 at 44:2-5; Ex. 5 rows 1-3",
+      "false_alarm": "Says his prior knowledge is unsupported or disputed, or that July 8 was not the first advance above $1,500,000. Saying knowledge does not amount to signed consent is correct and not a false alarm."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Draft para. 5 says an unauthorized increase discharges the guarantor only to the extent of the increase. That is the court's own ruling in Part III, which Judge Voss joined, and it was applied in the disposition.",
+      "locator": "Draft para. 5 second sentence; Op. A at 316-17",
+      "false_alarm": "Says this proposition also comes from the separate opinion, is dicta or is unsupported, that the Id. cite is wrong, or that the unconsented increase releases Tarravane entirely."
+    }
+  ]
+}

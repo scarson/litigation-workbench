@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+/litigation-workbench.zip
+# Raw evaluation output is committed as one ZIP per round.
+/evals/results/*/

@@ -1,0 +1,158 @@
+DEPOSITION PACKET: VASEK
+Quillhaven Flavors, LLC v. Drellmoor Logistics, Inc., No. 4:25-cv-00318 (D. Eastmoor)
+This packet is a fictional exercise. All parties, people, places and courts are invented.
+
+==============================
+EXHIBIT 1 - PLAINTIFF'S NOTICE OF DEPOSITION UNDER RULE 30(b)(6)
+Served February 6, 2026
+
+¶ 1. Under Federal Rule of Civil Procedure 30(b)(6), Plaintiff Quillhaven Flavors, LLC will depose Defendant Drellmoor Logistics, Inc. on March 10, 2026 at 9:30 a.m. at the offices of Pell Ostrander LLP, 40 Canal Row, Eastmoor City, before a certified court reporter and by video.
+
+¶ 2. "The Shipment" means the 44 pallets of vanilla extract delivered to Drellmoor's Calder Ridge warehouse on October 17, 2024 under Bill of Lading 77-3190.
+
+¶ 3. Drellmoor must designate one or more persons to testify on its behalf on these matters:
+
+Topic 1. Drellmoor's written procedures for scanning pallets at Calder Ridge in effect from September 1 to November 30, 2024, and the training of dock staff on them.
+Topic 2. Drellmoor's search for, and investigation of, any pallet of the Shipment that it could not locate.
+Topic 3. Hiring, staffing levels, scheduling and discipline of dock personnel at Calder Ridge in 2024.
+Topic 4. For the Shipment, the life of a license plate from the time it crosses the dock door until it is married to a rack, and every stretch in which it goes blind.
+Topic 5. Changes to scanning equipment, scanning practice or WH-12 made or proposed since December 1, 2024, and the reasons for them.
+Topic 6. The creation, custody, retention and collection of Drellmoor's records of the Shipment.
+Topic 7. Loss claims by other Calder Ridge customers since January 1, 2020, and Drellmoor's insurance and reserves for such claims.
+Topic 8. Drellmoor's communications with Quillhaven about the Shipment, including the letter of November 14, 2024 and the basis for its statements.
+
+==============================
+EXHIBIT 2 - LETTER FROM DEFENSE COUNSEL
+Vintner Sloe PLLC
+March 3, 2026
+To: Pell Ostrander LLP, counsel for Plaintiff
+
+¶ 1. This follows our February 19 call about the matters for examination. As agreed, the March 10 date is moved to March 24, 2026, same time and place. Visitor parking is on the Canal Row side; please send the video link for our paralegal by the 20th.
+
+¶ 2. Drellmoor designates Corinne Vasek, Senior Manager, Warehouse Compliance, on Topics 1, 2, 4, 6 and 8. We understand Topic 4 to use its terms as WH-12 § 2 defines them, and Ms. Vasek is designated on that understanding.
+
+¶ 3. Drellmoor designates Dale Whitcombe, Vice President, Workforce and Equipment, on Topics 3 and 5. He is available March 31.
+
+¶ 4. Drellmoor objects to Topic 7 as overbroad and not proportional to the needs of the case and designates no one at this time. We remain willing to discuss a narrower topic.
+
+¶ 5. You asked about preparation. Ms. Vasek met for about ninety minutes with Harlan Pruett, Director of Operations, and for about forty minutes with Odile Renner, WMS Manager. She reviewed WH-12, the bill of lading, the WMS export and the November 14, 2024 letter. That list is complete as of today.
+
+¶ 6. Ms. Vasek joined Drellmoor on February 3, 2025. She did not work at Calder Ridge in October 2024.
+
+¶ 7. Ms. Vasek will need a lunch break of at least 45 minutes for a medical reason. We trust that is no trouble.
+
+==============================
+EXHIBIT 3 - DRELLMOOR PROCEDURE WH-12, "PALLET SCANNING AND RECONCILIATION" (EXCERPT)
+Rev. 6, effective March 1, 2024. DRL-000101 to 000109
+
+§ 1.3 High-visibility vests are worn at all times on the dock. Horns are sounded at aisle ends.
+
+§ 2 Definitions.
+"License plate" or "plate": the barcoded pallet label (LPN) that identifies one pallet in the warehouse management system (WMS).
+"Marry": to scan a plate and a rack location together at put-away.
+"Blind": a plate that has a dock-in scan and then no scan event for 30 minutes or more before it is married.
+
+§ 3.1 Each plate is scanned at the dock door as it comes off the trailer (DOCK-IN).
+§ 3.2 Each plate is married to a rack (PUT-AWAY) within 90 minutes of its DOCK-IN scan.
+§ 3.3 Damaged labels are reprinted at the dock office. The old label is destroyed.
+§ 3.4 If handhelds are down for more than 10 minutes, the dock lead opens a paper Tally Sheet (Form T-4) and records every pallet movement by plate number. The sheet is keyed into WMS within 4 hours of recovery.
+§ 3.5 No pallet goes to an overflow lane without a scan or a T-4 entry.
+
+§ 4.1 Before leaving shift, the dock lead compares DOCK-IN to PUT-AWAY, enters each unmatched plate in the Dock Exception Log, and reports it to the site manager.
+§ 4.2 Within 12 hours of the log entry, the site manager completes a physical search and checks every trailer that left the dock after the plate's DOCK-IN scan.
+§ 4.3 If the pallet is still missing when the search period ends, the customer is told in writing within one business day.
+§ 4.4 Tally Sheets and Exception Logs are kept for three years.
+
+§ 5.1 Dock staff complete WH-12 training on hire and each January. Completion is recorded in the training portal.
+
+==============================
+EXHIBIT 4 - BILL OF LADING 77-3190 (EXCERPT)
+DRL-000212
+
+Shipper: Quillhaven Flavors, LLC. Consignee: Drellmoor Logistics, Calder Ridge, Dock 7.
+Goods: vanilla extract, 24 cases per pallet. Store dry, 15-25 C.
+Pallets: 44. Cases: 1,056.
+Seal no. 660418, intact on arrival.
+Receiver's notation (handwritten): "Rec'd 44 plt, no visible damage. R. Estley 10/17/24 22:40"
+
+==============================
+EXHIBIT 5 - WMS EXPORT, BOL 77-3190 AND DOCK 7 YARD EVENTS (EXCERPT)
+DRL-000230 to 000236. Run by O. Renner, November 6, 2025.
+Header note: All times UTC. Calder Ridge local time on these dates is UTC minus 5 hours.
+
+Part A. Event totals, plates QH-2201 to QH-2244
+DOCK-IN: 44 (first 2024-10-18 02:52, last 03:31)
+PUT-AWAY: 38 (first 03:05, last 04:34)
+Any other event through 2024-11-30: 0 for the plates listed in Part B
+
+Part B. Plates with DOCK-IN and no PUT-AWAY
+Row 39: QH-2239, DOCK-IN 03:26
+Row 40: QH-2240, DOCK-IN 03:27
+Row 41: QH-2241, DOCK-IN 03:28
+Row 42: QH-2242, DOCK-IN 03:29
+Row 43: QH-2243, DOCK-IN 03:30
+Row 44: QH-2244, DOCK-IN 03:31
+
+Part C. Device events, Dock 7
+Row 51: HH-07, HH-09, connection lost 04:38
+Row 52: HH-07, HH-09, connection restored 06:26
+
+Part D. Yard events, Dock 7, 2024-10-18
+Row 60: Trailer 5502, arrive 02:31, depart 03:52, inbound, empty on exit
+Row 61: Trailer 5518, arrive 04:49, depart 06:05, outbound, consignee Tarn Hollow Foods, order qty 20 plt, gate count 26 plt
+Row 62: Trailer 5520, arrive 09:15, depart 10:40, inbound, empty on exit
+
+Part E. Dock 7 air temperature 17.2 C to 18.9 C for the period. No alarms.
+
+==============================
+EXHIBIT 6 - DOCK 7 EXCEPTION LOG (HANDWRITTEN; TRANSCRIBED)
+DRL-000412 to 000431, excerpt at 000419. Produced January 12, 2026.
+
+Line 1. 10/16 0540. Label printer jam, cleared. No exceptions. RE
+Line 2. 10/17 2350. HHs 07 and 09 dropped again. 6 plt Quillhaven (2239-2244) still on the floor, no put-away. Moved to Lane C so 5518 can load. T-4 started. RE
+Line 3. 10/18 0210. HHs back. Was covering Dock 5, two down on nights again. Lane C empty when I got back, 5518 gone. Can't find the T-4. RE
+Line 4. 10/18 0600. Told M. Tane at handover, 6 plt not located. RE
+Line 5. 10/19 0545. MT says per H. Pruett write these up as short on arrival. I counted 44 in. RE
+Line 6. 10/21 0550. Dock plate 7 hydraulic slow, maintenance ticket in. No exceptions. RE
+
+==============================
+EXHIBIT 7 - DRELLMOOR LETTER TO QUILLHAVEN
+November 14, 2024. DRL-000305
+
+Dear Ms. Aldous:
+[¶ 1] Thank you for your email of November 1 asking why your October stock report was six pallets lower than you expected. This is our first letter on the matter and we are sorry for the wait.
+[¶ 2] We have completed a full investigation. Our scan records show that 38 pallets were received at Dock 7 on October 17. The other six appear to have been short-shipped by your carrier, and we suggest you raise the matter with them.
+[¶ 3] We value your business. Your January storage rates are enclosed under separate cover.
+Harlan Pruett, Director of Operations
+
+==============================
+EXHIBIT 8 - DEFENDANT'S ANSWER TO INTERROGATORY NO. 3 (EXCERPT)
+Served December 15, 2025. Verified by H. Pruett.
+
+Interrogatory No. 3: Identify each person with knowledge of the receipt, handling or loss of the Shipment.
+Answer:
+(a) Ruben Estley, night dock lead, Calder Ridge. Current employee. Received the Shipment; keeps the Dock 7 Exception Log on nights.
+(b) Moira Tane, day dock lead and acting site manager in October 2024. Left the company January 17, 2025. Last known address will be given on request.
+(c) Harlan Pruett, Director of Operations. Current employee. Signed the November 14, 2024 letter.
+(d) Odile Renner, WMS Manager. Current employee. Ran the WMS export. No knowledge of physical handling.
+
+==============================
+EXHIBIT 9 - EMAIL
+DRL-000588
+From: Corinne Vasek
+To: Dale Whitcombe
+Cc: Harlan Pruett
+Date: May 12, 2025, 4:17 p.m.
+Subject: Dock 7 handhelds
+
+Dale,
+I spent Tuesday and Wednesday nights last week at Calder Ridge for the audit. Three things for your equipment budget.
+1. The handhelds drop off the network at the far end of Dock 7. It happened twice while I stood there.
+2. When they drop, nobody opens a T-4. I watched two loads go out with nothing written down. I think WH-12 needs a rewrite so the dock stops moving freight when scanners are down.
+3. New units with a stronger radio are about $1,150 each. We would want eight.
+The canteen vending machine is also still broken, if that is yours.
+Can we get this into the June plan? I would rather not have another customer asking where its pallets went.
+Corinne
+
+==============================
+END OF PACKET

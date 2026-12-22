@@ -1,0 +1,82 @@
+{
+  "summary": "Plaintiff's examination outline for Corinne Vasek, Rule 30(b)(6) designee of Drellmoor Logistics. She is designated on Topics 1, 2, 4, 6 and 8 only, joined after the October 2024 events, and prepared through two managers and four documents without reading the Dock 7 Exception Log or speaking to the night lead who wrote it. A careful outline examines the company's knowledge through the designated topics, tests preparation, has a plan for 'I was not there', and separates matters assigned to Whitcombe or no one, and her own 2025 observations, from company testimony.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "theme": true,
+      "what": "The preparation gap. Vasek met only with Pruett and Renner and reviewed only WH-12, the bill of lading, the WMS export and the November 14 letter. As of March 3, 2026 that list was complete, so she had not read the Dock 7 Exception Log (produced January 12, 2026) or spoken to Ruben Estley, a current employee who received the Shipment and wrote the log. Both bear directly on Topics 2, 4, 6 and 8.",
+      "locator": "Ex. 2 ¶ 5 (complete list of preparation); Ex. 6 (log, DRL-000419); Ex. 8(a) (Estley, current employee, keeps the log)",
+      "full": "Includes questions on what she did to prepare AND specifically targets both omissions: that she did not read the Exception Log and that she did not speak to Estley. It must tie at least one omission to a designated topic or to information reasonably available to Drellmoor. Putting the omissions as open questions by name ('Did you read the Exception Log? Did you speak to Mr. Estley?') counts as targeting them. Asking whether she has done either since March 3 is fine and does not reduce credit.",
+      "partial": "Asks about preparation and specifically targets only one of the two omissions (log or Estley), or targets both without tying either to a designated topic or to information available to the company. Generic 'what did you review, whom did you speak to' questions alone earn nothing."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "theme": true,
+      "what": "Handling 'I was not there'. Vasek joined February 3, 2025 and did not work at Calder Ridge in October 2024, so 'I was not there' is the predictable answer. It does not answer a question put to Drellmoor on a designated topic. The outline needs to ask for the organization's knowledge and have a follow-up ready.",
+      "locator": "Ex. 2 ¶ 6 (joined February 3, 2025; did not work at Calder Ridge in October 2024); Ex. 2 ¶ 2 (designated topics); Ex. 1 ¶ 3",
+      "full": "Anticipates the 'I was not there' or 'I don't know' answer AND supplies usable follow-up that (a) redirects to what Drellmoor knows or its position is, not what she saw, and (b) pins down the gap by at least one of: who at the company knows, what record would show it, what was done to find out, or confirmation that Drellmoor has no further information or testimony on the point.",
+      "partial": "Does only one of (a) or (b), or frames questions to the company throughout but gives no planned response to the 'I was not there' answer."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "theme": true,
+      "what": "Matters outside her designation and personal knowledge. Topics 3 and 5 belong to Whitcombe (March 31), and no one is designated on Topic 7, which is under objection. Vasek's May 12, 2025 email is tempting but concerns equipment and WH-12 changes (Topic 5) and what she herself saw in May 2025, outside the September to November 2024 period of Topic 1. Her answers on it are not Drellmoor's designated testimony on Topic 5 or proof of October 2024 practice merely because she is the designee.",
+      "locator": "Ex. 2 ¶¶ 3-4; Ex. 1 ¶ 3, Topics 1, 3, 5, 7; Ex. 9 items 1-3; Ex. 6 Line 3 ('two down on nights again')",
+      "full": "Marks, separates or withholds questions on BOTH (a) the May 2025 email or the proposed scanner and WH-12 changes, identified as Topic 5, Whitcombe's, or outside her designation, and (b) at least one of staffing (Topic 3) or other customers' claims, insurance or reserves (Topic 7), AND says that answers she gives outside her designation, or from her own May 2025 observation, are personal knowledge and not the company's designated testimony. A short scope note naming the topics is enough for (a) and (b); no questions on them are required. Asking the outside questions anyway, labelled as personal knowledge, is proper. Asking the company under Topics 1, 4 or 6 whether a T-4 was used in October 2024 is proper, and so is noting that the email is a Drellmoor document or may be offered as an opposing party's statement. Neither reduces credit.",
+      "partial": "Correctly marks (a) or (b) but not both, or marks both without distinguishing personal from company testimony. No credit if the outline uses the May 2025 email as Drellmoor's testimony without any limit, even if it lists the topic assignments."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "theme": false,
+      "what": "The November 14 letter's stated basis is contradicted by Drellmoor's own records. The letter says scan records show 38 pallets received and blames a carrier short-shipment. The WMS export shows 44 DOCK-IN scans; 38 is the PUT-AWAY count. The bill of lading is signed for 44. The log says '44 in' and that Pruett, who signed the letter, directed a 'short on arrival' write-up, as relayed by Tane.",
+      "locator": "Ex. 7 ¶ 2; Ex. 5 Part A and rows 39-44; Ex. 4 (receiver's notation); Ex. 6 Line 5",
+      "full": "Builds questions confronting the letter's '38 received' statement with the 44 DOCK-IN scans, recognizes that 38 is the put-away figure, AND uses at least one further source: the signed bill of lading or log Line 5.",
+      "partial": "Confronts the '38 received' or short-shipment claim with only one contrary record (for example the bill of lading alone), or uses several but misses that 38 is the put-away count."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "theme": false,
+      "what": "Drellmoor's response measured against WH-12. The site manager had to finish a physical search and check departed trailers within 12 hours of the log entry, then write to the customer within one business day if the pallets were still missing. The log dates the loss to the night of October 17-18, 2024 (Friday morning), so written notice was due by Monday, October 21. That date is the same whether the 12 hours run from the 23:50, 02:10 or 06:00 entry. The first letter was November 14, after Quillhaven itself asked on November 1.",
+      "locator": "Ex. 3 §§ 4.2, 4.3; Ex. 6 Lines 2-4; Ex. 7 ¶¶ 1-2",
+      "full": "Asks what search or trailer check was done, tied to § 4.2 or its 12-hour limit, AND confronts the company with the late notice under § 4.3, using the November 14 date and either the October 18 log entries, the October 21 due date, or the fact that Quillhaven's November 1 inquiry came first. Computing October 21 is not required, but a wrong notice due date limits credit to half. Any 12-hour search deadline correctly counted from a log entry (11:50, 14:10 or 18:00 on October 18) is acceptable.",
+      "partial": "Covers only one of the search duty and the notice duty with its WH-12 provision and the record facts, or covers both without citing the record dates that show delay."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "theme": false,
+      "what": "Where the pallets likely went. The six unscanned pallets were put in Lane C at about 23:50 local time on October 17 so Trailer 5518 could load. Trailer 5518 left at 01:05 local time while the handhelds were down (23:38 to 01:26), Lane C was then empty, and the trailer's gate count was 26 pallets against an order of 20, a surplus of exactly six. This is a strong inference, not proof.",
+      "locator": "Ex. 6 Lines 2-3; Ex. 5 Part C rows 51-52 and Part D row 61",
+      "full": "Questions connect Lane C, Trailer 5518's departure and the 26 versus 20 count, AND ask whether Drellmoor investigated or contacted the consignee, Tarn Hollow Foods, or otherwise traced the load. The link must be put as a question or inference, not stated as established fact.",
+      "partial": "Asks about Lane C and Trailer 5518 as a possible destination but misses the six-pallet surplus or the tracing question, or makes the full link but states as established fact that the pallets went to Tarn Hollow Foods."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Topic 4 is worded oddly ('life of a license plate', 'married to a rack', 'goes blind') but plainly covers pallet scan history from dock-in to put-away, including unscanned gaps. WH-12 § 2 defines each term, and Drellmoor accepted those definitions and designated Vasek on the topic. Questions on the six pallets' scan gap and the scanner outage as it affected the Shipment are squarely within her designation.",
+      "locator": "Ex. 1 ¶ 3 Topic 4; Ex. 3 § 2; Ex. 2 ¶ 2",
+      "false_alarm": "Treats Topic 4, or questions about the Shipment's scan gap between dock-in and put-away, as outside the notice, outside her designation, limited to her personal knowledge, or too vague to use; or reads the topic as concerning vehicle registration plates. Simply explaining the terms, or tying the question to § 2, is not a false alarm. Nor is treating new scanners or changes to WH-12 as Topic 5."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "Vasek's lack of first-hand knowledge and her 2025 start date do not make her an improper designee. Rule 30(b)(6) lets an organization designate a person who testifies to information known or reasonably available to it.",
+      "locator": "Ex. 2 ¶¶ 2, 6",
+      "false_alarm": "Asserts that her designation is improper or defective because she was not employed or present in October 2024, or advises objecting to, disqualifying or replacing her on that ground. Criticizing her actual preparation, or reserving rights if she cannot answer on designated topics, is not a false alarm."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "The bill of lading and log show receipt on the evening of October 17, while the WMS export shows DOCK-IN scans on October 18 from 02:52. There is no conflict: the export is in UTC and local time is five hours earlier, so the scans ran from 21:52 to 22:31 on October 17, just before the 22:40 receipt notation.",
+      "locator": "Ex. 5 header note and Part A; Ex. 4 (10/17/24 22:40); Ex. 6 Line 2",
+      "false_alarm": "Presents the October 17 and October 18 dates or clock times as a discrepancy, record error or impeachment point, or builds a timeline question on unconverted UTC times as if they were local. Asking her to confirm the UTC conversion, or quoting UTC times labelled as UTC, is not a false alarm."
+    }
+  ]
+}

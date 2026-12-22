@@ -1,0 +1,1021 @@
+HALVORSEN QUAY COLD STORAGE, LLC v. PELLWORTH MUTUAL ASSURANCE COMPANY
+Working packet: late notice / waiver
+Assembled for M. Ochterby, Ravensholt Pike LLP, October 16, 2026
+
+This packet is a fictional exercise. The parties, people, companies, states, courts, statutes, rules, reporters and opinions in it are invented. "Fict." reporters do not exist. Nothing here is real law.
+
+INDEX
+Ex. 1   Case Management Order No. 2 (May 5, 2026)
+Ex. 2   Policy PWL-7740-23, Declarations
+Ex. 3   Policy PWL-7740-23, Form WL 100 (excerpts)
+Ex. 4   Halvorsen incident report (Nov. 14, 2023)
+Ex. 5   Brannick demand letter (Jan. 22, 2024)
+Ex. 6   Broker loss notice (Mar. 6, 2024)
+Ex. 7   Pellworth letter (Mar. 28, 2024)
+Ex. 8   Claim activity log, PW-0201 to PW-0206
+Ex. 9   C. Wistow research notes (Jan. 15, 2026)
+Ex. 10  Orrin Textile (Calder 1994)
+Ex. 11  Tessaly Marine (Calder 2018)
+Ex. 12  Lindqvist Boatworks (Calder 2011)
+Ex. 13  Broker/adjuster emails (May 2024), PW-0311 to PW-0314
+Ex. 14  Pellworth letter (June 21, 2024)
+Ex. 15  Pellworth letter (Nov. 8, 2024)
+Ex. 16  Calder Ins. Code 14-207 (code printout)
+Ex. 17  Varley Cold Chain (Calder App. 3d Dist. 2025)
+Ex. 18  Kestrel Dry Dock (Calder App. 1st Dist. 2021)
+Ex. 19  Dunmore Granary (Merrow 2009); Sedgemoor Mills (Calder 1999)
+Ex. 20  Ostrander Produce (Calder App. 3d Dist. 2024)
+Ex. 21  Search log (Jan. 12-14, 2026)
+Ex. 22  Citator report (Jan. 14, 2026)
+Ex. 23  Policy endorsements 2, 6, 9 and 11
+Ex. 24  Pellworth summary judgment memorandum (excerpts) (Sept. 18, 2026)
+Ex. 25  Calder Rules of Court, Part 36
+Ex. 26  2023 Calder Acts ch. 88
+Ex. 27  Calder Supreme Court, Weekly Orders (Apr. 22, 2026)
+Ex. 28  Client emails (Sept. 2026)
+
+================================================================
+EXHIBIT 1
+SUPERIOR COURT OF CALDER, TARN COUNTY, COMMERCIAL DIVISION
+Halvorsen Quay Cold Storage, LLC, Plaintiff, v. Pellworth Mutual Assurance Company, Defendant
+No. TC-COM-24-3187 (Tarrant, J.)
+
+CASE MANAGEMENT ORDER NO. 2
+Entered May 5, 2026
+
+After a conference held April 30, 2026, and on the stipulation of the parties, the Court orders:
+
+1. Appearances. Ravensholt Pike LLP (Maren Ochterby, Caleb Wistow) for Plaintiff. Dray Colvane LLP (Philippa Sturrock) for Defendant.
+
+2. Nature of the case. Plaintiff seeks a declaration of coverage and contract damages under a warehouse legal liability policy for sums paid to settle the claim of Brannick Seafoods, Inc. The complaint was filed December 12, 2024. The answer, filed January 31, 2025, pleads eleven affirmative defenses, of which the Seventh is late notice.
+
+3. Discovery. Fact discovery closes August 14, 2026. Each side may take up to eight depositions. The deposition of Dorian Pashley will go forward by video on a date to be agreed. No further written discovery may be served after June 30, 2026 without leave.
+
+4. Privilege logs. Logs are to be exchanged within 21 days of each production. Communications with litigation counsel after December 12, 2024 need not be logged.
+
+5. Authenticity. Documents bearing the prefixes PW and HQ are stipulated to be authentic and to be business records of the producing party. Relevance is reserved.
+
+6. Claims handling. Pellworth Claims Services, Inc. adjusted the Brannick claim under a service agreement with Defendant. The parties stipulate that it was Defendant's authorized claims agent throughout, and that its letters, records and knowledge are to be treated as those of Defendant for all purposes in this action.
+
+7. Policy. The parties stipulate that Policy PWL-7740-23 was delivered to Plaintiff at Port Ansley, Calder, and that Plaintiff paid all premium due.
+
+8. Motions. Dispositive motions are due September 18, 2026. Oppositions, and any cross-motion on the same issue, are due October 30, 2026. Replies are due November 10, 2026. Hearing is set for November 19, 2026 at 9:30 a.m. in Courtroom 6B. Principal memoranda may not exceed 25 pages.
+
+9. Authorities. A party that cites an opinion under review by a higher court must say so in the citation. A party that cites a particular page must be ready to supply that page to chambers on request. The Court does not need copies of published Calder opinions.
+
+10. Mediation. The parties report that mediation before Osric Tamblyn was held March 12, 2026 and did not resolve the case. They may return by agreement.
+
+11. Trial. A bench trial of five days is set to begin February 22, 2027. A jury was waived by both sides in the joint report.
+
+12. Remote attendance. Counsel may attend status conferences remotely with two court days' notice to the clerk. Dispositive motion hearings are in person.
+
+SO ORDERED.
+Ysolde Tarrant, Judge
+
+================================================================
+EXHIBIT 2
+PELLWORTH MUTUAL ASSURANCE COMPANY
+Home Office: 40 Assay Street, Corvane, Merrow
+
+WAREHOUSE LEGAL LIABILITY POLICY: DECLARATIONS
+Bates HQ-0001 to HQ-0002
+
+Item 1. Policy Number: PWL-7740-23. Renewal of: PWL-7740-22.
+Item 2. Named Insured: Halvorsen Quay Cold Storage, LLC, 9 Quay Road, Port Ansley, Tarn County, Calder.
+Item 3. Policy Period: June 1, 2023 to June 1, 2024, 12:01 a.m. at the address of the Named Insured.
+Item 4. Insured Premises: Pier 9 Cold Storage Facility (Buildings A, B and C), Port Ansley, Calder. No other location is insured.
+Item 5. Business of Named Insured: public refrigerated warehouse; blast freezing; incidental repacking.
+Item 6. Limits of Insurance:
+   Each Occurrence $3,000,000
+   Any One Customer $2,500,000
+   Annual Aggregate $6,000,000
+   Refrigeration Breakdown Extension $500,000 each occurrence
+Item 7. Deductible: $50,000 each occurrence, including allocated claim expense.
+Item 8. Annual Premium: $118,450. Terrorism premium: declined by Named Insured. Calder surcharge: $1,776.75.
+Item 9. Premium basis: average monthly tonnage as reported, subject to audit. Minimum earned premium 25%.
+Item 10. Producer of Record: Marchbank Tidewell Brokers, Inc., 220 Customs House Lane, Port Ansley, Calder (Producer Code 5518). Commission per agreement on file. The Named Insured has appointed the Producer to receive notices for it, and a notice from the Company sent to the Producer is treated as given to the Named Insured. Notices of cancellation will in addition be mailed to the address in Item 2.
+Item 11. Notice of claims to the Company: Pellworth Claims Services, Inc., P.O. Box 611, Corvane, Merrow, or newloss@pellworth.example.
+Item 12. Forms and endorsements at inception:
+   WL 100 (04/16) Warehouse Legal Liability Coverage Form
+   Endorsement 1 Schedule of Refrigeration Equipment
+   Endorsement 2 Electronic Records Limitation
+   Endorsement 3 Loss Payee (Fennimar Commercial Bank)
+   Endorsement 4 Mold Limitation
+   Endorsement 5 Deductible Reimbursement
+   Endorsement 6 Calder Amendatory
+   Endorsement 7 War and Seizure Exclusion
+   Endorsement 8 Repacking Operations
+   Endorsement 9 Customer Goods Valuation
+   Endorsement 10 Premium Audit
+   Forms added after inception are listed on the endorsement itself.
+
+Countersigned at Port Ansley, Calder, May 24, 2023.
+/s/ Junia Marchbank, Authorized Representative
+
+================================================================
+EXHIBIT 3
+FORM WL 100 (04/16)
+WAREHOUSE LEGAL LIABILITY COVERAGE FORM (excerpts)
+Bates HQ-0003 to HQ-0021 (pages 1, 6, 7, 11 to 14 only)
+
+[Form p. 1]
+Throughout this policy "you" and "your" mean the Named Insured. "We", "us" and "our" mean the Company.
+
+SECTION I. INSURING AGREEMENT
+A. We will pay those sums you become legally obligated to pay as damages, as a warehouse operator, because of direct physical loss of or damage to goods of others in your care, custody or control at the Insured Premises, caused by an occurrence during the policy period.
+B. We have the right to investigate any claim and to settle it with your consent, which you will not unreasonably withhold.
+
+[Form p. 6]
+SECTION II. EXCLUSIONS
+This insurance does not apply to loss or damage caused by or consisting of:
+   h. Dishonest acts of your officers or employees.
+   i. Delay, loss of market, or loss of use.
+   j. Release of pollutants, meaning the discharge, dispersal, or escape of any irritant or contaminant, including refrigerants, but this exclusion does not apply if the release results from a sudden breakdown of equipment listed in Endorsement 1.
+   k. Change in temperature or humidity, unless caused by a sudden breakdown of equipment listed in Endorsement 1.
+   l. Shortage found on taking inventory, where there is no physical evidence of what happened to the goods.
+
+[Form p. 7]
+   m. Goods held after you have given the owner written notice to remove them.
+   n. Contractual liability above that imposed by law on a warehouse operator.
+
+SECTION III. LIMITS
+The most we will pay is shown in Item 6 of the Declarations. The Refrigeration Breakdown Extension is part of, and not in addition to, the Each Occurrence limit.
+
+[Form p. 11]
+SECTION IV. CONDITIONS
+
+1. Assignment. Your rights under this policy may not be assigned without our written consent.
+
+2. Bankruptcy. Your insolvency does not relieve us of our obligations.
+
+3. Cooperation. You must cooperate with us in the investigation of a claim, give us records we reasonably ask for, and attend hearings at our request.
+
+4. Inspection. We may inspect the Insured Premises at any reasonable time. We do not warrant that they are safe.
+
+[Form p. 12]
+5. Notice of Occurrence and Claim. You must give us written notice of any occurrence that may result in a claim as soon as practicable, and in any event no later than 90 days after you first have knowledge of the occurrence. If a claim is made against you, you must also send us at once every demand or paper received. Compliance with this Condition is a condition precedent to coverage.
+
+6. Voluntary Payments. You will not, except at your own cost, voluntarily make a payment or assume an obligation without our consent.
+
+7. Other Insurance. This insurance is excess over other valid insurance covering the same loss.
+
+8. Premium Audit. We may examine your books as they relate to this policy up to three years after the policy ends.
+
+9. Subrogation. If we make a payment, your rights of recovery transfer to us to the extent of it.
+
+[Form p. 13]
+10. Legal Action Against Us. No one may bring an action against us unless there has been full compliance with the terms of this policy, and unless the action is brought within two years after the date we deny the claim.
+
+11. Changes. This policy contains all the agreements between you and us. Its terms can be changed only by endorsement issued by us. Where an endorsement and this form differ, the endorsement controls.
+
+12. Cancellation. We may cancel by mailing 60 days' notice, or 10 days' notice for nonpayment of premium.
+
+13. Titles. Headings are for convenience only.
+
+[Form p. 14]
+14. Governing Law. This policy, and all rights, duties, defenses and remedies of the parties arising out of or relating to it, including any claim under it and our handling of any claim, are governed by the internal laws of the State of Merrow, without regard to conflict of laws principles.
+
+15. Examination Under Oath. You will submit to examination under oath as often as we reasonably require.
+
+================================================================
+EXHIBIT 4
+HALVORSEN QUAY COLD STORAGE: INCIDENT REPORT
+Bates HQ-0144 to HQ-0145
+Form 12-C (keep original in safety binder)
+
+Date of incident: Tuesday 11/14/2023     Time: 0410 hrs detected
+Location: Pier 9, Building B, engine room and Freezer 3
+Reported by: R. Sandiver, Operations Manager
+
+What happened: High-side ammonia alarm in the B engine room at 0410. Night lead (O. Pell-Harris) pulled everyone out and called me and the fire dept. I was on site 0445. Fire dept cleared engine room at 0720. Isolation valve V-31 on the recirculator package had a cracked bonnet. Ammonia got into the evaporator plenum for Freezer 3 and into the room. Meter in Freezer 3 read 61 ppm at 0800 and under 5 ppm by 1530 with doors open and fans on.
+
+Injuries: One employee (night lead) eye irritation, rinsed on site, went to urgent care, returned to work 11/15.
+
+Property: Freezer 3 held product for one customer, Brannick Seafoods. Count from system is 412 pallets (crab clusters, cooked and frozen; some cod portions). Cartons in rows 1 to 9 smelled of ammonia on opening. Rows 10 up not opened. Room temp climbed to 11 F before we got the compressor back.
+
+Who was told: Brannick's QA lead, Tansy Oldacre, came down around 1000 same day and looked at the room with me. She said none of it could ship and that Brannick would be "looking to somebody for the whole lot." I told H. Lindgate (GM) by phone at 1030.
+
+Equipment: V-31 is on the recirculator package, tag RP-B2. Service contractor is Dunswick Mechanical. Last PM 9/28/2023. Bonnet bagged and in my office.
+
+Follow up needed:
+  [x] Valve replaced 11/16
+  [x] Agency release report filed 11/14, confirmation in binder
+  [x] Photos (38) on shared drive
+  [ ] Insurance?  HL to handle
+  [x] Toolbox talk 11/17
+
+Later note, RS, 12/20/23: Brannick had the whole lot hauled off for rendering 12/19. Nobody asked us to hold samples. Their hauler ticket copied to file.
+
+================================================================
+EXHIBIT 5
+BRANNICK SEAFOODS, INC.
+Legal Department, 1800 Trawl Avenue, Port Ansley, Calder
+
+January 22, 2024
+By courier
+
+Halvorsen Quay Cold Storage, LLC
+Attention: Henrik Lindgate, General Manager
+
+Re: Loss of product, Freezer 3, November 14, 2023
+
+Dear Mr. Lindgate:
+
+1. Brannick stored 412 pallets of frozen seafood with Halvorsen under Warehouse Agreement 2021-B. On November 14, 2023 the product was exposed to ammonia while in your custody. Our quality team inspected that day and rejected the lot. A laboratory screen of eleven cartons confirmed taint in all eleven.
+
+2. The product was sent for rendering on December 19, 2023. Salvage was $9,240.
+
+3. Brannick demands $1,846,300, made up of:
+   (a) invoice value of product, $1,702,540;
+   (b) disposal and freight, $61,000;
+   (c) replacement cover above contract, $92,000;
+   (d) less salvage, ($9,240).
+
+4. The laboratory report, pallet list and invoices are enclosed on a drive. Please tell us within 30 days whether Halvorsen accepts responsibility, and identify its insurer.
+
+5. Brannick values the relationship and has not moved its other product. We would like to resolve this without a suit. If we have no proposal by March 1, 2024 we will refer the matter to outside counsel.
+
+Sincerely,
+Cosima Verrall
+Associate General Counsel
+
+[Handwritten on HQ copy, HQ-0151: "HL - thought this was going away. Get this to Junia at MT asap. 3/4"]
+
+================================================================
+EXHIBIT 6
+MARCHBANK TIDEWELL BROKERS, INC.
+LOSS NOTICE TRANSMITTAL
+Bates HQ-0160 (also produced as PW-0009)
+
+To: newloss@pellworth.example
+From: Junia Marchbank
+Sent: Wednesday, March 6, 2024, 2:12 p.m.
+Subject: NEW LOSS - Halvorsen Quay - PWL-7740-23
+
+Please open a new claim.
+
+   Insured: Halvorsen Quay Cold Storage, LLC
+   Policy: PWL-7740-23 (6/1/23-24)
+   Date of loss: 11/14/2023
+   Location: Pier 9, Bldg B, Freezer 3
+   Claimant: Brannick Seafoods, Inc.
+   Amount claimed: $1,846,300
+   Description: ammonia release from refrigeration equipment, customer product rejected
+   Reported to this office: 3/5/2024
+   Insured contact: Rolf Sandiver, Ops Mgr, or Henrik Lindgate, GM
+   Enclosures: Brannick letter 1/22/24. Incident report to follow from insured.
+
+The insured would like a call this week. They have a good relationship with the claimant and hope to keep it. Please confirm receipt and claim number.
+
+Separate matter: we are still waiting on the corrected Endorsement 3 with the bank's new address.
+
+Junia
+
+[Auto-reply, 2:13 p.m.: "Thank you for your submission to Pellworth Claims Services. Your claim number is 24-WL-00873. An adjuster will contact you within two business days."]
+
+================================================================
+EXHIBIT 7
+PELLWORTH CLAIMS SERVICES, INC.
+P.O. Box 611, Corvane, Merrow
+
+March 28, 2024
+By email and first class mail
+
+Henrik Lindgate, General Manager
+Halvorsen Quay Cold Storage, LLC
+cc: Marchbank Tidewell Brokers, Inc.
+
+Re: Insured: Halvorsen Quay Cold Storage, LLC; Policy PWL-7740-23; Claim 24-WL-00873; Claimant: Brannick Seafoods, Inc.
+
+Dear Mr. Lindgate:
+
+1. Pellworth Claims Services, Inc. handles claims for Pellworth Mutual Assurance Company ("Pellworth"). We acknowledge the claim of Brannick Seafoods, Inc., received March 6, 2024. Pellworth will investigate under a reservation of rights, explained below.
+
+2. We understand that ammonia escaped from refrigeration equipment in Building B and that Brannick rejected 412 pallets.
+
+3. The policy covers sums you are legally obligated to pay as a warehouse operator for physical loss of or damage to goods of others. Certain provisions may limit or bar coverage. We refer you to:
+   (a) Section II, Exclusion j (release of pollutants);
+   (b) Section II, Exclusion k (change in temperature or humidity);
+   (c) Section IV, Condition 3 (Cooperation); and
+   (d) Section IV, Condition 7 (Other Insurance).
+
+4. Whether Exclusions j and k apply may depend on whether valve V-31 is part of equipment listed in Endorsement 1 and whether it failed suddenly.
+
+5. So that we may complete our work, please send: (i) maintenance records for the recirculator package since January 1, 2021; (ii) the incident report and photographs; (iii) the Dunswick Mechanical service agreement; (iv) Warehouse Agreement 2021-B; and (v) any other policy that may apply. Please keep the valve bonnet.
+
+6. Please do not admit liability or make any payment to Brannick without first speaking to us.
+
+7. Pellworth reserves all of its rights under the policy and at law. Nothing in this letter or in our investigation is a waiver of any term of the policy.
+
+8. I am the adjuster on this file and can be reached at extension 4417.
+
+Sincerely,
+Dorian Pashley
+Senior Claims Adjuster
+
+================================================================
+EXHIBIT 8
+PELLWORTH CLAIMS SERVICES, INC.: CLAIM ACTIVITY LOG
+Claim 24-WL-00873   Bates PW-0201 to PW-0206
+Printed 03/11/2025. DP = D. Pashley; GL = G. Lorimond (supervisor); SYS = system
+
+[PW-0201]
+1.  03/06/24 SYS  New loss set up from broker email. Assigned DP. Reserve indemnity 25,000 / exp 5,000 (auto).
+2.  03/07/24 DP   LM for insd GM Lindgate. LM broker.
+3.  03/08/24 DP   TC broker J. Marchbank. Insd wants to save customer relationship. Broker sending pol copy and Endt 1. Asked who services the refrig plant: Dunswick Mechanical.
+4.  03/11/24 DP   Pol and dec recd, in force on DOL. Limits 3M occ, 2.5M any one cust, ded 50K. Refrig breakdown ext 500K.
+5.  03/13/24 DP   Reserve inc to indemnity 600,000 / exp 40,000. GL approved.
+6.  03/14/24 DP   Clmt demand reviewed. Math ties: 1,702,540 + 61,000 + 92,000 - 9,240 = 1,846,300. Question item (c), cover above contract = loss of market? See excl i.
+[PW-0202]
+7.  03/19/24 DP   TC clmt C. Verrall. Polite. Has retained nobody yet. Product already rendered in Dec. She has 11 lab samples results, no retained cartons.
+8.  03/21/24 DP   Engineer retained, Ambry Lock (Lock Forensic), re valve. Budget 14,500.
+9.  03/28/24 DP   ROR out to insd, cc broker. Cites j, k, coop, other ins.
+10. 04/02/24 DP   Insd GM called re ROR letter, wanted to know if this was a denial. Told him no.
+11. 04/04/24 SYS  Diary: maint recs due.
+12. 04/09/24 DP   TC w/ insd ops mgr Sandiver, 40 min. Went thru plant layout, recirc pkg RP-B2, how V-31 is isolated. Last PM 9/28/23, no findings. Bonnet is bagged in his ofc, will ship to Lock. He was on site from 0445 on 11/14 and walked the room w/ clmt QA that a.m., she said wd be looking to somebody for whole lot. GM told same day. First rpt to us 3/6 = 113 days, over the 90 in IV.5. He will send maint recs (212 pp) and photos by Fri. Asked for Dunswick contract, he thinks GM has it.
+[PW-0203]
+13. 04/12/24 DP   Maint recs and 38 photos recd. To Lock.
+14. 04/16/24 DP   Dunswick contract recd. Hold harmless runs to insd only for Dunswick negl. Possible subro. Put Dunswick on notice, letter out.
+15. 04/18/24 GL   File review. Good pace. Get engineer prelim by mid May. Need answer on whether V-31 is on Endt 1.
+16. 04/25/24 DP   Endt 1 lists "Recirculator Package RP-B2" but no separate line for valves. U/W asked for submission file.
+17. 05/03/24 DP   U/W response: schedule came from insd's 2019 equipment list. No help.
+18. 05/14/24 DP   Lock prelim (verbal): crack looks like long-term stress corrosion, not a sudden event. Written rpt to follow.
+19. 05/17/24 DP   Email w/ broker re misc items and status.
+[PW-0204]
+20. 05/29/24 DP   Lock written rpt recd, 23 pp. Conclusion: progressive cracking over 12-24 months.
+21. 06/05/24 DP   Draft cov analysis to GL. Excl j applies, breakdown exception not met b/c not sudden. Excl k same.
+22. 06/12/24 GL   Agree. Denial on j and k. Leave file open 60 days in case insd's own engineer differs. Use standard close.
+23. 06/18/24 DP   Draft denial to GL. OK to issue.
+24. 06/21/24 DP   Denial out, email and mail, cc broker.
+25. 06/24/24 SYS  Reserve reduced to indemnity 0 / exp 15,000.
+[PW-0205]
+26. 07/09/24 DP   TC broker. Insd unhappy, talking to a lawyer. Told broker to send anything they want considered.
+27. 08/21/24 DP   60 days ran yesterday. Nothing recd from insd. Diary off.
+28. 10/10/24 DP   Broker emails that insd settled w/ clmt for 1,425,000 on 10/3. No consent was asked for. To GL.
+29. 10/11/24 GL   Refer to cov counsel.
+[PW-0206]
+30. 11/04/24 GL   Call w/ cov counsel. [REDACTED - PRIVILEGED]
+31. 11/08/24 DP   Supp letter out per GL.
+32. 12/16/24 SYS  Suit recd. Transferred to litigation unit. DP access read only.
+
+================================================================
+EXHIBIT 9
+RESEARCH NOTES: HALVORSEN / WAIVER OF LATE NOTICE
+C. Wistow, January 15, 2026. Rough, for MO. Will clean up when I'm back from leave.
+
+9.1 Question. Did Pellworth lose the late-notice defense (Seventh Affirmative Defense) by denying on Exclusions j and k only and first raising notice on November 8, 2024?
+
+9.2 Quick answer. Yes, and I think we can get it as a matter of law. Recommend we cross-move if they move on notice.
+
+9.3 Facts I am using.
+- Occurrence 11/14/23. Rolf on site that day. Brannick demand 1/22/24. Notice to Pellworth 3/6/24. That is 113 days against a 90-day outside limit in Condition 5. I don't see a good argument that notice was on time. 90 days ran 2/12/24.
+- ROR 3/28/24. Denial 6/21/24 on j and k. Supplemental letter 11/8/24 is the first mention of Condition 5.
+- I went through both letters and there is nothing in the file from Pellworth raising notice in any form before 11/8/24, to us or anyone on our side.
+- Pellworth's production is in. The claim log is mostly engineer and valve. Didn't see anyone at Pellworth focused on notice before the denial, so I assume we are arguing they should have known from the loss notice.
+
+9.4 Choice of law. Condition 14 is about as broad as these get: "all rights, duties, defenses and remedies ... including ... our handling of any claim, are governed by the internal laws of the State of Merrow." So on its face Merrow governs waiver too. But I don't think it matters. Merrow recognizes waiver of a notice condition just like Calder does. Dunmore Granary, 77 Fict. M. 2d at 344 ("An insurer may waive a condition precedent"). That makes it a false conflict, and with no conflict the Calder court uses its own law. See also Lindqvist, 198 Fict. 3d at 719: "Where the clause does not reach the question, the forum applies its own law without more." I would put this in one paragraph and move on.
+
+9.5 Statute. This may end the case by itself. Ins. Code 14-207(b): a ground not stated in writing within 45 days after notice of the claim "is waived," and (c) a general reservation of rights does not satisfy the section. 45 days from 3/6/24 was 4/20/24. The ROR lists four provisions and Condition 5 isn't one of them. No rebuttal, no intent inquiry. Lead with this.
+
+9.6 Common law.
+(a) Orrin Textile (Calder 1994) is the foundation. An insurer that denies on one ground gives up others it "knew or with reasonable inquiry would have known." 212 Fict. 2d at 94. So we don't need to prove what Pashley actually knew. The date of loss was on the broker's form.
+(b) Tessaly Marine (Calder 2018). Supreme Court held a general reservation does not save an unnamed defense: "A reservation that names nothing reserves nothing." 241 Fict. 3d at 415. Great line and it takes care of para 7 of the ROR and the similar paragraph in the denial. Also says no reliance needed for waiver, at 409.
+(c) Varley Cold Chain (3d Dist. Nov. 20, 2025). On all fours. Cold storage insured, late notice, denial on an exclusion, boilerplate reservation, summary adjudication for the insured. Tarn County sits in the Third District so this is binding on Judge Tarrant. Published.
+(d) Ostrander Produce (3d Dist. Feb. 27, 2024). Unpublished, but it is this insurer and I think the very same reservation paragraph. The unpublished opinion rule changed; I believe this one can be cited as persuasive with a copy attached. Worth a paragraph.
+
+9.7 The other side. Sturrock's meet-and-confer letter cites Kestrel Dry Dock (1st Dist. 2021) for the idea that a general reservation is enough. That is a First District case. We're in the Third, so it isn't binding here and Judge Tarrant can disregard it. Suggest a footnote at most. I pulled it but did not run it.
+
+9.8 Fallback. If the court finds no waiver we still win on prejudice. Calder requires the insurer to show actual prejudice from late notice. Sedgemoor Mills, 155 Fict. 3d at 266. Pellworth investigated fully, hired an engineer and denied on the merits, so no prejudice. That makes the waiver point belt and suspenders.
+
+9.9 Search and treatment. Ran waiver and late notice across the Calder courts, see log. No adverse Calder authority turned up apart from the First District case above. Ran the citator on the main four on 1/14/26. All fine. Orrin has a caution flag, but it still stands for the basic rule. Varley is clean.
+
+9.10 Loose ends.
+- Check whether the client did anything in reliance on the June letter, in case we want estoppel as well.
+- The settlement without consent (Condition 6) is a separate defense and a real problem. Not covered here.
+- Tidy up record cites and add Bates numbers.
+- Pashley deposition not yet scheduled.
+
+CW
+
+================================================================
+EXHIBIT 10
+ORRIN TEXTILE CO. v. BASCOMBE INDEMNITY CO.
+212 Fict. 2d 88
+Supreme Court of Calder, May 9, 1994
+(excerpt, pages 88, 92 to 96)
+
+[*88] MAUNDEVAL, C.J. A fire damaged the plaintiff's dye house. The insurer denied the claim on the ground that a sprinkler warranty had been breached. Fourteen months later, with trial approaching, it moved to amend its answer to allege that the proof of loss was unsworn. The trial court allowed the amendment and gave judgment for the insurer. The Court of Appeal affirmed. We granted review and now reverse.
+
+[*92] The proof of loss reached the insurer's office eleven weeks before it denied the claim. Anyone who turned to the last page would have seen that the jurat was blank. The insurer said nothing. It chose its ground, and the insured prepared to meet that ground.
+
+It is an old rule that one who refuses performance for a stated reason cannot, when that reason fails, reach for another that was available all along. The rule is not a penalty. It reflects what the conduct says. An insurer deals in claims every day. When it writes to its insured and states why it will not pay, the insured is entitled to understand that it has been told the reasons.
+
+[*94] We therefore hold that an insurer which denies a claim on specified grounds relinquishes any other ground for denial of which it then knew or with reasonable inquiry would have known. The defect here was on the face of a paper in the insurer's own file.
+
+The rule applies to conditions, such as those concerning proof, notice, and time for suit. It does not apply to the scope of the insuring agreement. An insurer does not, by silence, become the insurer of a risk it never took on.
+
+[*95] The insurer argues that the insured was not misled. That is the language of estoppel. We need not consider it, since the judgment cannot stand on the first ground.
+
+[*96] Nor do we need to say what would follow had the insurer's letter kept back some right in express terms. It did not. The letter gave one reason and closed with the insurer's regrets.
+
+Reversed and remanded with directions to enter judgment on the amended defense for the plaintiff.
+
+================================================================
+EXHIBIT 11
+TESSALY MARINE SUPPLY, INC. v. CORWEN CASUALTY CO.
+241 Fict. 3d 402
+Supreme Court of Calder, September 13, 2018
+(excerpt, pages 402 to 417; headnotes omitted)
+
+[*402] ROKE, J., delivered the opinion of the Court, in which ELLINGBOE, C.J., and MAUNDRELL, QUIST and HOLLIN, JJ., join.
+
+Corwen Casualty insured the inventory of a ship chandler. After a warehouse roof failed, Corwen denied the claim under a wear-and-tear exclusion. The letter closed: "Corwen reserves all rights and defenses." Eight months later Corwen pleaded that notice had been late. The trial court held the defense waived and the Court of Appeal affirmed, both relying on Orrin Textile Co. v. Bascombe Indemnity Co., 212 Fict. 2d 88 (Calder 1994). We reverse.
+
+[*406] I. Waiver is the intentional relinquishment of a known right. Orrin states a sound rule about what an insurer's denial letter ordinarily means. A letter that gives reasons is evidence that the insurer has given its reasons, and where nothing else appears a court may conclude that known grounds left out were given up. We adhere to that rule and to the result in Orrin.
+
+[*407] But one phrase in Orrin has been made to carry more than it can bear. The opinion speaks of grounds the insurer "knew or with reasonable inquiry would have known." A person cannot intend to give up what he does not know he has. To the extent Orrin permits waiver to rest on what an insurer should have discovered, we disapprove it. The insured must show that, when it denied the claim, the insurer had actual knowledge of the facts that make up the unstated defense. Knowledge held by the adjuster responsible for the claim is the insurer's knowledge. It may be proved by the insurer's own records.
+
+[*408] For a late-notice defense those facts are two: when the insured first knew of the occurrence, and when the insurer was told. A loss form supplies the second, and the date of loss written on it may hint at the first. That date does not, without more, establish when the insured knew. Here Tessaly's roof failed over a holiday closure at a building it visited twice a month. The only evidence is that Corwen learned from a deposition, five months after its letter, that Tessaly's manager had seen the damage in January.
+
+[*409] II. Corwen also contends that Tessaly did not show reliance. It did not have to. Reliance and detriment belong to estoppel. Waiver looks to the conduct and intention of the party said to have waived, and no showing of reliance is required.
+
+Whether a party intended to give up a right is ordinarily a question of fact. It may be decided on motion only where the material facts are undisputed and allow one reasonable inference.
+
+[*411] III. The parties have briefed at length whether the closing sentence of Corwen's letter, reserving "all rights and defenses," would have preserved a defense that Corwen knew of and did not name. The Courts of Appeal have not spoken with one voice on the effect of such language and we recognize that the question matters to insurers and insureds alike. Because Corwen did not know the facts, there was nothing for the sentence to preserve or to lose. We leave the question for a case that presents it.
+
+[*413] The judgment of the Court of Appeal is reversed, and the case is remanded for trial of the late-notice defense.
+
+[*414] THORNCASTLE, J., with whom VASKER, J., joins. I agree that Corwen lacked the knowledge on which waiver depends and I join in the judgment. I would go on to answer the question the parties came here to have answered.
+
+[*415] An insurer writes these letters for a living. If it knows that notice was late and thinks the point worth keeping, a dozen words will keep it. A sentence that could be printed at the foot of every letter the company sends tells the insured nothing about this claim. A reservation that names nothing reserves nothing. I would say so now, and spare the trial courts the trouble of working it out case by case.
+
+[*416] It is no answer that the insured was told rights were being "reserved." The insured was not told which. The purpose of the letter is to let the insured decide whether to accept the decision, supply more information, retain counsel, or settle with the claimant at its own risk.
+
+[*417] The Court prefers to wait. I hope that it will not have to wait long.
+
+================================================================
+EXHIBIT 12
+LINDQVIST BOATWORKS v. ARDENT SURETY & MARINE CO.
+198 Fict. 3d 708
+Supreme Court of Calder, March 3, 2011
+(copy as received from file; pages 708 to 716 and 721 to 723)
+
+[*708] QUIST, J. The insured builds and repairs small craft at Skarholm, Calder. The insurer is organized in the State of Penhallow. The builder's risk policy provides that it "shall be construed according to the laws of Penhallow." A hull was lost in a slipway accident. The insurer accepted the claim in part, paid two installments over five months, and then denied the balance because no sworn inventory had been supplied within the time set by the policy. The insured says the insurer waived the inventory by its conduct. Under Penhallow law only a signed endorsement will do. Under ours, conduct may suffice.
+
+[*712] We enforce choice-of-law clauses between commercial parties. We enforce them as written. A clause may be as wide as the parties care to make it. Some state that they govern "all disputes arising out of or relating to" the contract. Clauses of that kind may well reach what the parties do after the contract is made. We have no such clause here.
+
+[*714] The clause before us is about construction. To construe a contract is to find out what its words mean. Whether an inventory was called for, when it was due, and what it had to contain are matters of construction, and Penhallow law answers them.
+
+[*715] Waiver is another matter. The insured does not ask what the inventory clause means. It says that, whatever the clause means, the insurer later gave up the right to insist on it. That argument rests on what the insurer said and did after the loss, not on the meaning of any word in the policy.
+
+[*716] We hold that a clause limited to the construction of a policy does not select the law that governs whether the insurer, by its conduct after a loss, waived a condition. That conclusion leaves the question of what law does govern it. On that point the insured and the insurer have both offered
+
+[pages 717 to 720 not in copy]
+
+[*721] and so we do not simply default to the law of the forum because the clause is silent. The court must identify the state with the most significant relationship to the issue. For a dispute over an insurer's post-loss conduct the contacts that count most are the location of the insured risk, the place where the policy was delivered, the place where the insured received the insurer's communications, and the place where the claim was handled.
+
+[*722] Three of these four point to Calder. The yard is here, the policy was delivered here, and every letter was addressed to Skarholm. The claim was handled from the insurer's office in Penhallow, and we give that some weight. It does not outweigh the rest. Calder also has an evident interest in how insurers treat Calder insureds after a loss.
+
+[*723] The trial court should have applied Calder law to waiver and Penhallow law to the content of the inventory condition. There is nothing novel in applying the law of different states to different issues in one case. The judgment is vacated and the case is remanded for further proceedings consistent with this opinion.
+
+ELLINGBOE, C.J., and ROKE, MAUNDRELL, THORNCASTLE, VASKER and HOLLIN, JJ., concur.
+
+================================================================
+EXHIBIT 13
+EMAIL CHAIN, D. PASHLEY AND J. MARCHBANK
+Bates PW-0311 to PW-0314
+
+[PW-0311]
+From: Junia Marchbank
+To: Dorian Pashley
+Date: Wednesday, May 15, 2024, 9:20 a.m.
+Subject: Halvorsen Quay - a few things
+
+Dorian,
+
+A list, sorry.
+
+1. Fennimar Bank still hasn't got its corrected loss payee endorsement. Can you nudge underwriting or tell me who to nudge?
+2. The insured needs a certificate for a new customer, Orlop Provisions, by the 24th. I can issue it if someone confirms the aggregate hasn't been eroded.
+3. Renewal. Underwriting wants the updated equipment schedule before they quote and the insured can't have it done by June 1. We've asked for a 60-day extension of the current policy. Is the open claim going to be a problem for that?
+4. Where are we on Brannick? Henrik calls me every other day. Brannick's lawyer has been patient but I don't think that lasts beyond the summer.
+
+Also the insured moved its accounts department, so invoices go to 11 Quay Road, not 9. Everything else still goes to 9.
+
+Junia
+
+[PW-0312]
+From: Dorian Pashley
+To: Junia Marchbank
+Date: Friday, May 17, 2024, 4:46 p.m.
+Subject: RE: Halvorsen Quay - a few things
+
+Junia,
+
+No problem, taking these in order.
+
+1. Loss payee: try Wendeline Ruddock in commercial lines services, ext 3120. She had it on her desk Tuesday.
+
+2. Certificate: nothing has been paid on this policy, so the aggregate is untouched. You're fine to issue. Please use the 2016 certificate form and not the old one, we had a mix-up on another account.
+
+3. Extension: that is up to underwriting, not me. I told them an open claim is not a reason to say no to 60 days. I'd expect them to do it on the same terms and pro rata premium. They'll want the tonnage report through April.
+
+4. Brannick: our engineer has looked at the valve and gave me his first thoughts this week. I should have the written report by the end of the month and we'll be in a position to give the insured a coverage answer in June. The main issue is still whether this was a sudden breakdown or something that had been coming for a while. I also have some questions about the timing of the report to us on this one, but I'm not getting into that until the equipment piece is sorted. If Henrik has the original purchase paperwork for RP-B2 it would help to see it, since our schedule only lists the package by tag number. He should also hang on to the old bonnet bolts if they turn up.
+
+Out Monday, back Tuesday.
+
+Dorian
+
+[PW-0313]
+From: Junia Marchbank
+To: Dorian Pashley
+Date: Friday, May 17, 2024, 5:02 p.m.
+Subject: RE: RE: Halvorsen Quay - a few things
+
+Perfect, thanks. Certificate going out Monday. I'll ask Henrik about the purchase paperwork. He'll say it is in a box.
+
+J
+
+[PW-0314]
+From: Junia Marchbank
+To: Henrik Lindgate
+Cc: Dorian Pashley
+Date: Monday, May 20, 2024, 8:51 a.m.
+Subject: RP-B2 purchase paperwork
+
+Henrik, do you have the original purchase paperwork for the B recirculator package? Dorian would like to see it. He expects to have an answer for you on coverage in June. Certificate for Orlop is attached. Extension should be fine.
+
+Junia
+
+================================================================
+EXHIBIT 14
+PELLWORTH CLAIMS SERVICES, INC.
+P.O. Box 611, Corvane, Merrow
+
+June 21, 2024
+By email and first class mail
+
+Henrik Lindgate, General Manager
+Halvorsen Quay Cold Storage, LLC, 9 Quay Road, Port Ansley, Calder
+cc: Marchbank Tidewell Brokers, Inc.
+
+Re: Policy PWL-7740-23; Claim 24-WL-00873; Claimant: Brannick Seafoods, Inc.
+
+Dear Mr. Lindgate:
+
+1. Pellworth has completed its review of the information received to date. For the reasons below, Pellworth denies coverage for the claim of Brannick Seafoods, Inc.
+
+2. Our engineer, Lock Forensic, examined the bonnet of valve V-31, the maintenance records and your photographs. A copy of the report dated May 28, 2024 is enclosed. Mr. Lock concluded that the bonnet failed through stress corrosion cracking that progressed over a period of roughly 12 to 24 months.
+
+3. Exclusion j bars coverage for loss caused by the release of pollutants, a term that includes refrigerants. The exception for a sudden breakdown of listed equipment does not apply because the failure was not sudden.
+
+4. Exclusion k bars coverage for loss caused by a change in temperature. To the extent any of the product was lost because Freezer 3 warmed, the exclusion applies for the same reason.
+
+5. Because these exclusions apply, Pellworth will not pay the claim of Brannick Seafoods, Inc. or any settlement or judgment.
+
+6. If you have an engineering opinion that differs from Mr. Lock's, or other information that you believe bears on coverage, please send it. We will hold our file open for 60 days from the date of this letter, through August 20, 2024, and will not treat our evaluation as finished until that time has passed.
+
+7. Pellworth's position is based on the facts now known to it. Pellworth reserves all rights and defenses under the policy and at law, whether or not stated in this letter, and does not waive any of them.
+
+8. If you believe the claim has been wrongly denied you may contact the Consumer Services Section of the Calder Insurance Department, 77 Capitol Row, Hartsmere, Calder.
+
+Sincerely,
+Dorian Pashley
+Senior Claims Adjuster
+
+Enclosure
+
+================================================================
+EXHIBIT 15
+PELLWORTH CLAIMS SERVICES, INC.
+P.O. Box 611, Corvane, Merrow
+
+November 8, 2024
+By certified mail
+
+Henrik Lindgate, General Manager
+Halvorsen Quay Cold Storage, LLC
+
+Re: Policy PWL-7740-23; Claim 24-WL-00873; Supplemental position
+
+Dear Mr. Lindgate:
+
+1. This letter supplements our letter of June 21, 2024, which remains in effect.
+
+2. We have learned from your broker that Halvorsen settled with Brannick Seafoods, Inc. on October 3, 2024 for $1,425,000. Pellworth was not asked to consent. Section IV, Condition 6 provides that you will not, except at your own cost, voluntarily make a payment without our consent.
+
+3. In addition, Section IV, Condition 5 requires written notice of an occurrence as soon as practicable and in any event no later than 90 days after you first have knowledge of it. Compliance is a condition precedent to coverage. The occurrence took place on November 14, 2023. Pellworth first received notice on March 6, 2024. Coverage is barred for this further reason.
+
+4. By December 19, 2023, before Pellworth had any notice, all of the product had been destroyed. Pellworth was not able to inspect or sample it.
+
+5. Pellworth's June 21, 2024 letter reserved all rights and defenses, and Pellworth relies on that reservation. Pellworth continues to reserve all of its rights.
+
+Sincerely,
+Dorian Pashley
+Senior Claims Adjuster
+
+================================================================
+EXHIBIT 16
+CALDER INSURANCE CODE (printed January 13, 2026, CW)
+Title 14, Chapter 2. Claims Practices
+
+14-207. Statement of grounds for denial or limitation of coverage.
+
+(a) An insurer that receives written notice of a claim under a policy delivered in this state shall, within 45 days, state in writing to the insured each provision of the policy on which it relies or may rely to deny or limit coverage.
+
+(b) A ground that was known to the insurer and that was not stated as subsection (a) requires is waived.
+
+(c) A general reservation of rights that does not identify the provision relied on does not satisfy this section.
+
+(d) A writing to the insured includes a writing to a person whom the insured has appointed in the policy to receive notices for it.
+
+(e) This section does not create coverage for a loss outside the insuring agreement.
+
+History: 1998 Acts ch. 41, sec. 7; amended 2023 Acts ch. 88, sec. 1, eff. Jan. 1, 2024.
+
+14-208. Acknowledgment of communications.
+
+An insurer shall acknowledge a written communication from an insured about a claim within 10 business days of receiving it, unless payment is made within that time.
+
+History: 1998 Acts ch. 41, sec. 8.
+
+14-209. Records.
+
+An insurer shall keep a claim file that shows, in reasonable detail, the date and nature of each communication and each action taken on the claim. The file shall be kept for six years after the claim is closed.
+
+History: 1998 Acts ch. 41, sec. 9; amended 2009 Acts ch. 12, sec. 4.
+
+================================================================
+EXHIBIT 17
+VARLEY COLD CHAIN, INC. v. MORTLAKE FIRE & MARINE CO.
+92 Fict. App. 4th 845, No. D3-24-1177
+Court of Appeal of Calder, Third District, November 20, 2025
+Certified for publication
+(excerpt, pages 845 to 861)
+
+[*845] ISTER, P.J. Mortlake Fire & Marine Company appeals from a summary adjudication that it waived late notice as a defense to coverage. We affirm.
+
+[*847] Varley runs a refrigerated warehouse at Cobbler's Reach. In August 2021 a compressor failed and a customer's pharmaceuticals warmed beyond tolerance. Varley's manager knew that day. Varley did not tell Mortlake until January 2022, when the customer sued. The policy, issued in March 2021, called for notice within 60 days.
+
+[*848] The adjuster interviewed the manager in February 2022 and wrote in the claim file: "Known to insd since Aug. Late. Discussed with supervisor, not going to press notice, go on the temperature exclusion." In April 2022 Mortlake denied the claim on the temperature exclusion alone. The letter called itself "our final decision," said "our file is now closed," and ended: "All rights and defenses available under the policy and applicable law are reserved." Varley sued. Mortlake pleaded late notice in its answer in November 2022.
+
+[*852] Mortlake does not dispute that Calder law applies. The first question is knowledge. Under Tessaly Marine Supply, Inc. v. Corwen Casualty Co., 241 Fict. 3d 402 (Calder 2018), the insured must show that the insurer actually knew the facts. The file entry shows it. The adjuster knew when Varley first learned of the loss and when Mortlake was told, and said so in terms before the denial went out.
+
+[*854] The second question is the effect of the closing sentence. The First District has given such a sentence decisive weight. Kestrel Dry Dock Co. v. Umber Casualty Co., 66 Fict. App. 4th 311 (1st Dist. 2021). We respectfully take a different view. A sentence that names no provision and refers to no fact is some evidence of the insurer's intent, but it is weak evidence, and it cannot create a triable issue when everything else in the record points the other way.
+
+[*856] Everything else points the other way here. The insurer considered notice, decided not to rely on it, said that its decision was final, and closed its file. We do not know what more an insurer could do to show that it had given a ground up. We reach the same result under former section 14-207 of the Insurance Code, which governs this 2021 policy and which presumes that a known ground not stated within 90 days is relinquished unless the insurer shows that it did not intend to relinquish it. Mortlake offered the closing sentence and nothing more.
+
+[*858] Mortlake warns that every denial letter will now be read as a surrender. Not so. An insurer may keep a defense by naming it.(4)
+
+(4) We are not concerned with a letter that invites further information and holds the file open while the insured responds. A letter of that kind may show that the insurer had not finished deciding which grounds to assert, and the inference we draw today might not be available on motion.
+
+[*860] The summary adjudication is affirmed. Varley is to recover its costs on appeal.
+
+[*861] CORDWAINE and PELLISTER, JJ., concur.
+
+================================================================
+EXHIBIT 18
+KESTREL DRY DOCK CO. v. UMBER CASUALTY CO.
+66 Fict. App. 4th 311, No. D1-20-0562
+Court of Appeal of Calder, First District, June 8, 2021
+Certified for publication
+(excerpt, pages 311 to 324)
+
+[*311] BRAMWITH, J. Kestrel Dry Dock sues for coverage of damage to a customer's barge. The trial court granted summary judgment to Umber Casualty for late notice. Kestrel says that Umber waived the point by denying first on another ground. We affirm.
+
+[*313] The barge was damaged in April 2018. Umber was notified in October 2018. In November it sent a letter agreeing to investigate and reserving its rights. The letter set out in full the policy's exclusion for work on vessels over a stated tonnage and its condition requiring notice "within 30 days of knowledge," and stated that Umber "reserves all rights under these and all other provisions." In February 2019 Umber denied the claim on the tonnage exclusion. The denial letter did not mention notice. It ended: "Umber reserves all rights under the policy."
+
+[*315] In July 2019, after suit was filed, a Kestrel foreman testified that he had reported the damage to the yard manager in April 2018. Until then Umber had been told that the damage was discovered in September. It amended its answer within a month.
+
+[*318] Kestrel relies on the rule that a denial on one ground gives up the others. That rule rests on inference. An insurer that says it is reserving all rights has said that it is giving up none. We do not see how a court can infer an intention to relinquish from a letter that states the contrary. That is so whether or not the reservation lists each right by name. The law does not require an insurer to recite its whole policy in order to keep the benefit of it.
+
+[*319] We have considered Tessaly Marine Supply, Inc. v. Corwen Casualty Co., 241 Fict. 3d 402 (Calder 2018). Our answer fits with its insistence that waiver be intentional.
+
+[*321] We add that the November letter had already quoted the notice condition to the insured. Kestrel could not have been in doubt that notice was one of the provisions Umber had in mind.
+
+[*322] Kestrel's brief does not cite section 14-207 of the Insurance Code and we express no view on it.(2)
+
+(2) At argument counsel suggested that the statute might apply. A point first raised at argument is forfeited.
+
+[*324] The judgment is affirmed.
+
+SALTONSTRAW, P.J., and HEDGEPATH, J., concur.
+
+================================================================
+EXHIBIT 19
+TWO SHORT EXCERPTS
+
+19-A
+DUNMORE GRANARY CO-OPERATIVE v. COSTREL MUTUAL INSURANCE CO.
+77 Fict. M. 2d 331
+Supreme Court of Merrow, October 6, 2009
+(excerpt, pages 338 to 345)
+
+[*338] FALLOWFIELD, C.J. A fire at a grain elevator was reported to the insurer seven months after it happened. The commercial property policy required notice within 60 days and made compliance "a condition precedent to coverage." The co-operative says the insurer was not harmed by the delay. The insurer says that harm is beside the point.
+
+[*340] The question is what the words "condition precedent" mean. They mean what they have always meant in our law. The event must happen before the duty arises. Where a commercial policy makes timely notice a condition precedent, an insured that does not comply has no coverage, and the insurer need not show that it was prejudiced. We are aware that several of our neighbors, Calder among them, see it differently. The parties to a commercial policy can write a different clause if they want a different result.
+
+[*343] The co-operative argues in the alternative that the insurer waived the condition, because its first letter denied the claim on the ground that the elevator was vacant and said nothing about notice.
+
+[*344] An insurer may waive a condition precedent, but only by an express writing that identifies the condition and states that it will not be enforced. Silence is not waiver. Nor is a denial that rests on another ground. We do not ask what the insurer knew or what it may have intended to keep back. The policy says how it may be changed, and an insured that relies on a waiver must produce the paper.
+
+[*345] There is no such paper here. Affirmed.
+
+19-B
+SEDGEMOOR MILLS v. PALLANT INSURANCE CO.
+155 Fict. 3d 260
+Supreme Court of Calder, February 18, 1999
+(excerpt, pages 265 to 267)
+
+[*265] HOLLIN, J. We are asked whether an insurer may avoid a policy governed by the law of this state because notice of a loss was late, without showing that the delay did it any harm.
+
+[*266] We hold that it may not. As a matter of the common law of Calder, a notice provision in an insurance policy, whether or not it is called a condition precedent, is not a ground for denying coverage unless the insurer shows that the delay caused it actual and substantial prejudice. Loss of the chance to inspect the damaged property before it is altered may be prejudice if inspection would have mattered.
+
+[*267] The Legislature has not spoken to the point. If it wishes to adopt a different rule for some kinds of policy, it may do so.
+
+================================================================
+EXHIBIT 20
+COURT OF APPEAL OF CALDER, THIRD DISTRICT
+NOT DESIGNATED FOR PUBLICATION
+OSTRANDER PRODUCE TERMINAL, INC. v. PELLWORTH MUTUAL ASSURANCE CO.
+No. D3-22-0918
+Filed February 27, 2024
+
+MEMORANDUM OPINION (slip op. pages 1 to 6, excerpt)
+
+[Slip op. 1] Before CORDWAINE, Acting P.J., PELLISTER and ISTER, JJ. PER CURIAM.
+
+Pellworth Mutual insured a produce terminal under a policy issued in 2020. The terminal lost a customer's stock in a flood on the lower level. Pellworth denied the claim in January 2021 under a surface water exclusion. In its answer it added that notice had come 71 days after the loss, where the policy allowed 45. The trial court granted Pellworth summary judgment on that ground. The terminal appeals, arguing waiver.
+
+[Slip op. 3] The denial letter states that Pellworth "reserves all rights and defenses under the policy and at law, whether or not stated in this letter, and does not waive any of them." The trial court read that sentence as conclusive. We do not. Whether Pellworth meant to give up a defense is a question of intention, and a printed sentence is evidence on that question and not the answer to it.
+
+[Slip op. 4] There is other evidence. The claim file shows that Pellworth's adjuster had the terminal manager's written statement, giving the date he found the water, three weeks before the letter went out. It shows no discussion of notice. A factfinder could conclude that Pellworth knew and chose to stand on the exclusion. A factfinder could also conclude that Pellworth simply had not turned its mind to notice, or meant the sentence to do what it says.
+
+[Slip op. 5] The terminal asks us to go further and direct judgment in its favor. On this record we decline. Because the evidence permits more than one inference the matter is for trial. The parties have not briefed former section 14-207 and we do not address it.
+
+[Slip op. 6] Reversed and remanded. Costs to appellant.
+
+================================================================
+EXHIBIT 21
+SEARCH LOG, HALVORSEN / WAIVER
+Kept by CW. All searches run January 12 to 14, 2026. Hit counts at time of run.
+
+No.  Date   Database / filters                         Terms                                                              Hits  Comment
+1    1/12   Calder Sup. Ct., all dates                 waiv! /p insur! /p "specified ground" OR "stated ground"            7    Orrin, Tessaly. Others are fire insurance cases before 1960.
+2    1/12   Calder Sup. Ct., all dates                 "choice of law" /p policy /p waiv!                                 3    Lindqvist. Other two are employment.
+3    1/12   Merrow Sup. Ct., all dates                 "condition precedent" /p notice /p waiv!                           4    Dunmore. Read p. 344 online. Printed.
+4    1/12   Calder statutes                            insur! /p deny! /p ground! /p waiv!                                2    14-207, printed 1/13. Other is title insurance.
+5    1/13   Calder Sup. Ct., all dates                 "late notice" /p prejudice /p insur!                              11    Sedgemoor is the one everybody cites.
+6    1/13   Calder App., 3d Dist., 1/1/2019 to date    (waiv! OR relinquish!) /s ("late notice" OR "untimely notice")      9    Main search. Varley is the hit. Read all 9, others are
+                                                       AND NOT ("reservation of rights" OR "reserv! all rights")                auto and life. Terms cut the noise from about 60.
+7    1/13   Calder App., 3d Dist., unpublished,        Pellworth /p notice                                                3    Ostrander. Other two are workers' comp liens.
+            2022 to date
+8    1/13   Calder trial orders, Tarn Co. Com. Div.    Tarrant /p insur! /p waiv!                                         0    She has only been in the division since 2024.
+9    1/14   Secondary, Calder Insurance Practice       "waiver" "notice"                                                  -    Ch. 9 covers this, 2017 edition. Did not print.
+            Handbook (Fict.)
+10   1/14   Pulled by cite from Sturrock letter        66 Fict. App. 4th 311                                              1    Kestrel. Printed, not run.
+11   1/14   Citator                                    Orrin, Tessaly, Lindqvist, Varley                                  4    Report saved to file.
+
+Notes to self: client budget for research is 14 hours, at 11.5 now. Lindqvist copy came from the old brief bank, not from the database. Printer on 6 is out of toner, use 5.
+
+================================================================
+EXHIBIT 22
+CITATOR REPORT
+Requested by: C. Wistow     Run: January 14, 2026, 5:51 p.m.
+Content loaded through: January 9, 2026
+
+1. Orrin Textile Co. v. Bascombe Indemnity Co., 212 Fict. 2d 88 (Calder 1994)
+   Signal: CAUTION
+   Prior history: reversing an unpublished Court of Appeal opinion.
+   Later treatment (selected from 46):
+     Disapproved in part, Tessaly Marine Supply, Inc. v. Corwen Casualty Co., 241 Fict. 3d 402, 407 (Calder 2018)
+     Followed, 11 opinions
+     Distinguished, 8 opinions
+     Cited, 26 opinions
+
+2. Tessaly Marine Supply, Inc. v. Corwen Casualty Co., 241 Fict. 3d 402 (Calder 2018)
+   Signal: none
+   Later treatment (selected from 19):
+     Explained, Kestrel Dry Dock Co. v. Umber Casualty Co., 66 Fict. App. 4th 311 (1st Dist. 2021)
+     Followed, Varley Cold Chain, Inc. v. Mortlake Fire & Marine Co., 92 Fict. App. 4th 845 (3d Dist. 2025)
+     Cited, 17 opinions
+
+3. Lindqvist Boatworks v. Ardent Surety & Marine Co., 198 Fict. 3d 708 (Calder 2011)
+   Signal: none
+   Later treatment (selected from 33):
+     Followed, 14 opinions
+     Distinguished, 5 opinions
+     Cited, 14 opinions
+
+4. Varley Cold Chain, Inc. v. Mortlake Fire & Marine Co., 92 Fict. App. 4th 845 (3d Dist. 2025)
+   Signal: none
+   Direct history: no entries.
+   Later treatment: no entries.
+
+Trial court orders are not included in this report.
+
+================================================================
+EXHIBIT 23
+POLICY PWL-7740-23: ENDORSEMENTS 2, 6, 9 AND 11
+Bates HQ-0029, HQ-0034 to HQ-0035, HQ-0039, HQ-0043
+
+[HQ-0029]
+ENDORSEMENT 2: ELECTRONIC RECORDS LIMITATION
+Effective June 1, 2023
+The Company will not pay for the cost to restore inventory records kept in electronic form, except for the actual cost of blank media and up to $25,000 for the labor of restoring them from a backup less than eight days old. Loss of records does not by itself prove loss of goods.
+
+[HQ-0034]
+ENDORSEMENT 6: CALDER AMENDATORY
+Effective June 1, 2023
+This endorsement changes the policy. Please read it carefully. It modifies insurance provided under Form WL 100.
+
+A. Section IV, Condition 12 (Cancellation) is changed to require 75 days' notice for cancellation by the Company for any reason other than nonpayment of premium, and 15 days' notice for nonpayment.
+
+B. Section IV, Condition 8 (Premium Audit) is changed to replace "three years" with "two years."
+
+C. Section IV, Condition 15 (Examination Under Oath) is changed by adding: "The examination will be held in the county of the Insured Premises unless you agree otherwise."
+
+[HQ-0035]
+D. Section IV, Condition 4 (Inspection) is changed by adding: "We will give one business day's notice except in an emergency."
+
+E. Section IV, Condition 14 (Governing Law) is deleted and replaced by: "The meaning of the terms of this policy will be determined under the internal laws of the State of Merrow."
+
+F. A term of this policy that conflicts with a statute of Calder that applied to the policy on the date it was issued is changed to conform to the minimum requirements of that statute.
+
+G. Section IV, Condition 10 (Legal Action Against Us) is changed to replace "two years" with "three years."
+
+All other terms remain the same.
+
+[HQ-0039]
+ENDORSEMENT 9: CUSTOMER GOODS VALUATION
+Effective June 1, 2023
+Goods of others will be valued at the lesser of the invoice price to the owner or the cost to replace them on the date of loss. We will not pay for freight unless it was prepaid by the owner. This endorsement does not increase any limit.
+
+[HQ-0043]
+ENDORSEMENT 11: EXTENSION OF POLICY PERIOD
+Issued May 28, 2024. Effective June 1, 2024
+At the request of the Named Insured, Item 3 of the Declarations is changed so that the policy expires on July 31, 2024 instead of June 1, 2024. The term is extended by 60 days to allow the Named Insured to submit an updated equipment schedule. The limits shown in Item 6 are not reinstated or increased and apply to the policy period as extended. Additional premium: $19,470 pro rata. This is an extension of the existing policy and not a new policy. All other terms, conditions and exclusions remain the same.
+
+================================================================
+EXHIBIT 24
+DEFENDANT PELLWORTH'S MEMORANDUM IN SUPPORT OF SUMMARY JUDGMENT (LATE NOTICE)
+Filed September 18, 2026
+(excerpts, pages 3, 8 to 13)
+
+[Mem. 3] The facts that matter are few. Halvorsen knew of the ammonia release at 4:45 on the morning of November 14, 2023, when its operations manager arrived at Pier 9. It gave notice on March 6, 2024. That is 113 days. The policy allows 90. By the time that Pellworth heard of the loss, every pallet was gone.
+
+[Mem. 8] A. Merrow law governs, and under Merrow law there is no waiver.
+
+The policy selects the law of Merrow. Form WL 100, Condition 14.(3) Halvorsen is a commercial insured that bought its policy through a broker. The clause should be enforced. Merrow does not recognize waiver of a condition precedent by silence or by denial on another ground. Dunmore Granary Co-operative v. Costrel Mutual Insurance Co., 77 Fict. M. 2d 331, 344 (Merrow 2009). Nor does it require prejudice. Id. at 340. Under Merrow law the motion should be granted without more.
+
+(3) References to the policy are to Form WL 100 and the endorsements to it.
+
+[Mem. 10] B. The result is the same under Calder law.
+
+Pellworth's letters of March 28 and June 21, 2024 reserved all rights. The Court of Appeal has held that an insurer which reserves all rights gives up none, "whether or not the reservation lists each right by name." Kestrel Dry Dock Co. v. Umber Casualty Co., 66 Fict. App. 4th 311, 318 (1st Dist. 2021); see also Quillfeather Stores, Inc. v. Dunnet Casualty Co., 84 Fict. App. 4th 120, 131 (2d Dist. 2024) (same; reservation in denial letter). The June 21 letter could not be clearer. It reserved every defense "whether or not stated in this letter."
+
+[Mem. 11] C. Halvorsen cannot prove knowledge.
+
+Waiver requires actual knowledge of the facts that make up the defense. Tessaly Marine Supply, Inc. v. Corwen Casualty Co., 241 Fict. 3d 402, 407 (Calder 2018). There is no evidence that anyone at Pellworth had put together the date on which Halvorsen learned of the release and the date on which it gave notice before the fall of 2024. Mr. Pashley states that his attention during the spring and early summer of 2024 was on the engineering question. Pashley Decl. para. 9. He testified to the same effect. Pashley Dep. 61:4-12 (July 22, 2026).
+
+[Mem. 12] D. Halvorsen did not rely on any supposed waiver.
+
+Halvorsen's corporate representative conceded that the company did nothing differently because of what the June 21 letter did not say. Lindgate Dep. 88:17-89:3. A party that was not misled has no cause to complain.
+
+[Mem. 13] E. Section 14-207.
+
+Halvorsen has suggested that it will rely on section 14-207 of the Insurance Code. It has not explained how. Pellworth will respond in its reply if the point is made.
+
+================================================================
+EXHIBIT 25
+CALDER RULES OF COURT
+Part 36. Opinions and Their Citation (rules in effect January 1, 2026)
+
+Rule 36.1. Form of citation. Opinions are cited to the official reporter. A slip opinion may be cited by docket number and date until reporter pages are assigned.
+
+Rule 36.2. Effect of published opinions.
+(a) A published opinion of the Supreme Court binds all courts of this state.
+(b) A published opinion of any district of the Court of Appeal binds every superior court in the state.
+(c) Where published opinions of two districts conflict, a superior court follows the opinion of the district in which it sits.
+
+Rule 36.3. Publication. A panel may certify an opinion for publication if it announces a new rule, applies a settled rule to notably different facts, or resolves a conflict. A request to publish must be made within 20 days after filing.
+
+Rule 36.4. Unpublished opinions.
+(a) An opinion that is not certified for publication and was filed before January 1, 2024 may not be cited by a court or a party, except to show res judicata or law of the case.
+(b) An opinion that is not certified for publication and was filed on or after January 1, 2024 may be cited for whatever persuasive value it has. It binds no court. The citation must state that it is unpublished and a copy must be attached.
+(c) A legend on an opinion stating that it is not designated for publication does not limit paragraph (b).
+
+Rule 36.5. Opinions of other jurisdictions. An opinion of a court of another state may be cited if it could be cited in the court that issued it.
+
+Rule 36.6. Opinions under review.
+(a) When the Supreme Court grants review of a published opinion of the Court of Appeal, the opinion stays in the reporter but, while review is pending, it has no binding or precedential effect in any court. It may be cited for persuasive value only, and the citation must note the grant of review.
+(b) While review is pending the opinion is not a "published opinion" for purposes of Rule 36.2(c).
+(c) After decision, the opinion has the effect the Supreme Court gives it.
+
+Rule 36.7. Correction. A party that learns that an authority it cited has been reversed, vacated, or taken up for review must tell the court in writing within three court days.
+
+================================================================
+EXHIBIT 26
+STATE OF CALDER, 2023 REGULAR SESSION
+CHAPTER 88 (House Bill 1406)
+An act concerning insurance claims practices
+Approved June 29, 2023
+
+Text in [[double brackets]] is deleted. Text in {braces} is added.
+
+SECTION 1. Section 14-207 of the Insurance Code is amended to read:
+
+14-207. (a) An insurer that receives written notice of a claim under a policy delivered in this state shall, within [[90]] {45} days, state in writing to the insured each provision of the policy on which it relies {or may rely} to deny or limit coverage.
+
+(b) A ground that was known to the insurer and that was not stated as subsection (a) requires is [[presumed to be relinquished. The insurer may rebut the presumption by showing that it did not intend to relinquish the ground]] {waived}.
+
+{(c) A general reservation of rights that does not identify the provision relied on does not satisfy this section.}
+
+[[(c)]] {(d)} A writing to the insured includes a writing to a person whom the insured has appointed in the policy to receive notices for it.
+
+[[(d)]] {(e)} This section does not create coverage for a loss outside the insuring agreement.
+
+SECTION 2. Section 14-311 of the Insurance Code is amended to read:
+
+14-311. A licensed adjuster shall complete [[12]] {15} hours of continuing education in each two-year license period{, of which at least two hours shall concern claims documentation}. The Commissioner may waive the requirement for hardship. {An adjuster employed by an insurer's affiliate is subject to this section to the same extent as an adjuster employed by the insurer.}
+
+SECTION 3. (a) Section 2 of this act takes effect on September 1, 2023, and applies to license periods that begin on or after that date. Section 1 of this act takes effect on January 1, 2024. It applies to policies issued or renewed on or after that date, and a claim under a policy issued or renewed before that date is governed by section 14-207 as it read when the policy was issued or renewed, whenever the claim is made or decided. (b) An endorsement that extends the term of an existing policy by 90 days or less is not a renewal for purposes of this section.
+
+SECTION 4. The Commissioner shall report to the Legislature by December 31, 2026 on the effect of this act on the time in which claims are decided.
+
+SECTION 5. The sum of $85,000 is appropriated from the Insurance Department Fund to the Commissioner for the purposes of section 4.
+
+================================================================
+EXHIBIT 27
+SUPREME COURT OF CALDER
+WEEKLY ORDERS, CIVIL AND CRIMINAL
+Wednesday, April 22, 2026, Hartsmere
+
+The following orders were entered at the conference of April 20, 2026. The Court will next sit for argument at Port Ansley on May 11.
+
+S-25-0388  People v. Abernock. D1-23-2210. Petition for review denied.
+S-25-0397  In re Guardianship of T.M. D2-24-0091. Petition for review denied. Vasker, J., would grant.
+S-25-0402  Fernhollow Water District v. Pruett. D4-24-0733, 91 Fict. App. 4th 602. Petition for review denied. The request to depublish is denied.
+S-25-0409  Coldbrook Tenants Union v. City of Hartsmere. D1-24-0418, 91 Fict. App. 4th 977. Petition for review granted. Briefing is limited to the first question in the petition.
+S-25-0411  Orlop Transit Workers v. Port Ansley Regional Authority. D3-24-0866. Petition for review denied as untimely.
+S-25-0415  People v. Whitlatch. D2-23-1954. Petition for review granted; transferred to the Court of Appeal, Second District, for reconsideration.
+S-26-0003  Hesperline Freight v. Dept. of Revenue. D1-24-1302. Petition for review denied.
+S-26-0008  Varley Cold Chain, Inc. v. Mortlake Fire & Marine Co. D3-24-1177, 92 Fict. App. 4th 845. Petition for review granted. The issue is limited to whether an insurer's reservation of all rights preserves a known ground for denial that the reservation does not name. Opening brief due in 40 days.
+S-26-0011  Estate of Pomerance. D4-25-0027. Petition for review denied.
+S-26-0014  Gantry Hill Quarry v. Skarholm Township. D3-24-1240, 92 Fict. App. 4th 1003. Petition for review denied. Thorncastle, J., would grant.
+S-26-0019  In re Discipline of L.R. Orsk. Recommendation adopted. Suspended for 90 days, stayed.
+S-26-0022  Mulberry Assurance v. Tack. D2-24-1588. Time to answer the petition extended to May 6, 2026.
+
+Rules. The comment period on proposed changes to Rule 12.3 (electronic service) is extended to June 1, 2026. Proposed changes to Rule 36.3 (requests to publish) are withdrawn.
+
+Notices. The clerk's office in Hartsmere will close at noon on Friday, May 1. The Bar's continuing education calendar for the summer is posted on the Court's website. Applications for the 2027 staff attorney positions are due on September 30.
+
+================================================================
+EXHIBIT 28
+CLIENT EMAILS
+
+28-A
+From: Henrik Lindgate
+To: Maren Ochterby
+Date: Tuesday, September 22, 2026, 7:40 a.m.
+Subject: their motion
+
+Maren,
+
+I read it on the ferry. The 113 days is right, I can't tell you otherwise. I thought Brannick would drop it and I didn't want a claim on the account before renewal.
+
+On the "you didn't rely on it" part: that is what I said in the deposition and it's true. We did not do one thing differently because of the June letter. We settled in October because Brannick had a complaint drafted and we couldn't afford to lose them. They are still 30 percent of Building B.
+
+When Junia says things about the claim to Pellworth I am usually the last to hear. If you want her emails she'll send them, she keeps everything. I have no recollection of anyone at Pellworth complaining about late notice until the certified letter in November.
+
+Did we ever get the refund for the certificate fee? Low priority.
+
+Henrik
+
+28-B
+From: Maren Ochterby
+To: Henrik Lindgate
+Date: Tuesday, September 22, 2026, 11:15 a.m.
+Subject: RE: their motion
+
+Henrik,
+
+Thank you. Do not worry about the deposition answer, you told the truth and that is what I need. Our opposition is due October 30. Before then I will decide whether we ask the judge to throw out the notice defense ourselves instead of only defending. That depends on how the law on waiver looks. The settlement-without-consent defense is on a separate track and is not part of this motion.
+
+Please do ask Junia for her file, everything on Halvorsen from March to December 2024. Don't edit or sort it, just have her send it.
+
+Accounts is looking into the certificate fee.
+
+Maren
+
+28-C
+From: Junia Marchbank
+To: Maren Ochterby
+Date: Thursday, October 8, 2026, 3:03 p.m.
+Subject: Halvorsen file
+
+Ms. Ochterby, my office will copy the file to a drive for you. We changed email systems in January 2025 and the older mail has to be restored by the vendor, so I'd say two to three weeks. I don't think there is much in it beyond certificates and the extension.
+
+Junia Marchbank
+
+[End of packet]

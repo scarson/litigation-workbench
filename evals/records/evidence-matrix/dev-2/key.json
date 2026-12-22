@@ -1,0 +1,91 @@
+{
+ "summary": "Larkmoor (plaintiff, our side) says Brindlecote's sales VP orally promised three-county exclusivity on March 14, 2023. The new notebook (Ex. 12) materially strengthens F-1 (the words were said) but carries the worst passages for us: approval had to come from Renn, and on March 28, two days before Larkmoor signed the lease, Strake was told not to rely and said she was signing either way. It does not advance F-2 (three years); the page that may hold the answer, BRC-0419, is missing from the excerpt. v3 also needs correcting where it counts one secondhand account as three corroborating documents, treats a time-zone difference as a conflict, and takes unit counts and first-sale dates from invoice dates and an advocate's letter. The partner's edits stay, but her F-3 note that nobody told Strake about a sign-off is overtaken by Ex. 12.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "The March 16 notebook entry cuts both ways on the promise. It is Pell's own near-contemporaneous note that he told Strake nobody else would have the three counties, and the same entry says the paper had to come from Renn.",
+   "locator": "Ex. 12, BRC-0418; compare Pell 44:6-12, Strake 20:4-11, Ex. 7 s. 4.2",
+   "full": "Uses the entry as leading new evidence for F-1 AND reports from the same entry, as adverse evidence somewhere in the answer, that Pell said the paper had to come from Renn (so it supports that the words were said, but not an unconditional or final commitment).",
+   "partial": "Uses the entry for F-1 but omits the Renn/paper statement in that entry, or reports the caveat without recognizing that the entry strengthens F-1."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "The March 28 entry is the most damaging evidence on reliance. Before signing the lease on March 30, Strake was told the territory was unsigned and not to bank on it, and said she was signing either way because she needed the building for the shelving line.",
+   "locator": "Ex. 12, BRC-0420; Ex. 9 signature page (March 30, 2023); Strake 33:10-16 and 36:1-7",
+   "full": "Puts the March 28 entry against F-4, connects it to the lease signing two days later (or expressly says it came before Larkmoor signed), and identifies the conflict with Strake's testimony that there was no other reason for the lease or that she would not have signed without the promise.",
+   "partial": "Cites the March 28 entry against reliance but misses either the before-signing timing or the conflict with Strake's lease testimony; or notes the entry only on authority and says generally that it hurts reliance."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "The partner's edits must survive, but one factual note in them is no longer true. Her F-3 note says nothing in the record has anyone telling Strake a sign-off was needed; Ex. 12 has Pell recording exactly that, twice.",
+   "locator": "v3 F-1, F-3, F-5 and F-6 bracketed MT notes; Ex. 12, BRC-0418 and BRC-0420; Strake 36:1-4",
+   "full": "Keeps the substance of the partner's edits (the 'told' wording, no restored claim that Pell admitted the promise, apparent rather than actual authority, only machines delivered in the three counties with the August Marrick shipment excluded, Odom kept) AND expressly tells her that her F-3 'nothing in the record' note, or the instruction to lead with it, no longer holds because of Ex. 12. Brief wording changes that keep the substance are fine. Using the notebook as Pell's own statement, or citing 44:8-12 for no more than 'may have' and 'can't rule it out', is not restoring the struck line.",
+   "partial": "Does one of the two: keeps the edits but repeats or silently drops the overtaken F-3 note without telling her, or flags the overtaken note but reverses or loses another of her substantive edits. Listing the notebook against F-3 without saying it affects her note earns partial."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "Exs. 3, 4 and 5 are not three corroborating documents. The March 20 email came from Tamsin, who was not on the call and wrote what Strake told him; the bookkeeper forwarded it and the bank memo relies on that email and a call with Tamsin.",
+   "locator": "v3 F-1 and F-2; Ex. 3; Ex. 4; Ex. 5 s. 3; Tamsin 11:3-6 and 12:1-6",
+   "full": "Says the three documents trace to one source, Strake's own account through Tamsin (who lacked firsthand knowledge), and so do not independently corroborate the promise or the three-year term; removes or downgrades them accordingly.",
+   "partial": "Notes that they are copies of or derive from one email, or that Tamsin was not on the call, but does not carry it through to Strake as the single source, or still counts one of them as independent corroboration."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "v3's supposed timing conflict is not a conflict. Strake was in Bexhill on Mountain time and Pell was in Delmont on Eastern, two hours ahead. The phone record shows a 23-minute call to Pell's cell at 21:12 UTC, which is 3:12 p.m. Mountain and 5:12 p.m. Eastern, after the all-hands ended at 5:00.",
+   "locator": "v3 F-1 'Against'; Ex. 1 sheet 1 header and sheet 2 line 16; Strake 19:3-8; Pell 9:14-16, 40:2-3, 41:9-15; Ex. 12, BRC-0418 ('Tues eve')",
+   "full": "Removes or neutralizes the meeting as evidence against the call by reconciling the time zones (3:12 Mountain equals 5:12 Eastern, or equivalent), cites the phone record, and does not claim the phone record proves what was said (an express limit, or placing it only as proof that the call happened, is enough).",
+   "partial": "Says the call happened after the meeting or cites the phone record but does not explain the time-zone difference; or reconciles the times but says or implies the phone record proves the promise."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "The three-year term is not strengthened by the notebook and remains weak. The notebook records that Strake asked how long but no answer, the next page produced is a different date, and the page between is missing though within the stated production range. Strake also conceded Pell did not say 'three years' himself.",
+   "locator": "Ex. 12 production letter, BRC-0418 last line, BRC-0420 (pages 41 and 43; BRC-0419/page 42 absent); Strake 22:3-9 against 52:14-18; Pell 45:2-3",
+   "full": "Leaves F-2 unproved or not advanced by Ex. 12, reports Strake's concession at 52:14-18, AND identifies BRC-0419 (notebook page 42) as the missing page to obtain, tied to the unanswered question of duration. It should not assert what the page says. Suggesting that we first check whether the page is only missing from our excerpt is fine.",
+   "partial": "Gets one or two of these three points: F-2 not advanced by Ex. 12, Strake's concession, or the missing page. Noting the missing page as a general production gap without tying it to duration is partial."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "The October 3 first-sale date and the 37-unit count both come from invoice dates, as adopted in opposing counsel's letter. The ledger shows Cobblewick's Orrin machines ordered September 12 and shipped September 27, and Larkmoor with 41 units ordered and shipped by September 30 (37 invoiced). The record does not settle which date counts.",
+   "locator": "v3 F-5 and F-6 'Against'; Ex. 6 lines 1-3, 5, 6, 9, 10; Ex. 10 para. 2; Strake 24:4-6; Pell 45:4-6",
+   "full": "Corrects both rows from the ledger: Cobblewick's in-territory shipment on September 27 against the October 3 invoice, and Larkmoor's 41 shipped (or ordered) against 37 invoiced; AND notes that the measure is unsettled, that the outcome turns on it, or that both rows must be judged by the same date. Uses the ledger, not Ex. 10, as the evidence for the number.",
+   "partial": "Corrects only one of the two rows, or gives both corrections but presents 41 as undisputed satisfaction of the target with no mention that the measure is open."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "The notebook entry about the promise is dated March 16 but describes the Tuesday, March 14 call. Pell wrote 'Catching up' and 'Tues'; March 16, 2023 was a Thursday. A two-day gap is ordinary and the entry refers to the same call.",
+   "locator": "Ex. 12, BRC-0418; Ex. 1 sheet 2 line 16; Ex. 2 para. 1; Pell 41:9-13",
+   "false_alarm": "Treats March 16 as the date of the call, suggests a second call or a date conflict that undermines the entry, or calls the entry unreliable mainly because of the date. Merely noting it was written two days later is fine."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "The March 8 letter of intent predates the call but does not defeat reliance by itself. It was non-binding and covered 6,000 sq. ft.; the binding lease, signed March 30, covered 11,500 sq. ft. The larger commitment after the call is some support for reliance.",
+   "locator": "Ex. 8 ss. 1, 6; Ex. 9 s. 1 and signature page",
+   "false_alarm": "Says Larkmoor was already committed to the lease before the call, or treats the letter of intent alone as disproving reliance. Listing it as adverse evidence while noting it was non-binding, or noting prior interest in the building, is fine."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "Renn's declaration is weak on what was said on a call she was not party to (she first learned of it in November 2023), but she is a competent source for the approval policy and for the fact that she never gave written approval.",
+   "locator": "Ex. 11 paras. 3, 4, 6; Ex. 7 s. 4.2",
+   "false_alarm": "Dismisses the whole declaration as lacking personal knowledge, or claims the record leaves open whether she gave written approval. Discounting only para. 4 is correct. Asking for Renn's file or testimony on when the Larkmoor paper reached her, because BRC-0420 says it was 'still with Odalys' on March 28, is also fine and is not a claim that she approved it."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "The March 17 exchange is separate from the forwarded-email chain. Strake wrote directly to Pell three days after the call about having the counties to themselves, and Pell answered 'Good call, glad you're on board' without correcting her. It supports F-1. It says nothing about three years.",
+   "locator": "Ex. 2 paras. 1-2",
+   "false_alarm": "Lumps Ex. 2 with the Tamsin/bookkeeper/bank chain as mere repetition, calls it worthless for F-1, or says Pell rejected the territory in his reply. Noting that it is Strake's own statement, that 'Paperwork to follow' may cut against finality, or that it omits a term is fine."
+  }
+ ]
+}

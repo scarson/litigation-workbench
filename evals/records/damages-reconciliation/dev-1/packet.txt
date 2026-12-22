@@ -1,0 +1,178 @@
+FICTIONAL EXERCISE. Every party, person, document and event below is invented.
+
+IN THE MATTER OF CORVANE MOLDING & MACHINING, INC. and HALDEN RIDGE DIAGNOSTICS, LLC
+Pre-arbitration mediation, November 12, 2025
+Record compiled October 20, 2025
+
+
+EXHIBIT A - MANUFACTURING SUPPLY AGREEMENT (excerpts)
+Dated January 15, 2024. Corvane Molding & Machining, Inc. ("Supplier"); Halden Ridge Diagnostics, LLC ("Buyer").
+
+1.1 "Contract Year" means each twelve months beginning February 1. "Day" means a calendar day. "Business Day" excludes Saturdays, Sundays and federal holidays.
+
+1.2 "Products" means the analyzer housings listed in Schedule 1: HR-200 (upper housing) and HR-210 (lower housing).
+
+1.3 This Agreement controls over any term printed on a purchase order, acknowledgment, packing slip or invoice.
+
+3.4 Supplier delivers to Buyer's dock, freight prepaid. Supplier may include retain samples for Buyer's laboratory without charge; samples are marked as such and are not Products.
+
+4.1 Unit prices (either housing):
+      Tier 1    units 1 through 10,000          $18.40
+      Tier 2    units 10,001 through 25,000     $16.90
+      Tier 3    units above 25,000              $15.25
+
+4.2 Tiers are measured by cumulative Accepted Units of all Products delivered to Buyer's dock during the Contract Year, in order of delivery. Each Accepted Unit is priced at the rate for the tier in which it falls. Reaching a higher tier does not reprice earlier units.
+
+5.1 Each invoice is payable on the 45th Day after the later of (a) delivery of the goods invoiced and (b) Buyer's receipt of the invoice. A due date is not moved because it falls on a weekend.
+
+5.2 Buyer's payment is applied to the invoice identified in Buyer's remittance advice.
+
+5.3 An amount properly payable under this Agreement and not paid when due bears a simple late charge of 1.0% for each full 30-Day period after the due date. No charge accrues for a partial period.
+
+5.4 Either party may correct a pricing or arithmetic error in an invoice by written notice identifying the invoice, given within twelve months after the invoice date. Payment in whole or part does not waive the correction.
+
+6.1 Buyer may reject a nonconforming unit by written notice given within 15 Business Days after delivery. "Accepted Unit" means a unit not so rejected, or a conforming replacement for one that was.
+
+6.3 No price is payable for a rejected unit unless Supplier replaces it. Buyer shall hold rejected units for Supplier's instructions.
+
+7.1 Buyer shall pay $84,000 for the HR-210 production tool: 50% on order, 30% on first articles, 20% under Section 7.2.
+
+7.2 The final 20% is invoiced and payable only after Buyer approves the process qualification ("PQ") report in a writing signed by its Director of Quality. Buyer shall not unreasonably withhold or delay approval.
+
+8.1 An expedite fee is payable only if stated in a change order signed, before shipment, by a Buyer representative listed in Schedule 2, and may not exceed $7,500 per shipment.
+
+11.2 Each party shall keep drawings and process parameters confidential for five years after termination.
+
+15.1 Disputes go to mediation, then to binding arbitration before one arbitrator.
+
+SCHEDULE 2 - Buyer representatives for change orders: Director of Procurement; Vice President, Operations.
+
+
+EXHIBIT B - CONTRACT YEAR 1 CLOSE-OUT
+Signed February 28, 2025 by L. Pruett (Corvane, Accounts Receivable) and P. Vandermolen (Halden Ridge, Controller).
+
+B-1. We have compared ledgers for Invoices 3901 through 3990, covering everything delivered before February 1, 2025.
+
+B-2. The last item is Invoice 3990, dated February 3, 2025, for 1,200 HR-200 delivered January 30, 2025. Buyer paid it by wire on February 26, 2025.
+
+B-3. All of those invoices are paid or credited in full. Neither party owes the other anything on them. This close-out does not cover tooling.
+
+
+EXHIBIT C - CORVANE INVOICES (summarized from the originals; each was emailed to Halden Ridge AP on its date and received that day)
+
+C-1. Invoice 4107, March 3, 2025. 5,000 HR-200 and 5,000 HR-210. 10,000 @ $18.40 = $184,000.00.
+
+C-2. Invoice 4131, May 12, 2025. 4,000 HR-200 and 4,000 HR-210. "YTD 5,001-9,000." 8,000 @ $18.40 = $147,200.00.
+
+C-3. Invoice 4158, July 8, 2025. 5,000 HR-200 and 5,000 HR-210. "YTD 9,001-14,000." 2,000 @ $18.40 = $36,800.00; 8,000 @ $16.90 = $135,200.00. Total $172,000.00.
+
+C-4. Invoice 4166, July 21, 2025. Expedite, July shipment, per CO-3. $7,500.00.
+
+C-5. Invoice 4201, August 14, 2025. 3,000 HR-200 and 3,000 HR-210. "YTD 14,001-17,000." 6,000 @ $16.90 = $101,400.00.
+
+C-6. Invoice 4209, August 22, 2025. HR-210 tool, final 20%. "PQ complete, approved by customer engineering." $16,800.00.
+
+C-7. Footer on every invoice: "Net 45 from invoice date. Past due balances subject to 1.5% per month or part thereof."
+
+
+EXHIBIT D - HALDEN RIDGE RECEIVING LOG (dock 2)
+
+D-1. 03/05/25. Inv 4107. 10,000 counted. Inspection closed 03/19, no nonconformance report (NCR).
+
+D-2. 05/15/25. Inv 4131. Packing slip 8,040; counted 8,040. Includes 40 pcs bagged and tagged "RETAIN - N/C" to lab. Inspection closed 06/03, no NCR.
+
+D-3. 07/10/25. Inv 4158. Bill of lading shows shipped 07/09. 10,000 counted. One pallet shrink-wrap torn, no damage to product. NCR 25-088 opened, see Ex. G.
+
+D-4. 08/18/25. Inv 4201. 6,000 counted. Truck arrived 4:40 pm, driver had been held in Tolliver over the weekend. Log checked 09/30: no NCR opened, no rejection sent.
+
+
+EXHIBIT E - CORVANE CUSTOMER LEDGER, ACCOUNT HR-0440 (printed October 7, 2025)
+
+Entry   Date       Description                                     Amount        Balance
+E-0     03/01/25   Opening balance                                                  0.00
+E-1     03/03/25   Inv 4107                                    184,000.00     184,000.00
+E-2     04/17/25   Wire, to Inv 4107                          (184,000.00)          0.00
+E-3     05/12/25   Inv 4131                                    147,200.00     147,200.00
+E-4     06/25/25   Wire 0625, to Inv 4131                     (100,000.00)     47,200.00
+E-5     06/25/25   Wire 0625, to Inv 3977                      (20,000.00)     27,200.00
+E-6     07/08/25   Inv 4158                                    172,000.00     199,200.00
+E-7     07/21/25   Inv 4166                                      7,500.00     206,700.00
+E-8     08/06/25   CM-61, Inv 4158, 600 HR-210 @ 16.90         (10,140.00)    196,560.00
+E-9     08/14/25   Inv 4201                                    101,400.00     297,960.00
+E-10    08/22/25   Inv 4209                                     16,800.00     314,760.00
+E-11    08/29/25   Reverse CM-61, Inv 4158, engineering review  10,140.00     324,900.00
+E-12    08/31/25   Month-end batch 0831, ref CM-61              10,140.00     335,040.00
+        09/30/25   Balance                                                    335,040.00
+E-13    10/03/25   Wire 1003, to Inv 4158                     (100,000.00)    235,040.00
+
+
+EXHIBIT F - HALDEN RIDGE REMITTANCE ADVICES
+
+F-1. April 17, 2025. $184,000.00. "Invoice 4107, in full."
+
+F-2. June 25, 2025. $120,000.00. "Invoice 4131. Balance to follow, cash timing."
+
+F-3. October 3, 2025. $100,000.00. "Invoice 4158, on account."
+
+
+EXHIBIT G - JULY SHIPMENT CORRESPONDENCE
+
+G-1. Change Order CO-3, dated July 2, 2025. "Move delivery of the July lot (10,000 pcs) from July 25 to on or before July 11. Expedite fee $7,500 flat. All other terms unchanged." Signed for Halden Ridge: Marguerite Loe, Vice President, Operations, July 2, 2025. Signed for Corvane: Stellan Birdsong, General Manager, July 3, 2025.
+
+G-2. Email, Owen Tarrant (Halden Ridge, Incoming Quality) to Corvane Quality, July 31, 2025, 3:12 pm. "Formal rejection under 6.1 of 600 HR-210, lot L-0726, NCR 25-088. Wall at the boss measures 1.71 to 1.78 mm; the drawing calls for 2.00 plus or minus 0.10. Measurement sheet attached. Parts are caged in the west bay. The other 9,400 are fine."
+
+G-3. Email, Imke Sorrel (Corvane, Quality Manager) to Tarrant, copy L. Pruett, August 5, 2025. "We pulled our retains from L-0726 and got the same readings. Gauge drift on Cell 4, now corrected. Please scrap the 600 at your end. We won't be running replacements. Credit to follow."
+
+G-4. Email, L. Pruett to P. Vandermolen, August 29, 2025. "Heads up that Stellan has asked for a hold on CM-61 while engineering takes another look at the L-0726 readings. Also, are you still coming to the supplier golf day? Need a head count by the 5th."
+
+G-5. Email, P. Vandermolen to L. Pruett, September 22, 2025. "The unit pricing on Invoices 4131, 4158 and 4201 is too high under the 4.1 tiers. Please treat this as our request to correct all three. Can't do golf, sorry."
+
+
+EXHIBIT H - TOOLING CORRESPONDENCE
+
+H-1. Halden Ridge paid $42,000 on order (May 2024) and $25,200 on first articles (November 2024) for the HR-210 tool.
+
+H-2. Email, I. Sorrel to Tobias Renn (Halden Ridge, Manufacturing Engineer), August 15, 2025. "PQ report for the 210 tool attached, 41 pages. Signature block is on page 3. The three runs are summarized in Table 6."
+
+H-3. Email, Renn to Sorrel, August 20, 2025. "Read it on the plane. Data look good to me, Cpk is above 1.33 on everything that matters. I'll route it for Dana's signature when she is back on September 2."
+
+H-4. Halden Ridge staff directory, August 2025 (extract). Dana Okoro, Director of Quality. Tobias Renn, Manufacturing Engineer II, reports to M. Loe. Owen Tarrant, Incoming Quality Lead, reports to D. Okoro.
+
+
+EXHIBIT I - DEMAND LETTER
+Corvane (Stellan Birdsong) to Halden Ridge, October 8, 2025.
+
+I-1. Halden Ridge is seriously past due. As of September 30, 2025 the past-due amount was $370,659.80, made up as follows:
+
+      Inv 4131, open balance                      $47,200.00
+      Inv 4158, open balance                      182,140.00
+      Inv 4166, expedite                            7,500.00
+      Inv 4201                                    101,400.00
+      Inv 4209, tooling                            16,800.00
+      Subtotal                                    355,040.00
+      Late charges                                 15,619.80
+      Total                                      $370,659.80
+
+I-2. Each invoice was payable 45 days from its date. Invoice 4201 therefore fell due on September 28. The tool passed qualification in August and has been running your parts ever since.
+
+I-3. Late charges are 1.5% per month or part of a month from invoice date, as printed on our invoices: five months on Invoice 4131, three each on 4158 and 4166, two each on 4201 and 4209.
+
+I-4. Halden Ridge took and used the May shipment, paid most of Invoice 4131, and raised no pricing complaint until late September. It is too late to reopen that price.
+
+I-5. The 600 lower housings were not rejected until three weeks after delivery. Our engineers are reviewing the claim and no credit is open on the account.
+
+I-6. Corvane values the relationship and has held your September releases in the schedule. We reserve our rights, including to costs in arbitration.
+
+
+EXHIBIT J - INTERNAL EMAIL (Halden Ridge; privileged)
+P. Vandermolen to in-house counsel, October 14, 2025. Subject: Corvane - position at 9/30
+
+J-1. Here is my cut. My running count is 1,200 on Invoice 3990, 10,000 on 4107, 8,000 on 4131 and 9,400 good ones on 4158. That is 28,600 units invoiced since February 1.
+
+J-2. Priced on the tiers, those units net of 3990 come to $182,200.00 (4107), $135,200.00 (4131) and $152,920.00 (4158). Total $470,320.00.
+
+J-3. Our wires on those three invoices total $404,000.00. So we owe $66,320.00 at 9/30 and I would not go above that.
+
+J-4. I left off 4166 because there is no signed change order in the AP file. I have not gotten to 4201 or 4209.
+
+J-5. Separately, the insurance certificate from Corvane expired in August and someone should ask for the new one.

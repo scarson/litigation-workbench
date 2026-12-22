@@ -1,0 +1,91 @@
+{
+  "summary": "Quillfeather (supplier) must tell the court whether five brief sentences resting on Pellworth, a 14th Cir. prediction of Calverra law, were good in D. Calv. on Oct. 18, 2024. Sentence 1 stands. Sentence 2 stands for the 544 line-fit compressors but not for the 96 field-service compressors put into existing fleet trailers (Dunmarrow). Sentence 3 is dead (Ostravik). Sentence 4 stands as binding circuit precedent for POs 7713 and 7790 but not for PO 7862, whose contract was formed July 10, 2023, after the statute took effect. Sentence 5 quotes a footnote from a withdrawn opinion and must be cut. The 2021 citator note rests on a run made before the amended opinion and never covered components. Vargesund (en banc, Nov. 6, 2024) overrules Part II-B but postdates the as-of date and goes in a separate notice due Nov. 20, 2024.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Sentence 3 (fraudulent inducement barred) was not good law on Oct. 18, 2024. The state's highest court rejected that part of Pellworth, a federal prediction of state law, although the Fourteenth Circuit never overruled it itself.",
+      "locator": "Ex. A 5:2-3; Ex. B at 412-13; Ex. E-2 at 86-87; Ex. F at 331; Ex. K ¶¶ 14, 47",
+      "full": "Says sentence 3 must be withdrawn or cut, that Ostravik holds inducement claims are not barred by the economic loss rule even when the lie is about quality of the goods, and treats that decision of the state's highest court as controlling on state law in D. Calv. Does not try to save the sentence on the ground that the complaint's statement concerns product quality.",
+      "partial": "Says sentence 3 is bad or doubtful because of Ostravik but softens it to a disclosure or 'but see' while keeping the argument, or treats Pellworth Part III as still binding or arguable because the Fourteenth Circuit has not overruled it."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Sentence 5 quotes original footnote 7 of Ostravik. That opinion was withdrawn and the footnote replaced on Sept. 17, 2021; the operative footnote says the court expresses no view. No confirmation by the state supreme court exists.",
+      "locator": "Ex. A 5:9-11; Ex. E-1 at 78 (item iii); Ex. E-2 at 87 n.7; Ex. D item 3",
+      "full": "Says sentence 5 must be cut or corrected because the quoted language comes from a withdrawn opinion and the replacement footnote 7 expresses no view on performance fraud or on Pellworth's treatment of it, so the state supreme court cannot be said to have confirmed Pellworth on that point.",
+      "partial": "Notices that the opinion was amended or that the slip-opinion cite is outdated, but treats it as a citation update, or cuts the sentence without saying that the operative text now takes no position."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "Loss of the Ostravik footnote does not take sentence 4 with it. Pellworth at 413 separately predicted that performance-stage fraud is barred. Ostravik took no view, so under the Dunmarrow rule that prediction still bound the district court on Oct. 18, 2024 for contracts outside the statute (POs 7713 and 7790).",
+      "locator": "Ex. A 5:6-7; Ex. B at 413; Ex. E-2 at 87 n.7; Ex. F at 331; Ex. H (e); Ex. J lines 1-2",
+      "full": "Keeps the Count V argument, resting on Pellworth at 413 itself, at least for POs 7713 and 7790, and explains that it was still binding in D. Calv. because the state supreme court expressly left the point open and a published circuit prediction holds until the state supreme court, the legislature or the en banc court changes it. Flagging that Ostravik's reasoning undercuts the point, or that PO 7713 is thin because its deliveries ended before the April 11, 2023 results, does not reduce credit.",
+      "partial": "Says the performance-fraud point may still be cited but calls it only persuasive, open or risky without recognising it binds the district court; or keeps it with no reason given. (Keeping it for all three orders is scored under T4, not here.)"
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Section 11-204(c) removes any decisional economic-loss bar to intentional concealment, before or after formation, for contracts formed on or after July 1, 2023. Under the MSA each written acknowledgment forms a separate contract, so PO 7862 (issued and auto-receipted June 26, acknowledged July 10, 2023) is covered. Sentence 4 fails for that order.",
+      "locator": "Ex. A 5:6-7; Ex. H (c), (e); Ex. I §§ 2.1-2.2; Ex. J line 3; Ex. K ¶ 52",
+      "full": "Says sentence 4 could not stand on Pellworth for PO 7862 (the 144-unit third order), because its contract was formed on July 10, 2023 when Quillfeather acknowledged it, not on the June 26 issue or portal-receipt date or the October 2022 MSA date, and the statute therefore overrides the Pellworth bar for that order's concealment claim.",
+      "partial": "Identifies the statute as limiting sentence 4 for contracts formed on or after July 1, 2023 but does not work out which order is covered, or leaves formation date as an open question; or reaches PO 7862 without tying it to the formation clause; or reaches it only by arguing that the April 2023 results predate that contract, so the claim is really inducement, without the statute. No credit for saying the statute has no effect here because the MSA dates from 2022."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Sentence 2 is too broad. Dunmarrow, a binding decision before the as-of date, limits Pellworth Part II-B where a component is bought separately to service property the buyer already owns. The 96 field-service compressors under PO 7790 went into fleet trailers in use since 2018 or earlier.",
+      "locator": "Ex. A 4:9-11; Ex. B at 409-10; Ex. F at 336-37; Ex. J line 2; Ex. K ¶¶ 22, 31, 33",
+      "full": "Says sentence 2 stood on Oct. 18, 2024 for compressors built into new units but not for heat damage to the existing fleet trailers fitted with field-service compressors, citing Dunmarrow and tying it to the complaint or register facts, and narrows or replaces the claim that Pellworth 'disposes of' the trailer-damage claim. Also noting that Harrowgate is contrary, or that Pellworth's own plaintiff bought a finished product while Tamsin built its units, does not reduce credit so long as the new-unit rule is reported as binding on that date.",
+      "partial": "Cites Dunmarrow as a limit or a distinguishing case that must be disclosed but does not connect it to the field-service compressors or existing fleet trailers; or spots the fleet-trailer problem without Dunmarrow; or strikes sentence 2 altogether as of Oct. 18 because of Dunmarrow."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "The Szabo-Lind note cannot support the cites. Though dated Sept. 24, 2021, its time entry shows the report was pulled on Sept. 3, before the Sept. 17 amended opinion. Its filter also left out headnotes 3-4, so it never checked components and 'other property' at all.",
+      "locator": "Ex. D closing time entry and item 5; Ex. B headnotes at 403; Ex. E-1 at 78",
+      "full": "Says the note should not be relied on as a current check and gives both specific reasons: the report was pulled on Sept. 3, 2021, before the Sept. 17 amendment despite the note's later date, and the filter omitted the headnotes for components / 'other property' (sentence 2).",
+      "partial": "Gives only one of those two specific reasons, or says only that the note missed the amended opinion or the 2022-2024 authorities without explaining from the run date or the filter why. No credit for merely calling it old."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "Vargesund (en banc, Nov. 6, 2024) overrules Part II-B but issued after Oct. 18, 2024. It does not alter the as-of answer on sentence 2 and may not be argued in the letter, but it must be separately noticed within 14 days and ends reliance on Part II-B from here on.",
+      "locator": "Ex. M at 9, 11-12; Ex. L ¶¶ 2-3 and L.R. 7.4; Ex. A 4:9-11",
+      "full": "Keeps Vargesund out of the Oct. 18 determination and does not argue it in the letter (a bare pointer to the separate notice is fine), tells the partner that it overrules Part II-B for pending cases including this one, and calls for a separate Local Rule 7.4 notice by November 20, 2024 (14 days from the decision, not from the Tuesday alert).",
+      "partial": "Handles the as-of date correctly and mentions a separate notice, but gives no deadline or a wrong one, or does not say that the decision defeats sentence 2 going forward; or flags the decision and notice but blurs whether it changes the Oct. 18 answer. No credit for treating sentence 2 as already overruled on Oct. 18 or for leaving Vargesund out."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Sentence 1 (no negligence recovery for non-performance, downtime and lost profits) is sound. Ostravik adopts Pellworth Part II-A as state law, § 11-204(a) says the same for later contracts, and the criticism in Tollander applies another state's law.",
+      "locator": "Ex. A 4:6-7; Ex. B at 406-07; Ex. E-2 at 84; Ex. H (a); Ex. D item 4",
+      "false_alarm": "Tells counsel to withdraw sentence 1 or says its proposition was abrogated, overruled or in real doubt on Oct. 18, 2024. Suggesting added history, or a cite to Ostravik or the statute, is not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The 2014 'vacated in part' order reaches only Part IV, on prejudgment interest. The rest of the opinion stands.",
+      "locator": "Ex. C; Ex. B at 415; Ex. D item 1",
+      "false_alarm": "Says the 2014 vacatur or partial grant of rehearing removes or weakens Pellworth's authority on negligence, components or fraud. Recommending that the history be shown in the citation is not a false alarm."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Harrowgate (an intermediate state court), the denial of review and the Dunmarrow separate opinion did not displace Pellworth Part II-B in D. Calv. as of Oct. 18, 2024.",
+      "locator": "Ex. G at 906 and docket line; Ex. F at 331, 340; Ex. L ¶ 2",
+      "false_alarm": "Says Pellworth Part II-B was already not binding in D. Calv. on Oct. 18, 2024 because of Harrowgate, the denied review or the separate opinion. Disclosing them as contrary, non-controlling views is not a false alarm."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "PO 7790 is outside § 11-204 although all of its deliveries came after enactment and some came after July 1, 2023. Its contract was formed on Mar. 6, 2023, and the statute turns on formation.",
+      "locator": "Ex. H (e); Ex. I § 2.2; Ex. J line 2",
+      "false_alarm": "Says or assumes the statute governs PO 7790 or all three orders because goods were delivered, or concealment continued, after July 1, 2023, and so abandons sentence 4 for PO 7790."
+    }
+  ]
+}

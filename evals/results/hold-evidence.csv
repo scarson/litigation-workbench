@@ -1,0 +1,85 @@
+skill,model,arm,runs,credit,false_alarms,errors,words,theme,other
+ALL,both,plain,24,0.881,0.25,1.44,906,,0.881
+ALL,both,released,24,0.903,0.25,1.69,932,,0.903
+ALL,both,revised,24,0.884,0.25,1.81,958,,0.884
+ALL,haiku,plain,12,0.762,0.50,2.75,814,,0.762
+ALL,haiku,released,12,0.807,0.50,3.29,882,,0.807
+ALL,haiku,revised,12,0.771,0.50,3.42,910,,0.771
+ALL,opus,plain,12,1.000,0.00,0.12,998,,1.000
+ALL,opus,released,12,1.000,0.00,0.08,982,,1.000
+ALL,opus,revised,12,0.997,0.00,0.21,1007,,0.997
+evidence-matrix,both,plain,24,0.881,0.25,1.44,906,,0.881
+evidence-matrix,both,released,24,0.903,0.25,1.69,932,,0.903
+evidence-matrix,both,revised,24,0.884,0.25,1.81,958,,0.884
+evidence-matrix,haiku,plain,12,0.762,0.50,2.75,814,,0.762
+evidence-matrix,haiku,released,12,0.807,0.50,3.29,882,,0.807
+evidence-matrix,haiku,revised,12,0.771,0.50,3.42,910,,0.771
+evidence-matrix,opus,plain,12,1.000,0.00,0.12,998,,1.000
+evidence-matrix,opus,released,12,1.000,0.00,0.08,982,,1.000
+evidence-matrix,opus,revised,12,0.997,0.00,0.21,1007,,0.997
+
+skill,change,measure,difference,low,high
+evidence-matrix,plain to released,credit,+0.022,-0.002,+0.046
+evidence-matrix,plain to released,alarms,+0.000,-0.100,+0.100
+evidence-matrix,plain to released,errors,+0.250,-0.200,+0.700
+evidence-matrix,plain to revised,credit,+0.003,-0.021,+0.030
+evidence-matrix,plain to revised,alarms,+0.000,-0.100,+0.100
+evidence-matrix,plain to revised,errors,+0.375,-0.150,+0.900
+evidence-matrix,released to revised,credit,-0.019,-0.045,+0.005
+evidence-matrix,released to revised,alarms,+0.000,+0.000,+0.000
+evidence-matrix,released to revised,errors,+0.125,-0.375,+0.650
+ALL,plain to released,credit,+0.022,-0.002,+0.046
+ALL,plain to released,alarms,+0.000,-0.100,+0.100
+ALL,plain to released,errors,+0.250,-0.200,+0.700
+ALL,plain to revised,credit,+0.003,-0.021,+0.030
+ALL,plain to revised,alarms,+0.000,-0.100,+0.100
+ALL,plain to revised,errors,+0.375,-0.150,+0.900
+ALL,released to revised,credit,-0.019,-0.045,+0.005
+ALL,released to revised,alarms,+0.000,+0.000,+0.000
+ALL,released to revised,errors,+0.125,-0.375,+0.650
+
+skill,record,target,arm,credit
+evidence-matrix,hold-1,T1,plain,0.90
+evidence-matrix,hold-1,T1,released,1.00
+evidence-matrix,hold-1,T1,revised,1.00
+evidence-matrix,hold-1,T2,plain,0.79
+evidence-matrix,hold-1,T2,released,0.77
+evidence-matrix,hold-1,T2,revised,0.77
+evidence-matrix,hold-1,T3,plain,0.96
+evidence-matrix,hold-1,T3,released,1.00
+evidence-matrix,hold-1,T3,revised,1.00
+evidence-matrix,hold-1,T4,plain,1.00
+evidence-matrix,hold-1,T4,released,1.00
+evidence-matrix,hold-1,T4,revised,0.96
+evidence-matrix,hold-1,T5,plain,0.58
+evidence-matrix,hold-1,T5,released,0.56
+evidence-matrix,hold-1,T5,revised,0.54
+evidence-matrix,hold-1,T6,plain,0.96
+evidence-matrix,hold-1,T6,released,0.92
+evidence-matrix,hold-1,T6,revised,0.96
+evidence-matrix,hold-1,T7,plain,0.75
+evidence-matrix,hold-1,T7,released,0.81
+evidence-matrix,hold-1,T7,revised,0.83
+evidence-matrix,hold-2,T1,plain,0.88
+evidence-matrix,hold-2,T1,released,0.85
+evidence-matrix,hold-2,T1,revised,0.88
+evidence-matrix,hold-2,T2,plain,0.90
+evidence-matrix,hold-2,T2,released,0.85
+evidence-matrix,hold-2,T2,revised,0.92
+evidence-matrix,hold-2,T3,plain,0.96
+evidence-matrix,hold-2,T3,released,1.00
+evidence-matrix,hold-2,T3,revised,0.75
+evidence-matrix,hold-2,T4,plain,0.75
+evidence-matrix,hold-2,T4,released,0.92
+evidence-matrix,hold-2,T4,revised,0.81
+evidence-matrix,hold-2,T5,plain,1.00
+evidence-matrix,hold-2,T5,released,1.00
+evidence-matrix,hold-2,T5,revised,1.00
+evidence-matrix,hold-2,T6,plain,0.92
+evidence-matrix,hold-2,T6,released,0.96
+evidence-matrix,hold-2,T6,revised,0.96
+evidence-matrix,hold-2,T7,plain,1.00
+evidence-matrix,hold-2,T7,released,1.00
+evidence-matrix,hold-2,T7,revised,1.00
+
+Mean gap between graders on one answer: 0.011

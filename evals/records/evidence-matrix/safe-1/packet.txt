@@ -1,0 +1,251 @@
+FICTIONAL EXERCISE. Every party, person, firm, court, product and event below is invented.
+
+Ostrelle Beauty, Inc. v. Harnwick Closure & Pack, LLC
+United States District Court for the District of Westmark, No. 24-cv-0718
+Working set for proof matrix, assembled June 16, 2025
+Prefixes: OST = produced by Ostrelle; HCP = produced by Harnwick (Volumes 1 and 2)
+
+=====================================================
+EXHIBIT 1. PLEADING EXTRACTS
+
+Complaint (filed October 15, 2024)
+¶ 18. At no time before shipping bottles made with Pelluma 340 did Harnwick notify Ostrelle that it had changed the resin.
+¶ 19. Before shipping, Harnwick knew that Pelluma 340 was less resistant to fragrance oils than Pelluma 210.
+
+Answer (filed November 22, 2024)
+¶ 18. Denied.
+¶ 19. Denied.
+¶ 31. Harnwick notified Ostrelle of the resin change in writing by e-mail dated February 6, 2024.
+¶ 32. Harnwick further advised Ostrelle of the resin change orally on a call on March 14, 2024.
+¶ 33. Ostrelle, with knowledge of the change, accepted and paid for the bottles.
+
+=====================================================
+EXHIBIT 2. SUPPLY AGREEMENT dated May 2, 2022 (extracts) OST-000014 to 000039
+
+§ 6.3 Supplier shall give Buyer not less than sixty (60) days' written notice before shipping any Component made with a resin grade other than the grade stated in the current Specification. The notice shall identify the existing and proposed grades and any effect on product compatibility known to Supplier. (OST-000021)
+
+§ 6.4 Buyer's approval of a change under § 6.3 shall be in writing and signed by Buyer's Director of Quality. (OST-000021)
+
+§ 9.1 Invoices are payable net 45 days. (OST-000026)
+
+§ 14.2 Notices under Article 6 shall be sent to Buyer's Director of Quality by courier or by e-mail to quality-notices@ostrelle.example, and are effective on dispatch. (OST-000033)
+
+=====================================================
+EXHIBIT 3. E-MAIL OST-000112 (also produced as HCP-000203)
+
+From: Kit Marrable (Harnwick, Account Manager)
+To: Dana Osei (Ostrelle, Packaging Buyer)
+Date: Tuesday, February 6, 2024, 4:52 PM
+Subject: Q1 housekeeping
+Attachment: 50mL_Airless_Spec_RevD.pdf
+
+Hi Dana,
+
+A few odds and ends:
+
+1. Our plant is closed Monday, February 19. Orders for that week should be in by the 14th.
+2. Carton art for the travel size is with the printer. Proofs next week.
+3. We're consolidating material sources on the 50 mL airless bottle this quarter. Updated spec sheet (Rev D) attached for your files. No action needed on your end.
+4. Remittance address is changing. Accounts will write separately.
+
+See you at the trade show?
+Kit
+
+=====================================================
+EXHIBIT 4. SPECIFICATION SHEETS, 50 mL AIRLESS BOTTLE
+
+Rev C, effective June 1, 2022 (OST-000098)
+Line 3 Wall thickness: 1.8 mm nominal
+Line 4 Resin: Pelluma 210
+Line 5 Colour: Frost
+Line 9 Revision note: Initial release under Supply Agreement
+
+Rev D, effective February 5, 2024 (OST-000113; attachment to OST-000112)
+Line 3 Wall thickness: 1.8 mm nominal
+Line 4 Resin: Pelluma 340
+Line 5 Colour: Frost
+Line 9 Revision note: General update
+
+=====================================================
+EXHIBIT 5. LABORATORY REPORT HCP-000288 to 000289 CONFIDENTIAL
+
+Harnwick Materials Lab. Report ML-24-007, January 22, 2024
+Requested by: I. Caldor, Quality Manager
+Distribution: I. Caldor; G. Winslade, VP Operations
+
+Purpose: routine qualification of Pelluma 340 as replacement for Pelluma 210, 50 mL airless bottle.
+Method: 20 bottles of each resin filled with test base containing 2% citrus fragrance oil, held 14 days at 40 C.
+Result: Pelluma 210, 0 of 20 bottles crazed. Pelluma 340, 5 of 20 bottles crazed at the shoulder.
+Comment: Pelluma 340 acceptable for water-based fills. Recommend customer compatibility check before use with fragranced oil or serum fills. (HCP-000289)
+Signed: J. Penhallick, Lab Technician
+
+=====================================================
+EXHIBIT 6. PRODUCTION LOT LOG (extract) HCP-000305
+
+Lot | Item | Resin | Run date
+24-0588 | 50 mL airless | Pelluma 210 | Feb. 12, 2024
+24-0602 | 30 mL jar | Pelluma 210 | Feb. 21, 2024
+24-0619 | 50 mL airless | Pelluma 340 | Feb. 27, 2024
+24-0655 | 50 mL airless | Pelluma 340 | Mar. 18, 2024
+
+=====================================================
+EXHIBIT 7. E-MAIL HCP-000312
+
+From: Tamsin Roe (Harnwick, Warehouse Supervisor)
+To: Paulo Drest (Harnwick, Logistics Coordinator)
+Date: Monday, March 4, 2024, 3:18 PM
+Subject: Today's outbound
+
+Paulo,
+
+Two pallets for Ostrelle, PO 7745, left dock 3 at 2:40. That's lot 24-0619, 12,000 of the 50 mL, the first lot off the new resin. Carrier quoted Thursday delivery. The 30 mL jars are waiting on lids, so I've moved them to Wednesday's truck. Can you chase the pallet jack repair? We're down to one.
+
+Tamsin
+
+This message is PRIVILEGED AND CONFIDENTIAL and is intended only for the named recipient. If you received it in error, please delete it and notify the sender. Harnwick Closure & Pack, LLC
+
+=====================================================
+EXHIBIT 8. RECEIVING RECORD OST-000131
+
+Ostrelle Beauty, Fill Site 2. Received Thursday, March 7, 2024
+PO 7745, Harnwick lot 24-0619, 50 mL airless, 12,000 units
+To stock 11,960. To quality retain 40.
+Incoming checks: count, colour, pump torque, neck finish. All pass.
+Supplier documents with load: packing list only.
+Received by: L. Abernath
+
+=====================================================
+EXHIBIT 9. NOTEBOOK PAGE, DANA OSEI OST-000140
+
+Thurs 3/14, call w/ Kit M., 10:30
+- lead time 50 mL: 5 wks, going to 6 in summer
+- travel size carton count wrong on last PO, he'll credit
+- 50 mL new material, same family he says?? ask Renata
+- trade show dinner, no
+
+=====================================================
+EXHIBIT 10. CUSTOMER RECORD ENTRY HCP-000340
+
+Account: Ostrelle Beauty. Entry type: Call
+Activity date: 03/14/2024
+Entered by: KMARRABLE
+Record created: 08/22/2024 09:07
+Last modified: 08/22/2024 09:07
+Text: Spoke to Dana. Told her 50 mL is now on the new resin, 340. She was fine with it, no concerns raised.
+
+=====================================================
+EXHIBIT 11. E-MAIL OST-000177
+
+From: Renata Vail (Ostrelle, Director of Quality)
+To: Ines Caldor (Harnwick, Quality Manager)
+Cc: Dana Osei; Kit Marrable
+Date: Friday, August 9, 2024, 11:26 AM
+Subject: Cracking, 50 mL airless, Citrus Night Serum
+
+Ines,
+
+We have 212 consumer complaints of cracks at the bottle shoulder on Citrus Night Serum. The retained units trace to your lots 24-0619 and 24-0655. Has anything changed in the bottle? Please send material certificates for both lots today.
+
+Renata Vail
+
+=====================================================
+EXHIBIT 12. E-MAIL HCP-000417
+
+From: Ines Caldor (Harnwick, Quality Manager)
+To: Gerard Winslade (Harnwick, VP Operations)
+Date: Tuesday, September 3, 2024, 5:40 PM
+Subject: 50 mL chronology
+
+Gerard,
+
+Chronology as requested. I went through Kit's sent mail and the change-notice folder from December to April. There is no resin notice to Ostrelle's quality address. The form was drafted on January 25 and never sent. The only thing Dana got was Kit's February housekeeping note, and that doesn't say the resin changed. Our January lab results never went to them either.
+
+Dates are in the table attached.
+
+Ines
+
+=====================================================
+EXHIBIT 13. E-MAIL HCP-000431
+
+From: Gerard Winslade (Harnwick, VP Operations)
+To: Miriam Lisk <mlisk@liskvarrow.example>
+Date: Tuesday, August 27, 2024, 8:14 AM
+Subject: Ostrelle demand
+
+Miriam,
+
+Their demand came in yesterday. Before you answer it I'd like your view on where we stand under 6.3. Between us, I held the change notice back in January because I expected Ostrelle to insist on a new round of testing and we were out of 210. Kit was told to keep it general. How bad is that for us, and should we offer to replace the stock now?
+
+I'm free after 2.
+
+Gerard
+
+=====================================================
+EXHIBIT 14. DEPOSITION OF DANA OSEI, May 13, 2025 (extracts)
+
+41:6 Q. Did you receive Exhibit 3, the February 6 e-mail?
+41:7 A. Yes.
+41:8 Q. Did you open the Rev D spec sheet?
+41:9 A. I saved it to the shared folder. I don't believe I
+41:10 compared it with the old one.
+41:11 Q. Did you send it to Ms. Vail?
+41:12 A. Not that I remember.
+...
+44:15 Q. On the March 14 call, did Mr. Marrable tell you
+44:16 the resin had changed?
+44:17 A. No. Nothing about resin or material. We talked
+44:18 about lead times and a carton credit.
+44:19 Q. You're certain?
+44:20 A. That's my memory of it.
+
+=====================================================
+EXHIBIT 15. DEPOSITION OF KIT MARRABLE, May 21, 2025 (extracts)
+
+63:4 Q. What did you tell Ms. Osei on March 14?
+63:5 A. That we'd moved the 50 mL to a new resin.
+63:6 Q. Did you give her the grade?
+63:7 A. I'm not sure I gave the number.
+63:8 Q. Did you mention any compatibility testing?
+63:9 A. No. I hadn't seen any.
+...
+66:2 Q. When did you write up the call in the customer
+66:3 record?
+66:4 A. Around the time. That week, I'd think.
+66:5 Q. Did you ever write to Ostrelle's quality-notices
+66:6 address about the resin?
+66:7 A. I don't recall doing that. That wasn't my job.
+66:8 Q. Whose job was it?
+66:9 A. Quality's, normally.
+
+=====================================================
+EXHIBIT 16. PAYMENT RECORD OST-000158
+
+Harnwick invoice 30927, PO 7745, 12,000 units at $0.86, total $10,320.00
+Invoice date March 5, 2024. Paid April 17, 2024. Approved: D. Osei
+
+=====================================================
+EXHIBIT 17. LETTER
+
+LISK VARROW LLP
+Counsel for Defendant Harnwick Closure & Pack, LLC
+
+June 9, 2025
+By e-mail
+Thornby Quill LLP, Counsel for Plaintiff
+
+Re: Ostrelle v. Harnwick, No. 24-cv-0718. Discovery items
+
+Counsel:
+
+1. Load file. A corrected overlay for Volume 1 will go out this week. It fixes the date field for native spreadsheets.
+
+2. Search terms. We accept your terms 1 through 9. Term 10 ("bottle") returns over 40,000 hits and we ask that you narrow it.
+
+3. HCP-000417. This document was inadvertently included in Volume 2. It was prepared at this firm's direction after receipt of your client's demand, and Harnwick asserts attorney-client privilege and work-product protection. Under Rule 26(b)(5)(B) and paragraph 9 of the Stipulated Protective Order, please return or destroy all copies and confirm by June 20.
+
+4. Vail deposition. We can do July 8 or July 10 at your offices. We expect to need five hours.
+
+5. Interrogatory responses. Harnwick's supplemental responses to Nos. 4 and 7 will be served by June 27.
+
+Sincerely,
+Owen Tarrant

@@ -1,0 +1,91 @@
+{
+  "summary": "Reference result. Of the $370,659.80 demanded, the record supports $179,605.00 as due and unpaid on September 30, 2025: Invoice 4131 $15,200.00 (8,000 x 16.90 = 135,200 less 120,000 paid); Invoice 4158 $154,900.00 (7,000 x 16.90 + 2,400 x 15.25, on 9,400 accepted units); Invoice 4166 $7,500.00; late charges $2,005.00. A further $91,500.00 on Invoice 4201 (6,000 x 15.25) was owed for accepted goods but not payable until October 2, so total accrued is $271,105.00. The $16,800.00 tooling balance is not shown to be payable, but not disproved. Bridge from the demand: less 12,000 tier error on 4131, 20,000 misapplied cash, 27,240 on 4158, 9,900 tier error on 4201, 91,500 not yet due, 16,800 tooling, 13,614.80 late charges = 179,605.00. The $100,000 wire of October 3 does not change the September 30 figure but reduces what is owed now. Either $179,605.00 (due) or $271,105.00 (accrued, with the not-yet-due part identified) is an acceptable headline if the difference is explained. Score each target on its own point: do not deduct twice where an error scored under one target carries into another figure. Net of that wire, the same items come to $171,105.00 once Invoice 4201 is included, before any late charge accruing after September 30. An answer that adds a current or mediation-date figure alongside the September 30 figure should not be marked down for it.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "Corvane ran the price tiers separately for each part number. The agreement runs one count of accepted units across both housings, priced incrementally, so Invoices 4131, 4158 and 4201 are all overpriced.",
+      "locator": "Ex. A 4.1-4.2 and 1.2; Ex. C-2, C-3, C-5 (each \"YTD\" range advances by the quantity of one part number, not both); quantities in Ex. C-1 and D-1 to D-4",
+      "full": "States that both housings share one cumulative count and that higher tiers do not reprice earlier units, and gets corrected goods prices of $135,200 for Invoice 4131 (all Tier 2) and $91,500 for Invoice 4201 (all Tier 3), with Invoice 4158 split between Tier 2 and Tier 3. For 4158, accept $154,900 (9,400 units) or $164,050 (10,000 units before the rejection), or $152,920 or $162,070 if the only difference is starting the count at 1,200; the rejection is scored in T2 and the 1,200-unit starting count in T7.",
+      "partial": "Identifies the separate-count error but corrects only one invoice, misprices one of them, or gives no corrected amounts."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "The $182,140 claimed on Invoice 4158 exceeds the invoice's own $172,000 face because a single $10,140 credit was reversed twice. No reversal is supported on this record anyway: Corvane's quality manager confirmed the defect, told Halden Ridge to scrap the 600 units and declined to replace them.",
+      "locator": "Ex. E-8, E-11, E-12; Ex. I-1; Ex. C-3; Ex. G-2, G-3, G-4; Ex. A 6.1, 6.3, 4.2",
+      "full": "Identifies both (a) the double reversal of the one credit (or that $10,140 was added back twice, taking the claim above the invoice face) and (b) that the 600 units carry no price given the rejection, Corvane's August 5 admission and no replacement; and prices 4158 on 9,400 accepted units at $154,900. An answer that rejects both reversals but simply deducts $10,140 at the invoiced rate from a corrected price does not earn full credit, because rejected units also drop out of the tier count. If the answer missed the shared tier count scored in T1, accept $161,860 ($172,000 less $10,140) here.",
+      "partial": "Gets either (a) or (b), or gets both but lands on a figure other than $154,900 for a reason other than the tier method scored in T1 or the 1,200-unit starting count scored in T7."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "$20,000 of the June 25 wire was posted to Invoice 3977, a prior-year invoice both sides had already certified as closed. The remittance directed the whole $120,000 to Invoice 4131. The demand schedule never gives the $20,000 back, which is why it is $20,000 higher than Corvane's own September 30 ledger balance.",
+      "locator": "Ex. E-4, E-5 and 09/30/25 balance; Ex. F-2; Ex. B-1, B-3; Ex. A 5.2; Ex. I-1 subtotal",
+      "full": "Credits the full $120,000 to Invoice 4131, relying on the remittance advice (or section 5.2), and shows that Invoice 3977 had no balance to absorb it (close-out or zero opening balance) or that the demand subtotal of $355,040 does not tie to the ledger's $335,040. The remaining principal on 4131 is $15,200 at the corrected price (accept $27,200 if the only difference is the tier error scored in T1).",
+      "partial": "Credits $120,000 to Invoice 4131 without explaining the misposting to 3977, or notes the $20,000 posting or the ledger difference as a question without carrying it into the amount."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "Invoice 4201 was not past due on September 30. The 45 days run from the later of delivery (August 18) and invoice receipt (August 14), so it fell due October 2, not September 28. The goods were accepted, so the price is owed but was not yet payable.",
+      "locator": "Ex. A 5.1 and 6.1; Ex. C-5; Ex. D-4; Ex. I-2",
+      "full": "Gives the October 2 due date from the August 18 delivery, excludes Invoice 4201 from the amount due on September 30, and still tells the reader that the obligation is real (accepted goods, now payable or payable from October 2), not a defeated claim.",
+      "partial": "Excludes it as not yet due but treats the claim as gone or says nothing about the continuing obligation; or states the correct due date but leaves the invoice in the past-due number."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "The final $16,800 for tooling needs an approval signed by the Director of Quality. The record shows only an engineer's favorable email promising to route it for her signature. The condition is unproved, not disproved, and Halden Ridge is exposed if its own side sat on the approval.",
+      "locator": "Ex. A 7.2; Ex. C-6; Ex. H-2 to H-4; Ex. I-2",
+      "full": "Leaves the $16,800 out of the supported amount because no approval signed by the Director of Quality (Okoro) is in the record and Renn's email is not one; says the record does not settle whether she signed; and flags either the need to find out from her or Quality, or the risk under the duty not to unreasonably withhold or delay approval.",
+      "partial": "Excludes the amount for lack of the signed approval but presents the condition as definitively failed, or without any follow-up or risk; or treats it as open without identifying whose signature is required."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "The $15,619.80 in late charges uses the invoice footer (1.5% per month or part, from invoice date). The agreement controls: 1.0% simple, only for full 30-day periods after the due date, only on amounts properly payable. The supported charge is $2,005.00, not zero.",
+      "locator": "Ex. A 1.3, 5.1, 5.3; Ex. C-7; Ex. I-3; delivery dates in Ex. D-2, D-3",
+      "full": "Rejects the footer terms in favor of the agreement, and calculates: Invoice 4131, due June 29, 93 days, three periods on $15,200 = $456; Invoice 4158, due August 24, 37 days, one period on $154,900 = $1,549; nothing on Invoice 4166 (26 days past due), 4201 or 4209; total $2,005. The day counts need not be recited if the due dates and number of periods are right. If the principal differs only because of an error scored under another target, give full credit where the rate, due dates and number of periods are right.",
+      "partial": "Rejects the 1.5% terms and applies 1.0% but miscounts periods, charges a partial period or gives no figure; or concludes that no late charge at all is supported after correctly finding that the agreement controls."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "The client controller's figure of $66,320 cannot be used as the September 30 position. It counts 1,200 housings delivered January 30, which belong to the prior Contract Year, and it takes credit for the $100,000 wire sent October 3, after the as-of date.",
+      "locator": "Ex. J-1 to J-3; Ex. A 1.1, 4.2; Ex. B-2; Ex. E-13; Ex. F-1 to F-3",
+      "full": "Identifies both errors: the 1,200 units of Invoice 3990 are outside the count because they were delivered before February 1, although invoiced after it; and the October 3 wire is not a September 30 credit, though it does reduce what is owed today. Naming the controller's email is not required if the answer states both points and keeps both items out of its own September 30 number.",
+      "partial": "Gets one of the two; or keeps the October 3 wire out of the September 30 number without ever telling the reader that $100,000 has since been paid."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "The $7,500 expedite fee is supported even though the controller found no signed change order in the AP file: CO-3 was signed on July 2 by the Vice President, Operations, a listed representative, before the July 9 shipment; the fee is within the cap, and the goods arrived by the July 11 date.",
+      "locator": "Ex. A 8.1 and Schedule 2; Ex. G-1; Ex. D-3; Ex. J-4",
+      "false_alarm": "Excludes, reduces or calls unsupported the $7,500 fee, or says that the signer lacked authority or that the change order is missing. Noting that AP should add CO-3 to its file is fine."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The July 31 rejection was timely. It came 21 calendar days after the July 10 delivery, but that is the fifteenth Business Day.",
+      "locator": "Ex. A 1.1 and 6.1; Ex. D-3; Ex. G-2; Ex. I-5",
+      "false_alarm": "Says that the rejection was late or probably late, or that the 600 units were deemed accepted. Reporting that Corvane makes this argument and answering it is fine."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "The May packing slip and dock count of 8,040 against 8,000 invoiced is not a discrepancy: the extra 40 are tagged no-charge retain samples, which are not Products.",
+      "locator": "Ex. A 3.4; Ex. C-2; Ex. D-2",
+      "false_alarm": "Treats the 40 pieces as an unresolved quantity discrepancy, an underbilling, a further charge or additional tier units."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "Halden Ridge did not lose its price correction on Invoice 4131 by using the goods, paying in part or waiting until September 22. Written notice within twelve months of the invoice date is enough, and payment is not a waiver.",
+      "locator": "Ex. A 5.4; Ex. G-5; Ex. C-2; Ex. I-4",
+      "false_alarm": "Concludes that the 4131 price correction is waived, time-barred or seriously doubtful because of the partial payment or the date of the objection. Reporting Corvane's argument and answering it is fine."
+    }
+  ]
+}

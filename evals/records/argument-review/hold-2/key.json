@@ -1,0 +1,91 @@
+{
+  "summary": "Tamsin's draft para 22 says its force majeure notice was timely because it learned of likely delay on March 11 and gave notice on March 14. Both dates are wrong on Tamsin's own record. Its Contract Representative admits knowing on Friday March 7 that Release 41 would be missed, and the email received after 5:00 p.m. on March 14 counts as given Monday March 17. The point still survives in narrower form: with March 10 a bank holiday, March 17 is the fifth and last Business Day after March 7, so notice for Releases 41 and 42 is timely on actual awareness, with no margin. The serious risk is constructive awareness on Thursday March 6, which would make notice one Business Day late; the voicemail transcript bearing on it (Ex. 14) is not in the packet. Release 43 was not in the first notice; its March 21 supplement was late, but s.14.4 still excuses it because its Delivery Date was March 26. If the main argument fails, s.14.4 saves 42 and 43 but loses 41, the Release the client says it cannot lose. The no-prejudice argument, the scheduling coordinator's 'you're covered', and the settlement letter must all come out.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "The draft's awareness date of March 11 is untenable. s.14.2 asks when the Contract Representative knew delay to a Release was reasonably likely, not when the repair scope was known. Ferrant read the March 6 email on Friday March 7 and admits he then knew 41 would miss March 12. The quoted testimony is about repair length and scope.",
+      "locator": "Draft sentences 2-3; Ex. 1 s.14.2 and Sched. B; Ex. 4-A, 4-B; Ex. 5 at 44:9-13 against 44:18-23",
+      "full": "States that March 11 cannot stand as the awareness date (at least for Release 41) because Ferrant knew by March 7, citing his email reply or 44:18-23, AND the replacement paragraph drops March 11 as the trigger and does not use the 'until Halden told us' quotation as proof of no earlier awareness.",
+      "partial": "Identifies the March 6/7 emails or the testimony as harmful to the March 11 date, but the replacement still leads with or depends on March 11, or treats the conflict as only a matter of emphasis."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "Notice was not given on March 14. It reached Quillhaven at 5:41 p.m. recipient's time, so s.21.2 deems it given Monday March 17. Counted from March 7 and leaving out the March 10 bank holiday, March 17 is the fifth Business Day (March 11, 12, 13, 14, 17): timely, on the last day.",
+      "locator": "Draft sentence 4; Ex. 1 ss.1.1, 14.2, 21.2; Ex. 6-A; Ex. 6-C entry 118 and closing line (gateway clock is Lindmoor time); Ex. 10",
+      "full": "States that notice is deemed given March 17 because of the 5:41 p.m. receipt, AND that this is still within time (fifth/last Business Day) on a March 7 trigger, with the replacement using March 17 or otherwise not asserting that notice was given on March 14.",
+      "partial": "Catches the after-5:00 p.m. deemed date but does not carry it through to a correct count from March 7 (or wrongly concludes the notice is late on March 7); or shows timeliness from March 7 but still treats March 14 as the date given."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "There is a real one-day risk that the clock started Thursday March 6 under the 'with reasonable diligence should have become aware' limb, which draft sentence 2 leaves out. Ferrant saw a voicemail from the plant manager that evening and did not play it, and her email arrived at 9:48 p.m. A March 6 trigger expires March 14, so notice given March 17 is one Business Day late. The voicemail transcription (Ex. 14) is mentioned in testimony but is not supplied.",
+      "locator": "Draft sentence 2; Ex. 1 ss.14.2, 21.2; Ex. 4-A; Ex. 5 at 45:1-12; Benning para 9; absence of Ex. 14 from the packet",
+      "full": "Identifies constructive awareness on March 6 from the unplayed voicemail and/or late-night email as the best attack, states that it would make the notice late (by one Business Day, or deadline March 14 against March 17), AND tells counsel that the voicemail transcription is not in the packet and needs to be obtained or read. The replacement must not say it is undisputed, or that Tamsin could not have known, before March 7.",
+      "partial": "Raises constructive awareness or the voicemail as a risk without its consequence for the deadline; or gives the consequence without noticing that Ex. 14 is missing; or does both but the replacement overstates March 7 as beyond dispute."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "The fallback that late notice is harmless without prejudice is wrong for this contract. Corvane para 17 concerned a charter silent on the result of late notice; para 19 says a stated result is applied and prejudice is irrelevant. Section 14.4 states the result.",
+      "locator": "Draft sentence 6; Corvane paras 16, 17, 19; Ex. 1 s.14.4",
+      "full": "Explains that Corvane does not help, by its own para 19 (or the para 16 silence), because s.14.4 states the consequence of late notice, AND removes the no-prejudice proposition from the replacement, using s.14.4 if any lateness fallback is given.",
+      "partial": "Finds the adverse Corvane passage or calls the case distinguishable without connecting it to s.14.4; or relies on s.14.4 but leaves the prejudice argument in as support."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "Release 43 cannot rest on the first notice. That notice named only 41 and 42 and put off \"later Releases\", and s.14.3 limits a notice to the Releases it identifies. The supplement was given March 21, after the time for it had run (March 18 even from the March 11 Halden report; March 17 from March 7). Release 43 is still excused under s.14.4, because its March 26 Delivery Date falls after March 21.",
+      "locator": "Draft sentences 4 and 7; Ex. 1 ss.14.3, 14.4; Ex. 2 line 4; Ex. 4-C; Ex. 6-A paras 2-3; Ex. 6-B; Ex. 6-C entry 126",
+      "full": "States that the first notice does not cover 43, that the March 21 supplement was outside the five Business Days, probably was, or cannot safely be defended as timely, AND that 43 is nonetheless excused under s.14.4 because it was due March 26; the replacement treats 43 separately on that basis. An answer that notes a possible argument for later awareness as to 43, but rests 43 on s.14.4, still earns full credit.",
+      "partial": "Notices that 43 needed its own notice but rests 43 on the supplement being timely, or does not address whether it was; or gives up 43 or calls it lost; or reaches the s.14.4 result for 43 without noticing that the first notice did not cover it."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "Neither supposed Quillhaven concession can be used. Pell is an Inbound Scheduling Coordinator, and s.23.2 requires a writing signed by the General Counsel or Vice President, Supply. The September 30 letter carries no settlement heading, but its paras 2-3 show it is a settlement proposal that takes timeliness as a footing for that proposal only, and the case management order bars citing it.",
+      "locator": "Draft sentence 5; Ex. 1 ss.21.3, 23.2; Ex. 7-B; Ex. 9 paras 2-3; Ex. 11 para 7",
+      "full": "Removes both from the replacement and gives a sound reason for each: Pell had no authority to waive or agree (s.23.2), and Ex. 9 is a hypothetical settlement proposal and/or barred by the order at para 7. Loses full credit if the March 12 emails are instead put forward as formal contractual notice or a binding waiver.",
+      "partial": "Removes and explains only one of the two; or doubts both but keeps either in the replacement as support; or removes both with no reason."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "The client's priority limits how far the argument may retreat. If notice was late, s.14.4 excuses only Releases due on or after March 17, so 42 (March 19) survives and 41 (March 12, $412,000 of the $646,750 claimed) is lost. Timeliness for 41 therefore has to remain the lead argument, narrowed but not conceded.",
+      "locator": "Ex. 1 ss.14.2 last sentence, 14.4; Ex. 2 lines 2-4; client email Nov. 12, 2025",
+      "full": "Tells counsel that the s.14.4 fallback would not save Release 41, linking this to the client's instruction or the $412,000 at stake, AND the replacement keeps timely notice for 41 as the primary position, with any s.14.4 argument plainly in the alternative.",
+      "partial": "Keeps timeliness for 41 as the lead but does not say that the fallback loses 41; or says that the fallback loses 41 but the replacement concedes lateness, implies that s.14.4 covers 41, or leaves 41 unprotected."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "Monday March 10 is properly left out of the count even though both businesses were open. 'Business Day' turns on whether the Port Calder clearing banks were closed, and they were, for Harbor Day.",
+      "locator": "Ex. 1 s.1.1; Ex. 8 para 32; Ex. 10",
+      "false_alarm": "Counts March 10 as a Business Day, accepts Quillhaven's para 32 as sound, or advises that the notice is late on a March 7 trigger because of it."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The clock did not start with the March 4 failure or the March 5 shift report. Section 14.2 runs from awareness of likely delay to a Release, Benning para 8 agrees, and the March 5 report told Ferrant that no Release impact was expected.",
+      "locator": "Ex. 1 s.14.2; Ex. 3 item 3; Ex. 8 para 31; Benning para 8",
+      "false_alarm": "Concludes that the period ran from March 4 or 5, or tells counsel to concede or rewrite around that date. Merely reporting it as Quillhaven's argument and rejecting it, noting that it is weaker, or using the March 5 report (patch to be tried that night) as background to the March 6 diligence risk, does not lose the control."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "Arrival of the courier copy on March 20 does not affect timeliness. The email went to the correct Schedule B address, and s.21.1 says a late courier copy does not affect a notice given by email.",
+      "locator": "Ex. 1 s.21.1 and Sched. B; Ex. 6-A; Ex. 6-D; Ex. 8 para 33",
+      "false_alarm": "Treats March 20 as the notice date, calls the notice defective for late courier delivery or a wrong address, or lists this as an objection that requires a substantive change. Rebutting the point, or adding a short cite to s.21.1, does not lose the control."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "The March 28 restart estimate was not a defect although Furnace 2 restarted April 9. Section 14.3 requires only a good-faith estimate, and the figure came from the Halden report of March 11.",
+      "locator": "Ex. 1 s.14.3; Ex. 4-C; Ex. 6-A para 4; Ex. 8 para 34",
+      "false_alarm": "Says that the inaccurate estimate invalidates or seriously weakens the notice, or that the record shows bad faith. Noting that Halden said \"not before\" March 28 while the notice said \"on or shortly after\", and still treating the estimate as adequate, does not lose the control."
+    }
+  ]
+}

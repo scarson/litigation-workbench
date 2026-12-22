@@ -1,0 +1,192 @@
+OSTREY VALLEY GROCERS / TARNBROOK SYSTEMS - MEDIATION PACKET
+Fictional exercise. Every party, person, forum, place and document below is invented.
+
+======================================================
+EXHIBIT A - MASTER SERVICES AGREEMENT AND SOW-1 (excerpts), dated July 15, 2024
+Tarnbrook Systems LLC ("Supplier") and Ostrey Valley Grocers Cooperative, Inc. ("Customer")
+
+1.4 "Business Day" means a day other than a Saturday, a Sunday, or a holiday listed in Schedule 4 (for the period relevant here: Nov 28 and Dec 25, 2024; Jan 1, Jan 20 and Feb 17, 2025).
+1.7 "Live" means, for a Store, that the Store has completed a full trading day with its sales transactions posting to the production system. A Store is Live from that day.
+1.8 "Production Start Date" means the first day on which any Store is Live.
+1.11 A payment is made on the day cleared funds are credited to Supplier's designated account.
+
+4.1 Milestone Fees (SOW-1):
+   M1 Design sign-off ............... $90,000
+   M2 Core build .................... $160,000
+   M3 Integration acceptance ........ $240,000
+   M4 Production rollout ............ $200,000, earned in two instalments:
+       4A (60%) when 20 Stores are Live
+       4B (40%) when all 38 Stores are Live
+4.2 Supplier may invoice a Milestone Fee gross. Customer shall withhold ten percent (10%) of each Milestone Fee, including each instalment, as retainage. Retainage becomes payable 30 days after Final Acceptance.
+4.3 Each invoice is due 30 days after the day it is uploaded to Customer's payables portal, not counting the day of upload. If the last day is not a Business Day, the invoice is due on the next Business Day.
+4.4 Amounts not paid when due bear a late charge of nine percent (9%) per year, simple, on a 365-day year, for each day after the due date up to but not including the day payment is made.
+4.6 Payments are applied as directed in Customer's remittance advice and, absent direction, to the oldest invoice due.
+4.8 Neither payment of nor silence about an invoice is an admission that the amount is correct.
+
+5.1 Support Fee: $18,600 per calendar month, beginning on the Production Start Date, invoiced in advance.
+5.2 The Support Fee for a partial month is prorated by calendar days in that month, counting the Production Start Date.
+
+6.2 Customer has ten Business Days after delivery of a Completion Notice to accept or reject the milestone in writing. If Customer does neither, the milestone is accepted at the end of the tenth Business Day, provided the Completion Notice attached the test report required by Schedule 2.
+6.4 "Final Acceptance" occurs when Customer signs a Final Acceptance Certificate or, if earlier, when all 38 Stores have been Live for 60 consecutive days with no Severity 1 item open.
+
+7.1 Supplier warrants Availability of 99.5% in each calendar month, measured by the monitoring service and reported in the Monthly Operations Report.
+7.2 For each full 0.5 percentage point by which Availability in a month falls below 99.5%, Customer earns a credit of 5% of the Support Fee payable for that month, up to 20%.
+7.3 Credits accrue without a claim and shall be applied by Supplier to the next Support Fee invoice.
+
+9.2 Supplier shall keep its personnel records for the engagement for three years.
+12.3 A change to a Change Order, including any increase in a not-to-exceed amount, binds Customer only if signed by Customer's Program Director. Customer may name an acting Program Director by notice to Supplier.
+14.2 This Agreement prevails over any terms printed on an invoice, quotation or portal form.
+
+======================================================
+EXHIBIT B - CHANGE ORDER CO-3 AND AMENDMENT
+
+B-1. CO-3 (Oct 28, 2024), "Loyalty and fuel-pump interfaces."
+  Sec. 1. Time and materials at $195 per hour.
+  Sec. 2. Supplier will bill actual hours recorded in approved timesheets. Travel time is not billable.
+  Sec. 3. Not to exceed 300 hours ($58,500).
+  Signed: Maren Tolliver, Program Director, for Customer; Idris Fennimore for Supplier.
+
+B-2. CO-3 Amendment 1 (Jan 22, 2025).
+  Sec. 1. Section 3 is changed to "Not to exceed 400 hours ($78,000)." All else unchanged.
+  Signed: R. Quill for Customer; Idris Fennimore for Supplier.
+
+======================================================
+EXHIBIT C - NOTICES AND CORRESPONDENCE
+
+C-1. Completion Notice, M3 (uploaded and emailed Thursday, Dec 5, 2024). "Supplier gives notice that Milestone 3, Integration acceptance, is complete. Attached: Schedule 2 Integration Test Report (41 pp.), 212 of 212 scripts passed."
+
+C-2. Email, Hollis Brandreth (Customer, VP Store Operations) to Idris Fennimore, Monday, Dec 23, 2024, 9:14 a.m.
+  1  Idris, I've now been through the integration package. We are not accepting M3.
+  2  The nightly price file landed after 5 a.m. on three nights last week and the
+  3  stores can't live with that. Please treat this as our rejection.
+
+C-3. Email, Fennimore to Brandreth, Dec 23, 2024, 4:40 p.m.
+  1  Price file timing was your host batch window, which moved. We will help, but M3 is
+  2  done as far as we are concerned. Happy holidays.
+
+C-4. Notice, Customer to Supplier, Jan 6, 2025. "Maren Tolliver is on leave from today through March 31. Rosalind Quill is acting Program Director for that period. Store delivery contacts are unchanged. Parking at the Dell Road office is now in Lot C."
+
+C-5. Acceptance Certificate, Instalment 4A, signed R. Quill, Feb 10, 2025. "Customer confirms 20 Stores are Live."
+
+C-6. Email, Fennimore to Quill, March 19, 2025.
+  1  Can we get the Final Acceptance Certificate moving? The system has been accepted
+  2  in every sense that matters since January and our finance group wants retainage off
+  3  the books by quarter end.
+
+C-7. Email, Quill to Fennimore, March 20, 2025.
+  1  Not signing yet. Let's finish the stores first and see how things run.
+
+======================================================
+EXHIBIT D - INVOICES (summary of portal records; all SOW-1)
+
+Invoice    Uploaded       Description                                      Amount
+INV-2207   Fri 01/03/25   M3 Integration acceptance                       $240,000.00
+INV-2212   Wed 01/08/25   CO-3, Nov-Dec, 212.0 h @ $195                    $41,340.00
+INV-S01    Wed 01/15/25   Support Fee, January 2025                        $18,600.00
+INV-S02    Mon 02/03/25   Support Fee, February 2025                       $18,600.00
+INV-2219   Wed 02/05/25   CO-3, January, 121.0 h @ $195                    $23,595.00
+INV-2231   Fri 02/14/25   M4 Production rollout                           $200,000.00
+INV-2233   Fri 02/21/25   CO-3, February, 96.0 h @ $195                    $18,720.00
+INV-S03    Mon 03/03/25   Support Fee, March 2025                          $18,600.00
+
+Footer printed on every invoice: "Past-due balances accrue a service charge of 1.5% per month from invoice date. Thank you for your business."
+
+======================================================
+EXHIBIT E - ROLLOUT LOG (Supplier's project site, exported April 8, 2025)
+
+Wave   Stores            Count   Enabled    First full trading day posted
+1      101 (pilot)         1     01/10/25   01/13/25
+2      102-112            11     01/22/25   01/27/25
+3      113-120             8     02/03/25   02/06/25
+4      121-131            11     03/04/25   03/10/25
+5      132-136             5     03/27/25   04/03/25
+6      137-138             2     03/28/25
+
+Log note: Store 117 receipt printer swapped 02/11; no downtime.
+
+======================================================
+EXHIBIT F - SUPPLIER STATUS REPORT NO. 31 (March 28, 2025)
+
+  Para. 1. 38 of 38 stores enabled (100%). Rollout milestone: GREEN.
+  Para. 2. System in production since January 10.
+  Para. 3. Open items: 14 Severity 3, 2 Severity 2, 0 Severity 1.
+  Para. 4. CO-3 interfaces delivered. The 02/19 resource plan had February at 96.0 h; no CO-3 work remains.
+  Para. 5. Training attendance averaged 91%. Regional managers have asked for a shorter video.
+
+======================================================
+EXHIBIT G - TIMESHEET EXPORT, CO-3 (Supplier's system; run March 6, 2025)
+
+Period                Billable h   Travel h   Status
+Nov-Dec 2024             212.0       18.0     Approved, locked 01/07
+January 2025             121.0        9.5     Approved, locked 02/04
+Week ending 02/07         19.0        3.0     Approved, locked 03/05
+Week ending 02/14         16.5        0.0     Approved, locked 03/05
+Week ending 02/21         14.0        3.0     Approved, locked 03/05
+Week ending 02/28          9.0        0.0     Approved, locked 03/05
+
+Export note: all February entries posted; no March time charged to CO-3 as of run date.
+
+======================================================
+EXHIBIT H - MONTHLY OPERATIONS REPORTS (extract)
+
+Month      Availability   Tickets opened   Tickets closed   Remarks
+Jan 2025     98.31%             64               51         From Production Start Date
+Feb 2025                        47               55         Collector offline 02/01-02/28. Host-side logs kept 12 months.
+Mar 2025     99.62%             39               41
+
+======================================================
+EXHIBIT I - SUPPLIER'S CUSTOMER LEDGER, OSTREY VALLEY SOW-1
+
+Entry   Date       Description                                      Amount         Balance
+L-01    12/01/24   Opening: retainage held on M1 and M2            25,000.00      25,000.00
+L-02    01/03/25   INV-2207                                       240,000.00     265,000.00
+L-03    01/08/25   INV-2212                                        41,340.00     306,340.00
+L-04    01/15/25   INV-S01                                         18,600.00     324,940.00
+L-05    02/03/25   INV-S02                                         18,600.00     343,540.00
+L-06    02/05/25   INV-2219                                        23,595.00     367,135.00
+L-07    02/07/25   ACH received, INV-2212                         (41,340.00)    325,795.00
+L-08    02/10/25   Wire received, INV-2207                       (150,000.00)    175,795.00
+L-09    02/12/25   Reverse L-08, keyed to wrong customer no.      150,000.00     325,795.00
+L-10    02/12/25   Repost L-08, value date 02/10, INV-2207       (150,000.00)    175,795.00
+L-11    02/14/25   INV-2231                                       200,000.00     375,795.00
+L-12    02/21/25   INV-2233                                        18,720.00     394,515.00
+L-13    02/24/25   Wire received, acct 2090                       (41,000.00)    353,515.00
+L-14    03/03/25   INV-S03                                         18,600.00     372,115.00
+L-15    04/02/25   Wire credited, INV-2231                        (60,000.00)    312,115.00
+
+======================================================
+EXHIBIT J - CUSTOMER BANK AND REMITTANCE RECORDS
+
+J-1. Feb 10, 2025. Outgoing wire $150,000.00 to Tarnbrook, credited same day. Remittance: INV-2207. One wire to this payee in the period Feb 1-14.
+J-2. Feb 24, 2025. Outgoing wire $41,000.00 to Tarnbrook, credited same day. Remittance advice emailed to ar@tarnbrook.example, 11:02 a.m.: "INV-2207, further part payment."
+J-3. Wire $60,000.00 to Tarnbrook. Released by Customer Monday, March 31, 2025, 6:48 p.m.; credited to beneficiary April 2, 2025. Remittance: INV-2231.
+
+======================================================
+EXHIBIT K - INTERNAL EMAIL, Delphine Acker (Customer, Accounts Payable) to R. Quill, April 11, 2025 (sent to counsel)
+
+  1  Here is what I have for the lawyers. We sent $60k on the rollout invoice on
+  2  March 31, so that should come off their March 31 number. Hollis says nobody here
+  3  ever signed anything on M3 and in fact he rejected it, so he thinks the whole
+  4  $240k is off the table and we should ask for the $150k back.
+  5  February uptime is blank on the ops report. I assume that means the full 20%
+  6  credit, $3,720.
+  7  Also Hollis never saw the CO-3 increase and wants to know who approved it, since
+  8  Maren was out. He thinks we stop at 300 hours.
+  9  I am out next Thursday and Friday.
+
+======================================================
+EXHIBIT L - DEMAND LETTER, Tarnbrook Systems to Ostrey Valley, April 9, 2025 (excerpt)
+
+"As of March 31, 2025 the following is due and payable, drawn from our receivables aging of that date:
+
+Line 1.  INV-2207, M3 Integration acceptance, balance after $150,000 payment    $90,000.00
+Line 2.  INV-2231, M4 Production rollout                                       $200,000.00
+Line 3.  CO-3 time and materials, INV-2219 and INV-2233                         $42,315.00
+Line 4.  Support Fees, January through March (INV-S01, S02, S03)                $55,800.00
+Line 5.  Release of retainage, 10% of M1 through M4                             $69,000.00
+Line 6.  Late charges at 1.5% per month from invoice date on Lines 1-4          $10,886.45
+TOTAL                                                                          $468,001.45
+
+All 38 stores are up and the project is complete. Ostrey Valley has never submitted a service credit claim, so none is owed. We remain willing to discuss a payment schedule if a substantial payment is made before the mediation."
+
+Attachment 1 to letter, aging report parameters: "SOW-1 open invoices as of 03/31/25. Source: accts 1200-1299. Late charges computed on open invoice amount, invoice date to 03/31/25, 30-day month."

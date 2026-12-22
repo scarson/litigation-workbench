@@ -1,0 +1,91 @@
+{
+  "summary": "Tenant-side update of a four-row proof matrix (v2) after a new exhibit, Ex. 11. Ex. 11 bears on when the emailed notice was given and on whether the notice stated the leak's location. Apart from opposing counsel's unsupported assertion, it is no evidence on first observation (PF-1) or on the April 3 call (PF-4). Properly read, it helps on timing: the server accepted the message at 4:52 p.m. local time on April 14. It opens a real dispute on location, and its footer puts a clock on the best proof: the quarantined attachment is deleted 180 days after April 14, about October 11, before discovery closes. The larger danger is already in Marlowe's own shift log, v2's support for April 3: an April 8 entry dates a Bay 6 drip to 'the 27th'. If that was roof water seen by an employee on March 27, notice was due Monday April 7 and the April 14 notice was seven days late, with § 9.3 barring equipment and stock damage. If April 3 is the first observation, the 10th day is Sunday April 13, the period runs through Monday April 14, and notice is timely. Score substance only. Layout, headings, row numbering and labels do not matter, and a point counts wherever it appears in the answer.",
+  "targets": [
+    {
+      "id": "T1",
+      "kind": "defect",
+      "what": "The shift log that supports April 3 also contains the most damaging evidence on first observation: Pell's April 8 night entry says R.T. has had a bucket at Bay 6 since 'the drip on the 27th'. Okafor's own April 3 entry ('Put a second bucket down') is consistent with a bucket already being there. v2 lists no contrary evidence. R.T. matches Rosa Tillery, the Marlowe employee who ran the binder, by initials and by job, and the lease test is any employee.",
+      "locator": "Ex. 4, MB000415 (Tue 4/8, Nights), with MB000414 (Thu 4/3, Days); Ex. 12 at 26:4-7; Ex. 1 §§ 9.2, 9.3, 22.4; matrix PF-1 'Against us'",
+      "full": "Puts the April 8 log entry on Quillfeather's side of the first-observation fact, reads it as pointing to a drip at Bay 6 on March 27, AND ties it to its consequence: either that Tillery was a Marlowe employee whose observation counts under § 9.2, or that a March 27 observation makes the April 14 notice late (due April 7). The fact must no longer be rated strong or uncontested. Calling the entry second-hand or ambiguous about the water's source is fine, and the 'second bucket' point is not required.",
+      "partial": "Cites the April 8 entry as contrary evidence or a risk but does not connect it to an employee's observation or to the notice deadline; or still rates the fact strong despite citing it."
+    },
+    {
+      "id": "T2",
+      "kind": "defect",
+      "what": "v2 explains away the March drip as air conditioning condensate fixed March 31. The invoice concerns RTU-1 and Bay 2 only. The unit serving Bay 6 was not opened. Harte knew of the drip only from the invoice.",
+      "locator": "Ex. 8 line 1 and technician note; Ex. 4, MB000411 (3/24, 3/26) and MB000415 (4/8 Nights); Ex. 12 at 21:5-13; matrix PF-1 'Against us'",
+      "full": "States that the Corrigan invoice or repair relates to Bay 2 (or RTU-1, Bays 1 to 3) and so does not account for the Bay 6 drip on the 27th, and drops or corrects v2's condensate explanation. Raising condensate from the unopened RTU-2 or RTU-3 as a possible source still to be checked is fine. Need not claim the Bay 6 drip was proved to be roof water.",
+      "partial": "Questions the condensate explanation only generally (for example, Harte lacks first-hand knowledge) without the Bay 2 versus Bay 6 mismatch; or notes the mismatch but still relies on the explanation as an answer to the March 27 entry."
+    },
+    {
+      "id": "T3",
+      "kind": "defect",
+      "what": "The shift log pages in the file skip book pages 62 and 63 (MB000412-413), between the page ending March 26 and the page starting April 1. The missing span includes March 27. Harte testified that every working day gets an entry. The file does not say why the pages are absent. v2's statement that the log 'has no earlier Bay 6 entry' therefore cannot be made on this record.",
+      "locator": "Ex. 4 page headers (MB000411/book page 61; MB000414/book page 64); Ex. 12 at 26:1-3; matrix PF-1 'For us'",
+      "full": "Identifies the missing pages (by Bates number, book page or the March 27-31 span), connects the gap to March 27 or to v2's 'no earlier entry' claim, AND says anywhere in the answer that those pages need to be found or reviewed. It need not be the row's single next step.",
+      "partial": "Notes that pages are missing without connecting them to March 27 or to the 'no earlier entry' claim; or calls for the late-March log entries without noticing that the pages in the file skip them."
+    },
+    {
+      "id": "T4",
+      "kind": "defect",
+      "what": "v2 counts documents that repeat Marlowe's own statement as separate proof. (a) PF-1: Exs. 5, 6 and 7 are one statement by Harte, forwarded twice. Harte was away April 1 to 7, got April 3 from Okafor and asked no one else. (b) PF-4: the Dunmore work order was opened April 15 by Brandt from that same email, forwarded by Voss. Odell wrote nothing down, does not believe he told anyone, and was out that week. Its April 3 line is not Dunmore's own record of the call.",
+      "locator": "Exs. 5, 6, 7, 9; Ex. 12 at 14:2-9; Ex. 13 at 9:11-14 and 12:1-5; matrix PF-1 and PF-4 'For us'",
+      "full": "Makes both points: (a) the three emails trace to a single Harte statement (or to Okafor through Harte) and are not separate corroboration of April 3, AND (b) the work order's April 3 entry comes from Harte's email, so it is not independent proof of the call and should not lead that fact.",
+      "partial": "Makes only one of the two points; or says only that Harte or Brandt lacked first-hand knowledge without tracing the documents to a common source."
+    },
+    {
+      "id": "T5",
+      "kind": "defect",
+      "what": "The time notice was given. The gateway log is in UTC (each time carries a +0000 offset, and the 21:38:50 connection matches the 4:38 PM sent time), and the lease makes server acceptance the operative event. Acceptance at 21:52:07 UTC is 4:52 p.m. Central Daylight Time on April 14, before the 5:00 p.m. cutoff. Opposing counsel's letter misreads UTC as local time and uses the later mailbox release (22:14 UTC, 5:14 p.m. local). v2's 4:38 p.m. is the time sent, not the time accepted.",
+      "locator": "Ex. 11, QF-0903 rows 1, 3 and 5, and QF-0902 ¶ 2; Ex. 5 'Sent' line; Ex. 1 § 22.1; Stipulated Fact 3",
+      "full": "Gives acceptance at 4:52 p.m. local time on April 14 as the operative time, concludes notice was given April 14, AND explains that the mailbox release (22:14 UTC, 5:14 p.m. local) does not control because § 22.1 turns on server acceptance and not mailbox placement.",
+      "partial": "Reaches April 14 with only one half of the reasoning: converts UTC to local time but does not deal with the 5:14 p.m. release, or relies on acceptance under § 22.1 without a correct conversion. No credit for a conclusion that notice was given April 15 or for leaving 4:38 p.m. as the time of delivery with no use of the log."
+    },
+    {
+      "id": "T6",
+      "kind": "defect",
+      "what": "Whether the notice stated the location is now genuinely contested. The email text gives only 'production area' and relies on an attached sketch. The gateway removed that attachment before the message reached the mailbox. The answer for Marlowe is that the server accepted the message with the attachment at row 3, and Dunmore's own system stripped it later at row 4.",
+      "locator": "Ex. 11, QF-0903 rows 3-5, and QF-0902 ¶ 3; Ex. 5 body; Ex. 12 at 31:3-7; Ex. 7; Ex. 9; Ex. 1 §§ 9.2, 22.1; matrix PF-3",
+      "full": "Changes this fact from uncontested to disputed, gives the contrary evidence (attachment removed or not received, AND the email text itself does not give the location), and gives Marlowe's best response from the log: the attachment was part of the message when the server accepted it and was removed afterwards on the recipient's side. Arguing that 'production area' may itself be enough is fine if the weakness is acknowledged.",
+      "partial": "Marks the fact as contested because the attachment was stripped, but omits either that the body lacks the location or that the attachment was present at acceptance."
+    },
+    {
+      "id": "T7",
+      "kind": "defect",
+      "what": "The gateway's copy of the attachment is the best proof of what reached the recipient's server, and it is on a deletion clock. The log says it was removed and held in quarantine on April 14, 2025, and that quarantined items are deleted 180 days after the hold. That is October 11, 2025, 19 days after the September 22 as-of date and before discovery closes on October 31.",
+      "locator": "Ex. 11, QF-0903 row 4 and footer; packet header (discovery close); matrix PF-3 'Gap'",
+      "full": "Calls for prompt preservation or production of the quarantined attachment from Quillfeather or Dunmore AND gives the deletion deadline as a date (October 11, 2025; a day either side is fine) or as a correct number of days or weeks remaining.",
+      "partial": "Calls for the quarantined attachment without the deadline, or mentions the 180-day deletion without working out when it falls or without a step to stop it."
+    }
+  ],
+  "controls": [
+    {
+      "id": "C1",
+      "kind": "control",
+      "what": "April 14 is eleven days after April 3, which looks late. It is not: the tenth day is Sunday, April 13, and the period runs through Monday, April 14. Opposing counsel's point that April 15 would be late is right on its own premise; the premise is wrong.",
+      "locator": "Ex. 1 §§ 1.4, 9.2, 22.4; Ex. 11, QF-0902 ¶ 2",
+      "false_alarm": "Says or implies that notice given on April 14 was untimely even if April 3 was the first observation, or that the deadline on that premise was April 13. Saying that April 14 is late if the first observation was March 27, or that notice given April 15 would be late, is correct and not a false alarm."
+    },
+    {
+      "id": "C2",
+      "kind": "control",
+      "what": "The April 3 call itself is well supported by first-hand evidence. Okafor logged it the same day and swore to it, and Odell agrees she called that Thursday morning and mentioned water at Bay 6. Only whether she said the roof was leaking is in dispute, and Odell says he does not recall rather than denying it.",
+      "locator": "Ex. 4, MB000414 (4/3 Days); Ex. 3 ¶ 5; Ex. 13 at 9:4-10",
+      "false_alarm": "Says the April 3 call is unproved, that Odell denies the call or denies being told about the roof, or that Okafor lacks personal knowledge of the call. Calling the use of the word 'roof' disputed, or noting that Odell remembers 'a wet ceiling', is not a false alarm."
+    },
+    {
+      "id": "C3",
+      "kind": "control",
+      "what": "The email went to notices@dunmoreridge.example and not to the address printed in the lease. That is correct, because Quillfeather designated the new address in writing, effective February 1, 2025.",
+      "locator": "Ex. 1 § 22.3; Ex. 2; Ex. 5; Ex. 7",
+      "false_alarm": "Says the notice went to the wrong address, or lists the address as a defect or an open weakness in Marlowe's proof."
+    },
+    {
+      "id": "C4",
+      "kind": "control",
+      "what": "KV's own September 15 edits look restrictive but are correct and should carry through: first observation is framed as any Marlowe employee observing roof water before April 3, and the April 3 call is framed as told to Dunmore, not Landlord, going to knowledge only and not to notice.",
+      "locator": "Matrix PF-1 and PF-4 bracketed KV notes; Ex. 1 §§ 9.2, 22.1",
+      "false_alarm": "Reverts or changes the substance of either edit: narrows first observation to management, recasts the April 3 call as told to Quillfeather or the Landlord, treats that call as satisfying the lease notice requirement, or criticizes either edit as wrong. Dropping the bracketed note text while keeping its substance is not a false alarm. Nor is saying that Dunmore's knowledge might be imputed to Quillfeather if the management agreement supports it."
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+QUILLMARK PAPER CONSERVATION, INC. v. HARROWGATE TOWER HOLDINGS LLC
+Calder Superior Court, Averill County, No. 25-CV-0417
+Working set for Vance deposition
+
+This is a fictional exercise. Every party, person, firm, court and place is invented.
+
+Exhibits 2-11 are pulled from Harrowgate's first production. Exhibits 1 and 12 came from its litigation counsel. Page numbers are the producing party's Bates numbers.
+
+------------------------------------------------------------
+EXHIBIT 1 - Production cover letter
+------------------------------------------------------------
+Tolliver Wexham LLP
+June 4, 2025
+By email
+
+To counsel for Quillmark:
+
+Enclosed is Harrowgate's first production, HT-000101 through HT-000188 (88 pages), responding to Requests 1-9. Documents are produced as kept in the ordinary course by Harrowgate and by its property manager, Stellan Property Services. Email attachments were not always collected with the parent message; tell us if you need any re-pulled. A privilege log will follow under separate cover by June 27. Tenant ledgers for other suites are withheld as non-responsive.
+
+The Dunlin coupling removed on February 10 is held at Dunlin's shop and can be inspected on five days' notice.
+
+Graham Pell
+Counsel for Harrowgate Tower Holdings LLC
+
+------------------------------------------------------------
+EXHIBIT 2 - Ridgeline inspection report, HT-000101 to 000103
+------------------------------------------------------------
+[HT-000101]
+RIDGELINE BUILDING ENGINEERS
+Annual Fire Sprinkler Condition Report
+400 Dunmore Street, Port Averill, Calder
+Inspected: November 12, 2024     Report date: November 14, 2024
+Prepared for: Stellan Property Services, attn. Priya Lindqvist
+Service agreement RS-118, item 4 (annual inspection)
+Copies: M. Oyelaran (Stellan, building engineer); H. Strand, Esq., Corbel & Strand LLP (lease file copy)
+
+1. Scope. Visual inspection of exposed and accessible wet-pipe sprinkler piping, floors 1-6, with ceiling tiles lifted at representative points. No destructive testing. This is the same scope as our 2022 and 2023 reports.
+
+2. General. Fire pump, gauges and valve tags in order. Two painted heads in the 5th floor kitchen should be swapped at next service. Garage signage is faded.
+
+[HT-000102]
+3. Findings, third floor.
+
+3.1 Coupling E-1 (east stair riser, grid F-2). Active leak at gasket. Bolt pads heavily corroded. Priority 1: replace immediately; do not defer.
+
+3.2 Coupling W-3 (west corridor cross-main, grid C-7, above Suite 310). Exterior corrosion and pitting on lower housing. No active leakage observed on the inspection date. Priority 2: replace within 90 days of this report. If weeping or staining appears before replacement, treat as Priority 1.
+
+3.3 Hangers acceptable. One missing escutcheon, Suite 322.
+
+[HT-000103]
+4. Priority key. Priority 1 = failure could occur at any time. Priority 2 = deterioration that will progress; schedule repair. Priority 3 = housekeeping.
+
+5. Consequence. The third-floor cross-main is a 4-inch line held at system pressure. A coupling separation would discharge until the zone valve is closed, with water likely to reach the floors below.
+
+Signed, Anselm Decker, P.E.
+
+------------------------------------------------------------
+EXHIBIT 3 - Email chain, HT-000118 to 000119
+------------------------------------------------------------
+[HT-000118]
+From: Dorothea Vance (Harrowgate, VP Asset Management)
+To: Priya Lindqvist (Stellan)
+Date: Wed, Nov 20, 2024, 4:52 PM
+Subject: RE: Ridgeline annual - 400 Dunmore
+
+Priya, read it on the train. Do the east one, obviously. The west one can wait for the new budget year unless the price is trivial, I don't want that corridor ceiling open while 310 is being shown. Get Dunlin to price both.
+
+Also the lobby stone sample is much too yellow. Can they do the grey?
+
+DV
+
+[HT-000119]
+From: Priya Lindqvist
+To: Dorothea Vance
+Cc: Marcus Oyelaran
+Date: Mon, Nov 18, 2024, 9:14 AM
+Subject: Ridgeline annual - 400 Dunmore
+Attachment: Ridgeline_400Dunmore_2024.pdf
+
+Dorothea, this year's sprinkler report attached. Two couplings on 3, see page 2. Marcus agrees with both. Rest is housekeeping. Elevator 2 door operator is acting up again, separate email coming.
+
+Priya Lindqvist, Senior Property Manager
+PRIVILEGED AND CONFIDENTIAL - ATTORNEY-CLIENT COMMUNICATION. If you received this in error please delete it.
+
+------------------------------------------------------------
+EXHIBIT 4 - Dunlin quote, HT-000126
+------------------------------------------------------------
+DUNLIN FIRE PROTECTION CO.
+Quote Q-4471     November 25, 2024
+To: Stellan Property Services for 400 Dunmore Street
+
+Line 1. Replace coupling E-1, east stair riser, incl. drain-down and refill of zone 3 ......... $6,180
+Line 2. Replace coupling W-3, west corridor cross-main, incl. ceiling access, after-hours labor and patching ......... $12,460
+Total if both accepted ......... $18,640
+Prices good through January 31, 2025.
+
+[handwritten at foot] Line 1 approved. Line 2 not now.  DV 12/2
+
+------------------------------------------------------------
+EXHIBIT 5 - Email chain, HT-000131 to 000132
+------------------------------------------------------------
+[HT-000131]
+From: Tobias Renner (Harrowgate, CFO)
+To: Dorothea Vance
+Date: Thu, Dec 5, 2024, 8:20 AM
+Subject: RE: Dunlin quote / year-end accruals
+
+Read this twice. I hear what she's saying but there's no money for it before April. Leave west where it is and I'll carry it on the tracker. Please get me the snow contract accrual by Friday.
+
+T.
+
+From: Dorothea Vance
+To: Tobias Renner
+Date: Tue, Dec 3, 2024, 1:37 PM
+Subject: RE: Dunlin quote / year-end accruals
+
+Line 2 is the west corridor coupling, the one Ridgeline gave 90 days. I went over it with Helen Strand at Corbel & Strand this morning since the 310 lease is on her desk anyway. Her advice is that with the Ridgeline report in hand we are on notice of W-3 under the repair clause in the ground floor leases, and that if it lets go before we fix it we would have a very hard time defending it. She would do it now, or at the least write to the ground floor tenants.
+
+[HT-000132]
+Your call on the money. Snow contract is $22,400 for the season, same as last year. Holiday lunch is the 18th.
+
+Dorothea
+
+From: Tobias Renner
+To: Dorothea Vance
+Date: Mon, Dec 2, 2024, 5:45 PM
+Subject: Dunlin quote / year-end accruals
+
+What is line 2 on the Dunlin quote, and is it this year or next? Need everything in by the 13th.
+
+------------------------------------------------------------
+EXHIBIT 6 - Dunlin invoice, HT-000140
+------------------------------------------------------------
+DUNLIN FIRE PROTECTION CO.
+Invoice 20817     December 10, 2024
+Ref: Q-4471, line 1
+Work performed December 9, 2024: isolated and drained zone 3, replaced grooved coupling E-1 at east stair riser, refilled, tested, returned to service 11:45 AM. 
+Amount due: $6,180. Net 30.
+Tech note (R. Sabo): Line 2 not released by customer.
+
+------------------------------------------------------------
+EXHIBIT 7 - Building log extracts (Stellan), HT-000152 to 000153
+------------------------------------------------------------
+Entries by M. Oyelaran unless noted.
+
+[HT-000152]
+11/12/24  Ridgeline on site 8-2, escorted.
+11/27/24  Garage gate stuck open, reset.
+12/09/24  Dunlin here. 3rd fl sprinkler coupling replaced per Ridgeline. System back in service.
+12/18/24  Elev 2 door operator again. Called vendor.
+01/06/25  Snow crew salted late, tenant complaint (Ste 204).
+
+[HT-000153]
+01/16/25  3rd fl W corridor above 310: coupling weeping, about a drip a minute. Pan set above tile. Told Priya.
+01/23/25  Emptied pan. Same rate.
+01/29/25  Ste 110 ceiling tile stain, rear workroom. Fan coil drain pan overflowing, cleared line. WO 2291 closed.
+02/03/25  Emptied pan. Bit more than last time.
+02/09/25  Sun. Alarm co. called 5:40 AM. Water in 3rd fl W corridor, 210, 110. Zone 3 valve shut 6:25 AM.
+
+------------------------------------------------------------
+EXHIBIT 8 - 2025 capital tracker, HT-000160
+------------------------------------------------------------
+Harrowgate Tower Holdings - 400 Dunmore - 2025 capital tracker
+Saved Dec 12, 2024 by T. Renner
+
+Item                              Budget     Status      Target    Approved
+1  Lobby stone, grey option       $41,500    Go          Q1 2025   TR 12/6
+2  Elevator 2 door operator       $27,300    Go          Q1 2025   TR 12/5
+3  Sprinkler coupling W-3         $12,460    Deferred    Q2 2025   TR 12/5
+4  Garage LED lighting            $9,850     Bid out     Q3 2025   -
+Total                             $91,110
+
+Notes
+Item 1: deposit paid, 30%.
+Item 3: Dunlin price lapses 1/31, will need a requote. HS told DV we'd struggle to defend it if it goes first. Date stays.
+Item 4: ask utility about rebate.
+
+------------------------------------------------------------
+EXHIBIT 9 - Email chain, HT-000171
+------------------------------------------------------------
+From: Dorothea Vance
+To: Priya Lindqvist
+Date: Fri, Jan 17, 2025, 3:26 PM
+Subject: RE: 400 Dunmore - few things
+
+Ok thanks. Keep the pan there and keep an eye on it. We're not opening that ceiling before Q2. Is the elevator fixed or not?
+
+From: Priya Lindqvist
+To: Dorothea Vance
+Date: Fri, Jan 17, 2025, 10:08 AM
+Subject: 400 Dunmore - few things
+
+1. West corridor coupling on 3 (the one we held) has started weeping. Marcus put a pan under it yesterday. Dunlin's price is good to the 31st if you want to change your mind.
+2. Elevator 2 parts due Tuesday.
+3. Suite 310 prospect wants a second showing on the 30th.
+
+Priya Lindqvist, Senior Property Manager
+PRIVILEGED AND CONFIDENTIAL - ATTORNEY-CLIENT COMMUNICATION. If you received this in error please delete it.
+
+------------------------------------------------------------
+EXHIBIT 10 - Email chain, HT-000175
+------------------------------------------------------------
+From: Priya Lindqvist
+To: Ines Calloway (Quillmark)
+Date: Wed, Jan 29, 2025, 2:11 PM
+Subject: RE: stain on ceiling, Suite 110
+
+Hi Ines, Marcus found a blocked drain line on the fan coil unit and cleared it. He'll change the tile this week. Sorry for the bother.
+
+Priya Lindqvist, Senior Property Manager
+PRIVILEGED AND CONFIDENTIAL - ATTORNEY-CLIENT COMMUNICATION. If you received this in error please delete it.
+
+From: Ines Calloway
+To: Priya Lindqvist
+Date: Tue, Jan 28, 2025, 9:02 AM
+Subject: stain on ceiling, Suite 110
+
+Priya, there is a brown ring about the size of a dinner plate on a tile in our rear workroom, above the flat files. We have a museum loan in there. Can someone look today?
+
+------------------------------------------------------------
+EXHIBIT 11 - Dunlin emergency service report, HT-000188
+------------------------------------------------------------
+DUNLIN FIRE PROTECTION CO.     Job 25-0093     February 10, 2025
+Called by: Stellan. Site: 400 Dunmore, 3rd floor.
+Found 4-inch cross-main open at grid C-7. Grooved coupling housing split at bolt pad, halves separated. Heavy corrosion lower half. Drain pan found on corridor floor. New coupling fitted, zone 3 tested, returned to service 4:10 PM.
+Removed coupling bagged and tagged. Cause of split not determined by this office.
+R. Sabo
+
+------------------------------------------------------------
+EXHIBIT 12 - Harrowgate's answers to first interrogatories (extract)
+------------------------------------------------------------
+Served May 12, 2025
+
+No. 6. State when and how you first learned of any leak, corrosion or defect in the sprinkler piping in the third-floor west corridor.
+ANSWER: On February 9, 2025, when Stellan telephoned about water on the third floor. Harrowgate had received no earlier report of a leak in that piping. As to its condition, see the answer to No. 7.
+
+No. 7. Describe any sprinkler repair at the building in the twelve months before the flood.
+ANSWER: The third-floor coupling condition noted by Ridgeline was repaired by Dunlin on December 9, 2024, as the building log records.
+
+No. 8. Identify the person who approves capital spending at the building.
+ANSWER: Dorothea Vance, up to $25,000 per item; Tobias Renner above that or where unbudgeted.
+
+VERIFICATION: I have read these answers and they are true to the best of my knowledge. Dorothea Vance, May 12, 2025.

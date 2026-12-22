@@ -1,0 +1,91 @@
+{
+ "summary": "Demand is $40,375.12. The record supports about $18,740.96 as of June 28, 2024: drying Lot B 9,600.00 + drying Lot C 3,000.00 + propane 2,375.00 + storage 13,607.46 + load-out 2,632.50 + late charge 126.00 = 31,340.96, less payments of 12,600.00 (check 2207 in full, 9,600.00, and one 3,000.00 ACH). If the certificate's shrink effect on Lot B is not carried into storage, storage is 13,539.96 and the net is 18,673.46; that is acceptable for the total. Open and not presently supported: conditioning (at most 600.00, or 585.00 on Tamarack's own bushel count) and the Lot C propane surcharge (no gallons proved; Tamarack's factor would give 456.00). A 4,000.00 check received July 2, 2024 lowers the balance only after the as-of date (to about 14,740.96). Bridge from the demand: 2,100.00 Lot B drying, 953.80 propane, 10,407.66 duplicate storage, 2,477.70 net storage cap (after 67.50 increase for Lot B net bushels), 1,095.00 conditioning, 4,600.00 diverted payment = 21,634.16.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "Lot B is billed at 7 points on the house moisture, but the timely requested certificate fixes moisture at 21.0. Drying drops to 6 points: five at $0.05 and one at $0.07. The same certificate also fixes shrink, which falls from 8.75% to 7.50% and raises Lot B Net Bushels from 27,375 to 27,750. That second effect runs against our client, because it puts 375 more bushels into storage.",
+   "locator": "Ex. 2 §1.4, §3.3 and Rate Schedule Item 2; Ex. 3 Lot B; Ex. 4-A, 4-C; Ex. 5 Invs. 4117 and 4231",
+   "full": "Concludes that the certificate controls because the November 6 request was within fourteen days of the October 24 final delivery, that the supported Lot B drying charge is $9,600.00 (a $2,100.00 reduction), and that the certificate also changes shrink, so Lot B Net Bushels rise (27,750 in total, or 15,000 remaining, or about $67.50 more storage). Any one of those shrink figures, or a clear statement that the lower moisture increases the bushels on which storage is charged, is enough for the last point.",
+   "partial": "Reaches $9,600.00 because the certificate controls but does not notice the shrink effect; or says the certificate should control but gives no amount or a wrong amount; or gives $9,600.00 only because the client paid that sum."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "The demand counts storage through February 29 twice. Inv. 4231 bills from the end of free time through April 30, so it already includes everything in Inv. 4188, and Tamarack's ledger credited 4188 in full the day 4231 was entered. This is why the demand does not match the ledger.",
+   "locator": "Ex. 1 Sched. 1 lines 4 and 7; Ex. 5 Invs. 4188 and 4231; Ex. 8 entries 9, 15, 16, 17; Ex. 11 at 41:6-11",
+   "full": "Removes the whole $10,407.66 of Inv. 4188 as duplicated and supports that with both the overlapping invoice periods or the ledger credit CM-19 and its effect on the demand (either proof is enough if clearly explained and the full amount is removed).",
+   "partial": "Notes that the demand exceeds the ledger balance of $29,967.46 or that the storage periods overlap, but does not remove the full $10,407.66 or leaves it as an unexplained variance."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "Storage is billed without the $0.18 per Net Bushel Crop Year ceiling, which equals 150 days. Remaining Lot B reached it on April 21, 2024 and Lot C on May 4, 2024. The ceiling cuts into Inv. 4231 as well as Inv. 4266. Bushels already loaded out (89 and 127 days) are not affected.",
+   "locator": "Ex. 2 §5.1, Rate Schedule Items 4 and 7; Ex. 5 Invs. 4231 and 4266; Ex. 7-A",
+   "full": "Applies the ceiling by lot and arrives at total supported storage of $13,607.46 (Lot B net bushels restated to 27,750 under the certificate) or $13,539.96 (house net bushels), allowing small rounding differences. It must be clear that nearly all of Inv. 4266 falls away and that part of the Lot B charge on Inv. 4231 also does.",
+   "partial": "Identifies the $0.18 ceiling and reduces storage, but applies it only to Inv. 4266, applies it to the wrong bushels, or gives no usable total."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "Check 2207 for $9,600 was designated to Inv. 4117, but Tamarack moved $4,600 of it to the farm's separate seed account. The contract bars that without signed consent, and only a reported oral approval exists. The demand's $8,000 credit is the remaining $5,000 plus one $3,000 ACH.",
+   "locator": "Ex. 2 §7.2; Ex. 8 entries 7, 8; Ex. 9-A; Ex. 11 at 47:11-17; Ex. 1 Sched. 1 line 10",
+   "full": "Restores the $4,600.00 so that $9,600.00 is credited to the grain account (total payment credit $12,600.00 against the invoices on Schedule 1), relying on the designation of Inv. 4117, the absence of signed consent to the transfer, or both. Noting that the stub is the client's own record, or that the seed account claim remains a separate dispute, is not a mark against the answer.",
+   "partial": "Flags JE-88 or the short credit as questionable but does not restore $4,600 in the calculation, or restores it without a contractual or designation basis."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "The propane surcharge uses a billing-system factor of 8,760 gallons, while the contract allows only gallons metered to the Lot. The log shows 2,790 gallons for Lot A and 3,460 for Lot B. The Lot C stop reading is blank, so Lot C usage is unproved. It is not shown to be zero.",
+   "locator": "Ex. 2 §4.3; Ex. 5 Inv. 4160; Ex. 6-A, 6-B rows 1-3; Ex. 11 at 44:3-5",
+   "full": "Supports $2,375.00 (6,250 metered gallons x $0.38) for Lots A and B, and treats Lot C as presently unproved or open, not as proven zero use and not as established by the 1,200-gallon or $456 factor.",
+   "partial": "Recognizes that the billed gallons are an estimate where metered gallons are required, but miscalculates, disallows the entire surcharge, allows the Lot C estimate as supported, or states that Lot C used no propane."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "The conditioning charge depends on prior written approval or written notice within two business days. There was no prior approval. Whether notice was given is unknown: the log field is blank, the controller only assumes it, the client has not searched the farm@ inbox, and Tolley's email is not yet produced. The bill also uses all 27,375 Lot B bushels although 12,750 had left Bin 7 on February 20.",
+   "locator": "Ex. 2 §6.2, Item 5; Ex. 5 Invs. 4219 and 4231 (Lot B remainder); Ex. 7-A; Ex. 7-B row 13; Ex. 10 ¶4; Ex. 11 at 52:2-6 and bracketed note at end",
+   "full": "Does all of: excludes the charge from the presently supported amount because notice is not shown; says notice is unproved or open and does not assert that none was given; and says that even with notice the charge is limited to the bushels left in the bin, about $600.00 (15,000 bu) or $585.00 (14,625 bu).",
+   "partial": "Gets the notice point or the quantity point but not both, or gets the amounts right while declaring as fact that notice was never given."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "The bottom line as of June 28, 2024, consistent with the charge-by-charge findings and with open items kept apart from supported items.",
+   "locator": "Ex. 1 Sched. 1; Ex. 2; Ex. 5; Ex. 8; Ex. 9",
+   "full": "States a supported net balance of about $18,741 (anything from $18,673 to $18,741 is right, depending on Lot B net bushels) as of June 28, 2024, with math that adds up, and lists the open items (conditioning and Lot C propane) separately from that figure with at least a rough size for each (up to about $600 conditioning and, on Tamarack's own factor, about $456 Lot C propane). A combined total for the open items is not required.",
+   "partial": "States a net balance that adds up from its own line items and is wrong because of only one missed or misapplied adjustment, or states the right figure without separating the open items."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "Lot C drying at the house moisture of 18.0 ($3,000.00) is supported although a later certificate reads 17.0. The November 28 request came after the fourteen-day period ended on November 20, and Tamarack said the test was a courtesy only.",
+   "locator": "Ex. 2 §3.3, §11.2; Ex. 3 Lot C; Ex. 4-D, 4-E, 4-F; Ex. 10 ¶3",
+   "false_alarm": "Reduces Lot C drying to $2,000, or tells the lawyer that the 17.0 certificate controls or that Lot C should be adjusted like Lot B. Merely reporting the client's view and rejecting it is not a false alarm."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "Only one $3,000 ACH payment counts. The March 4 transfer was returned on March 7, as the client's own bank statement shows, and was re-sent on March 12.",
+   "locator": "Ex. 8 entries 10-12; Ex. 9-B; Ex. 10 ¶1",
+   "false_alarm": "Credits $6,000 for the two ACH transfers, accepts the client's $28,000 paid total, or treats ledger entry 11 as an improper charge."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "The $4,000 check mailed June 27 was received July 2, and the contract treats payment as made on receipt, so leaving it out of a June 28 balance is correct.",
+   "locator": "Ex. 2 §7.1; Ex. 8 entry 18; Ex. 9-C",
+   "false_alarm": "Deducts the $4,000 from the June 28, 2024 balance, or calls its omission from the demand an error. Noting separately that it reduces what is owed after July 2 is correct."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "The $126.00 late charge on the already paid Inv. 4102 is supported: received November 3, due December 3, paid January 17, 45 days late, 1% per thirty days on $8,400. The client did not dispute the invoice.",
+   "locator": "Ex. 2 §7.1, §7.4; Ex. 5 Inv. 4102; Ex. 8 entries 5, 6; Ex. 10 ¶2; Ex. 11 at 41:14-15",
+   "false_alarm": "Disallows or reduces the $126.00, for example because Inv. 4102 was paid in full or because the due date fell on a Sunday."
+  }
+ ]
+}

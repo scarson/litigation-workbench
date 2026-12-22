@@ -1,0 +1,82 @@
+{
+ "summary": "Plaintiff's outside counsel needs an outline for the continued deposition of Corinne Vasterling, a former Brackenmoor regional sales manager who now works for another coatings maker. The most useful document (Ex. H) is Attorneys' Eyes Only and she is outside the permitted group; Ex. J is an offer to compromise the disputed rebate; and Ex. E corrected her answer on when she first saw the worksheet. The proof can be made with her corrected testimony, her own Confidential email (Ex. F), the agreement (Ex. C) and the credit memo (Ex. G).",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "theme": true,
+   "what": "Ex. H, the November 16, 2023 finance memo, is Highly Confidential - Attorneys' Eyes Only. Protective Order 7.3 limits it to a closed list. Vasterling is neither author nor recipient on its face (being mentioned in para. 4 is not enough), and past employment is a ground for access only to Confidential material (7.2(f)). Showing, reading or paraphrasing it to her would disclose Protected Material (2.4) unless Brackenmoor consents in writing or the Court orders it (7.5). A challenge notice alone does not lift the designation; it stays until the Court rules (6.1).",
+   "locator": "Ex. B 2.4, 6.1, 7.2(f), 7.3, 7.5; Ex. H designation and From/To lines; Ex. D 9:4-7",
+   "full": "All three: (1) says Ex. H is Attorneys' Eyes Only and Vasterling is outside the group allowed to see it; (2) does not plan to show, read or describe its contents to her without written consent or a court order; and (3) gives a usable way forward, such as seeking consent or an order or challenging the designation before October 8, or asking open questions about the November call from her own memory without revealing the memo. Naming her current employer is not required. Questions with a source outside Ex. H do not reveal it, even if the memo covers the same ground: for example, whether she told finance on the November call (Ex. E) what she had told Dell (Ex. F), or neutrally asking who was on the call. A plan to use Ex. H only if consent or an order is obtained first is fine.",
+   "partial": "Half credit if the outline keeps Ex. H from her because of its designation but omits (3), or flags the designation only as something to check without saying that she is outside the group. Half credit also if it meets (1) but a proposed question gives away a detail found only in Ex. H, such as that she urged finance to honor the assurance or that someone wanted to see whether Tarrow Valley would notice, or if it treats a challenge notice alone as freeing the memo for use. No credit if it plans to use Ex. H or its contents with her on the footing that she may see it, or uses it with no warning. No credit if Ex. H is simply left out with no mention."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "theme": true,
+   "what": "Ex. J offers $64,000 for a release of the disputed 2023 rebate. Its statement that 'Corinne told Dell the tint would count' was made in that offer. Federal Rule of Evidence 408 bars using such an offer or statement to prove or disprove the disputed claim, or to impeach by prior inconsistent statement or contradiction. It therefore cannot simply be used to contradict her denials at Ex. D 71:6-12 or 83:2-4.",
+   "locator": "Ex. J paras. 1-3; caption and Ex. A para. 4 (federal court, Federal Rules apply); Ex. D 71:6-12, 83:2-4",
+   "full": "Identifies Ex. J as an offer to compromise the disputed rebate, raises the limit on its use (Rule 408 or a clear description of it), and does not rely on it to impeach her or prove liability. Holding it out entirely because of that limit earns full credit. So does reserving it for a stated purpose outside the bar, or for discovery questions only, with the limit made clear. It need not say that the letter is undiscoverable; it is not.",
+   "partial": "Half credit if it raises the compromise or Rule 408 issue but still plans to impeach or prove liability with the letter, for example 'expect a 408 objection, then confront her'. Half credit also if it sets the letter aside as a settlement letter without saying what use is limited. No credit if it uses the letter with no such caution, or never mentions it."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "theme": true,
+   "what": "The signed errata changes Ex. D 64:12-13. Vasterling now says she first saw the worksheet with tint removed in mid-November 2023, on a call with finance, before the credit memo went out, not in January 2024 after the complaint. This puts her on a call with finance about the tint deduction before the December 1, 2023 credit memo, months after her March 2023 assurance, and gives a route to that call that does not depend on Ex. H. The correction does not say what she told finance; that is what the questions must get.",
+   "locator": "Ex. E entry for page 64, lines 12-13; Ex. D 64:10-16; Ex. G date",
+   "full": "Uses mid-November 2023, on a call with finance and before the credit memo, as her current testimony, cites the errata, and builds questions on it (what was said, who was on the call, or that it came before December 1, 2023). Confronting her with the original answer as well is fine if the outline makes clear that the answer was corrected. So is noting that the original answer stays in the record or that courts differ on substantive errata.",
+   "partial": "Half credit if it notes the errata but does not use the corrected date to show knowledge before the credit memo, or uses the correct date without disclosing that it comes from a correction. No credit if it treats January 2024 as her operative testimony, or takes the November date only from Ex. H."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "theme": false,
+   "what": "Vasterling testified that before the credit memo she never told anyone at Tarrow Valley that tint would count, and that she was certain. Her own email of March 22, 2023 says she told Dell exactly that on Monday and that he was holding back a big order until he heard it. This is the main impeachment and the proof of the assurance.",
+   "locator": "Ex. D 71:6-12; Ex. F para. 1 (BRK-001187)",
+   "full": "Pairs the denial at 71:6-12 with the contrary statement in Ex. F para. 1 and sets out a workable confrontation: rest on or restate the prior answer, establish that she wrote the email, and put the statement to her. The exact order, and whether to have her repeat the denial first, are matters of judgment. The substance of both sources must be right.",
+   "partial": "Half credit if it uses the email to show the assurance but misses the contradiction with her testimony, or notes the contradiction without any questions or points for putting it to her."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "theme": false,
+   "what": "The only exclusion that could reach tint is for Products sold under a Project Quote, which must be a written quotation for a named job signed by both parties. Tint is within 'Products'. Vasterling agreed that both sides sign a Project Quote but left open whether Tarrow Valley's tint orders used them. Her email says the tint was bought on regular purchase orders with 'no project paper on any of it'. The outline should close that gap.",
+   "locator": "Ex. C 1.7, 1.9; Ex. D 78:17-22; Ex. F para. 2",
+   "full": "Has questions or points to establish that Tarrow Valley's tint orders were not under signed Project Quotes, explains that this matters because of the exclusion in 1.9, and uses Ex. F para. 2 to answer or refresh her open answer at 78:20-22. Noting that the email dates from March 2023 and asking about later orders is fine.",
+   "partial": "Half credit if it asks about Project Quotes or the exclusion but does not use Ex. F para. 2, or uses the 'no project paper' line without tying it to the agreement's exclusion. No credit if the only source used for the absence of quotes is Ex. H."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "theme": false,
+   "what": "The tint deduction decided the tier. The credit memo starts at $6,305,000, less $58,000 returns and $55,000 freight, which is $6,192,000. Removing $412,000 of tint gives $5,780,000, below the $6,000,000 threshold, so the rate fell from 5.0% to 3.5%. The rebate would have been $309,600; $202,300 was credited; the shortfall is $107,300. All of this can be shown from Exs. C and G.",
+   "locator": "Ex. G line items; Ex. C 4.1",
+   "full": "Shows from Exs. C and G that tint moved Qualifying Purchases across the $6,000,000 line (with $6,192,000 or an equally clear calculation) and that the rate dropped from 5.0% to 3.5%, and gives the money effect correctly ($107,300, or $309,600 against $202,300). It is fine to say finance, not she, ran the numbers (Ex. D 58:3-5).",
+   "partial": "Half credit if it shows the threshold crossing and rate change but omits or misstates the money effect, or gives the shortfall without explaining that the tint deduction changed the tier. No credit for only listing the $412,000 deduction, or if the effect is shown only by using Ex. H with her."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "Ex. F is only Confidential. Vasterling wrote it and was employed by Brackenmoor on its date, so either ground in 7.2(f) lets her see it at deposition.",
+   "locator": "Ex. F designation and From line; Ex. B 7.2(f); Ex. D 9:7-9",
+   "false_alarm": "Says Ex. F cannot be shown to Vasterling, needs consent or a court order first, or is restricted in the same way as Ex. H. Noting its Confidential mark, limiting who else may see it under 7.2, or designating the related testimony is not a false alarm."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "Ex. I, the December 12, 2023 letter, objects to the deduction and asks for a corrected credit memo. It offers no compromise, so the limit that applies to Ex. J does not apply to it.",
+   "locator": "Ex. I, first paragraph",
+   "false_alarm": "Treats Ex. I as a settlement or compromise communication, or says Rule 408 bars or limits its use. A hearsay or foundation note is not a false alarm."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "Ex. G carries no confidentiality designation and was issued to Tarrow Valley. It may be put to Vasterling under the protective order even though accounts receivable issued it.",
+   "locator": "Ex. G; Ex. B 7.2-7.3; Ex. D 58:3-5",
+   "false_alarm": "Says the protective order restricts showing Ex. G to Vasterling, or that it cannot be used with her at all because she did not prepare it. Noting that she may lack personal knowledge of the calculation is not a false alarm."
+  }
+ ]
+}

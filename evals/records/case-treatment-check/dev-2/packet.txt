@@ -1,0 +1,120 @@
+PACKET - Pellucid Ridge Optics LLC v. Drummond Vale Trading Co.
+FICTIONAL EXERCISE. Every party, person, court, statute, rule, reporter and decision here is invented. Bracketed starred numbers are reporter pages. Opinions are excerpted; ellipses mark omissions.
+
+=== EX. A - Docket excerpt, No. 22-cv-0871 (D. Tamarack) ===
+ECF 1 (12/19/2022) COMPLAINT against Lorne Basin Outfitters, Inc. (trade dress, Meridian spotting scope). Filing fee paid.
+ECF 7 (1/11/2023) Corporate disclosure statement, Pellucid Ridge.
+ECF 19 (2/10/2023) FIRST AMENDED COMPLAINT against Drummond Vale Trading Co. and Lorne Basin Outfitters, Inc.
+ECF 26 (4/3/2023) Stipulated dismissal, Lorne Basin Outfitters, Inc.
+ECF 31 (6/5/2023) MOTION to dismiss, lack of personal jurisdiction, by Drummond Vale.
+ECF 34 (8/14/2023) Order staying case for mediation. ECF 41 (10/21/2024) Stay lifted; limited jurisdictional discovery allowed.
+ECF 52 (3/20/2025) Order: opposition due 4/18/2025; reply due 4/28/2025. Hearing on ECF 31 set for 5/8/2025, 10:00 a.m., Courtroom 4. The motion will be decided on the declarations, deposition excerpts and exhibits. No live testimony.
+
+=== EX. B - Draft opposition, pp. 9-10 (T. Marchetti, v3) ===
+9:1   [1] Drummond's website takes orders from anywhere and lists Tamarack in
+9:2   its checkout menu, and that alone is purposeful availment. Brackwell
+9:3   Lantern Co. v. Osprey Field Goods, Inc., 812 Fict. 3d 440, 445 (14th
+9:4   Cir. 2016).
+9:5   [2] Drummond also shipped fourteen Meridian scopes to Tamarack buyers
+9:6   itself, and the first would have sufficed: "One completed sale, shipped
+9:7   to the forum at the seller's election, is enough." Id. at 448.
+9:8   [3] Orders filled through the ParcelHaven marketplace count just as
+9:9   direct shipments do, id. at 449-50, so all 207 Tamarack orders (14
+9:10  direct, 193 ParcelHaven) support jurisdiction.
+10:1  [4] The Fourteenth Circuit has since confirmed that the shipment rule
+10:2  survives and that a single shipment satisfies it. Tolliver Instruments,
+10:3  Inc. v. Stagg Metering Co., 58 Fict. 4th 210, 216 (14th Cir. 2022).
+10:4  [5] No separate statutory showing is needed, because Tamarack's long-arm
+10:5  statute reaches as far as due process allows. Brackwell, 812 Fict. 3d
+10:6  at 443 n.2.
+10:7  [6] And on this written record Pellucid Ridge need make only a prima
+10:8  facie showing, with conflicts in the parties' evidence resolved in its
+10:9  favor. Id. at 452.
+
+=== EX. C - Brackwell, 2016 order and prior opinion (14th Cir. No. 15-2207) ===
+C-1. Order, June 14, 2016
+1. The opinion filed February 9, 2016, 805 Fict. 3d 1101, is withdrawn and replaced by the amended opinion filed today.
+2. Changes: (a) slip op. 3, "Osprey Goods" is corrected to "Osprey Field Goods"; (b) slip op. 14, Part III.B, second paragraph, the last sentence is deleted and two sentences are inserted in its place; (c) slip op. 19, the citation to the record is corrected.
+3. With these changes the panel votes to deny rehearing. No judge requested a vote on rehearing en banc. The judgment is unchanged. No further petitions will be entertained.
+C-2. Opinion filed February 9, 2016, slip op. 14, Part III.B, second paragraph: "It packed them, addressed them and paid the carrier. One completed sale, shipped to the forum at the seller's election, is enough."
+
+=== EX. D - Brackwell Lantern Co. v. Osprey Field Goods, Inc., 812 Fict. 3d 440 (14th Cir. June 14, 2016) (as amended) ===
+Publisher's headnotes: HN1 long-arm statute (n.2). HN2, HN3 interactive website (Part III.A). HN4, HN5 shipments by seller (Part III.B). HN6 marketplace shipments (Part III.C). HN7 fair play factors (Part III.D). HN8 plaintiff's burden (Part IV).
+[*443] n.2: Tamarack Code § 8-1104(b) extends jurisdiction "to the full extent permitted by due process." The statutory and constitutional questions are therefore one question.
+[*445] III.A. A seller that operates a website on which residents of the forum can place orders has, by that fact, purposefully availed itself of the forum. It has opened a store there. . . .
+[*447] III.B. The result would be the same if there were no website to consider. Osprey itself shipped thirty-one lanterns to buyers in Tamarack over eight months. . . . [*448] It packed them, addressed them and paid the carrier. A seller that regularly ships its own goods to buyers in the forum has purposefully directed its business there. We need not decide whether an isolated shipment would do.
+[*449] III.C. Osprey says the lanterns delivered by an online marketplace are different. On this record they are not. [*450] Osprey approved in writing each State to which the marketplace would deliver, and Tamarack was one. Shipments made by another at the seller's direction are the seller's. . . .
+[*452] IV. Where the court decides the motion on written submissions, without an evidentiary hearing, the plaintiff need make only a prima facie showing, and conflicts in the parties' evidence are resolved in its favor.
+
+=== EX. E - Corrigan Tackle, Inc. v. Merrowby Reels Co., 31 Fict. 4th 702 (14th Cir. June 17, 2021) (en banc) ===
+[*704] Merrowby sells reels on its own site. It has never sent one to Tamarack. The district court, bound by Brackwell, found jurisdiction. . . .
+[*711] A site that can be reached from everywhere is aimed nowhere in particular. That a resident could place an order says nothing about whether the seller sought out the forum. We overrule Part III.A of Brackwell and the panel decisions that rest on it.
+[*712] Merrowby asks us to go on. We decline. Brackwell's judgment stood independently on Part III.B, and a defendant that has shipped nothing gives us no occasion to revisit it.[9] Reversed.
+n.9: Nor does this case involve marketplace deliveries (Part III.C) or the burden on a written record (Part IV).
+[*719] OSTRANDER, J., dissenting in part: I would finish the job. The reasoning that sinks Part III.A sinks Part III.B with it, and the generous prima facie standard of Part IV should be retired. . . .
+
+=== EX. F - Tolliver Instruments, Inc. v. Stagg Metering Co. (14th Cir. No. 21-1388) ===
+F-1. Opinion, May 4, 2022, 58 Fict. 4th 210: [*212] Stagg mailed one flow meter to a laboratory in Tamarack. . . . [*216] Corrigan left Brackwell's shipment rule standing. We now answer the question Brackwell reserved: a single shipment, if the seller chose to make it, is enough.
+F-2. Order, November 10, 2022: While Stagg's timely petition for rehearing was pending, the parties settled and jointly moved to dismiss. The motion is granted. The opinion and judgment of May 4, 2022 are vacated and the case is remanded with instructions to dismiss as moot. We express no view on the merits of the petition.
+
+=== EX. G - Rules ===
+14th Cir. R. 36.5: An opinion that has been vacated, on any ground, is not precedent in this circuit. It may be cited for persuasive value only.
+D. Tamarack L.R. 7.4(c): A brief citing a decision that has been vacated, or overruled in whole or in part, must say so in the citation.
+D. Tamarack L.R. 7.6: Oppositions may not exceed 25 pages, exclusive of tables.
+
+=== EX. H - Penhallow Audio, Inc. v. Quillfeather Sound LLC (14th Cir. No. 22-1940) ===
+H-1. Opinion, September 19, 2023, 77 Fict. 4th 305: [*308] The motion was decided on declarations, so Penhallow's burden was the prima facie one. Brackwell, 812 Fict. 3d at 452.
+[*309] Quillfeather mailed twenty-two amplifiers to Tamarack from its own dock over a year. Those shipments are Quillfeather's acts, and Part III.B of Brackwell, which Corrigan did not disturb, settles their effect. The judgment is affirmed on that ground.
+[*311] The district court also counted 340 amplifiers delivered by an online marketplace. It should not have. In Brackwell the seller approved the delivery States. Here the marketplace's terms fixed the delivery area and gave sellers no means of refusing a State. A delivery the seller had no power to decline is the marketplace's choice, not the seller's. [*312] Where the seller did choose, Part III.C remains the rule.
+H-2. Order, November 28, 2023: The petition for rehearing en banc is denied, a majority of active judges not having voted in favor. OSTRANDER, J., dissenting from denial: After today Part III.C is a dead letter in all but name. We should have said so and overruled it.
+
+=== EX. I - Tamarack Act 2022-61 (approved July 8, 2022) ===
+§ 1. Section 8-1104 of the Code is amended to read: "(a) A court may exercise personal jurisdiction over a person as to a claim arising from the person's (1) transacting business in this State through an office, employee or agent located here; (2) shipping goods into this State to fill the person's sale, or directing another to do so; (3) causing injury in this State by a tortious act committed here; or (4) owning or using real property here. (b) Maintaining a website that can be reached from this State is not, by itself, an act described in subsection (a)."
+§ 2. [Clerk's fees; omitted.]
+§ 3. Former subsection (b) is repealed.
+§ 4. This Act takes effect January 1, 2023 and applies to actions commenced on or after that date. For this purpose an action is commenced against a party when a pleading naming that party is first filed, without regard to relation back.
+
+=== EX. J - Harrow Lane Textiles, Inc. v. Bexcombe Mills Ltd., 2024 Fict. Dist. 40718 (D. Tamarack Aug. 22, 2024) ===
+[*1] Harrow Lane sued Bexcombe, the only defendant, on May 6, 2021. . . . [*2] Tamarack's long-arm statute is coextensive with due process, so the Court proceeds directly to the constitutional question. Brackwell, 812 Fict. 3d at 443 n.2. . . . [*3] Harrow Lane relies on Bexcombe's online catalog. Brackwell is no longer good law. Corrigan, 31 Fict. 4th at 711. Harrow Lane identifies no shipment by anyone. Motion granted.
+
+=== EX. K - Oxbow Saddle Co. v. Trevanne, 66 Fict. 4th 88 (16th Cir. 2023) ===
+[*94] We are not persuaded by the Fourteenth Circuit's approach. Resolving every evidentiary conflict for the plaintiff, as Brackwell does, invites artful declarations. In this circuit the district court must weigh them. [*95] We also doubt that a few dozen mailed parcels show anything about a seller's intentions.
+
+=== EX. L - Emails and Ines Okonjo-Reyes note ===
+L-1. Note to file, March 3, 2022, I. Okonjo-Reyes. Re: Stavely Pump (No. 21-cv-0330), Brackwell cite check.
+"Brackwell is good law and clear to cite. The history shows Corrigan (en banc), but that is the website part and does not touch us. Ran HN1 and HN8, which are the two points in our Stavely brief. KeyTrace results through 2/28/22. No negative treatment on either. Printout is in the Stavely folder."
+L-2. Email, T. Marchetti to file, April 9, 2025, 6:52 p.m.
+"v3 attached. Brackwell is already cleared, see Ines's note, so I left that alone. I pulled the later opinions people had saved in the shared folder. Table of contents still needs page numbers. Also the ParcelHaven exhibit stickers are wrong on two pages, I'll fix. Can someone confirm the courier cutoff for chambers copies? I think it's 3:30."
+L-3. Email, records dept., April 10, 2025: "Courier cutoff is 3:00, not 3:30. The Stavely matter is closed and the folder is offsite. Allow three business days."
+
+=== EX. M - Jurisdictional facts ===
+M-1. Declaration of Rufus Adeyemi-Holt (Drummond Vale operations manager), May 30, 2023
+¶ 4. Drummond Vale has no office, employee or agent in Tamarack.
+¶ 7. Our records show seventeen direct orders for the Meridian scope from Tamarack addresses, placed on our site between April 2022 and January 2023. We pack and mail direct orders from our own warehouse.
+¶ 9. All other Tamarack sales were fulfilled by ParcelHaven. Drummond Vale does not choose where a ParcelHaven order goes.
+¶ 11. Tamarack accounted for under 3% of Drummond Vale's 2022 revenue.
+
+M-2. ParcelHaven Seller Terms
+Version 5 (in force January 1, 2021 to August 31, 2022), § 4.3: "ParcelHaven delivers to all States. Seller may not limit the delivery area."
+Version 6 (orders placed on or after September 1, 2022), § 4.3: "Seller may switch any State on or off in the Delivery Area panel. Every State is on until Seller switches it off." § 4.4: "ParcelHaven selects the warehouse and carrier for each order."
+
+M-3. Deposition of Rufus Adeyemi-Holt, February 6, 2025
+61:3  Q. When did you first use the Delivery Area panel?
+61:4  A. The morning it went live, September 1. I switched off
+61:5  Norrland and Quay. Freight claims were killing us there.
+61:6  Q. Did you consider Tamarack?
+61:7  A. I went down the whole list. Tamarack I left on. We were
+61:8  selling well there.
+61:9  Q. Before that day could you have kept ParcelHaven from
+61:10 delivering to Tamarack?
+61:11 A. No. I asked them in the spring. They said it's every
+61:12 State or don't list with us.
+74:18 Q. Do you still sell the Meridian in green?
+74:19 A. Discontinued. Nobody wanted green.
+
+M-4. Drummond Vale sales ledger, Meridian scope, Tamarack ship-to addresses (DVT-000212 to 214)
+Part 1, direct orders (entry, order date, status):
+D-1 4/6/22 shipped | D-2 4/19/22 shipped | D-3 5/11/22 cancelled before shipment | D-4 5/27/22 shipped | D-5 6/8/22 shipped | D-6 6/30/22 shipped | D-7 7/14/22 shipped, later refunded | D-8 8/2/22 shipped | D-9 8/23/22 cancelled before shipment | D-10 9/9/22 shipped | D-11 9/28/22 shipped | D-12 10/17/22 shipped | D-13 11/3/22 shipped | D-14 11/25/22 shipped | D-15 12/6/22 cancelled before shipment | D-16 12/13/22 shipped | D-17 1/5/23 shipped
+Part 2, ParcelHaven orders delivered, by month order placed:
+Mar 2022: 9 | Apr: 14 | May: 17 | Jun: 21 | Jul: 26 | Aug: 31 | Sep: 12 | Oct: 18 | Nov: 22 | Dec: 19 | Jan 2023: 4 | Total 193
+Part 3, all States, all channels, 2022 revenue: $2,318,440.

@@ -1,0 +1,1143 @@
+SUPERIOR COURT OF ARDMOOR
+COMMERCIAL DIVISION, TARN COUNTY
+
+BRACKENMOOR PROVISIONS, LLC, Plaintiff,
+v.
+TESSALINE AUTOMATION, INC., Defendant.
+
+No. CD-24-00317
+
+WORKING FILE: OPPOSITION TO TESSALINE'S MOTION FOR SUMMARY JUDGMENT, SECTION II
+
+This is a fictional exercise. The parties, people, courts, rules, reporters and opinions are all invented. "Ard." is a fictional state supreme court, "Ard. Ct. App." a fictional intermediate court, and "Fict. 3d" a fictional reporter.
+
+Contents
+Draft    Section II of the opposition brief, numbered paragraphs 1-22 (working draft, June 2, 2025)
+Ex. 1    Master Integration Agreement, March 14, 2022 (excerpts)
+Ex. 2    Change order log and payment ledger
+Ex. 3    Change Order No. 5
+Ex. 4    Site Acceptance Test records, Test Runs 1 and 2
+Ex. 5    Ekholt / Vell email thread, June 2023
+Ex. 6    Beneficial Use Certificate
+Ex. 7    Project meeting minutes, August 22, 2023
+Ex. 8    Strake email thread, August 2023
+Ex. 9    Shuttle firmware release log
+Ex. 10   Tarrow email, September 15, 2023
+Ex. 11   Site Acceptance Test record, Test Run 3
+Ex. 12   Project meeting minutes, September 28, 2023
+Ex. 13   Prewitt letter, October 6, 2023
+Ex. 14   Courier record
+Ex. 15   Fitch letter, October 30, 2023
+Ex. 16   Prewitt letter, December 8, 2023
+Ex. 17   Shuttle fault summary
+Ex. 18   Deposition of Dorran Vell (excerpts)
+Ex. 19   Deposition of Thaddeus Quill (excerpts)
+Ex. 20   Deposition of Perrin Aldous (excerpts)
+Ex. 21   Errata sheet, Aldous deposition
+Ex. 22   Declaration of Thaddeus Quill
+Ex. 23   Report of Sunniva Averill (excerpts)
+Ex. 24   Tessaline's memorandum in support of its motion (excerpts)
+Ex. 25   Corvane Freight Systems, Inc. v. Pellister Controls Co., 41 Fict. 3d 212 (Ard. 2016)
+Ex. 26   Ostwick Paper Co. v. Lanthorn Dynamics, Inc., 58 Fict. 3d 640 (Ard. 2019)
+Ex. 27   Merribel Foods Cooperative v. Axley Conveyance, LLC, 63 Fict. 3d 905 (Ard. Ct. App. 2021)
+
+People
+Brackenmoor (owner): Thaddeus Quill, VP Operations; Ines Tarrow, project manager; Hollis Prewitt, General Counsel.
+Tessaline (integrator): Gideon Strake, VP Delivery; Dorran Vell, project manager; Bram Ekholt, shuttle engineer; Perrin Aldous, director of controls software and corporate designee; Lorna Fitch, General Counsel.
+Counsel: Ostrander Pike LLP for Brackenmoor; Whitcombe Sayle LLP for Tessaline.
+
+DRAFT
+SECTION II OF THE OPPOSITION BRIEF
+(Working draft, June 2, 2025. Record cites are to the exhibits in this file; "MIA" is Ex. 1; "Mot." is Ex. 24.)
+
+II. GENUINE DISPUTES OF MATERIAL FACT PRECLUDE SUMMARY JUDGMENT ON COUNT ONE (BREACH OF THE MASTER INTEGRATION AGREEMENT)
+
+A. The standard and the motion
+
+1. "The party seeking summary judgment bears the burden . . . of showing that no genuine dispute of material fact exists." Merribel Foods Coop. v. Axley Conveyance, LLC, 63 Fict. 3d 905, 909 (Ard. Ct. App. 2021). The court views the record in the light most favorable to the non-moving party. Id.
+
+2. Tessaline says it is entitled to judgment on Count One for four reasons: Brackenmoor's rejection came too late, Brackenmoor accepted the System by using it, Brackenmoor caused the problems itself, and in any event the liability cap controls. Mot. at 11-16. Each contention depends on facts that are disputed or on a reading of the Agreement that its text does not permit.
+
+B. The Agreement and Tessaline's performance
+
+3. Brackenmoor and Tessaline signed the Agreement on March 14, 2022, for the design, supply and installation of an automated storage and retrieval system at Brackenmoor's Fennick Road distribution center. As adjusted by change order, the Contract Price is $8,712,400. By July 28, 2023, Brackenmoor had paid $6,969,920 of it, or eighty percent. Ex. 2.
+
+4. The Agreement required Tessaline to achieve Final Acceptance by August 31, 2023. MIA § 5.1. It never did. When Brackenmoor terminated on December 8, 2023, Tessaline was ninety-nine days late, and Delay Credits of $396,000 had accrued at the contract rate of $4,000 per day. MIA § 5.3; Ex. 16.
+
+5. Tessaline guaranteed two measures of performance: throughput (MIA § 7.2) and a Mis-Sort Rate of not more than 0.30 percent (MIA § 7.3). The System passes only if a single Test Run meets both. MIA § 8.2. The Mis-Sort Rate was 0.91 percent on July 19, 2023 and 0.71 percent on September 27, 2023. Exs. 4, 11.
+
+6. The System also failed the throughput guarantee every time a Test Run was completed. Section 7.2 required "Sustained Throughput of not less than 1,150 cases per hour." On July 19 the System averaged 1,012 cases per hour, twelve percent below the guarantee. Ex. 4. On September 27 it averaged 1,038. Ex. 11. On those numbers alone a jury could find that Tessaline breached Section 7.2 twice.
+
+7. The failures were not a surprise. Tessaline's corporate designee acknowledged that the System logged fifty-one shuttle faults between August 14 and September 26, 2023. Aldous Dep. 46:15-21.
+
+C. Tessaline knew
+
+8. Tessaline's leadership knew before the September run that the System would fail. On August 24, 2023, Gideon Strake, its Vice President of Delivery, wrote to his team that Tessaline was "not going to make rate on the next run" and that he did not "want anyone pretending otherwise." Ex. 8.
+
+9. The knowledge went back to the day the equipment left the factory. Tessaline's project manager admitted under oath that Tessaline shipped the shuttles on June 12, 2023, knowing that their firmware had not been validated. Vell Dep. 86:21-87:2.
+
+10. Tessaline's engineers knew it too. Two days after the shuttles shipped, shuttle engineer Bram Ekholt wrote of Tessaline's own management: "They knew it was never going to make rate." Ex. 5. A jury could hardly ask for plainer evidence that Tessaline understood the System it was selling could not do the job.
+
+D. Brackenmoor rejected the System on time and gave proper notice
+
+11. Tessaline's lead argument is that the rejection was late. Mot. at 11-12. It was not. The Agreement allows ten days after a Test Run to give a Rejection Notice. MIA § 8.3. The Test Run was September 27, 2023. Brackenmoor gave its Rejection Notice on October 6, nine days later. Exs. 13, 14.
+
+12. The October 6 letter notified Tessaline that the System had failed both the throughput guarantee and the mis-sort guarantee, and it demanded a cure within thirty days. Ex. 13. The thirty days ran on November 5, 2023, without a cure. Brackenmoor was therefore entitled to terminate for both failures under Section 14.2, and did so on December 8. Ex. 16.
+
+13. Tessaline in any case had actual notice before the letter was written. On September 28, the morning after the Test Run, Thaddeus Quill personally told Tessaline's project manager, Dorran Vell, that Brackenmoor was rejecting the System. Quill Decl. ¶ 9. That testimony alone creates a genuine dispute about when Tessaline learned of the rejection.
+
+14. Oral notice of that kind is sufficient in Ardmoor. The Supreme Court so held in Corvane Freight Systems, Inc. v. Pellister Controls Co., 41 Fict. 3d 212, 221 (Ard. 2016): "[A] contractor who hears of the rejection from the owner's own mouth, and goes back to work on the defect, has had all the notice the clause was meant to secure."
+
+E. Brackenmoor did not accept the System or cause its failures
+
+15. Brackenmoor began using the System in commercial operation on August 14, 2023. That use was not acceptance. It took place under a Beneficial Use Certificate signed by both parties, and Section 8.5 says that use under such a certificate is not acceptance. MIA § 8.5; Ex. 6.
+
+16. Even without the certificate, Tessaline could not win this point on summary judgment. In this State, "whether an owner has accepted a system by using it is a question of fact for the jury." Merribel, 63 Fict. 3d at 912. That rule disposes of Tessaline's acceptance argument.
+
+17. Tessaline next suggests that Brackenmoor's own operating choices caused the mis-sorts. Mot. at 14. There is no evidence of that. Nothing in the record shows that any decision by Brackenmoor contributed to the Mis-Sort Rate at any Test Run.
+
+18. As to throughput, Brackenmoor's expert, Dr. Sunniva Averill, concludes that the shuttle control logic was "the most likely single contributor" to the shortfall on September 27, assuming the accuracy of the pallet profile data she was given. Ex. 23 § 5.2. Tessaline may cross-examine her on that assumption, but it cannot obtain judgment by disagreeing with her.
+
+F. The liability cap does not support summary judgment
+
+19. Section 15.2 limits a party's liability to the amounts paid under the Agreement. But the limit "shall not apply to loss arising from a party's Gross Negligence or Willful Misconduct." MIA § 15.3.
+
+20. The Supreme Court has refused to let a vendor use a cap to escape the consequences of concealment. As it explained in Ostwick Paper Co. v. Lanthorn Dynamics, Inc., 58 Fict. 3d 640, 655 (Ard. 2019), "A vendor that hides what it knows cannot shelter behind the ceiling it negotiated." Under Ostwick, proof that Tessaline concealed what it knew removes the cap.
+
+21. The evidence in paragraphs 8 through 10 is enough for a jury to find that Tessaline's management acted with the "actual knowledge" that Section 1.36 requires for Willful Misconduct. Whether the cap applies is therefore also a question for trial.
+
+22. For these reasons Tessaline's motion should be denied as to Count One.
+
+EXHIBIT 1
+MASTER INTEGRATION AGREEMENT (EXCERPTS)
+
+This Master Integration Agreement is made on March 14, 2022 between Brackenmoor Provisions, LLC ("Owner") and Tessaline Automation, Inc. ("Integrator") for the Fennick Road distribution center, Pellham, Ardmoor (the "Site").
+
+ARTICLE 1. DEFINITIONS (selected)
+
+1.4 "Beneficial Use" means Owner's use of all or part of the System in its commercial operations before Final Acceptance.
+
+1.7 "Business Day" means a day other than a Saturday, a Sunday or a public holiday in Ardmoor.
+
+1.9 "Change Order" means a written instrument, signed by both parties, that changes the Work, the Contract Price, the Project Schedule or any other term of this Agreement.
+
+1.12 "Contract Price" means $8,460,000, as adjusted by Change Order.
+
+1.15 "Excused Downtime" means time during a Test Run in which the System is stopped or slowed by loss of Site utilities, by the act of Owner's personnel, or by equipment outside the Work.
+
+1.17 "Final Acceptance" means Owner's written certificate that the System has passed the Site Acceptance Test and that all punch list items are closed, or Deemed Acceptance under Section 8.4.
+
+1.18 "Final Acceptance Date" means the date stated in Section 5.1.
+
+1.20 "Gross Negligence" means conduct showing a conscious indifference to an obvious and serious risk of harm to persons or property.
+
+1.21 "Guarantees" means the performance guarantees in Sections 7.2 and 7.3.
+
+1.24 "Mis-Sort Rate" means, for a Test Run, the number of cases diverted to a lane other than the assigned lane, divided by the total number of cases processed.
+
+1.27 "Reference Mix" means the case and pallet mix described in Schedule C, being sixty percent ambient cartons, thirty percent shrink-wrapped trays and ten percent odd-size cases.
+
+1.28 "Rejection Notice" means a written notice under Section 8.3 stating that Owner rejects the System.
+
+1.30 "Site Acceptance Test" means the testing described in Article 8 and Schedule D.
+
+1.31 "Sustained Throughput" means, for a Test Run on the Reference Mix, the arithmetic mean of the cases processed per hour in the four consecutive clock hours of that Test Run having the highest total, Excused Downtime being left out of account.
+
+1.32 "System" means the shuttle-based automated storage and retrieval system, the conveyors, lifts and outbound lanes forming part of the Work, and the warehouse control software. It does not include Owner's Existing Equipment listed in Schedule F.
+
+1.34 "Test Run" means a continuous eight-hour operation of the System conducted under Schedule D.
+
+1.36 "Willful Misconduct" means an intentional act or omission by a party's management-level personnel, done with actual knowledge that it is a breach of this Agreement. A failure to meet a Guarantee is not by itself Willful Misconduct.
+
+ARTICLE 3. OWNER'S RESPONSIBILITIES
+
+3.1 Owner will provide access to the Site, three-phase power at the points shown on drawing E-104, compressed air, and network connectivity to the demarcation cabinet.
+
+3.4 Owner will provide item master data and pallet profiles in the format in Schedule G and will update them when its product range changes. Integrator may rely on the data Owner provides.
+
+3.6 Owner's Existing Equipment, including the east-side shoe sorter supplied by Kelloway Sortation and listed in Schedule F, remains Owner's responsibility. Integrator will provide the merge to that equipment but does not warrant its performance.
+
+3.7 Owner will operate the System within the limits in Schedule C and will not remove guards, defeat interlocks or change control settings except through Integrator.
+
+ARTICLE 4. THE WORK
+
+4.1 Integrator will design, supply, install, program and commission the System in accordance with the drawings and Schedules, in a workmanlike manner and using new materials.
+
+4.3 Integrator may use subcontractors but remains responsible for their work. Integrator will give Owner a list of subcontractors who will be on Site and keep it current.
+
+4.6 Integrator will keep the work area clean, remove its waste weekly, and follow Owner's hygiene rules, including hair covering in the open-food area by dock 1.
+
+ARTICLE 5. SCHEDULE
+
+5.1 Integrator will achieve Final Acceptance on or before August 31, 2023.
+
+5.2 Integrator will issue a two-week look-ahead schedule each Monday and will attend project meetings called by Owner.
+
+5.3 If Final Acceptance has not occurred by the Final Acceptance Date, Integrator will credit Owner $4,000 for each day from that date until the earlier of Final Acceptance and termination ("Delay Credits"). Delay Credits will not exceed five percent of the Contract Price and are Owner's sole monetary remedy for delay as such.
+
+ARTICLE 6. PRICE AND PAYMENT
+
+6.1 Owner will pay the Contract Price in milestones: twenty percent on signature; twenty-five percent on approval of the final design; twenty percent on delivery of the shuttles to the Site; fifteen percent on completion of mechanical installation; and twenty percent on Final Acceptance.
+
+6.2 Amounts due under a Change Order are invoiced in the same percentages, with a single true-up invoice for milestones already reached.
+
+6.4 Undisputed invoices are payable within thirty days. Payment is not acceptance of any part of the Work.
+
+ARTICLE 7. PERFORMANCE GUARANTEES
+
+7.1 The Guarantees in this Article apply to the System operated within the limits stated in Schedule C.
+
+7.2 Throughput. The System will achieve Sustained Throughput of not less than 1,150 cases per hour.
+
+7.3 Accuracy. The Mis-Sort Rate will be not more than 0.30 percent.
+
+7.5 Integrator will correct, at its cost, any part of the System that prevents a Guarantee from being met, except to the extent the cause is Excused Downtime or a departure by Owner from the operating limits in Schedule C.
+
+ARTICLE 8. TESTING AND ACCEPTANCE
+
+8.1 Integrator will give Owner three Business Days' notice that the System is ready for a Test Run. Both parties will sign the test record as a record of the data only.
+
+8.2 The System passes the Site Acceptance Test if both Guarantees are met in the same Test Run. A Test Run stopped before its fourth hour is disregarded.
+
+8.3 Rejection. If a completed Test Run does not meet both Guarantees, Owner may reject the System by a Rejection Notice given within ten days after that Test Run.
+
+8.4 Deemed Acceptance. The System is accepted, whether or not a certificate has been issued, if (a) a completed Test Run meets both Guarantees and Owner gives no written objection within ten days, or (b) Owner uses the System in commercial operation for thirty consecutive days without giving a Rejection Notice, except as Section 8.5 provides.
+
+8.5 Beneficial Use. The parties may sign a Beneficial Use Certificate in the form of Schedule H. Use of the System under a signed Beneficial Use Certificate is not Final Acceptance or Deemed Acceptance, does not start the period in Section 8.4(b), and does not relieve Integrator of the Guarantees.
+
+8.6 Integrator may load software and firmware updates during Beneficial Use but will first give Owner a release note stating the purpose of the update and its test status.
+
+8.7 Consumables, power and labor for a Test Run are at Owner's cost for the first three Test Runs and at Integrator's cost after that.
+
+ARTICLE 10. WARRANTY
+
+10.1 Integrator warrants the System against defects in design, material and workmanship for twenty-four months from Final Acceptance.
+
+10.2 The warranty does not cover belts, wheels, batteries, printer ribbons and other wear parts, or damage caused by misuse.
+
+10.4 Warranty calls will be answered within four hours. A technician will attend within one Business Day if the fault stops an aisle.
+
+ARTICLE 12. INSURANCE
+
+12.1 Each party will carry commercial general liability insurance of not less than $5,000,000 per occurrence and will provide a certificate on request.
+
+ARTICLE 14. DEFAULT AND TERMINATION
+
+14.1 Either party may suspend performance if the other becomes insolvent.
+
+14.2 Owner may terminate this Agreement for cause if Integrator fails to meet a Guarantee and does not cure that failure within thirty days after Owner gives notice under Section 18.3 describing each failure on which Owner relies.
+
+14.4 On termination for cause Owner may recover its direct damages, including the reasonable cost of completing or replacing the Work, subject to Article 15.
+
+ARTICLE 15. LIMITATION OF LIABILITY
+
+15.1 Neither party is liable for lost profits or loss of goodwill.
+
+15.2 Each party's total liability under this Agreement will not exceed the amounts paid by Owner to Integrator under it.
+
+15.3 Sections 15.1 and 15.2 shall not apply to loss arising from a party's Gross Negligence or Willful Misconduct.
+
+ARTICLE 18. ADMINISTRATION
+
+18.1 Each party will name a project manager with authority over day-to-day matters. A project manager has no authority to amend this Agreement.
+
+18.2 Minutes of project meetings will be circulated within three Business Days. Minutes not objected to within five Business Days after circulation stand as the record of the meeting, and site operating directions recorded in them may be relied on.
+
+18.3 Notices. A notice under this Agreement must be in writing and addressed to the recipient's General Counsel at the address on the signature page. It may be delivered by hand, sent by registered mail, or sent by a recognized overnight courier with charges prepaid. A notice delivered by hand takes effect on delivery; a notice sent by registered mail takes effect on the third Business Day after mailing; and a notice sent by courier takes effect when it is deposited with the courier, if deposited before 6:00 p.m. local time, and otherwise on the next day. Email is not notice, though a courtesy copy may be sent by email.
+
+18.5 No course of dealing, and no failure to insist on strict performance, waives any provision of this Agreement unless the waiver is in writing and signed.
+
+ARTICLE 20. GENERAL
+
+20.1 This Agreement is governed by the law of Ardmoor.
+
+20.2 This Agreement and its Schedules are the entire agreement. They may be changed only by Change Order or other signed writing.
+
+SCHEDULE C (extract). Operating limits: ambient temperature 5 to 38 C; maximum case weight 22 kg; maximum loaded pallet height 1,850 mm; carton spacing at the infeed not less than 280 mm; aisles 1 through 6 in service.
+
+SCHEDULE D (extract). Test procedure: (1) the parties confirm the mix before the start; (2) the clock runs without interruption from the start time; (3) cases are counted by the warehouse control software at the outbound divert and reported by clock hour; (4) stops are recorded with their cause; (5) mis-sorts are counted by hand check at each lane at the end of the run; (6) the record is signed the same day where possible.
+
+SCHEDULE F (extract). Owner's Existing Equipment: east-side shoe sorter (Kelloway, 2014); fork trucks (11); tape machines (3); stretch wrapper at dock 4.
+
+Signed: Thaddeus Quill, Vice President, Operations, for Brackenmoor Provisions, LLC; Gideon Strake, Vice President, Delivery, for Tessaline Automation, Inc.
+Address for notices to Integrator: General Counsel, Tessaline Automation, Inc., 700 Larkmere Way, Corrow, Ardmoor.
+Address for notices to Owner: General Counsel, Brackenmoor Provisions, LLC, 18 Fennick Road, Pellham, Ardmoor.
+
+EXHIBIT 2
+CHANGE ORDER LOG AND PAYMENT LEDGER
+(Brackenmoor accounts payable, printed January 9, 2024, BMP-002211 to 2212)
+
+Part A. Change orders, price effect
+No.   Date signed         Description                                         Amount
+1     August 3, 2022      Additional pallet positions, aisles 4 and 5         +$96,500
+2     November 17, 2022   Label printers, outbound lanes (12)                 +$41,200
+3     January 25, 2023    Delete stretch wrapper                              -$28,000
+4     March 8, 2023       Mezzanine steel, revised loading                    +$87,700
+5     May 9, 2023         Guarding, handrail, lighting and miscellaneous      +$55,000
+
+This log is kept for invoicing.
+
+Part B. Payments to Tessaline
+Invoice   Milestone                              Paid                Amount
+TA-1107   Signature (20%)                        March 28, 2022      $1,692,000
+TA-1163   Final design (25%)                     August 30, 2022     $2,115,000
+TA-1240   Shuttle delivery (20%)                 June 23, 2023       $1,692,000
+TA-1252   Mechanical installation (15%)          July 14, 2023       $1,269,000
+TA-1258   Change order true-up, COs 1-5 (80%)    July 28, 2023       $201,920
+
+Notes: TA-1240 was held four days for a missing packing list. TA-1252 was approved by I. Tarrow after walk-down. No invoice has been received for the Final Acceptance milestone. Freight on spare belts (TA-1249, $2,310) was disputed and voided and is not included above.
+
+EXHIBIT 3
+CHANGE ORDER NO. 5
+Project: Fennick Road ASRS
+Date: May 9, 2023
+Requested by: Owner (I. Tarrow)
+Title: Guarding, handrail, lighting and miscellaneous
+
+This Change Order is made under Section 1.9 of the Master Integration Agreement dated March 14, 2022. The parties agree as follows.
+
+1. Guarding. Integrator will supply and install welded mesh guarding, 2.2 m high, at the infeed to aisles 1 through 6, with two interlocked gates. Color to match existing (yellow).
+
+2. Handrail. Integrator will replace the bolted handrail on the north mezzanine stair with a continuous handrail and add a mid-rail at the landing. Owner's safety committee approved sketch SK-22 on April 27, 2023.
+
+3. Lighting. Integrator will add fourteen LED fittings under the mezzanine and relocate two emergency fittings that conflict with the lift enclosure. Owner's electrician will make the final connection.
+
+4. Floor markings. Integrator will mark pedestrian routes between docks 2 and 6. Owner will clear and clean the floor beforehand. Epoxy paint needs twenty-four hours to cure, and Owner will schedule receiving accordingly.
+
+5. Spares. The recommended spares list is revised to add four shuttle wheels sets and one lift encoder. Owner will store the spares in the cage at dock 7 and will provide a key to Integrator's site lead.
+
+6. Sequence. The guarding and handrail work will be done before the lifts are commissioned, and aisle 3 will be released last. To accommodate this and the revised mezzanine loading, the date in Section 5.1 is changed to October 20, 2023, and Integrator will reissue the look-ahead schedule. Weekend work needs two days' notice to Owner's security desk.
+
+7. Documentation. Integrator will update drawings M-201, M-204 and E-117 and supply two marked-up sets and one electronic set at handover.
+
+8. Price. The Contract Price is increased by $55,000, made up of guarding $24,600, handrail $9,150, lighting $12,400, floor markings $3,850 and spares $5,000. The increase will be invoiced under Section 6.2.
+
+9. Except as stated above, the Agreement is unchanged.
+
+Signed for Owner: Thaddeus Quill, May 9, 2023
+Signed for Integrator: Gideon Strake, May 9, 2023
+
+EXHIBIT 4
+SITE ACCEPTANCE TEST RECORDS, TEST RUNS 1 AND 2
+
+Test Run 1
+Date: Wednesday, July 19, 2023. Start 08:00, stop 16:00.
+Present: I. Tarrow, R. Osei-Lund (Brackenmoor shift lead), D. Vell, B. Ekholt.
+Mix: Reference Mix, confirmed by I. Tarrow at 07:35.
+Firmware: 4.2. WCS build 118.
+
+Hour   Clock           Cases   Remarks
+1      08:00-09:00     702     Site power dip 08:21, restart complete 08:43
+2      09:00-10:00     871     Ramp-up; lift 2 slow to home
+3      10:00-11:00     1,003   Tote jam at lane 9 cleared
+4      11:00-12:00     1,148
+5      12:00-13:00     1,171
+6      13:00-14:00     1,166   Shift change, no stop
+7      14:00-15:00     1,159
+8      15:00-16:00     876     Run-down; replenishment waves finished 15:38
+Total                  8,096
+Average over run       1,012
+
+Excused Downtime logged: 22 minutes (hour 1).
+Mis-sorts: 74 of 8,096 (0.91 percent). Verify scanners active on all lanes. Vell attributes most mis-sorts to a photo-eye offset at the merge; Ekholt to adjust.
+Observations: noise at lift 2; two label printers out of ribbon; guard gate B sticking. Temperature on the mezzanine reached 31 C.
+Signed as a record of the data: I. Tarrow, D. Vell, July 19, 2023.
+
+Test Run 2
+Date: Wednesday, August 9, 2023. Start 08:00, stopped 10:26.
+Mix: Reference Mix. Firmware 4.2. WCS build 121.
+Hour 1: 798 cases. Hour 2: 944 cases. Hour 3: not completed.
+The run was stopped when a network switch in the controls cabinet failed. Vell is to replace the switch and check the spare. The parties agree the run will not be counted. Next date to be fixed after the peak-season build begins.
+Signed as a record of the data: I. Tarrow, D. Vell, August 9, 2023.
+
+EXHIBIT 5
+EMAIL THREAD, JUNE 2023 (TA-007731 to 7732)
+
+From: Dorran Vell
+To: Bram Ekholt
+Date: Tuesday, June 13, 2023, 5:20 PM
+Subject: Site list for this week
+
+Bram, shuttles left Corrow yesterday and should be at Fennick Road on Friday. Before I write the look-ahead I need your notes on: (1) who is signing for the crates, (2) the carrier straps, (3) the east-side merge and where that conversation got to, (4) whether you still need a second lift tech. I would like to send the customer something tidy.
+
+From: Bram Ekholt
+To: Dorran Vell
+Date: Wednesday, June 14, 2023, 7:48 AM
+Subject: RE: Site list for this week
+
+Morning. In order:
+
+1. Ines has a receiver on from 6 AM. She wants the packing list with the driver and not by email, because last time accounts would not release the invoice without it.
+
+2. Straps. The blue ones stretch. I have asked the shop for the ratchet type. If they do not arrive we can double up for the first two aisles, but I do not love it.
+
+3. East side. I spent most of yesterday afternoon with the two Kelloway people on the old shoe sorter, the 2014 unit Brackenmoor wants to keep for poly-bagged goods. Nice enough, not much paper. The merge itself is fine and our outfeed will present cases at whatever spacing they ask for. Their issue is the sorter downstream of us. They knew it was never going to make rate on poly bags, and they say they told Brackenmoor that in April and were asked to leave it in anyway. I said that is between the two of them and we would build the merge to the drawing. Worth a line in the look-ahead so nobody blames our side later.
+
+4. Yes to the second tech, at least through commissioning. Lift 2 was sluggish on the test stand and I would rather have two sets of hands.
+
+Also, can someone find out whether the site has a proper torque wrench. We used mine in Corrow and it needs calibrating.
+
+Bram
+
+From: Dorran Vell
+To: Bram Ekholt
+Date: Wednesday, June 14, 2023, 8:15 AM
+Subject: RE: RE: Site list for this week
+
+Thanks. I will add the merge note. Torque wrench: ask Osei-Lund.
+
+EXHIBIT 6
+BENEFICIAL USE CERTIFICATE (Schedule H form)
+Date: August 14, 2023
+
+1. This certificate is given under Section 8.5 of the Master Integration Agreement dated March 14, 2022.
+
+2. From the start of first shift on August 14, 2023, Owner may use the System in its commercial operations at the Site for the 2023 peak season and until Final Acceptance or termination.
+
+3. Areas included: aisles 1 through 6, lifts 1 and 2, outbound lanes 1 through 12.
+
+4. Open punch list items as of this date: twenty-three (list attached to the site copy).
+
+5. Integrator will keep one technician on Site for each operating shift. Owner will provide a desk, network access and parking.
+
+6. Owner will keep a daily count of cases processed and will report shuttle faults to the site technician by radio, to be entered in the fault log.
+
+7. Risk of loss for goods in the System is with Owner. Insurance certificates have been exchanged.
+
+8. This certificate is not a certificate of Final Acceptance.
+
+Signed for Owner: Thaddeus Quill, Vice President, Operations
+Signed for Integrator: Gideon Strake, Vice President, Delivery
+
+EXHIBIT 7
+PROJECT MEETING MINUTES
+Fennick Road ASRS, Meeting No. 61
+Date: Tuesday, August 22, 2023, 1:00 PM, dock office
+Present: T. Quill, I. Tarrow, R. Osei-Lund (Brackenmoor); D. Vell, B. Ekholt (Tessaline). By phone: G. Strake (first half hour).
+Minutes by: I. Tarrow. Circulated August 23, 2023.
+
+61.1 Previous minutes. Agreed, with one correction: the spare encoder is in the cage at dock 7, not dock 4.
+
+61.2 Safety. No recordable incidents. One near miss when a picker stepped over the chain at gate B. Osei-Lund to brief all shifts. The gate latch is on order.
+
+61.3 Volumes. First full week of peak build. Daily volume was between 7,400 and 9,900 cases. The night shift starts on September 5. Quill said the retail customers have been told that shipments will be on time.
+
+61.4 Faults. The site technician has logged shuttle faults daily. Most clear with a reset. Vell will bring a trend chart to the next meeting. Aisle 5 had the most stops last week.
+
+61.5 Lighting. Two fittings under the mezzanine flicker. Tessaline's electrician is due on Thursday.
+
+61.6 Outbound. Wave closing on the west side ran late on three nights. Osei-Lund said re-circulated cases at the verify scanners were the main hold-up. After discussion Quill directed that the verify scanners on lanes 5 through 8 be set to bypass until the end of peak, so that cases are not re-circulated on a no-read. Vell said Tessaline would make the setting but that mis-sorts on those lanes would go up, and asked for the direction in writing. Quill said the minutes could serve as the writing. Label stock for lanes 9 through 12 is low; Tarrow to reorder. The tape machine at lane 11 needs a new blade.
+
+61.7 Pallet profiles. Vell again asked for the revised profiles for the holiday trays. Tarrow is waiting for the suppliers and hopes to have them in early September.
+
+61.8 Training. Eleven operators have been signed off. Four are outstanding because of leave. Refresher on lift lockout to be held on August 30 in the canteen.
+
+61.9 Drawings. Tarrow asked again for the marked-up M-201, M-204 and E-117. Vell said that the drafter is back next week.
+
+61.10 Batteries. Two shuttles did not hold their charge overnight. Ekholt has swapped the packs and will send the old ones to Corrow. Chargers on aisle 6 checked and found good.
+
+61.11 Parking. Contractors are not to use the visitor spaces by the front office.
+
+61.12 Next Test Run. Target is the last week of September. Vell to give notice.
+
+61.13 Next meeting: Tuesday, August 29, same time.
+
+No objections to these minutes were received.
+
+EXHIBIT 8
+EMAIL THREAD, AUGUST 2023 (TA-008114 to 8116)
+
+From: Dorran Vell
+To: Gideon Strake
+Cc: Bram Ekholt; Perrin Aldous
+Date: Thursday, August 24, 2023, 9:12 AM
+Subject: Fennick Road, end of September run
+
+Gideon, quick summary for your call with the customer. Beneficial use is going reasonably well. Volumes are up. The shuttles are still throwing faults, mostly in aisle 5, and Perrin's team has an update in hand that should help. The site has asked for the last week of September for the next acceptance run. The technicians would like hotel rooms closer to the site; the current place is forty minutes away.
+
+The holiday trays are the open point. The shuttles are still working from the spring profiles, so they slow down on every tray that is taller than the record says. I raised it again on Tuesday.
+
+From: Gideon Strake
+To: Dorran Vell
+Cc: Bram Ekholt; Perrin Aldous
+Date: Thursday, August 24, 2023, 11:37 AM
+Subject: RE: Fennick Road, end of September run
+
+Thanks. Book the closer hotel; I will square it with finance.
+
+On the run, I will tell Thaddeus the same thing I am telling you. I want the revised pallet profiles from Brackenmoor by September 8. With them I expect to pass. Without them we are not going to make rate on the next run and I don't want anyone pretending otherwise. Please put the request in the look-ahead every week until they arrive, and copy Ines.
+
+Perrin, send me two lines on the update, in words I can repeat to a customer.
+
+From: Perrin Aldous
+To: Gideon Strake
+Cc: Dorran Vell; Bram Ekholt
+Date: Thursday, August 24, 2023, 2:05 PM
+Subject: RE: RE: Fennick Road, end of September run
+
+"The update changes how shuttles hand over at the lift so that they spend less time waiting for each other. It should reduce nuisance stops." We plan to load it next week outside shift hours.
+
+EXHIBIT 9
+SHUTTLE FIRMWARE RELEASE LOG
+Tessaline controls software group (TA-009020), printed December 1, 2023
+
+Release   Purpose                                      Bench test   Validation signed off   Loaded at Fennick Road
+4.0       First article                                02/20/23     03/06/23                Not loaded
+4.1       Lift handshake timing                        04/11/23     04/24/23                Not loaded
+4.2       Production release for Fennick Road          05/22/23     06/02/23                Factory-loaded; shipped 06/12/23
+4.3       Lift handover, reduced waiting               08/28/23     10/16/23                08/30/23 (field load, P. Aldous)
+4.3.1     Text of two alarm messages corrected         11/02/23     11/06/23                11/08/23
+
+Dates are month/day/year. Validation sign-off is by the controls quality lead, not by the author of the release. Bench test logs are kept separately. Battery management firmware is on its own log.
+
+EXHIBIT 10
+EMAIL (BMP-004480)
+
+From: Ines Tarrow
+To: Dorran Vell
+Cc: R. Osei-Lund
+Date: Friday, September 15, 2023, 4:41 PM
+Subject: Holiday tray profiles, badge photos, canteen
+
+Dorran,
+
+A few things before the weekend.
+
+Attached are the revised pallet profiles for the holiday trays, 212 records in the Schedule G format. Sorry for the wait. Two suppliers sent drawings where we needed measurements, and we ended up measuring samples ourselves. Please let me know when they are loaded. Records 188 to 191 are for a product we may drop, but load them anyway.
+
+Security needs new badge photos for two of your technicians. The front desk is open until 5.
+
+The canteen will be closed on Monday for a boiler inspection. There will be a food truck.
+
+I am holding Wednesday, September 27 for the Test Run. Thaddeus is on leave from the 22nd, so I will be there for us.
+
+Ines
+
+(Reply, September 18, 2023, 8:03 AM, D. Vell: "Loaded this morning, all 212. Thanks. The 27th works. Formal notice to follow.")
+
+EXHIBIT 11
+SITE ACCEPTANCE TEST RECORD, TEST RUN 3
+Date: Wednesday, September 27, 2023. Start 08:00, stop 16:00.
+Present: I. Tarrow, R. Osei-Lund, D. Vell, B. Ekholt.
+Mix: Reference Mix, confirmed by I. Tarrow at 07:40.
+Firmware: 4.3. WCS build 127. Revised pallet profiles loaded September 18.
+Settings: lifts normal; carton spacing 300 mm; verify scanners active on lanes 1-4 and 9-12, bypass on 5-8 per current site setting; printers all online.
+
+Hour   Clock           Cases   Remarks
+1      08:00-09:00     941     Ramp-up
+2      09:00-10:00     1,022   Two shuttle faults, aisle 5, reset
+3      10:00-11:00     1,079
+4      11:00-12:00     1,092
+5      12:00-13:00     1,088   One shuttle fault, aisle 2, reset
+6      13:00-14:00     1,073   Shift change, no stop
+7      14:00-15:00     1,041   Two shuttle faults, aisles 5 and 6, reset
+8      15:00-16:00     968     Run-down
+Total                  8,304
+Average over run       1,038
+
+Excused Downtime logged: none.
+Mis-sorts: 59 of 8,304 (0.71 percent).
+
+Lane     Cases   Mis-sorts        Lane     Cases   Mis-sorts
+1        702     1                7        690     14
+2        688     2                8        677     11
+3        711     1                9        690     2
+4        695     2                10       698     1
+5        694     12               11       684     2
+6        681     10               12       694     1
+
+Observations: lift 2 quieter since bearing change. Canteen noise not relevant (joke, R.O.-L.). Printer 6 low on ribbon at the end of the run.
+Signed as a record of the data: I. Tarrow, D. Vell, September 27, 2023.
+
+EXHIBIT 12
+PROJECT MEETING MINUTES
+Fennick Road ASRS, Meeting No. 66
+Date: Thursday, September 28, 2023, 9:00 AM, dock office (moved from Tuesday because of the Test Run)
+Present: I. Tarrow, R. Osei-Lund (Brackenmoor); D. Vell, B. Ekholt, P. Aldous (Tessaline). Apologies: T. Quill (on leave).
+Minutes by: I. Tarrow. Circulated September 29, 2023.
+
+66.1 Previous minutes. Agreed.
+
+66.2 Safety. Gate B latch fitted. No incidents.
+
+66.3 Test Run 3. The record was signed yesterday. Ekholt thinks that the lift handover is still costing time and wants to look at aisle 5 traces. Tarrow said the result was disappointing. She will send the data to T. Quill and to Legal, and Brackenmoor will give its position in writing once they have reviewed it. Vell asked whether there was anything he should tell his management now; Tarrow said not today.
+
+66.4 Faults. Aldous handed out the fault summary to September 26.
+
+66.5 Floor markings. The route by dock 4 is wearing. Tessaline to touch up on a Sunday.
+
+66.6 Lighting. Closed.
+
+66.7 Volumes. The night shift is running. Highest day so far was 10,240 cases.
+
+66.8 Training. All operators are signed off.
+
+66.9 Next meeting: Tuesday, October 3.
+
+No objections to these minutes were received.
+
+EXHIBIT 13
+LETTER FROM BRACKENMOOR'S GENERAL COUNSEL
+
+Brackenmoor Provisions, LLC
+18 Fennick Road, Pellham, Ardmoor
+
+October 6, 2023
+
+By overnight courier, charges prepaid
+Courtesy copy by email
+
+General Counsel
+Tessaline Automation, Inc.
+700 Larkmere Way, Corrow, Ardmoor
+Attention: Lorna Fitch
+
+Re: Master Integration Agreement dated March 14, 2022, Fennick Road
+
+Dear Ms. Fitch:
+
+I write under Sections 8.3, 14.2 and 18.3 of the Agreement.
+
+Test Run 3 was completed on September 27, 2023. The data, signed by both project managers, show that the System did not achieve the Sustained Throughput required by Section 7.2. Brackenmoor therefore rejects the System under Section 8.3.
+
+This letter is also notice of default. The failure on which Brackenmoor relies is the failure to meet the throughput guarantee in Section 7.2. Shuttles continue to stop in ordinary operation, most often in aisle 5, and our operators spend part of every shift resetting them. Brackenmoor requires Tessaline to cure this failure within thirty days, as Section 14.2 provides. We ask for a written corrective plan by October 16, including the names of the engineers who will be on site.
+
+Brackenmoor will go on using the System under the Beneficial Use Certificate dated August 14, 2023, because its customers' holiday orders depend on it. Nothing in that use is acceptance.
+
+Please direct technical questions to Ms. Tarrow and everything else to me. We would also like the outstanding drawings (M-201, M-204 and E-117), which we have now asked for three times. Brackenmoor reserves all of its rights.
+
+Sincerely,
+Hollis Prewitt
+General Counsel
+
+EXHIBIT 14
+COURIER RECORD
+Fleetmark Overnight (shipment history, printed October 12, 2023)
+
+Shipment no.: FM 4471 0926 38
+Shipper: Brackenmoor Provisions, LLC, 18 Fennick Road, Pellham
+Consignee: General Counsel, Tessaline Automation, Inc., 700 Larkmere Way, Corrow
+Contents: documents, 0.2 kg. Charges: prepaid, shipper's account.
+
+Friday, October 6, 2023, 5:42 PM. Accepted at Pellham counter.
+Friday, October 6, 2023, 9:15 PM. Departed Pellham.
+Saturday, October 7, 2023, 3:30 AM. Arrived Corrow depot.
+Saturday, October 7, 2023, 10:05 AM. Delivery attempted. Business closed.
+Monday, October 9, 2023. Public holiday. No service.
+Tuesday, October 10, 2023, 10:16 AM. Delivered. Signed for by: L. Marsh, reception.
+
+EXHIBIT 15
+LETTER FROM TESSALINE'S GENERAL COUNSEL
+
+Tessaline Automation, Inc.
+October 30, 2023
+
+Hollis Prewitt
+General Counsel, Brackenmoor Provisions, LLC
+
+Dear Mr. Prewitt:
+
+I acknowledge your letter dated October 6, which reached this office on October 10.
+
+Section 8.3 allows ten days after a Test Run for a Rejection Notice. The Test Run was on September 27. Your letter was received thirteen days later. Tessaline's position is that the rejection was out of time.
+
+Without prejudice to that position, our engineers have reviewed the aisle 5 traces. They see an interaction between lift handover and queue length that could be improved. We propose a further software release, followed by a new Test Run in the third week of January, when your peak season is over and the building is quieter. We cannot responsibly take shuttles out of service in November, and I doubt you would want us to.
+
+I enclose the drawings you asked for. I am sorry for the delay. The M-204 sheet still shows the old stair and a corrected sheet will follow.
+
+Tessaline values this relationship and would like to finish the job.
+
+Sincerely,
+Lorna Fitch
+General Counsel
+
+EXHIBIT 16
+LETTER OF TERMINATION
+
+Brackenmoor Provisions, LLC
+December 8, 2023
+
+By hand
+General Counsel, Tessaline Automation, Inc.
+Attention: Lorna Fitch
+
+Dear Ms. Fitch:
+
+Brackenmoor terminates the Master Integration Agreement for cause under Section 14.2, effective today.
+
+The grounds are that the System does not meet the throughput guarantee in Section 7.2 and does not meet the mis-sort guarantee in Section 7.3. More than thirty days have passed since my letter of October 6. No corrected System has been offered for test, and your proposal of a further run in January is not a cure.
+
+Brackenmoor will keep the System in limited use until replacement equipment is in place, in order to reduce its loss. Please arrange for your technician to return the site badges and the cage key. Tools left at dock 7 may be collected by appointment with Ms. Tarrow. Please also preserve all documents relating to the project, including email, firmware records and test data.
+
+Brackenmoor will claim its direct damages, the Delay Credits and all other relief open to it.
+
+Sincerely,
+Hollis Prewitt
+General Counsel
+
+EXHIBIT 17
+SHUTTLE FAULT SUMMARY
+Prepared by Tessaline controls software group from the site fault log (TA-008790)
+Period: August 14 to September 26, 2023
+
+Period                      Faults logged   Most affected aisle
+August 14-20                9               5
+August 21-27                7               5
+August 28-September 3       11              5
+September 4-10              6               2
+September 11-17             8               5
+September 18-24             7               6
+September 25-26             3               5
+Total                       51
+
+A fault is an event in which a shuttle stops and needs a reset by an operator or technician. Stops cleared automatically within ten seconds are not counted. Median time to clear was four minutes. The summary covers shuttles only and does not include lifts, conveyors, scanners or printers.
+
+EXHIBIT 18
+DEPOSITION OF DORRAN VELL (EXCERPTS)
+Taken Thursday, November 14, 2024, 9:04 AM, at the offices of Ostrander Pike LLP
+Examination by Ms. Achterberg (Ostrander Pike) for Plaintiff; Mr. Lovell (Whitcombe Sayle) defending
+
+[page 23]
+ 1  Q. What was your job on the Fennick Road project?
+ 2  A. Project manager. I ran the schedule, the site team and
+ 3  the meetings. I did not write software.
+ 4  Q. Who did you report to?
+ 5  A. Gideon Strake.
+ 6  Q. How often were you on site?
+ 7  A. Three days a week until the shuttles came. After that
+ 8  most days, apart from one week in July when my son was ill.
+ 9  Q. And who was your opposite number at Brackenmoor?
+10  A. Ines Tarrow. Thaddeus Quill came to meetings when there
+11  was something to decide.
+12  Q. Did you get along with Ms. Tarrow?
+13  A. Very well. She is organized.
+* * *
+
+[page 86]
+ 1  Q. Let us talk about the shuttles. Where were they built?
+ 2  A. Corrow. Our own shop.
+ 3  Q. How many?
+ 4  A. Thirty-six, and two spares.
+ 5  Q. Who decided when they would ship?
+ 6  A. I put forward the date and Gideon approved it.
+ 7  Q. Did you see a test certificate for each shuttle?
+ 8  A. For the mechanical side, yes. They are in the handover
+ 9  binder.
+10  MR. LOVELL: If you are going to show him the binder, can we
+11  have it marked.
+12  MS. ACHTERBERG: I am not, not now.
+13  Q. You understood that the shuttles run on firmware?
+14  A. Yes. Perrin's group writes it.
+15  Q. And that firmware goes through something called
+16  validation?
+17  A. Yes. The controls quality lead signs it off.
+18  Q. Is that sign-off important?
+19  A. It is meant to be done before we use a release with a
+20  customer.
+21  Q. When the shuttles shipped on June 12, 2023, had their
+22  firmware been validated?
+23  A. No. I do not think it had.
+24  Q. And you knew that at the time?
+25  A. I knew the validation was still open, yes.
+
+[page 87]
+ 1  Q. But they shipped anyway.
+ 2  A. They shipped.
+ 3  Q. Did you tell Ms. Tarrow?
+ 4  A. I do not remember telling her.
+ 5  Q. Did you tell Mr. Strake?
+ 6  A. I would have expected him to know.
+* * *
+
+[page 104]
+ 1  Q. Tell me how the look-ahead schedule worked.
+ 2  A. Every Monday I sent out two weeks of activities. Who was
+ 3  on site, what was being delivered, what we needed from the
+ 4  customer. It went to Ines and to our service desk.
+ 5  Q. Did you use it to raise problems?
+ 6  A. Some. It was not a complaints column. If I needed
+ 7  something I put it in the last box, which was headed "needed
+ 8  from Brackenmoor."
+ 9  Q. What sort of thing went in that box?
+10  A. A scissor lift. A key. Pallet profiles, for a while.
+11  Someone to turn off the sprinklers when we were cutting
+12  steel.
+13  Q. Did Brackenmoor respond?
+14  A. Usually. Ines was quick. Things that needed the suppliers
+15  took longer.
+16  Q. Did you keep copies?
+17  A. They are all on the project drive. I believe that they
+18  were produced.
+* * *
+
+[page 119]
+ 1  Q. You attended the August 22 meeting.
+ 2  A. I attended nearly all of them.
+ 3  Q. How were the minutes prepared?
+ 4  A. Ines typed them during the meeting and sent them the next
+ 5  day. They were accurate as far as I can remember. If I had a
+ 6  problem with something I would write back.
+ 7  Q. Did you ever write back?
+ 8  A. Once or twice, about dates.
+ 9  Q. Turning to staffing. How many technicians did you have on
+10  site in August?
+11  A. Two, one for each shift. Then a third for the night shift
+12  when it started in September.
+13  Q. Did the technicians report to you?
+14  A. For the project, yes. Their timesheets went to the
+15  service department.
+* * *
+
+[page 170]
+ 1  Q. Let us go to the punch list. How many items were open on
+ 2  August 14?
+ 3  A. Twenty-three, I believe.
+ 4  Q. Who kept the list?
+ 5  A. Ines and I kept it together. It was a spreadsheet and we
+ 6  went through it on Fridays. Paint, labels, a couple of
+ 7  guards, the stair, and some software items for Perrin.
+ 8  Q. What were the software items?
+ 9  A. Screens, mainly. And the releases. That reminds me that I
+10  need to correct what I told you before lunch. I said the
+11  firmware was not validated when the shuttles shipped. I had
+12  the releases mixed up. Over lunch I looked at the release
+13  log. The shuttles shipped with 4.2, and 4.2 was signed off
+14  on June 2, ten days before. The one that was still open was
+15  4.3. That was the field update that Perrin loaded at the end
+16  of August.
+17  Q. So your testimony now is that the shuttles shipped with
+18  validated firmware?
+19  A. Yes. What I said this morning about June was wrong.
+20  Q. And 4.3 was loaded at Fennick Road before it was
+21  validated?
+22  A. Yes. It was loaded on August 30 and signed off in the
+23  middle of October. I knew the sign-off was open when it was
+24  loaded.
+25  Q. So the September 27 Test Run was run on firmware that had
+
+[page 171]
+ 1  not been validated.
+ 2  A. On 4.3, yes.
+ 3  Q. Was Brackenmoor told that?
+ 4  A. There was a release note. I do not recall it giving the
+ 5  test status.
+ 6  MR. LOVELL: The release note is being produced. We will send
+ 7  it tomorrow.
+ 8  Q. All right. Back to the punch list. How many items were
+ 9  open when the contract was terminated?
+10  A. Nine or ten. Mostly paint and paperwork.
+
+EXHIBIT 19
+DEPOSITION OF THADDEUS QUILL (EXCERPTS)
+Taken Thursday, December 5, 2024, 9:30 AM, at the offices of Whitcombe Sayle LLP
+Examination by Mr. Lovell (Whitcombe Sayle) for Defendant; Ms. Achterberg (Ostrander Pike) defending
+
+[page 14]
+ 1  Q. How long have you been Vice President of Operations?
+ 2  A. Since 2017. Before that I ran the Pellham warehouse for
+ 3  six years.
+ 4  Q. Were you the person who chose Tessaline?
+ 5  A. I was on a committee of four. We saw three bidders.
+ 6  Tessaline was the second lowest on price and had the best
+ 7  references.
+ 8  Q. Did you negotiate the contract?
+ 9  A. I dealt with the operating parts. Legal dealt with the
+10  rest.
+* * *
+
+[page 41]
+ 1  Q. How often did you go to the project meetings?
+ 2  A. When I could. Every second or third week, more during the
+ 3  summer.
+ 4  Q. Did you read the minutes?
+ 5  A. I read them when they came. They are not long.
+ 6  Q. Did you ever ask for a correction?
+ 7  A. I do not think so. Ines writes a good minute.
+ 8  Q. What was your main concern in August of 2023?
+ 9  A. Getting the orders out. We had moved the stock into the
+10  new aisles by then and there was no going back to the old
+11  layout. If the building did not ship, nothing else mattered
+12  very much.
+13  Q. Were you under pressure from your own management?
+14  A. I am the management, for that building. But yes, the
+15  chief executive called me most Fridays.
+16  Q. Did the System help or hurt?
+17  A. Both. On a good day it was faster than anything we had
+18  had. On a bad day we were resetting shuttles.
+* * *
+
+[page 62]
+ 1  Q. Let me ask about the last week of September 2023. Were
+ 2  you at the third Test Run?
+ 3  A. No. I was on leave. I left on Friday the 22nd and was
+ 4  back in the office on Tuesday, October 3.
+ 5  Q. Where were you?
+ 6  A. Walking in the hills with my brother. There is no
+ 7  telephone signal to speak of, which is why we go.
+ 8  Q. Who covered for you?
+ 9  A. Ines, for the project.
+10  Q. When did you learn the results?
+11  A. On the 3rd, when I got back. Ines had left the sheet on
+12  my desk.
+13  Q. Between the Test Run and the letter of October 6, did you
+14  speak with anyone at Tessaline?
+15  A. No.
+16  Q. Not Mr. Vell?
+17  A. No. I did not speak to Dorran until the middle of
+18  October, after the letter had gone.
+19  Q. So the first time Tessaline was told that Brackenmoor was
+20  rejecting the System was the letter?
+21  A. As far as I know. I left that to Hollis.
+22  Q. Do you have any notes that would help you remember it
+23  differently?
+24  A. No. I am sure about it. I remember the holiday.
+25  Q. Who decided to send the letter?
+
+[page 63]
+ 1  A. Hollis and I talked on the 4th and he drafted it. I read
+ 2  it on the Friday morning.
+* * *
+
+[page 97]
+ 1  Q. The holiday season of 2023. How did it go?
+ 2  A. We got the orders out. We hired forty temporary staff,
+ 3  and we ran a manual pick line at docks 1 and 2.
+ 4  Q. What did that cost?
+ 5  A. Finance has the figure. I have seen a number a little
+ 6  over six hundred thousand dollars.
+ 7  Q. Were any customers lost?
+ 8  A. One reduced its order for the spring. I cannot say that
+ 9  it was only because of this.
+10  Q. Did you get everything you wanted from the shipping side?
+11  A. No one ever does.
+
+EXHIBIT 20
+DEPOSITION OF PERRIN ALDOUS (EXCERPTS)
+Corporate designee of Tessaline Automation, Inc. on controls software and fault history
+Taken Thursday, January 16, 2025, 10:00 AM, by remote video
+Examination by Ms. Achterberg (Ostrander Pike) for Plaintiff; Mr. Lovell (Whitcombe Sayle) defending
+
+[page 46]
+ 1  Q. You are here to speak for the company on the fault
+ 2  history?
+ 3  A. On controls software and on fault history, yes.
+ 4  Q. How are faults recorded?
+ 5  A. The technician enters them in a log. Aisle, shuttle
+ 6  number, time stopped, time restarted, and a code if there is
+ 7  one. My group pulls a summary from the log.
+ 8  Q. Is every stop a fault?
+ 9  A. No. If the shuttle clears itself in ten seconds, it is
+10  not counted. Otherwise we would be counting all day.
+11  Q. Did your group prepare a summary for the period of
+12  beneficial use before the third Test Run?
+13  A. Yes. It ran from August 14 to September 26. I handed it
+14  out at a site meeting.
+15  Q. How many shuttle faults did the System log in that
+16  period?
+17  A. Fifteen. I would have to check the sheet to be sure, but
+18  that is the total as I remember it.
+19  Q. And each of those needed someone to go and reset the
+20  shuttle?
+21  A. A reset, yes. By an operator or a technician.
+22  Q. How long does a reset take?
+23  A. A few minutes. The median was about four.
+24  Q. Was one aisle worse than the others?
+25  A. Aisle 5. It is the longest and it carries the fast
+
+[page 47]
+ 1  movers.
+* * *
+
+[page 71]
+ 1  Q. What was release 4.3 meant to do?
+ 2  A. Cut down the waiting at the lifts. A shuttle arriving
+ 3  with a load would hold off for longer than it needed to.
+ 4  Q. Did it work?
+ 5  A. It helped. It did not do everything that we hoped.
+ 6  Q. Did you change anything else before the September run?
+ 7  A. The tray profiles were updated on the 18th, but that was
+ 8  data from the customer and not software. The warehouse
+ 9  software went up nine builds between July and then, mostly
+10  screens and reports.
+
+EXHIBIT 21
+ERRATA SHEET
+Brackenmoor Provisions, LLC v. Tessaline Automation, Inc., No. CD-24-00317
+Deponent: Perrin Aldous. Date of deposition: January 16, 2025
+Transcript made available to deponent: January 27, 2025
+
+Ard. R. Civ. P. 30(e), printed on the form: "Within thirty days after being told that the transcript is available, the deponent may sign a statement listing changes in form or substance and the reasons for them. The changes are attached to the transcript and are read with it."
+
+Page:Line   Reads                                    Should read                              Reason
+46:17       "Fifteen."                               "Fifty-one."                             Misheard by reporter. See TA-008790, total 51.
+71:2        "waiting at the lifts"                   "waiting at the lift handover"           Clarity
+12:19       "Corow"                                  "Corrow"                                 Spelling
+
+I have read the transcript and make the changes listed above.
+Signed: Perrin Aldous, February 10, 2025
+Received by the reporter and served on all counsel: February 11, 2025
+
+EXHIBIT 22
+DECLARATION OF THADDEUS QUILL
+(For filing with the opposition. Signed May 27, 2025.)
+
+I, Thaddeus Quill, declare:
+
+1. I am Vice President, Operations, of Brackenmoor Provisions, LLC. I make this declaration from personal knowledge in opposition to Tessaline's motion for summary judgment.
+
+2. Brackenmoor supplies ambient and shelf-stable foods to about 340 grocery and convenience stores. The Fennick Road distribution center handles roughly two-thirds of its volume.
+
+3. Before the project, Fennick Road used conventional racking, fork trucks and an older shoe sorter on the east side. We kept the sorter for poly-bagged goods.
+
+4. I signed the Agreement for Brackenmoor on March 14, 2022.
+
+5. On August 14, 2023, Mr. Strake and I signed the Beneficial Use Certificate so that we could use the System in the peak season while testing went on. I would not have signed a certificate of Final Acceptance then, because the System had not passed its tests.
+
+6. During August and September our operators had to stop and reset shuttles on most shifts. I saw this myself when I walked the floor.
+
+7. Our retail customers place most of their holiday orders between September and the middle of November. Taking the System out of use at that time would have meant missing those orders.
+
+8. I have reviewed the signed record of the September 27, 2023 Test Run, which is kept in our project files.
+
+9. On September 28, 2023, the morning after the Test Run, I personally told Dorran Vell of Tessaline that Brackenmoor was rejecting the System. He said that he understood and that his team would keep working on it.
+
+10. On October 6, 2023, our General Counsel, Hollis Prewitt, sent Tessaline a written notice. I read it before it went out.
+
+11. To this day Brackenmoor has not issued a certificate of Final Acceptance.
+
+12. After termination we obtained quotations from two other suppliers to replace the shuttle controls. That process is described in the declaration of our finance director, which will be filed separately.
+
+I declare under penalty of perjury that the foregoing is true and correct.
+Signed: Thaddeus Quill, May 27, 2025, Pellham, Ardmoor
+
+EXHIBIT 23
+REPORT OF SUNNIVA AVERILL, D.ENG. (EXCERPTS)
+February 28, 2025
+
+1. Assignment. I was asked by counsel for Brackenmoor to give an opinion on why the System's throughput in the September 27, 2023 Test Run fell short of the guarantee. I was not asked about mis-sorts, about schedule, or about what either party knew.
+
+2. Qualifications. I have worked in material handling for twenty-two years, the last nine as an independent consultant. My curriculum vitae is Appendix A.
+
+3. Materials. I reviewed the signed test records, the shuttle trace files for aisles 1 through 6, the firmware release notes for 4.2 and 4.3, the fault summary, and the pallet profile data as loaded on September 18, 2023. I visited the Site on January 22, 2025.
+
+4. Method. I reconstructed the movement of each shuttle in the trace files and measured the time spent traveling, lifting, waiting at a lift and stopped. I compared the result with the cycle times in Schedule D.
+
+5. Findings.
+5.1 Shuttles spent about nineteen percent of the measured time waiting at lifts. The design allowance is eight percent.
+5.2 In my opinion the shuttle control logic was the most likely single contributor to the shortfall on September 27. This assumes that the pallet profile data supplied to me is accurate; I measured a sample of thirty pallets and found no material difference. Other contributors were operator response time on faults and slower running on lift 2.
+5.3 If waiting time had been at the design allowance, the System would in my opinion have met the guarantee on that day.
+
+6. Limits. I had no trace files for the July 19 or August 9 runs and express no opinion about them.
+
+7. Compensation. I charge $385 per hour. My fee does not depend on the outcome.
+
+EXHIBIT 24
+TESSALINE'S MEMORANDUM IN SUPPORT OF ITS MOTION FOR SUMMARY JUDGMENT (EXCERPTS)
+Filed May 6, 2025
+
+[page 11]
+I. BRACKENMOOR'S CLAIM ON COUNT ONE FAILS AS A MATTER OF LAW.
+
+A. The rejection was untimely.
+
+Section 8.3 gave Brackenmoor ten days after a Test Run to reject. The last Test Run was on September 27, 2023. Ten days later was October 7. Tessaline's General Counsel received Brackenmoor's letter on October 10. A rejection that arrives on the thirteenth day is not a rejection within ten. Sophisticated parties chose that period, and the Court should enforce it.
+
+[page 12]
+Nor can Brackenmoor point to anything earlier. The Agreement requires notice in writing, to the General Counsel. Section 18.5 forecloses any suggestion that informal complaints at site meetings changed that. Tessaline's engineers heard complaints on every project, as all engineers do. The Agreement draws the line between grumbling and notice, and Brackenmoor stayed on the wrong side of it until it was too late.
+
+[page 13]
+B. Brackenmoor accepted the System by using it.
+
+Brackenmoor ran its peak season on this System. From August 14, 2023 it moved thousands of cases a day through it, for far more than thirty consecutive days, and shipped its customers' holiday orders with it. Under Section 8.4(b), that is acceptance. The Beneficial Use Certificate was meant to allow a short period of supervised use, not a full commercial season.
+
+[page 14]
+C. The problems of which Brackenmoor complains were of its own making.
+
+The Agreement makes Brackenmoor responsible for its own data and its own operations. Brackenmoor was slow to supply pallet data for its holiday products, and it made operating choices during peak that put its own shipping deadlines ahead of accuracy. A buyer that sets the machine up to run fast cannot complain that it does not also run perfectly. Section 7.5 relieves Tessaline of responsibility for departures from the operating limits.
+
+[page 15]
+D. In any event Section 15.2 limits recovery.
+
+If anything remains of Count One, recovery cannot exceed the amounts paid to Tessaline. Brackenmoor pleads Willful Misconduct in a single paragraph. The Agreement defines that term, and the definition asks for actual knowledge by management that an act is a breach.
+
+[page 16]
+The Supreme Court enforces such clauses between commercial parties. Ostwick Paper Co. v. Lanthorn Dynamics, Inc., 58 Fict. 3d 640 (Ard. 2019). Nothing in the record suggests that anyone at Tessaline set out to break this contract. Its engineers were on the site every day trying to make it work.
+
+EXHIBIT 25
+CORVANE FREIGHT SYSTEMS, INC. v. PELLISTER CONTROLS CO.
+41 Fict. 3d 212 (Ard. 2016)
+Supreme Court of Ardmoor. Decided April 19, 2016.
+
+[*212] LINDQUIST-HARE, C.J., delivered the opinion of the Court.
+
+Corvane operates a parcel terminal. Pellister agreed to replace the terminal's controls for $3.1 million. The new controls never read labels at the rate the contract required, and Corvane terminated. The trial court gave judgment for Corvane after a bench trial. Pellister appeals on two grounds. It says that Corvane's default notice was defective, and that Corvane relied at trial on failures that the notice did not mention.
+
+[*214] I. The contract allowed termination if Pellister failed to cure a default within forty-five days after written notice "stating the default." On March 2 Corvane's president met Pellister's site manager on the terminal floor and told him that the controls were rejected. Pellister's crew went on working. On March 9 Corvane sent a letter by courier to Pellister's registered office. The letter said that the controls "do not achieve the guaranteed read rate" and demanded a cure. It said nothing else about performance. Fifty-one days later Corvane terminated, citing the read rate and also the controls' failure to report to Corvane's billing software.
+
+[*216] II. We begin with the letter. Pellister complains that it was signed by Corvane's operations director and not by an officer. The contract does not say who must sign. It says where the notice must go, how it may be sent and when it takes effect, and Corvane met each of those terms. A clause that fixes the time at which a notice takes effect is as much a part of the bargain as the price, and courts enforce it as written. [*217] The parties here chose the day of dispatch. That the letter spent three days in a sorting depot does not matter.
+
+[*218] We hold that the letter of March 9 was a sufficient written notice and that the cure period ran from that date. The trial court was right to say so.
+
+III. Pellister's second point has more force. [*219] The purpose of a notice of default is to tell the party in default what it must put right. A party that is told of one failure and cures it should not learn on the day of termination that there was another. We hold that where a contract makes termination depend on notice of the default and an opportunity to cure, the terminating party may rely only on the failures that its notice described. Corvane's letter did not mention the billing interface. The trial court should not have counted that failure as a ground for termination.
+
+The error was harmless. The read rate was described in the letter, was never cured, and was enough by itself. [*220] The judgment for Corvane stands on that ground alone.
+
+IV. Corvane offers one more reason to affirm. It says that its president's words on March 2 were notice enough, whatever the contract says about writing, because Pellister heard them and kept working. The argument has been briefed with care, and the courts of appeal have expressed different views on it. [*221] Because the letter of March 9 was a sufficient written notice, we need not decide whether spoken notice could ever take its place, and we do not. If the question were before us, there would be something to be said for the view that a contractor who hears of the rejection from the owner's own mouth, and goes back to work on the defect, has had all the notice the clause was meant to secure. There would also be something to be said on the other side, since parties who ask for a writing usually want to avoid arguments about who said what on a terminal floor. We leave the matter for a case that requires an answer.
+
+[*222] V. Something should be said about the course of the trial. The parties called fourteen witnesses over nine days, many of them on the question of who had stood where on the terminal floor on March 2. Little of that evidence was needed. The letter, the courier's receipt and the test sheets decided the case. Trial courts have ample power to take a dispositive issue first, and we encourage them to use it.
+
+VI. Pellister finally challenges the award of interest. The rate is set by statute, and the trial court applied it from the date of termination. We see no error.
+
+[*223] The judgment is affirmed.
+
+All Justices concur.
+
+EXHIBIT 26
+OSTWICK PAPER CO. v. LANTHORN DYNAMICS, INC.
+58 Fict. 3d 640 (Ard. 2019)
+Supreme Court of Ardmoor. Decided October 8, 2019.
+
+[*640] FENWORTH, J., delivered the opinion of the Court, in which LINDQUIST-HARE, C.J., and DASILVA-MOOR and TREECE, JJ., joined. PENHALLOW, J., filed a dissenting opinion, in which ROOKWELL, J., joined.
+
+Lanthorn supplied a drying line to Ostwick's paper mill. The line ran below its rated speed for eighteen months. In discovery Ostwick learned that Lanthorn's sales manager had seen a test report, before delivery, showing that the dryer fans were undersized, and had not passed it on. [*643] The contract limited Lanthorn's liability to the purchase price, with an exception for "fraud or intentional breach." Ostwick did not plead fraud. The trial court applied the limit and entered partial summary judgment for Lanthorn. The court of appeals affirmed, and so do we.
+
+[*645] I. Commercial parties may divide the risk of failure between them as they see fit. A limit on liability is part of the price. Ostwick paid less for its line than it would have paid for a line with no limit, and the record shows that it knew this, because it was offered both.
+
+The mill's own engineer signed the option sheet. He testified that the price of the unlimited option was about eleven percent higher and that management thought it was not worth the money. Nothing in the record suggests that he was hurried or misled about what the limit meant.
+
+[*647] II. Ostwick asks us to recognize an exception for concealment. It argues that a seller who knows of a problem and says nothing should lose the benefit of the limit whatever the contract provides. Two courts of appeal have said so. We think that they were mistaken. [*649] The parties wrote their own exceptions. They listed fraud and intentional breach. They did not list silence. We hold that an agreed limit on liability between commercial parties is enforced according to its terms, and that a party's failure to disclose what it knows does not remove the limit unless the conduct falls within an exception that the contract itself states.
+
+[*650] That holding does not leave a buyer without protection. A contract may except whatever conduct the parties choose, and where it does, the court will apply the exception as it is written, including any definition. Evidence of what the seller knew may be relevant to an exception that turns on knowledge. Here Ostwick had the chance to prove an intentional breach, and it offered no evidence that anyone at Lanthorn believed the line would fail to meet its contract.
+
+[*652] The judgment is affirmed.
+
+[*653] PENHALLOW, J., with whom ROOKWELL, J., joins, dissenting.
+
+The Court treats this case as one about arithmetic: so much risk for so much price. But a buyer can price only the risks it can see. Lanthorn's manager had the fan report in his drawer. [*654] He knew what Ostwick did not, and he knew that Ostwick was about to sign. The bargain that the Court enforces today was struck between one party who had read the report and another who had not been told that it existed.
+
+The courts of appeal had the better of this. [*655] The rule they adopted is simple and fair. A vendor that hides what it knows cannot shelter behind the ceiling it negotiated. The burden on honest sellers would be small, since all they need do is speak. It is said that Ostwick might have written a better exception. That is true of every party who has been deceived.
+
+[*656] I would reverse and send the case back for trial on what Lanthorn knew and when it knew it.
+
+EXHIBIT 27
+MERRIBEL FOODS COOPERATIVE v. AXLEY CONVEYANCE, LLC
+63 Fict. 3d 905 (Ard. Ct. App. 2021)
+Court of Appeals of Ardmoor, Second District. Decided June 30, 2021.
+
+[*905] Before OYELARAN-BECK, STURMINSTER and VANCE-LOWRY, JJ. STURMINSTER, J.
+
+Axley installed a bottling conveyor for Merribel under a two-page purchase order. The conveyor jammed. Merribel used it for five months, complained throughout, and then took it out. Axley sued for the balance of its price and Merribel counterclaimed for breach. [*907] The trial court granted summary judgment to Axley on both claims. It ruled that five months' use was acceptance as a matter of law and that Merribel had raised no dispute about the cause of the jams. We reverse in part.
+
+[*909] I. The standard is familiar. The party seeking summary judgment bears the burden, which does not shift merely because the other side will carry the burden at trial, of showing that no genuine dispute of material fact exists. We view the record in the light most favorable to the party opposing the motion and draw reasonable inferences in its favor. We do not weigh evidence.
+
+[*911] II. We turn to acceptance. The purchase order said nothing about it. There was no test procedure, no certificate and no period after which the conveyor would be taken as accepted. [*912] Where the parties have not said in their agreement what will count as acceptance, whether an owner has accepted a system by using it is a question of fact for the jury. The jury may consider how long the use went on, what the owner said at the time, and whether the owner had any practical alternative. Where the parties have said what will count, their agreement controls, and its application to undisputed facts is a question for the court.
+
+[*913] Axley cites decisions in which long use was treated as decisive. In each of them the buyer had been silent. Merribel's purchase order falls in the first group. Its manager complained in writing eleven times. A jury could find that Merribel was making do and had not accepted. The judgment on Axley's claim for the price must be reversed.
+
+[*914] III. The counterclaim is different. The only evidence that Axley's drive rollers caused the jams was a declaration from Merribel's line supervisor, signed after Axley moved for summary judgment. At his deposition the supervisor had said that he did not know what caused the jams and had never looked at the rollers. His declaration said that he had inspected them and found them out of true. It did not mention his earlier testimony. [*915] A party may not create a genuine dispute with a declaration that contradicts the declarant's own deposition testimony, unless the declaration gives a reasonable explanation for the change. An honest mistake, a document seen later, or a confusing question may be explanation enough. Silence is not. The trial court was entitled to disregard the declaration, and without it there was no evidence of cause.
+
+We add a word about candor. Counsel for Merribel did not point out the conflict to the trial court. Counsel should have done so. [*916] A court that finds such a conflict for itself will read the rest of the brief with less confidence.
+
+The judgment is affirmed as to the counterclaim, reversed as to the claim for the price, and remanded.
+
+OYELARAN-BECK and VANCE-LOWRY, JJ., concur.

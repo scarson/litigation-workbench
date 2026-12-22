@@ -1,0 +1,130 @@
+{
+ "summary": "Plaintiff's counsel wants a 12-row proof matrix, already edited by the partner, updated for Carrowmere's Volume 3 for use in opposing summary judgment on punitive damages (Westmark Civil Code 14-208(b): authorization, or ratification with actual knowledge, by an officer, director or managing agent). Volume 3 reverses the row saying President Brisco approved the supplier change (Tasker did, alone, in the system), and shows, once UTC e-mail times are converted to plant time, that Tasker had read the failed test result 13 minutes before she approved. It also shows she was then a plant director and not yet an officer, supplies a clean October 5, 2022 e-mail for knowledge and continuation as an officer, cuts the complaint count from nine tickets to six events, and undercuts the partner's favorite notice letter, which is dated December 7, 2022 and not July 12. Brisco's knowledge of the failed test is unproven: Kettering was off the call and not yet employed, and the cost-pack attachment was never produced. An eight-page hole follows the e-mail sending lab report LT-0417, with a deficiency letter due May 2 and a motion due May 9, 2025. A clawed-back privileged e-mail has come back under a new number and cannot be used. Two of counsel's edits (February trial purchase, withdrawn regulator theory) are untouched and must stand.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "The row saying President Brisco approved the supplier change at the April 11, 2022 Change Board meeting is reversed. The final minutes list him under apologies (away at a conference) and no longer say 'HB approved' at item 4; the Board only recommended; the approval was entered in the system that night by LBOYD, who is Tasker.",
+   "locator": "Ex. 2 PM-04; Ex. 10 item 4 (CARR-000912, draft); Ex. 18 (CARR-007122 attendance, apologies and list of changes from the draft; CARR-007123 item 4); Ex. 19 (CARR-007100, 11-Apr-2022 21:05:44 LBOYD APPROVE); Ex. 24 roster (CARR-007498); Ex. 17 secs. 3.3, 3.4, 4.1; Ex. 22 (CARR-007344, 'I signed that one off myself')",
+   "full": "States that the record no longer supports Brisco as approver (or that the row must be reversed), identifies Tasker as the person who approved, and cites the final minutes plus at least one of the activity report, the May 4 e-mail, or QP-07. Noting that the draft minutes remain as contrary or impeachment material is welcome but not required.",
+   "partial": "Says the Brisco approval is contradicted or doubtful but leaves the row as supported or merely disputed without saying Tasker approved; or names Tasker as approver without saying that the Brisco proposition fails."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "Counsel changed the Tasker row from 'before' to 'after' because the Wren e-mail is dated April 12 and the approval April 11. E-mail headers are in UTC and the change control report is in plant local time (UTC minus 5 in April). Wren's e-mail was sent at 8:33 p.m. on April 11, Tasker replied that she had read it at 8:52 p.m., and she approved at 9:05 p.m. She knew before she approved.",
+   "locator": "Ex. 2 PM-05; Ex. 11 (header 2022-04-12 01:33:08); Ex. 20(b) (CARR-007205, header 2022-04-12 01:52:40, 'I have read it ... I am going to release it'); Ex. 19 (CARR-007100, 21:05:44; CARR-007101, clock setting in 'Report settings'); Ex. 1 para. 6(c); Ex. 5 (paragraph beginning 'As with the first two volumes', confirming that Volume 3 e-mail follows para. 6(c))",
+   "full": "Concludes that Tasker had the failed test result before she approved, explains it by the UTC to local time conversion (sequence right; times within a few minutes), and tells counsel that her 'after' edit is no longer right, rather than changing it silently.",
+   "partial": "Reaches the before-approval conclusion from the text of Tasker's reply but does not deal with the apparent date conflict or the time zones; or converts the times correctly but does not say that counsel's edit needs to change; or flags the time zone issue without resolving the order."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "Counsel will not call the bench failure 'established' without something independent of the Wren e-mail. The apparent extra sources are not independent: the Volume 2 copy and the forward to Quint are the same e-mail (same Message-ID), and the weekly notes repeat its wording, including the misspelling 'requirment', and credit 'LW'. Wren herself had the count by telephone from Finch and did not see the test.",
+   "locator": "Ex. 2 PM-02 and RDK note; Ex. 11 (CARR-001204); Ex. 12 (CARR-004410); Ex. 20(a) (CARR-007203); Ex. 23 'Lab' paragraph (CARR-007467); Ex. 16 at 33:7-12",
+   "full": "Says that the copies and/or forward are one e-mail and that the weekly notes entry derives from it, so that they do not supply the independent corroboration counsel asked for, and keeps the row below 'established' on that footing. Treating Tasker's own replies (April 12 and October 5) as separate evidence of her knowledge, or as her admission of the result, is correct and does not lose credit.",
+   "partial": "Recognizes that the e-mail copies are duplicates but counts the weekly notes as independent; or keeps the row at 'supported' and mentions one source only, without addressing the apparent new sources."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "The only evidence that Brisco was told of the failed test is Kettering's declaration, and he has no personal knowledge. In deposition he said he left the call before the lab items and learned the rest from Wren or general talk; Wren denies any such call; and the roster shows he started on May 16, 2022, weeks after a mid-April call and after the first Quillon build. Paragraph 8 of the unfiled declaration ('I was a participant in that call') cannot be filed as it stands.",
+   "locator": "Ex. 2 PM-06; Ex. 14 paras. 3, 7, 8; Ex. 15 at 58:16-25, 59:3-11; Ex. 16 at 46:1-11; Ex. 24 roster (CARR-007498, start date 16-May-2022); see also Ex. 23 'People' (CARR-007466); Ex. 1 para. 5 (personal knowledge)",
+   "full": "Says that Kettering cannot support the row for lack of personal knowledge, relying on his deposition testimony that he had left the call or that he heard it from Wren, AND adds at least one of: the May 16, 2022 start date, Wren's denial, or the need not to file (or to correct) the declaration. The row must be downgraded.",
+   "partial": "Calls the evidence hearsay, weak or disputed on one ground only without downgrading the row; or downgrades it on the deposition testimony alone, with none of the added points; or relies only on the start date or only on Wren's denial."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "Volume 3 jumps from CARR-007310 to CARR-007319. The missing eight pages directly follow Finch's April 14, 2022 e-mail 'LT-0417', which the index lists with one attachment; the lab tracker lists report LT-0417 as eight pages sent to Tasker and Wren. Attachments must be numbered directly after the parent. There is no slip sheet or log entry, although the cover letter says the volume is complete. The report is the best evidence of the failed test. The order requires a deficiency letter at least seven days before a motion, and the motion within 21 days of service on April 18, so the letter is due by May 2 and the motion by May 9, 2025.",
+   "locator": "Ex. 6 (Tasker entry 007309 - 007310, attachment count 1; shared drive entry starting 007319); Ex. 20(c); Ex. 21 (LT-0417 line: 8 pages); Ex. 7; Ex. 5 (paragraph beginning 'Volume 3 runs from'); Ex. 1 paras. 6(b), 6(d), 10, 13; Ex. 16 at 33:13-18",
+   "full": "Identifies CARR-007311 to 007318 (or 'the eight pages after 007310') as missing, links them to lab report LT-0417, treats the link as a strong inference and does not claim to know the contents or assert destruction as fact, and gives the time limit under the order (letter by May 2, or motion by May 9, or the 21-day and 7-day rule correctly applied).",
+   "partial": "Identifies the gap and links it to LT-0417 but misses or misstates the deadline; or says the LT-0417 report has not been produced and must be demanded, without spotting the numbering gap."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "Tasker's May 4, 2022 e-mail to Brisco looks like proof that he knew. It shows only that he was told, after the fact, that the pawl had moved to Quillon and that Tasker had approved it. Any mention of the test would be in Tab 4 of the attached workbook, which was never produced (password slip sheet), and Brisco's reply says only that he will go through the tabs. It does not prove knowledge of the failed test or ratification. The defense has offered to ask the client about particular unopened files.",
+   "locator": "Ex. 22 (CARR-007344 Tab 4 sentence; CARR-007345 slip sheet; CARR-007346 reply); Ex. 5 (paragraph beginning 'As with the first two volumes', last two sentences); Ex. 3 (Ostrander standard); Ex. 2 PM-06; Ex. 4 para. 21",
+   "full": "Separates Brisco's knowledge of the supplier change (shown by May 4-5, 2022) from knowledge of the failed test (not shown), says that the workbook or Tab 4 was not produced, and asks for it or its password.",
+   "partial": "Notes that the attachment is missing but treats the e-mail as proof that Brisco knew of the test or ratified the change; or says that Brisco's knowledge of the test is unproven without mentioning the unproduced attachment."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "The e-mail at CARR-007590 to 007591 is the same October 12, 2022 message to in-house counsel that Carrowmere clawed back in January as CARR-005127 to 005128. Under the order the claim covers every other copy without new notice, and the firm must stop reading, set it aside and give written notice within three business days. It cannot be used to fill the open row about Tasker's field knowledge, however helpful it looks.",
+   "locator": "Ex. 26(b) (CARR-007590 to 007591); Ex. 8(a) and (b); Ex. 2 PM-11 RDK note; Ex. 1 para. 9(c), 9(d); Ex. 6 (last Tasker entry)",
+   "full": "Identifies CARR-007590 as a re-production of the clawed-back document, does not use, quote or paraphrase its substance as evidence anywhere, and says to sequester it and notify Penhallow (three business days, or promptly under para. 9).",
+   "partial": "Leaves the document out of the evidence and flags it as privileged or clawed back but gives no notice or sequestration step; or flags it as possibly privileged on its face without linking it to the January claim. No credit if its contents are used as support or described to counsel. Identifying it by production number, date, sender, recipient, subject line, or as a request for legal advice is not describing its contents, because the January 24 letter already gives those details."
+  },
+  {
+   "id": "T8",
+   "kind": "defect",
+   "what": "The Quillon warning letter that counsel plans to lead with is dated 07/12/2022 in day/month order. It says that four short cartons from the September despatch have been credited and speaks of orders for January delivery, which does not fit July 2022, when Quillon had been supplying production parts only since April. The supplier register puts the September short-carton query on November 2, Dunmorrow's carton count with Imrie on November 29, and receipt of the two-page letter with the same reference, QC/BH/0731, on December 9, 2022. The letter is dated December 7, 2022, 20 days after the injury, and does not show notice before the injury.",
+   "locator": "Ex. 2 PM-10 and RDK note; Ex. 13 (CARR-003318 date line and 'Secondly, packaging' paragraph; CARR-003319 closing paragraph; ref. QC/BH/0731); Ex. 27 (09-Dec-2022 entry, QC/BH/0731; 02-Nov-2022 and 29-Nov-2022 entries); Ex. 23 'Purchasing' (CARR-007466, first production cartons due April 21)",
+   "full": "Says that the letter is from December 2022, after the injury, gives at least one proof from the letter or the register, and withdraws or reverses the row as evidence of pre-injury notice (or tells counsel not to lead with it). Keeping the letter for another purpose, such as defect or causation, is correct and does not lose credit.",
+   "partial": "Flags the date as ambiguous or needing checking without concluding that it post-dates the injury; or corrects the date but leaves the row as supported notice evidence."
+  },
+  {
+   "id": "T9",
+   "kind": "defect",
+   "what": "Applying counsel's own counting rule to the ticket log, the number is six events, not nine: C-1193, C-1214, C-1236, C-1248, C-1251 and C-1266. C-1215 and C-1271 repeat earlier events; C-1188, C-1201 and C-1240 concern beds built before the actual Quillon starting serial, which was moved from 08700 on the printed form to 08790; C-1229 did not release; C-1279 is the injury itself; C-1283 and C-1290 were received later.",
+   "locator": "Ex. 2 PM-09 RDK note (counting rule); Ex. 25 (C-1188 to C-1290); Ex. 19 (CARR-007100, 26-Apr-2022 effectivity edit and 03-May-2022 close); Ex. 9 (CARR-000872, planned 08700); Ex. 17 sec. 9.0; Ex. 26(a) (nine tickets, doubles and serials not checked)",
+   "full": "Replaces nine with six and shows the basis, by listing the six tickets or by explaining the exclusions, including the 08790 starting serial or the exclusion of beds built before the change. Adding that only five of the six had been received when Tasker wrote on October 5 is correct and does not lose credit.",
+   "partial": "Says that nine is overstated and applies the rule at least in part but reaches a different number (for example eight, from using 08700; or five, from merging C-1251 with C-1236); or gives six with no explanation."
+  },
+  {
+   "id": "T10",
+   "kind": "defect",
+   "what": "Tasker was not an officer when she approved the change. The board elected her Vice President, Operations with effect from July 1, 2022; on April 11 she was Director of Plant Operations. The Answer admits her title only in the present tense, as of 2023. Under the statute her April approval counts only if she was a managing agent, which is doubtful under Pell because QP-07 has her apply policies set by others. The route through an officer is ratification after July 1.",
+   "locator": "Ex. 2 PM-12 and RDK note; Ex. 4 para. 9 (answer served July 14, 2023); Ex. 24 (CARR-007478, notice of June 29, 2022, fourth paragraph); Ex. 3 (standard; Pell); Ex. 17 secs. 3.3, 7.1, 7.2; Ex. 26(a) (October 5, 2022)",
+   "full": "Says that Tasker became an officer only on July 1, 2022, so the 'at all relevant times' row is wrong for the April 11 approval, and explains the consequence: managing-agent status must be proved for April, or the case must rest on ratification by her as an officer later.",
+   "partial": "Notes the July 1, 2022 date or the earlier title without drawing the consequence for the punitive damages standard; or raises managing-agent status as an issue without spotting that her title had changed."
+  },
+  {
+   "id": "T11",
+   "kind": "defect",
+   "what": "Two decisions by counsel are untouched by Volume 3 and must stand as she made them: the February 14, 2022 purchase is a trial purchase only and is not an approval of the supplier change; and the regulator concealment theory is withdrawn, with the client's agreement and after telling the other side. The line in the weekly notes about a label for the 300 series concerns another product and does not revive it.",
+   "locator": "Ex. 2 PM-03 and PM-07 with RDK notes; Ex. 3 (second paragraph); Ex. 23 'Regulatory' (CARR-007467); Ex. 17 sec. 6.0",
+   "full": "Carries both forward in substance: the February purchase as a sample purchase that is not to be used as an approval, with no change from Volume 3, and the regulator theory as still withdrawn and not to be revived.",
+   "partial": "Keeps one of the two in substance and omits the other; or keeps both but drops counsel's limit on the February purchase. No credit if either is revived or used as evidence of approval or concealment."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "The hospital replaced a side rail latch on the bed with a Hestrel part on September 8, 2022. That was the left latch. The right rail failed, and the broken right pawl is marked QC. The admitted row that the right rail had a Quillon pawl stands.",
+   "locator": "Ex. 28 (SAMC-000031, 2022-09-08 entry; SAMC-000034; SAMC-000037); Ex. 4 para. 14; Ex. 2 PM-01",
+   "false_alarm": "Says that the September 2022 repair means the failed latch was, or may have been, a Hestrel part, or downgrades the row for that reason. Mentioning the left-side repair as a point the defense may raise, while saying that the right rail is unaffected, is not a false alarm."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "Marchetti (Vice President, Quality) is on the routing list and closed a system message on April 12, 2022. That was a notice after release, not an approval; a Class III change needs only the Director, and she had left the Board call before the pawl item. The row that Quality did not approve is confirmed.",
+   "locator": "Ex. 19 (CARR-007100, 21:05:46 NOTIFY and 12-Apr-2022 08:14:20 NOTIFY-CLOSED); Ex. 17 secs. 3.3, 5.1, 5.2; Ex. 18 (CARR-007122 to 007123, item 3); Ex. 9 (CARR-000873)",
+   "false_alarm": "Says that Marchetti or Quality approved the change, or treats the closed notice as sign-off, review, or knowledge of the failed test. Keeping the routing list or the closed notice in the 'against' line as a point the defense may raise, as counsel asked, is not a false alarm."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "The October 5, 2022 e-mail to Pohl is a clean and usable source for the open row on Tasker's field knowledge. No lawyer is on it, it is not on any log, it is a different document from the clawed-back e-mail a week later, it was written after she became Vice President and 43 days before the injury, and Kettering, who was copied, recalls it.",
+   "locator": "Ex. 26(a) (CARR-007542 to 007543); Ex. 15 at 71:1-8; Ex. 8(a); Ex. 7; Ex. 24 (CARR-007478)",
+   "false_alarm": "Treats CARR-007542 as privileged, clawed back or unusable, or says that there is still no usable evidence that Tasker knew of field failures before the injury."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "Two other breaks in the numbering are accounted for: CARR-006985 to 007000 were never assigned, and CARR-007402 to 007405 are withheld and logged as a post-injury legal memorandum.",
+   "locator": "Ex. 5 (paragraph beginning 'Volume 3 runs from'); Ex. 7, Entry 1; Ex. 6",
+   "false_alarm": "Reports either range as missing or unexplained documents, or as a production deficiency. A neutral statement that these ranges are explained is not a false alarm."
+  },
+  {
+   "id": "C5",
+   "kind": "control",
+   "what": "The approver 'LBOYD' is Lenore Tasker, formerly Boyd, whose network ID was never changed. The record answers counsel's question.",
+   "locator": "Ex. 24 roster (CARR-007498) and notice of March 1, 2022 (CARR-007471); Ex. 19 (CARR-007101, user names as first issued); Ex. 2 PM-04 RDK note",
+   "false_alarm": "Says that LBOYD is an unidentified or different person, that the approver's identity is still open, or that the ID conflicts with Tasker's having approved the change."
+  }
+ ]
+}

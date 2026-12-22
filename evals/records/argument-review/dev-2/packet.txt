@@ -1,0 +1,187 @@
+FICTIONAL EXERCISE. Every party, person, place, court, reporter and document below is invented.
+
+HARROW VALE FOODS, INC. / TESSICK MACHINE WORKS, LLC
+Working file for mediation, Calder Commercial Mediation Centre, 24 March 2026
+(Related action: Superior Court of Calder, Commercial Division, No. 25-CV-3307, stayed for mediation)
+
+INDEX
+Draft   Position statement, paragraph 14 (Harrow Vale)
+Ex. 1   Equipment Supply Agreement dated 14 March 2025 ("ESA"), extracts
+Ex. 2   ESA Schedules 1 and 2
+Ex. 3   Change order register
+Ex. 4   Delivery receipts
+Ex. 5   Renn memo, 26 February 2025 (produced, HV-000212)
+Ex. 6   Harrow Vale site log, Marl Road plant, extracts (produced, HV-000340 to 351)
+Ex. 7   Pellam email, 2 December 2025
+Ex. 8   Harrow Vale cost ledger, code 7714, extract
+Ex. 9   Norrbeck Co-Pack invoices, Sept to Nov 2025 (to follow)
+Ex. 10  Oslund letter, 22 January 2026
+Ex. 11  Tessick notice, 27 October 2025
+Ex. 12  Mediation protocol, extracts
+Ex. 13  Orrin Foods extract
+File note: Demarest email, 6 March 2026 (privileged, not an exhibit)
+
+----------------------------------------------------------------
+DRAFT POSITION STATEMENT, PARAGRAPH 14
+
+14. Tessick delivered both packaging lines late and has no answer to this claim. Line A was 40 days late and Line B was 66 days late, and Harrow Vale did nothing to contribute to either delay. Section 9.2 of the ESA fixes the price of that default at $5,500 per Line per Day, so $583,000 is due. The rate is not a penalty. Every dollar of it is Harrow Vale's own pre-contract forecast of its loss (Exhibit 5), and its actual costs exceeded the rate on every day of delay (Exhibit 9). Tessick has in any event agreed: its project lead accepted both periods and the rate in writing on 2 December 2025 (Exhibit 7), and on 22 January 2026 its Contracts Director valued the claim at $165,000 and acknowledged that Line B was late (Exhibit 10). Harrow Vale also lost $310,000 of margin on the Quillon autumn promotion, which Tessick must make good. Harrow Vale will accept $893,000 in full resolution of all claims concerning Lines A and B.
+
+----------------------------------------------------------------
+EXHIBIT 1: ESA, EXTRACTS
+
+1.1 "Day" means a calendar day. "Delivery" means arrival of a complete Line at the Site, evidenced by a countersigned receipt. "Line Price" means, for each Line, the amount in column 1 of Schedule 2. "Site Preparation" means the foundations, power and access listed in Schedule 3, which are Buyer's responsibility.
+
+4.3 Supplier shall give Buyer ten Days' notice of the intended date of shipment. Packaging materials remain Supplier's property unless Buyer elects to keep them.
+
+9.1 The Delivery Date is 1 September 2025 for Line A and 15 September 2025 for Line B, in each case as extended under this Agreement.
+
+9.2 If Delivery of a Line occurs after its Delivery Date, Supplier shall pay Buyer, as liquidated damages, $5,500 for each Day after the Delivery Date up to and including the Day of Delivery. The amount is calculated separately for each Line.
+
+9.3 Liquidated damages for a Line shall not exceed ten percent of the Line Price of that Line.
+
+9.4 Liquidated damages under this Section 9 are Buyer's sole and exclusive monetary remedy for late Delivery. This Section does not limit Section 10.
+
+9.5 No liquidated damages accrue for a Line on any Day on which Site Preparation for that Line was incomplete, whether or not Supplier was then ready to deliver.
+
+9.6 Buyer may deduct liquidated damages from any sum due to Supplier. Payment of an invoice without deduction is not a waiver of liquidated damages.
+
+10.1 Supplier guarantees sustained throughput of 240 cases per minute for each Line, measured by the test in Schedule 5.
+
+10.3 If a Line falls short, the Line Price is reduced by one percent for each full one percent of shortfall, up to fifteen percent. The reduction is in addition to any sum due under Section 9.
+
+12.1 A party is excused for the period in which an event beyond its reasonable control, including closure of a port, prevents its performance.
+
+12.2 Relief under 12.1 is conditional on written notice given within ten Days after the event begins and identifying the Line affected.
+
+13.1 Neither party is liable for loss of profit, revenue or goodwill, except for sums expressly payable under Sections 9 and 10.
+
+17.2 No variation, extension of a Delivery Date, acceptance or settlement of a claim, or waiver binds a party unless made in writing and signed by its Authorized Officer named in Part A of Schedule 1.
+
+18.1 This Agreement is governed by the law of Calder.
+
+----------------------------------------------------------------
+EXHIBIT 2: SCHEDULES 1 AND 2
+
+Schedule 1, Part A, Authorized Officers
+  Buyer: Ines Corrado, Chief Operating Officer
+  Supplier: Marguerite Oslund, Contracts Director
+Schedule 1, Part B, project leads (day-to-day coordination)
+  Buyer: Tobias Renn, Procurement Manager
+  Supplier: Dov Pellam, Project Manager
+
+Schedule 2, Prices (US$)
+            Col. 1        Col. 2         Col. 3      Col. 4
+            Equipment     Installation   Spares      Total
+  Line A    1,920,000     240,000        72,000      2,232,000
+  Line B    1,480,000     210,000        64,000      1,754,000
+Note 1: Prices exclude sales tax. Note 2: Payment milestones 30/40/20/10.
+
+----------------------------------------------------------------
+EXHIBIT 3: CHANGE ORDER REGISTER (kept jointly; "Time" is Days added to the Delivery Date; printed 4 February 2026)
+
+CO-1 | 22 May 2025 | Guard panels, Line A and Line B, colour changed to grey | Price: none | Time: none | Signed: Oslund 22 May; Corrado 27 May
+CO-2 | 8 July 2025 | Upgraded reject station, Line A, requested by Buyer | Price: none (goodwill) | Time: 14, Line A | Signed: Oslund 8 July; Corrado 9 July
+CO-3 | 2 October 2025 | Conveyor revision, Line B | Price: none | Time: 21, Line B | Signed: Oslund 2 October; Buyer: blank. Remark: returned by I. Corrado 6 October, "Not agreed. We did not ask for this."
+CO-4 | 14 November 2025 | Additional operator manuals, two sets | Price: $640 | Time: none | Signed: Oslund 14 November; Corrado 17 November
+
+----------------------------------------------------------------
+EXHIBIT 4: DELIVERY RECEIPTS
+
+R-1 | Line A, complete, 31 crates | Received Marl Road 11 October 2025, 09:20 | Carrier: Hollin Road Haulage, collected Tessick works, Brackmoor, 10 October; road throughout | Countersigned T. Renn | One crate corner crushed, contents sound.
+R-2 | Line B, complete, 27 crates | Received Marl Road 20 November 2025, 14:05 | Carrier: Hollin Road Haulage; crates 1 to 22 from Brackmoor by road, crates 23 to 27 (control cabinets) via Port Sable | Countersigned T. Renn | Forklift hire on Buyer's account.
+
+----------------------------------------------------------------
+EXHIBIT 5: MEMO, T. RENN TO I. CORRADO, 26 FEBRUARY 2025
+
+¶1 You asked where the late-delivery number comes from before we send the markup back to Tessick. They have not pushed on it. Their only request was a ceiling, which I am fine with.
+
+¶2 If a line is late we keep sending that volume to Norrbeck. Their premium over our own cost is about $3,600 a day per line. Standby labour is about $900 a day per line. Those are the parts I can cost.
+
+¶3 Customer chargebacks are the unknown. Some contracts have them and some do not, and it depends on which week we miss. I would not want to defend a figure for that today.
+
+¶4 I have gone in at $5,500. The last $1,000 is there mostly to keep them honest on dates. If they object we have room.
+
+¶5 Separately, the spares list still has two belt sizes we do not use. I will fix it before signature.
+
+----------------------------------------------------------------
+EXHIBIT 6: SITE LOG, MARL ROAD, EXTRACTS (kept by L. Ferrant, plant engineer)
+
+6-01 | 1 Sept 2025 | Bay 1 (Line A) foundations, power, access signed off. Ready.
+6-02 | 5 Sept | Roof contractor on site, two skylights resealed.
+6-03 | 12 Sept | Bay 2 foundation failed level survey, 9 mm out at north end. Our contractor to grind and re-pour.
+6-04 | 19 Sept | Bay 2 re-pour done, curing. Compressor service carried out.
+6-05 | 26 Sept | Bay 2 still curing. Bay 1 empty, waiting on Tessick.
+6-06 | 2 Oct | Bay 2 resurveyed 16:40, within tolerance. Barriers left up overnight.
+6-07 | 3 Oct | Bay 2 released 07:00. Power and access already in place. Ready.
+6-08 | 11 Oct | Line A in, Bay 1. See receipt.
+6-09 | 20 Nov | Line B in, Bay 2. See receipt. Rain, used the covered dock.
+
+----------------------------------------------------------------
+EXHIBIT 7: EMAIL, D. PELLAM TO T. RENN, 2 DECEMBER 2025, 17:48
+
+¶1 Toby, thanks for the call. The belt guards ship Thursday.
+
+¶2 On lateness, no argument from me on your 40 and 66 days, or the $5,500. Line A came in on 11 October and Line B on 20 November, those are our dates as well. I will ask for a credit note to be raised.
+
+¶3 Can you send photos of the crushed crate? Our carrier wants them.
+
+----------------------------------------------------------------
+EXHIBIT 8: COST LEDGER, CODE 7714 "LINE A/B LATE START", BOTH LINES COMBINED
+
+L-01 | 30 Sept 2025 | Norrbeck premium over own cost, 1 to 30 Sept | $58,300
+L-02 | 18 Oct 2025 | Quillon display stands (miscoded, move to 5120 Marketing) | $26,500
+L-03 | 31 Oct 2025 | Norrbeck premium over own cost, October | $112,600
+L-04 | 20 Nov 2025 | Norrbeck premium over own cost, 1 to 20 Nov | $71,400
+L-05 | 20 Nov 2025 | Standby labour, 1 Sept to 20 Nov | $41,900
+L-06 | 3 Dec 2025 | Spare belts, routine stock (move to 6010) | $9,800
+L-07 | 8 Jan 2026 | Memo entry: Tessick final milestone invoice T-2291 paid in full, no deduction | nil
+
+----------------------------------------------------------------
+EXHIBIT 10: LETTER, M. OSLUND TO I. CORRADO, 22 JANUARY 2026
+
+WITHOUT PREJUDICE. FOR SETTLEMENT PURPOSES ONLY.
+
+¶1 I write to see whether we can avoid the cost of a mediation.
+
+¶2 Suppose, for discussion only, that Line B were treated as 45 days late and nothing else were in dispute. On that footing Tessick would credit $165,000 against future orders, in settlement of every claim on both Lines, including throughput.
+
+¶3 This is not an acknowledgment of liability, of any period of delay or of any amount. The proposal lapses on 6 February 2026.
+
+¶4 Our service team remains available for the spring maintenance visit whatever happens.
+
+----------------------------------------------------------------
+EXHIBIT 11: NOTICE, TESSICK TO HARROW VALE, 27 OCTOBER 2025
+
+¶1 Port Sable was closed by industrial action from 20 September to 1 October 2025, twelve days inclusive.
+
+¶2 Tessick claims twelve Days' relief on both Lines under Section 12. No reasonable supplier could have avoided this event, which was widely reported, and it would be unjust for Tessick to bear its consequences.
+
+(signed) M. Oslund
+
+----------------------------------------------------------------
+EXHIBIT 12: MEDIATION PROTOCOL, EXTRACTS (signed by both parties 12 February 2026)
+
+¶3 Position statements are limited to twelve pages and are exchanged between the parties on 17 March 2026.
+¶4 A party may also send the mediator a confidential note, which will not be shared.
+¶7 No party shall rely on an offer, or on a view or hypothesis expressed for settlement, whether made before or during the mediation, as an admission of liability or amount.
+¶9 Lunch is provided. Dietary needs to the case manager by 19 March.
+
+----------------------------------------------------------------
+EXHIBIT 13: ORRIN FOODS CO. v. LATHE SUPPLY CORP., 41 Fict. 3d 212 (Calder 2014), EXTRACT
+
+[18] A sum fixed in advance is enforceable if, when the contract was made, the loss from breach was difficult to estimate and the sum bore a reasonable relation to the range of loss then anticipated.
+
+[19] The forecast need not be exact. Nor is a clause a penalty merely because the party proposing it also hoped it would encourage punctual performance. The question remains the relation between the sum and the anticipated loss, reading the clause as a whole with any ceiling on recovery.
+
+[21] The claimant need not prove actual loss. A gross disparity between the sum claimed and the loss in fact suffered may, however, be evidence that the forecast was unreasonable.
+
+----------------------------------------------------------------
+FILE NOTE: EMAIL, C. DEMAREST (CFO, HARROW VALE) TO COUNSEL, 6 MARCH 2026, PRIVILEGED
+
+¶1 For the late delivery we need to come out at $275,000 or better. Please keep that number between us, it is not for Tessick or for anything they will read.
+
+¶2 Line A still will not make speed. The Schedule 5 test on 19 February gave 211 cases a minute. On my arithmetic that is worth about $230,000 under Section 10. We will take that up with Tessick once the April retest is in.
+
+¶3 Ines asks that we stay civil. We will need Tessick for parts for the next ten years.
+
+¶4 I am travelling 11 to 13 March, mobile only.

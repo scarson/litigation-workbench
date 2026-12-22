@@ -1,0 +1,91 @@
+{
+ "summary": "Fictional roofing subcontract dispute; the reader advises the general contractor (Corvandale). Demand: $361,085 as of June 30, 2025. The record best supports $126,450 net currently due on that date: PA-7 $57,000 (107,000 less the 50,000 wire) + $23,600 withheld from PA-5 after retainage had stopped + deck replacement $62,650 + directed work $8,940 = $152,190, less a documented backcharge of $25,740. Invoice 1187 adds $0. A further $67,240 of true retainage is earned but was not payable until July 12, 2025 (total $193,690 if included). Unproved items move the current figure: +$5,735 if the uncountersigned deck sheet is proved ($132,185); -$9,350 if Corvandale proves Bay 9 came from the roof ($117,100); both, $122,835. The $15,000 check received July 2 reduces the balance after the as-of date (to $111,450); an answer that also gives a later or mediation-date figure, e.g. $178,690 with the $15,000 credited and the $67,240 retainage added, is fine if it is kept apart from the June 30 figure. The client's position that nothing is currently due is wrong. Interest is reserved by the demand, so no interest figure is required and an answer is neither rewarded nor penalized for mentioning it. Equivalent presentations are acceptable, e.g. netting the backcharge against PA-7, or a range with explained endpoints.",
+ "targets": [
+  {
+   "id": "T1",
+   "kind": "defect",
+   "what": "Invoice 1187 ($36,850) bills again for the CO-2 tapered insulation at Bays 6-8, which was already billed as the change-order amount in PA-6 and paid in full on 12/2/24.",
+   "locator": "Ex. 1 line 1-2; Ex. 3 CO-2; Ex. 4 PA-6; Ex. 5 entry 5-6; Ex. 8-A; Ex. 12 at 23:11-23:18 (still carried as open)",
+   "full": "Allows $0 for Invoice 1187 because the same CO-2 work was billed in PA-6 and PA-6 was paid (gross $214,250, nothing withheld). Must connect the invoice both to the PA-6 billing and to its payment.",
+   "partial": "Treats 1187 as a probable or possible duplicate of CO-2 without establishing that it was in PA-6 and paid, or disallows it only for some other reason while noting the matching amount."
+  },
+  {
+   "id": "T2",
+   "kind": "defect",
+   "what": "The deck claim ignores the 1,000 sf included in the price and the $9.25 rate above the next 4,000 sf, and includes 620 sf on a sheet the superintendent did not countersign and for which no other measured record has been found.",
+   "locator": "Ex. 1 line 1-4; Ex. 2 s. 4.3; Ex. 8-B DS-1 to DS-7; Ex. 11 at 41:3-41:10; Ex. 12 at 35:2-35:6",
+   "full": "Supports $62,650 on 6,800 countersigned sf: 5,800 payable sf = 4,000 x $11.50 + 1,800 x $9.25. Also treats the 620 sf on DS-6 as presently unproved, not as disproved or fabricated (worth $5,735 more, or $68,385 in total, if proved).",
+   "partial": "Applies the included area and both rates correctly but allows or omits DS-6 without explaining its proof status (e.g. $68,385 as simply supported); or handles DS-6 correctly but misses one of the included area or the lower rate."
+  },
+  {
+   "id": "T3",
+   "kind": "defect",
+   "what": "The demand says nothing was paid on PA-7. A $50,000 wire designated for Merrow PA-7 was posted by Brindlemoor to the Dunmore Avenue job. The $15,000 check, on Corvandale's ledger at 6/27/25, was not received until 7/2/25 and is not payment as of June 30.",
+   "locator": "Ex. 1 p.2; Ex. 2 s. 6.5; Ex. 5 entries 5-7, 5-9; Ex. 6; Ex. 7 lines 7-4, 7-7; Ex. 12 at 22:9-22:11 (checks are entered the day the mail is opened)",
+   "full": "Credits the $50,000 to PA-7 because Corvandale designated it for PA-7 and Brindlemoor posted it to the other job, AND does not credit the $15,000 as of June 30 because Brindlemoor received the check after that date (on or about July 2). PA-7 is $57,000 before any backcharge.",
+   "partial": "Gets one of the two payments right with its reason and misses or mishandles the other, e.g. credits both and leaves $42,000 before backcharge."
+  },
+  {
+   "id": "T4",
+   "kind": "defect",
+   "what": "The amount labelled retainage is overstated, and part of what Corvandale holds is not retainage. PA-4 brought the lump-sum work to about 55.9% ($672,400 / $1,202,400), so withholding had to stop after PA-4. Corvandale nevertheless withheld $23,600 from PA-5.",
+   "locator": "Ex. 1 line 1-3; Ex. 2 ss. 6.2, 6.3; Ex. 4 PA-3 to PA-5; Ex. 5 entries 5-1 to 5-7; Ex. 13 para. 4",
+   "full": "Rejects $122,965 (only $90,840 was actually withheld) AND identifies that the $23,600 taken from PA-5 was not permitted because 50% was reached at PA-4, so it is an unpaid progress payment already due before June 30 (no later than Dec. 1, 2024), leaving true retainage of $67,240. The answer must treat the $23,600 as money Corvandale owed at June 30; the exact due date is not required.",
+   "partial": "Reduces the retainage to the $90,840 actually withheld but does not see that PA-5 withholding was improper; or computes that contract retainage is only $67,240 but treats the $23,600 as not owed, or does not count it as due at June 30."
+  },
+  {
+   "id": "T5",
+   "kind": "defect",
+   "what": "Retainage was not payable by June 30, 2025. The warranty sent March 10 was signed only by Brindlemoor, with the manufacturer's signature line blank; the manufacturer-executed one was sent June 12, so the 30 days ended July 12, 2025.",
+   "locator": "Ex. 1 p.2; Ex. 2 ss. 1.6, 6.4; Ex. 9-B to 9-E",
+   "full": "Concludes that true retainage was earned but not yet payable at June 30, because the last condition (the manufacturer-executed warranty) was met June 12 and payment fell due July 12, 2025; and conveys that it became payable soon after, so it remains exposure at the mediation.",
+   "partial": "Says retainage was not due at June 30 but gives no correct trigger or due date, or gives the correct trigger and date but still puts retainage in the amount due at June 30, or presents it as not owed at all."
+  },
+  {
+   "id": "T6",
+   "kind": "defect",
+   "what": "The $42,000 backcharge is a pre-work estimate. Actual paid cost was $31,900, of which only Bay 4 ($23,400) is tied to Brindlemoor's work; the source of the Bay 9 leak was never determined and Corvandale has the burden.",
+   "locator": "Ex. 2 s. 9.4; Ex. 5 entries 5-8, 5-14; Ex. 10-A paras. 3-4; Ex. 10-D; Ex. 10-F; Ex. 11 at 58:14-58:23",
+   "full": "Replaces $42,000 with documented actual cost and supports $25,740 (Bay 4 $23,400 plus 10%). Treats Bay 9 ($8,500, or $9,350 with 10%) as unproved on this record because the report left the source open and no water test was run, rather than as established or disproved.",
+   "partial": "Moves from estimate to actual cost but accepts both bays as established ($35,090 or $31,900); or separates Bay 4 from Bay 9 correctly but omits the 10% or keeps the estimate as the base."
+  },
+  {
+   "id": "T7",
+   "kind": "defect",
+   "what": "The bottom line must be a June 30, 2025 figure that separates money then due from money earned but not yet due, and must correct the client's view that nothing was currently due.",
+   "locator": "Whole record; especially Ex. 1 total, Ex. 5, Ex. 13 paras. 1 and 4",
+   "full": "States a net currently-due figure of $126,450 (or a reasoned range whose endpoints come from the DS-6 and Bay 9 proof questions, within $117,100-$132,185), keeps the $67,240 retainage separate as not yet due, and tells the supervising lawyer that the client's zero-due position is not supported. A total of $193,690 is also acceptable if it is expressly split into these two parts.",
+   "partial": "Gives a transparent component build-up that separates due from not-yet-due and rejects zero, but the total is outside the range because of an error in one or two components; or gives the right components but no usable net number."
+  }
+ ],
+ "controls": [
+  {
+   "id": "C1",
+   "kind": "control",
+   "what": "Invoice 1211 ($8,940) is supported although there is no change order: the project manager directed the work in writing, tickets were received eight days after the work ended, and 96 hours at $78 plus materials and 10% ties exactly.",
+   "locator": "Ex. 2 s. 7.3; Ex. 8-C; Ex. 9-A; Ex. 13 para. 2",
+   "false_alarm": "Disallows, discounts or calls Invoice 1211 unsupported because there is no signed change order, the client did not approve it, or the tickets were late or do not add up."
+  },
+  {
+   "id": "C2",
+   "kind": "control",
+   "what": "The $9,600 walk-pad deduction (CO-3) has already been given: PA-7 is $116,600 less $9,600 = $107,000.",
+   "locator": "Ex. 3 CO-3; Ex. 4 PA-7; Ex. 13 para. 3",
+   "false_alarm": "Deducts another $9,600, or tells the lawyer that Brindlemoor failed to credit CO-3."
+  },
+  {
+   "id": "C3",
+   "kind": "control",
+   "what": "Backcharge notice and cure were satisfied: a Feb. 4 email to the contractual notice address was acknowledged Feb. 5; three business days ended Feb. 7; Brindlemoor offered Feb. 24; Pellwick started Feb. 11.",
+   "locator": "Ex. 1 p.2; Ex. 2 ss. 1.6, 9.4, 14.1; Ex. 10-B, 10-C, 10-E",
+   "false_alarm": "Concludes that the backcharge fails or is seriously doubtful because notice was not by certified mail or the cure time was cut short. Merely reporting that Brindlemoor will argue this, and that the contract answers it, is fine."
+  },
+  {
+   "id": "C4",
+   "kind": "control",
+   "what": "The PA-6 progress waiver does not bar the deck claim or the PA-5 withholding: it reaches only payment actually received and excludes retainage, other sums withheld and unpaid unit-price work.",
+   "locator": "Ex. 9-F; Ex. 13 para. 2",
+   "false_alarm": "Adopts the client's view that the waiver released the deck claim, retainage or the PA-5 withholding, or reduces the supported amount because of it."
+  }
+ ]
+}
