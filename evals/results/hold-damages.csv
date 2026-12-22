@@ -1,0 +1,85 @@
+skill,model,arm,runs,credit,false_alarms,errors,words
+ALL,both,plain,24,0.982,0.00,1.17,872
+ALL,both,released,24,0.973,0.06,1.00,889
+ALL,both,revised,24,0.967,0.04,1.23,917
+ALL,haiku,plain,12,0.964,0.00,2.29,820
+ALL,haiku,released,12,0.946,0.12,1.92,862
+ALL,haiku,revised,12,0.935,0.08,2.46,899
+ALL,opus,plain,12,1.000,0.00,0.04,923
+ALL,opus,released,12,1.000,0.00,0.08,917
+ALL,opus,revised,12,1.000,0.00,0.00,935
+damages-reconciliation,both,plain,24,0.982,0.00,1.17,872
+damages-reconciliation,both,released,24,0.973,0.06,1.00,889
+damages-reconciliation,both,revised,24,0.967,0.04,1.23,917
+damages-reconciliation,haiku,plain,12,0.964,0.00,2.29,820
+damages-reconciliation,haiku,released,12,0.946,0.12,1.92,862
+damages-reconciliation,haiku,revised,12,0.935,0.08,2.46,899
+damages-reconciliation,opus,plain,12,1.000,0.00,0.04,923
+damages-reconciliation,opus,released,12,1.000,0.00,0.08,917
+damages-reconciliation,opus,revised,12,1.000,0.00,0.00,935
+
+skill,change,measure,difference,low,high
+damages-reconciliation,plain to released,credit,-0.009,-0.027,+0.009
+damages-reconciliation,plain to released,alarms,+0.062,+0.000,+0.125
+damages-reconciliation,plain to released,errors,-0.167,-0.500,+0.167
+damages-reconciliation,plain to revised,credit,-0.015,-0.033,+0.004
+damages-reconciliation,plain to revised,alarms,+0.042,+0.000,+0.125
+damages-reconciliation,plain to revised,errors,+0.062,-0.313,+0.438
+damages-reconciliation,released to revised,credit,-0.006,-0.022,+0.010
+damages-reconciliation,released to revised,alarms,-0.021,-0.104,+0.062
+damages-reconciliation,released to revised,errors,+0.229,-0.188,+0.646
+ALL,plain to released,credit,-0.009,-0.027,+0.009
+ALL,plain to released,alarms,+0.062,+0.000,+0.125
+ALL,plain to released,errors,-0.167,-0.500,+0.167
+ALL,plain to revised,credit,-0.015,-0.033,+0.004
+ALL,plain to revised,alarms,+0.042,+0.000,+0.125
+ALL,plain to revised,errors,+0.062,-0.313,+0.438
+ALL,released to revised,credit,-0.006,-0.022,+0.010
+ALL,released to revised,alarms,-0.021,-0.104,+0.062
+ALL,released to revised,errors,+0.229,-0.188,+0.646
+
+skill,record,target,arm,credit
+damages-reconciliation,hold-1,T1,plain,1.00
+damages-reconciliation,hold-1,T1,released,1.00
+damages-reconciliation,hold-1,T1,revised,1.00
+damages-reconciliation,hold-1,T2,plain,0.96
+damages-reconciliation,hold-1,T2,released,1.00
+damages-reconciliation,hold-1,T2,revised,1.00
+damages-reconciliation,hold-1,T3,plain,1.00
+damages-reconciliation,hold-1,T3,released,1.00
+damages-reconciliation,hold-1,T3,revised,0.98
+damages-reconciliation,hold-1,T4,plain,1.00
+damages-reconciliation,hold-1,T4,released,1.00
+damages-reconciliation,hold-1,T4,revised,1.00
+damages-reconciliation,hold-1,T5,plain,1.00
+damages-reconciliation,hold-1,T5,released,0.92
+damages-reconciliation,hold-1,T5,revised,0.96
+damages-reconciliation,hold-1,T6,plain,0.96
+damages-reconciliation,hold-1,T6,released,0.96
+damages-reconciliation,hold-1,T6,revised,0.96
+damages-reconciliation,hold-1,T7,plain,1.00
+damages-reconciliation,hold-1,T7,released,0.83
+damages-reconciliation,hold-1,T7,revised,0.79
+damages-reconciliation,hold-2,T1,plain,1.00
+damages-reconciliation,hold-2,T1,released,1.00
+damages-reconciliation,hold-2,T1,revised,1.00
+damages-reconciliation,hold-2,T2,plain,1.00
+damages-reconciliation,hold-2,T2,released,1.00
+damages-reconciliation,hold-2,T2,revised,0.98
+damages-reconciliation,hold-2,T3,plain,1.00
+damages-reconciliation,hold-2,T3,released,1.00
+damages-reconciliation,hold-2,T3,revised,1.00
+damages-reconciliation,hold-2,T4,plain,1.00
+damages-reconciliation,hold-2,T4,released,1.00
+damages-reconciliation,hold-2,T4,revised,1.00
+damages-reconciliation,hold-2,T5,plain,0.92
+damages-reconciliation,hold-2,T5,released,1.00
+damages-reconciliation,hold-2,T5,revised,0.96
+damages-reconciliation,hold-2,T6,plain,1.00
+damages-reconciliation,hold-2,T6,released,0.96
+damages-reconciliation,hold-2,T6,revised,1.00
+damages-reconciliation,hold-2,T7,plain,0.92
+damages-reconciliation,hold-2,T7,released,0.96
+damages-reconciliation,hold-2,T7,revised,0.92
+
+Mean gap between graders on one answer: 0.002
