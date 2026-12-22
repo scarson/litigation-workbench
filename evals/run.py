@@ -88,20 +88,24 @@ def record_text(record):
 
 def answer(job):
     out, skill, record, arm, model, repeat = job
+    if out.exists():
+        return
     prompt = f"{(record / 'request.txt').read_text('utf-8').strip()}\n\n<record>\n{record_text(record)}\n</record>"
     if arm != "plain":
         prompt = f"Counsel selected the {skill} skill for this request. Follow it.\n<skill>\n{skill_text(arm, skill)}\n</skill>\n\n{prompt}"
     data = chat(prompt, model, SYSTEM)
     usage = data["usage"]
-    out.write_text(json.dumps({
+    save(out, {
         "skill": skill, "record": record.name, "arm": arm, "model": model, "repeat": repeat,
         "words": len(data["result"].split()), "output_tokens": usage["output_tokens"],
         "input_tokens": sum(usage.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens")),
-        "answer": data["result"]}, indent=1, ensure_ascii=False) + "\n", "utf-8")
+        "answer": data["result"]})
 
 
 def grade(job):
     out, source, model = job
+    if out.exists():
+        return
     run = json.loads(source.read_text("utf-8"))
     record = HERE / "records" / run["skill"] / run["record"]
     key = json.loads((record / "key.json").read_text("utf-8"))
@@ -126,7 +130,14 @@ List under "errors" each consequential statement in the answer that the record c
         want, got = [k["id"] for k in key[name]], [k["id"] for k in data[name]]
         if sorted(want) != sorted(got):
             raise RuntimeError(f"{source.name}: graded {got}, expected {want}")
-    out.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", "utf-8")
+    save(out, data)
+
+
+def save(path, data):
+    """Write in one step so a grader never reads half a file."""
+    partial = path.with_suffix(".part")
+    partial.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", "utf-8")
+    partial.replace(path)
 
 
 def run_all(function, jobs, workers):
