@@ -23,6 +23,15 @@ class Records(unittest.TestCase):
                     self.assertLessEqual({"what", "locator", "false_alarm"}, control.keys())
 
 
+class Skills(unittest.TestCase):
+    def test_every_arm_receives_its_skill(self):
+        for arm in ("released", *(p.name for p in (run.HERE / "candidates").iterdir())):
+            for folder in (run.HERE / "records").iterdir():
+                if arm == "released" or (run.HERE / "candidates" / arm / folder.name).is_dir():
+                    with self.subTest(arm=arm, skill=folder.name):
+                        self.assertIn(f"name: {folder.name}", run.skill_text(arm, folder.name))
+
+
 class Scoring(unittest.TestCase):
     def test_two_graders_are_averaged(self):
         def grade(scores, alarm, errors):

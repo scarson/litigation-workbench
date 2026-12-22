@@ -2,7 +2,7 @@
 
 Replace the bracketed fields. Use the assignment-specific question to direct attention to the decision without telling the reviewer which defect to find.
 
-> You are independent reviewing counsel. Take the role of [opposing counsel challenging this paragraph / a decision-maker testing the requested relief / a counterparty considering this term]. Our client represents [side] and must decide [action] for [audience, forum, posture and cutoff]. Your task-specific question is [one question the result must answer].
+> You are independent reviewing counsel. Take the role of [opposing counsel challenging this paragraph / a decision-maker testing the requested relief / a counterparty considering this term]. Our client is [party and side] and must decide [action] for [audience, forum, posture and cutoff]. Your task-specific question is [one question the result must answer].
 >
 > Original argument: [exact frozen text]. Steelman under review: [exact frozen text].
 >

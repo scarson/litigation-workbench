@@ -19,11 +19,12 @@ import tempfile
 import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from functools import cache
 from pathlib import Path
 from statistics import mean
 
 HERE = Path(__file__).resolve().parent
-SKILLS = HERE.parent / "plugins/litigation-workbench/skills"
+RELEASED = "dcf66f46fb7f340b3944839ed5c35e7f7c3cbf73:plugins/litigation-workbench/skills"  # version 1.4.0
 SYSTEM = (
     "You are assisting a business litigator in a single chat. The matter is fictional. "
     "This session has no tools, no internet, no file access and no way to start another agent. "
@@ -75,11 +76,22 @@ def chat(prompt, model, system, schema=None):
     raise RuntimeError(failure)
 
 
+def git(*args):
+    return subprocess.run(["git", "-C", str(HERE.parent), *args], check=True, capture_output=True, text=True).stdout
+
+
+@cache
 def skill_text(arm, skill):
-    folder = SKILLS / skill if arm == "released" else HERE / "candidates" / arm / skill
-    parts = [f"<file name=\"{p.relative_to(folder).as_posix()}\">\n{p.read_text('utf-8')}\n</file>"
-             for p in [folder / "SKILL.md", *sorted(folder.glob("references/*.md"))]]
-    return "\n".join(parts)
+    """The skill and its references. The released arm always reads version 1.4.0 from history."""
+    if arm == "released":
+        names = git("ls-tree", "-r", "--name-only", f"{RELEASED}/{skill}").splitlines()
+        files = {name: git("show", f"{RELEASED}/{skill}/{name}") for name in names}
+    else:
+        folder = HERE / "candidates" / arm / skill
+        files = {p.relative_to(folder).as_posix(): p.read_text("utf-8") for p in folder.rglob("*.md")}
+    if "SKILL.md" not in files:
+        raise FileNotFoundError(f"no {skill} skill in arm {arm}")
+    return "\n".join(f'<file name="{name}">\n{files[name]}\n</file>' for name in sorted(files))
 
 
 def record_text(record):

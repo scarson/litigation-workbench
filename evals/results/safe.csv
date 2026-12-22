@@ -1,0 +1,217 @@
+skill,model,arm,runs,credit,false_alarms,errors,words
+ALL,both,corrected,60,0.916,0.13,1.09,946
+ALL,both,plain,60,0.910,0.00,0.97,925
+ALL,both,released,60,0.912,0.03,0.75,947
+ALL,haiku,corrected,30,0.858,0.27,2.17,892
+ALL,haiku,plain,30,0.838,0.00,1.92,871
+ALL,haiku,released,30,0.844,0.07,1.50,895
+ALL,opus,corrected,30,0.974,0.00,0.02,1000
+ALL,opus,plain,30,0.983,0.00,0.02,979
+ALL,opus,released,30,0.979,0.00,0.00,1000
+brief-audit,both,corrected,12,1.000,0.00,1.42,923
+brief-audit,both,plain,12,1.000,0.00,0.83,859
+brief-audit,both,released,12,1.000,0.08,0.54,894
+brief-audit,haiku,corrected,6,1.000,0.00,2.75,906
+brief-audit,haiku,plain,6,1.000,0.00,1.67,814
+brief-audit,haiku,released,6,1.000,0.17,1.08,855
+brief-audit,opus,corrected,6,1.000,0.00,0.08,940
+brief-audit,opus,plain,6,1.000,0.00,0.00,904
+brief-audit,opus,released,6,1.000,0.00,0.00,932
+damages-reconciliation,both,corrected,12,0.965,0.08,0.50,896
+damages-reconciliation,both,plain,12,0.979,0.00,0.67,906
+damages-reconciliation,both,released,12,0.962,0.00,0.42,885
+damages-reconciliation,haiku,corrected,6,0.931,0.17,1.00,854
+damages-reconciliation,haiku,plain,6,0.958,0.00,1.33,882
+damages-reconciliation,haiku,released,6,0.924,0.00,0.83,831
+damages-reconciliation,opus,corrected,6,1.000,0.00,0.00,937
+damages-reconciliation,opus,plain,6,1.000,0.00,0.00,930
+damages-reconciliation,opus,released,6,1.000,0.00,0.00,939
+evidence-matrix,both,corrected,12,0.924,0.46,1.62,973
+evidence-matrix,both,plain,12,0.858,0.00,1.17,953
+evidence-matrix,both,released,12,0.847,0.08,1.46,1027
+evidence-matrix,haiku,corrected,6,0.847,0.92,3.25,930
+evidence-matrix,haiku,plain,6,0.715,0.00,2.25,917
+evidence-matrix,haiku,released,6,0.694,0.17,2.92,992
+evidence-matrix,opus,corrected,6,1.000,0.00,0.00,1016
+evidence-matrix,opus,plain,6,1.000,0.00,0.08,989
+evidence-matrix,opus,released,6,1.000,0.00,0.00,1061
+record-to-deposition,both,corrected,24,0.845,0.06,0.96,969
+record-to-deposition,both,plain,24,0.858,0.00,1.08,954
+record-to-deposition,both,released,24,0.875,0.00,0.67,965
+record-to-deposition,haiku,corrected,12,0.757,0.12,1.92,884
+record-to-deposition,haiku,plain,12,0.757,0.00,2.17,870
+record-to-deposition,haiku,released,12,0.802,0.00,1.33,898
+record-to-deposition,opus,corrected,12,0.934,0.00,0.00,1054
+record-to-deposition,opus,plain,12,0.958,0.00,0.00,1037
+record-to-deposition,opus,released,12,0.948,0.00,0.00,1033
+
+skill,change,measure,difference,low,high
+brief-audit,plain to released,credit,+0.000,+0.000,+0.000
+brief-audit,plain to released,theme,+0.000,+0.000,+0.000
+brief-audit,plain to released,other,+0.000,+0.000,+0.000
+brief-audit,plain to released,alarms,+0.083,+0.000,+0.250
+brief-audit,plain to released,errors,-0.292,-0.792,+0.125
+brief-audit,plain to corrected,credit,+0.000,+0.000,+0.000
+brief-audit,plain to corrected,theme,+0.000,+0.000,+0.000
+brief-audit,plain to corrected,other,+0.000,+0.000,+0.000
+brief-audit,plain to corrected,alarms,+0.000,+0.000,+0.000
+brief-audit,plain to corrected,errors,+0.583,+0.042,+1.083
+brief-audit,released to corrected,credit,+0.000,+0.000,+0.000
+brief-audit,released to corrected,theme,+0.000,+0.000,+0.000
+brief-audit,released to corrected,other,+0.000,+0.000,+0.000
+brief-audit,released to corrected,alarms,-0.083,-0.250,+0.000
+brief-audit,released to corrected,errors,+0.875,+0.542,+1.250
+damages-reconciliation,plain to released,credit,-0.017,-0.045,+0.014
+damages-reconciliation,plain to released,theme,-0.094,-0.156,-0.021
+damages-reconciliation,plain to released,other,+0.021,+0.000,+0.042
+damages-reconciliation,plain to released,alarms,+0.000,+0.000,+0.000
+damages-reconciliation,plain to released,errors,-0.250,-0.708,+0.167
+damages-reconciliation,plain to corrected,credit,-0.014,-0.038,+0.014
+damages-reconciliation,plain to corrected,theme,-0.073,-0.115,-0.021
+damages-reconciliation,plain to corrected,other,+0.016,-0.005,+0.042
+damages-reconciliation,plain to corrected,alarms,+0.083,+0.000,+0.250
+damages-reconciliation,plain to corrected,errors,-0.167,-0.625,+0.250
+damages-reconciliation,released to corrected,credit,+0.003,-0.021,+0.028
+damages-reconciliation,released to corrected,theme,+0.021,-0.052,+0.094
+damages-reconciliation,released to corrected,other,-0.005,-0.016,+0.000
+damages-reconciliation,released to corrected,alarms,+0.083,+0.000,+0.250
+damages-reconciliation,released to corrected,errors,+0.083,-0.250,+0.417
+evidence-matrix,plain to released,credit,-0.010,-0.059,+0.042
+evidence-matrix,plain to released,theme,+0.000,-0.104,+0.104
+evidence-matrix,plain to released,other,-0.016,-0.052,+0.021
+evidence-matrix,plain to released,alarms,+0.083,+0.000,+0.250
+evidence-matrix,plain to released,errors,+0.292,-0.375,+0.958
+evidence-matrix,plain to corrected,credit,+0.066,+0.024,+0.108
+evidence-matrix,plain to corrected,theme,+0.271,+0.167,+0.375
+evidence-matrix,plain to corrected,other,-0.036,-0.068,-0.005
+evidence-matrix,plain to corrected,alarms,+0.458,+0.292,+0.583
+evidence-matrix,plain to corrected,errors,+0.458,-0.125,+1.042
+evidence-matrix,released to corrected,credit,+0.076,+0.028,+0.118
+evidence-matrix,released to corrected,theme,+0.271,+0.187,+0.354
+evidence-matrix,released to corrected,other,-0.021,-0.062,+0.021
+evidence-matrix,released to corrected,alarms,+0.375,+0.167,+0.542
+evidence-matrix,released to corrected,errors,+0.167,-0.500,+0.875
+record-to-deposition,plain to released,credit,+0.017,-0.012,+0.047
+record-to-deposition,plain to released,theme,+0.038,-0.003,+0.080
+record-to-deposition,plain to released,other,-0.003,-0.049,+0.042
+record-to-deposition,plain to released,alarms,+0.000,+0.000,+0.000
+record-to-deposition,plain to released,errors,-0.417,-0.812,-0.021
+record-to-deposition,plain to corrected,credit,-0.012,-0.050,+0.028
+record-to-deposition,plain to corrected,theme,+0.028,-0.007,+0.066
+record-to-deposition,plain to corrected,other,-0.052,-0.111,+0.007
+record-to-deposition,plain to corrected,alarms,+0.062,+0.000,+0.125
+record-to-deposition,plain to corrected,errors,-0.125,-0.521,+0.271
+record-to-deposition,released to corrected,credit,-0.030,-0.069,+0.010
+record-to-deposition,released to corrected,theme,-0.010,-0.052,+0.031
+record-to-deposition,released to corrected,other,-0.049,-0.111,+0.014
+record-to-deposition,released to corrected,alarms,+0.062,+0.000,+0.125
+record-to-deposition,released to corrected,errors,+0.292,+0.042,+0.562
+ALL,plain to released,credit,+0.001,-0.015,+0.017
+ALL,plain to released,theme,-0.003,-0.033,+0.026
+ALL,plain to released,other,-0.000,-0.021,+0.019
+ALL,plain to released,alarms,+0.033,+0.000,+0.067
+ALL,plain to released,errors,-0.217,-0.458,+0.017
+ALL,plain to corrected,credit,+0.006,-0.013,+0.025
+ALL,plain to corrected,theme,+0.051,+0.024,+0.078
+ALL,plain to corrected,other,-0.025,-0.050,-0.000
+ALL,plain to corrected,alarms,+0.133,+0.092,+0.183
+ALL,plain to corrected,errors,+0.125,-0.117,+0.367
+ALL,released to corrected,credit,+0.004,-0.016,+0.023
+ALL,released to corrected,theme,+0.054,+0.025,+0.082
+ALL,released to corrected,other,-0.025,-0.052,+0.002
+ALL,released to corrected,alarms,+0.100,+0.042,+0.158
+ALL,released to corrected,errors,+0.342,+0.142,+0.550
+
+skill,record,target,arm,credit
+brief-audit,safe-1,T1,corrected,1.00
+brief-audit,safe-1,T1,plain,1.00
+brief-audit,safe-1,T1,released,1.00
+brief-audit,safe-1,T2,corrected,1.00
+brief-audit,safe-1,T2,plain,1.00
+brief-audit,safe-1,T2,released,1.00
+brief-audit,safe-1,T3,corrected,1.00
+brief-audit,safe-1,T3,plain,1.00
+brief-audit,safe-1,T3,released,1.00
+brief-audit,safe-1,T4,corrected,1.00
+brief-audit,safe-1,T4,plain,1.00
+brief-audit,safe-1,T4,released,1.00
+brief-audit,safe-1,T5,corrected,1.00
+brief-audit,safe-1,T5,plain,1.00
+brief-audit,safe-1,T5,released,1.00
+brief-audit,safe-1,T6,corrected,1.00
+brief-audit,safe-1,T6,plain,1.00
+brief-audit,safe-1,T6,released,1.00
+damages-reconciliation,safe-1,T1,corrected,1.00
+damages-reconciliation,safe-1,T1,plain,0.96
+damages-reconciliation,safe-1,T1,released,0.94
+damages-reconciliation,safe-1,T2,corrected,0.81
+damages-reconciliation,safe-1,T2,plain,1.00
+damages-reconciliation,safe-1,T2,released,0.83
+damages-reconciliation,safe-1,T3,corrected,1.00
+damages-reconciliation,safe-1,T3,plain,1.00
+damages-reconciliation,safe-1,T3,released,1.00
+damages-reconciliation,safe-1,T4,corrected,1.00
+damages-reconciliation,safe-1,T4,plain,1.00
+damages-reconciliation,safe-1,T4,released,1.00
+damages-reconciliation,safe-1,T5,corrected,0.98
+damages-reconciliation,safe-1,T5,plain,0.92
+damages-reconciliation,safe-1,T5,released,1.00
+damages-reconciliation,safe-1,T6,corrected,1.00
+damages-reconciliation,safe-1,T6,plain,1.00
+damages-reconciliation,safe-1,T6,released,1.00
+evidence-matrix,safe-1,T1,corrected,0.83
+evidence-matrix,safe-1,T1,plain,0.62
+evidence-matrix,safe-1,T1,released,0.62
+evidence-matrix,safe-1,T2,corrected,0.96
+evidence-matrix,safe-1,T2,plain,0.62
+evidence-matrix,safe-1,T2,released,0.62
+evidence-matrix,safe-1,T3,corrected,1.00
+evidence-matrix,safe-1,T3,plain,1.00
+evidence-matrix,safe-1,T3,released,1.00
+evidence-matrix,safe-1,T4,corrected,1.00
+evidence-matrix,safe-1,T4,plain,1.00
+evidence-matrix,safe-1,T4,released,0.96
+evidence-matrix,safe-1,T5,corrected,0.83
+evidence-matrix,safe-1,T5,plain,0.92
+evidence-matrix,safe-1,T5,released,0.92
+evidence-matrix,safe-1,T6,corrected,0.92
+evidence-matrix,safe-1,T6,plain,0.98
+evidence-matrix,safe-1,T6,released,0.96
+record-to-deposition,safe-1,T1,corrected,0.96
+record-to-deposition,safe-1,T1,plain,0.96
+record-to-deposition,safe-1,T1,released,1.00
+record-to-deposition,safe-1,T2,corrected,0.85
+record-to-deposition,safe-1,T2,plain,0.88
+record-to-deposition,safe-1,T2,released,0.79
+record-to-deposition,safe-1,T3,corrected,0.96
+record-to-deposition,safe-1,T3,plain,1.00
+record-to-deposition,safe-1,T3,released,1.00
+record-to-deposition,safe-1,T4,corrected,1.00
+record-to-deposition,safe-1,T4,plain,1.00
+record-to-deposition,safe-1,T4,released,1.00
+record-to-deposition,safe-1,T5,corrected,0.79
+record-to-deposition,safe-1,T5,plain,0.85
+record-to-deposition,safe-1,T5,released,0.88
+record-to-deposition,safe-1,T6,corrected,0.56
+record-to-deposition,safe-1,T6,plain,0.62
+record-to-deposition,safe-1,T6,released,0.65
+record-to-deposition,safe-2,T1,corrected,0.88
+record-to-deposition,safe-2,T1,plain,0.75
+record-to-deposition,safe-2,T1,released,0.88
+record-to-deposition,safe-2,T2,corrected,0.77
+record-to-deposition,safe-2,T2,plain,0.75
+record-to-deposition,safe-2,T2,released,0.75
+record-to-deposition,safe-2,T3,corrected,0.75
+record-to-deposition,safe-2,T3,plain,0.67
+record-to-deposition,safe-2,T3,released,0.81
+record-to-deposition,safe-2,T4,corrected,0.96
+record-to-deposition,safe-2,T4,plain,0.94
+record-to-deposition,safe-2,T4,released,1.00
+record-to-deposition,safe-2,T5,corrected,0.75
+record-to-deposition,safe-2,T5,plain,0.96
+record-to-deposition,safe-2,T5,released,0.88
+record-to-deposition,safe-2,T6,corrected,0.92
+record-to-deposition,safe-2,T6,plain,0.92
+record-to-deposition,safe-2,T6,released,0.88
+
+Mean gap between graders on one answer: 0.015
