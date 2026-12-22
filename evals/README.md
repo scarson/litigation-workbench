@@ -45,9 +45,11 @@ The runs were made on December 22, 2026, with the models that the `opus`, `sonne
 | `argument-review` | 0.96 | 1.17 | +0.21 (−0.44 to +0.88) |
 | `damages-reconciliation` | 0.50 | 1.12 | +0.62 (+0.25 to +1.00) |
 
-The damages increase did not repeat. On the held-out records the released skill made 0.17 fewer unsupported statements per answer than the plain request (−0.53 to +0.20). With six comparisons on two records each, the two apparent improvements need the same caution. We did not retest them.
+Two of these intervals exclude zero in the skill's favor and one against it. The later rounds below did not confirm the two improvements, and they gave mixed results on damages.
 
-**Long records.** These runs are not finished.
+**Long records.** Length did not bring out a benefit either. Across six matter files of 11,000 words or more, average credit was 0.952 with the skill and 0.956 without it (difference −0.005, −0.015 to +0.006). Unsupported statements were 1.60 with the skill and 1.33 without (+0.27, −0.03 to +0.57). The larger model earned 0.99 in both arms. For `case-treatment-check` the change in unsupported statements reversed to +0.44 (−0.00 to +0.92). For `lexis-research-handoff` it shrank to −0.06 (−1.08 to +0.92).
+
+**Damages and the smaller model.** Four rounds compared the released `damages-reconciliation` skill with the plain request. The change in unsupported statements per answer was +0.62 on the dev records, −0.25 on the handling records, −0.17 on the held-out records and +0.94 on the long record (+0.42 to +1.42). Nearly all of the difference came from the smaller model. The graders' notes for the two rounds with an increase show unrelated slips in arithmetic, dates and attribution, not one repeated mistake. Use a strong model for this skill and recalculate every figure.
 
 **Handling rules.** The released skills already averaged at least 0.87 on the handling targets for `brief-audit` (1.00), `damages-reconciliation` (0.89) and `record-to-deposition` (0.87). The proposed additions were dropped. `evidence-matrix` averaged 0.63. Its first proposed rule raised that by 0.27 but added 0.54 false alarms and unsupported statements per answer, so it failed the harm limit.
 

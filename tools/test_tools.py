@@ -19,7 +19,7 @@ class CheckerCatches(unittest.TestCase):
     def setUp(self):
         self.folder = tempfile.TemporaryDirectory()
         self.root = Path(self.folder.name) / "repo"
-        shutil.copytree(ROOT, self.root, ignore=shutil.ignore_patterns(".git", "evals", "__pycache__"))
+        shutil.copytree(ROOT, self.root, ignore=shutil.ignore_patterns(".git", "records", "results", "candidates", "__pycache__"))
         self.addCleanup(self.folder.cleanup)
 
     def edit(self, path, old, new):

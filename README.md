@@ -50,6 +50,8 @@ Look for **$15,000 open**, **$10,000 supported as due** and **$5,000 with an unv
 | Argument review | Read your original beside a written steelman, get a fresh Astra or Sol xhigh challenge where available, and track each objection into a revised position. [Fictional example and reusable prompt](https://scarson.github.io/litigation-workbench/#argument-review) |
 | Case treatment check | Ask whether a case still supports a specific proposition. Read subsequent history and adverse opinions, identify the affected passage, and reconcile counsel’s dated Shepard’s check. [Open the assignment](https://scarson.github.io/litigation-workbench/#good-law) |
 
+**What to expect.** We tested the six skills other than the two deposition ones on fictional records. Claude models answered each request with and without the skill. The answers found about as many of the important points either way. Use a skill for a repeatable method and a consistent work product, and check the result as closely as you would without one. The larger model made far fewer unsupported statements than the smaller one, with or without a skill. [Results and limits](evals/README.md#results)
+
 Use approved matter sources and retain originals. A local project can still send relevant content to the model service. The public repository contains the plugin; it is never a destination for matter files. [OpenAI local data handling](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security)
 
 [Compare existing open-source legal tools](LEGAL-TOOLS.md)
