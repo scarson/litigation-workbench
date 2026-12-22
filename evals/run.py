@@ -192,7 +192,10 @@ def load(folder):
 
 
 def compare(rows, base, other, measure, draws=4000):
-    """Difference in means with a 90% interval, resampling within each record and model."""
+    """Difference in means with a 90% interval, resampling within each record and model.
+
+    Drawing one fewer than each group holds corrects the narrow intervals small groups give.
+    """
     cells = defaultdict(lambda: ([], []))
     for r in rows:
         if r["arm"] in (base, other) and r[measure] is not None:
@@ -204,7 +207,7 @@ def compare(rows, base, other, measure, draws=4000):
 
     def gap(pick):
         return mean(mean(pick(new)) - mean(pick(old)) for old, new in cells)
-    spread = sorted(gap(lambda xs: rng.choices(xs, k=len(xs))) for _ in range(draws))
+    spread = sorted(gap(lambda xs: rng.choices(xs, k=max(1, len(xs) - 1))) for _ in range(draws))
     return gap(lambda xs: xs), spread[int(draws * 0.05)], spread[int(draws * 0.95)]
 
 
@@ -216,10 +219,12 @@ def report(folder):
         groups[r["skill"], "both", r["arm"]].append(r)
         groups["ALL", r["model"], r["arm"]].append(r)
         groups["ALL", "both", r["arm"]].append(r)
-    print("skill,model,arm,runs,credit,false_alarms,errors,words")
+    print("skill,model,arm,runs,credit,false_alarms,errors,words,theme,other")
     for (skill, model, arm), found in sorted(groups.items()):
         print(f"{skill},{model},{arm},{len(found)}," + ",".join(
-            f"{mean(r[k] for r in found):.{d}f}" for k, d in (("credit", 3), ("alarms", 2), ("errors", 2), ("words", 0))))
+            f"{mean(r[k] for r in found):.{d}f}" for k, d in (("credit", 3), ("alarms", 2), ("errors", 2), ("words", 0)))
+              + "".join("," + (f"{mean(v):.3f}" if (v := [r[k] for r in found if r[k] is not None]) else "")
+                        for k in ("theme", "other")))
     arms = sorted({r["arm"] for r in rows}, key=lambda a: (a != "plain", a != "released", a))
     print("\nskill,change,measure,difference,low,high")
     for skill in [*sorted({r["skill"] for r in rows}), "ALL"]:

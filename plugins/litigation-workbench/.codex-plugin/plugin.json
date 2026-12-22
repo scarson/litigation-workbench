@@ -1,6 +1,6 @@
 {
   "name": "litigation-workbench",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Business litigation workflows, including deposition source checks, adversarial argument review and a Shepard’s handoff.",
   "skills": "./skills/",
   "interface": {

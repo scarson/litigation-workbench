@@ -4,6 +4,7 @@
 Usage: python3 tools/build_zip.py [output.zip]
        python3 tools/build_zip.py --compare released.zip
 """
+import argparse
 import sys
 import zipfile
 from pathlib import Path
@@ -33,10 +34,13 @@ def compare(released):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["--compare"]:
-        changed = compare(sys.argv[2])
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("output", nargs="?", default="litigation-workbench.zip")
+    parser.add_argument("--compare", metavar="ZIP", help="list files that differ from a released ZIP")
+    args = parser.parse_args()
+    if args.compare:
+        changed = compare(args.compare)
         print("\n".join(f"differs: {n}" for n in changed) or "The ZIP matches the plugin directory.")
         sys.exit(bool(changed))
-    target = Path(sys.argv[1] if len(sys.argv) > 1 else "litigation-workbench.zip")
-    build(target)
-    print(target)
+    build(args.output)
+    print(args.output)

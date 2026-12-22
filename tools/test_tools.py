@@ -66,6 +66,18 @@ class CheckerCatches(unittest.TestCase):
         (self.root / "docs/files/matter-note.txt").unlink()
         self.assertProblem("files/matter-note.txt")
 
+    def test_link_outside_the_published_folder(self):
+        self.edit("docs/practice.html", 'href="./"', 'href="../README.md"')
+        self.assertProblem("not published")
+
+    def test_missing_markdown_heading(self):
+        self.edit("LEGAL-TOOLS.md", "](#using-", "](#nope-")
+        self.assertProblem("no such heading")
+
+    def test_stray_system_file_is_ignored(self):
+        (self.root / PLUGIN / "skills/.DS_Store").write_bytes(b"x")
+        self.assertEqual(check.check(self.root), [])
+
     def test_unbalanced_html(self):
         self.edit("docs/practice.html", "</section>", "")
         self.assertProblem("practice.html")

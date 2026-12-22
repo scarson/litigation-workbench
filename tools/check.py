@@ -14,6 +14,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 
+REPO = "https://github.com/scarson/litigation-workbench"
 SITE = "https://scarson.github.io/litigation-workbench/"
 BLOB = "https://github.com/scarson/litigation-workbench/blob/main/"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -97,7 +98,7 @@ def check_plugin(root, report):
                     report(f"{key} is not a PNG")
                 elif len(set(struct.unpack(">II", head[16:24]))) != 1:
                     report(f"{key} is not square")
-        skills = sorted((plugin / codex["skills"]).iterdir())
+        skills = sorted(p for p in (plugin / codex["skills"]).iterdir() if p.is_dir())
         names = {path.name for path in skills}
         for path in skills:
             check_skill(path, names, report)
@@ -133,6 +134,12 @@ def check_skill(path, names, report):
             report(f"{path.name}: refers to unknown skill {name}")
 
 
+def headings(path):
+    """Anchor names GitHub gives the headings of a Markdown file."""
+    found = re.findall(r"^#+ +(.+?)\s*$", path.read_text("utf-8"), re.M)
+    return {re.sub(r"[^\w\- ]", "", h.lower()).replace(" ", "-") for h in found}
+
+
 def check_site(root, names, report):
     docs = root / "docs"
     pages = {}
@@ -151,9 +158,18 @@ def check_site(root, names, report):
             report(f"{path.name}: duplicate id {name}")
 
     def resolve(source, link):
+        if link.split("#")[0] == REPO:
+            link = f"{BLOB}README.md{link[len(REPO):]}"
         if link.startswith(BLOB):
-            if not (root / unquote(urlsplit(link).path.split("/blob/main/", 1)[1])).exists():
+            parts = urlsplit(link)
+            file = root / unquote(parts.path.split("/blob/main/", 1)[1])
+            if not file.exists():
                 report(f"{source}: no such file in the repository: {link}")
+            elif parts.fragment and file.suffix == ".md" and unquote(parts.fragment) not in headings(file):
+                report(f"{source}: no such heading {link}")
+            return
+        if link.startswith(SITE.rstrip("/")) and not link.startswith(SITE):
+            report(f"{source}: not a page on this site: {link}")
             return
         if link.startswith(SITE):
             link = link[len(SITE):]
@@ -168,7 +184,9 @@ def check_site(root, names, report):
             return
         name = unquote(parts.path)
         target = source if not name else "index.html" if name in (".", "./") else name
-        if not (docs / target).is_file():
+        if not (docs / target).resolve().is_relative_to(docs.resolve()):
+            report(f"{source}: {link} is not published with the site")
+        elif not (docs / target).is_file():
             report(f"{source}: broken link {link}")
         elif parts.fragment and target in pages and unquote(parts.fragment) not in pages[target].ids:
             report(f"{source}: no such section {link}")
@@ -179,9 +197,11 @@ def check_site(root, names, report):
     for path in (root / "README.md", root / "LEGAL-TOOLS.md"):
         text = path.read_text("utf-8")
         for link in re.findall(r"\]\(([^)\s]+)\)", text):
-            if link.startswith((SITE, BLOB)):
+            if link.startswith("#"):
+                link = BLOB + path.name + link
+            if link.startswith((REPO, SITE.rstrip("/"))):
                 resolve(path.name, link)
-            elif not re.match(r"[a-z]+:|#", link) and not (root / unquote(urlsplit(link).path)).exists():
+            elif not re.match(r"[a-z]+:", link) and not (root / unquote(urlsplit(link).path)).exists():
                 report(f"{path.name}: broken link {link}")
     readme = (root / "README.md").read_text("utf-8")
     for name in names:
