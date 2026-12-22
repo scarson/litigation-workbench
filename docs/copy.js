@@ -8,6 +8,7 @@ for (const prompt of document.querySelectorAll(".prompt")) {
   status.setAttribute("role", "status");
   prompt.after(button, status);
   button.addEventListener("click", async () => {
+    for (const other of document.querySelectorAll(".status")) other.textContent = "";
     try {
       await navigator.clipboard.writeText(prompt.textContent.trim());
       status.textContent = "Copied.";

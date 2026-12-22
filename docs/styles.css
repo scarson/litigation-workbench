@@ -10,6 +10,7 @@ p { margin: .45rem 0 .9rem; }
 a { color: var(--green); text-underline-offset: .18em; }
 :focus-visible { outline: 3px solid #a34a16; outline-offset: 4px; }
 section { margin-top: 2.5rem; scroll-margin-top: 1rem; }
+details > p[id] { scroll-margin-top: 6rem; }
 .hero { border-top: 4px solid var(--green); border-bottom: 1px solid var(--line); padding: 1.9rem 0; display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: center; }
 .lead { font-size: 1.18rem; max-width: 28rem; }
 nav, footer { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.2rem; }
@@ -60,4 +61,5 @@ footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line);
 .comparison .response { overflow-x: auto; padding: .1rem .4rem; }
 .comparison .response :is(h2, h3, h4) { font-family: inherit; font-weight: 650; font-size: 1rem; line-height: 1.4; }
 @media (max-width: 40rem) { .hero, .tool { grid-template-columns: 1fr; } .hero { gap: 1.3rem; } .tool a { justify-self: start; } .prep { padding-left: 1rem; } summary span { display: block; margin-left: 1.1rem; } }
-@media print { :root { font-size: 10pt; } main { max-width: none; padding: 0; } .copy, .status, nav { display: none; } .hero { grid-template-columns: 1fr 1fr; } h1 { font-size: 26pt; } }
+@media (max-width: 40rem) { .comparison .response:has(> table) { padding-inline: 0; } .comparison .response > table { font-size: .78rem; } .comparison .response > table :is(th, td) { padding: .35rem .18rem; } }
+@media print { :root { font-size: 10pt; } main { max-width: none; padding: 0; } .copy, .status, nav { display: none; } .hero { grid-template-columns: 1fr 1fr; } h1 { font-size: 26pt; } h2, h3 { break-after: avoid; } #outlines > details::details-content { content-visibility: visible; block-size: auto; } }
