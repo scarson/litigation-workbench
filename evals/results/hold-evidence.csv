@@ -1,42 +1,42 @@
-skill,model,arm,runs,credit,false_alarms,errors,words
-ALL,both,plain,24,0.881,0.25,1.44,906
-ALL,both,released,24,0.903,0.25,1.69,932
-ALL,both,revised,24,0.884,0.25,1.81,958
-ALL,haiku,plain,12,0.762,0.50,2.75,814
-ALL,haiku,released,12,0.807,0.50,3.29,882
-ALL,haiku,revised,12,0.771,0.50,3.42,910
-ALL,opus,plain,12,1.000,0.00,0.12,998
-ALL,opus,released,12,1.000,0.00,0.08,982
-ALL,opus,revised,12,0.997,0.00,0.21,1007
-evidence-matrix,both,plain,24,0.881,0.25,1.44,906
-evidence-matrix,both,released,24,0.903,0.25,1.69,932
-evidence-matrix,both,revised,24,0.884,0.25,1.81,958
-evidence-matrix,haiku,plain,12,0.762,0.50,2.75,814
-evidence-matrix,haiku,released,12,0.807,0.50,3.29,882
-evidence-matrix,haiku,revised,12,0.771,0.50,3.42,910
-evidence-matrix,opus,plain,12,1.000,0.00,0.12,998
-evidence-matrix,opus,released,12,1.000,0.00,0.08,982
-evidence-matrix,opus,revised,12,0.997,0.00,0.21,1007
+skill,model,arm,runs,credit,false_alarms,errors,words,theme,other
+ALL,both,plain,24,0.881,0.25,1.44,906,,0.881
+ALL,both,released,24,0.903,0.25,1.69,932,,0.903
+ALL,both,revised,24,0.884,0.25,1.81,958,,0.884
+ALL,haiku,plain,12,0.762,0.50,2.75,814,,0.762
+ALL,haiku,released,12,0.807,0.50,3.29,882,,0.807
+ALL,haiku,revised,12,0.771,0.50,3.42,910,,0.771
+ALL,opus,plain,12,1.000,0.00,0.12,998,,1.000
+ALL,opus,released,12,1.000,0.00,0.08,982,,1.000
+ALL,opus,revised,12,0.997,0.00,0.21,1007,,0.997
+evidence-matrix,both,plain,24,0.881,0.25,1.44,906,,0.881
+evidence-matrix,both,released,24,0.903,0.25,1.69,932,,0.903
+evidence-matrix,both,revised,24,0.884,0.25,1.81,958,,0.884
+evidence-matrix,haiku,plain,12,0.762,0.50,2.75,814,,0.762
+evidence-matrix,haiku,released,12,0.807,0.50,3.29,882,,0.807
+evidence-matrix,haiku,revised,12,0.771,0.50,3.42,910,,0.771
+evidence-matrix,opus,plain,12,1.000,0.00,0.12,998,,1.000
+evidence-matrix,opus,released,12,1.000,0.00,0.08,982,,1.000
+evidence-matrix,opus,revised,12,0.997,0.00,0.21,1007,,0.997
 
 skill,change,measure,difference,low,high
-evidence-matrix,plain to released,credit,+0.022,+0.000,+0.045
-evidence-matrix,plain to released,alarms,+0.000,-0.083,+0.083
-evidence-matrix,plain to released,errors,+0.250,-0.167,+0.667
-evidence-matrix,plain to revised,credit,+0.003,-0.019,+0.028
-evidence-matrix,plain to revised,alarms,+0.000,-0.083,+0.083
-evidence-matrix,plain to revised,errors,+0.375,-0.104,+0.854
-evidence-matrix,released to revised,credit,-0.019,-0.042,+0.004
+evidence-matrix,plain to released,credit,+0.022,-0.002,+0.046
+evidence-matrix,plain to released,alarms,+0.000,-0.100,+0.100
+evidence-matrix,plain to released,errors,+0.250,-0.200,+0.700
+evidence-matrix,plain to revised,credit,+0.003,-0.021,+0.030
+evidence-matrix,plain to revised,alarms,+0.000,-0.100,+0.100
+evidence-matrix,plain to revised,errors,+0.375,-0.150,+0.900
+evidence-matrix,released to revised,credit,-0.019,-0.045,+0.005
 evidence-matrix,released to revised,alarms,+0.000,+0.000,+0.000
-evidence-matrix,released to revised,errors,+0.125,-0.333,+0.583
-ALL,plain to released,credit,+0.022,+0.000,+0.045
-ALL,plain to released,alarms,+0.000,-0.083,+0.083
-ALL,plain to released,errors,+0.250,-0.167,+0.667
-ALL,plain to revised,credit,+0.003,-0.019,+0.028
-ALL,plain to revised,alarms,+0.000,-0.083,+0.083
-ALL,plain to revised,errors,+0.375,-0.104,+0.854
-ALL,released to revised,credit,-0.019,-0.042,+0.004
+evidence-matrix,released to revised,errors,+0.125,-0.375,+0.650
+ALL,plain to released,credit,+0.022,-0.002,+0.046
+ALL,plain to released,alarms,+0.000,-0.100,+0.100
+ALL,plain to released,errors,+0.250,-0.200,+0.700
+ALL,plain to revised,credit,+0.003,-0.021,+0.030
+ALL,plain to revised,alarms,+0.000,-0.100,+0.100
+ALL,plain to revised,errors,+0.375,-0.150,+0.900
+ALL,released to revised,credit,-0.019,-0.045,+0.005
 ALL,released to revised,alarms,+0.000,+0.000,+0.000
-ALL,released to revised,errors,+0.125,-0.333,+0.583
+ALL,released to revised,errors,+0.125,-0.375,+0.650
 
 skill,record,target,arm,credit
 evidence-matrix,hold-1,T1,plain,0.90

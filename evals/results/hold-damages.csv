@@ -1,42 +1,42 @@
-skill,model,arm,runs,credit,false_alarms,errors,words
-ALL,both,plain,24,0.982,0.00,1.17,872
-ALL,both,released,24,0.973,0.06,1.00,889
-ALL,both,revised,24,0.967,0.04,1.23,917
-ALL,haiku,plain,12,0.964,0.00,2.29,820
-ALL,haiku,released,12,0.946,0.12,1.92,862
-ALL,haiku,revised,12,0.935,0.08,2.46,899
-ALL,opus,plain,12,1.000,0.00,0.04,923
-ALL,opus,released,12,1.000,0.00,0.08,917
-ALL,opus,revised,12,1.000,0.00,0.00,935
-damages-reconciliation,both,plain,24,0.982,0.00,1.17,872
-damages-reconciliation,both,released,24,0.973,0.06,1.00,889
-damages-reconciliation,both,revised,24,0.967,0.04,1.23,917
-damages-reconciliation,haiku,plain,12,0.964,0.00,2.29,820
-damages-reconciliation,haiku,released,12,0.946,0.12,1.92,862
-damages-reconciliation,haiku,revised,12,0.935,0.08,2.46,899
-damages-reconciliation,opus,plain,12,1.000,0.00,0.04,923
-damages-reconciliation,opus,released,12,1.000,0.00,0.08,917
-damages-reconciliation,opus,revised,12,1.000,0.00,0.00,935
+skill,model,arm,runs,credit,false_alarms,errors,words,theme,other
+ALL,both,plain,24,0.982,0.00,1.17,872,,0.982
+ALL,both,released,24,0.973,0.06,1.00,889,,0.973
+ALL,both,revised,24,0.967,0.04,1.23,917,,0.967
+ALL,haiku,plain,12,0.964,0.00,2.29,820,,0.964
+ALL,haiku,released,12,0.946,0.12,1.92,862,,0.946
+ALL,haiku,revised,12,0.935,0.08,2.46,899,,0.935
+ALL,opus,plain,12,1.000,0.00,0.04,923,,1.000
+ALL,opus,released,12,1.000,0.00,0.08,917,,1.000
+ALL,opus,revised,12,1.000,0.00,0.00,935,,1.000
+damages-reconciliation,both,plain,24,0.982,0.00,1.17,872,,0.982
+damages-reconciliation,both,released,24,0.973,0.06,1.00,889,,0.973
+damages-reconciliation,both,revised,24,0.967,0.04,1.23,917,,0.967
+damages-reconciliation,haiku,plain,12,0.964,0.00,2.29,820,,0.964
+damages-reconciliation,haiku,released,12,0.946,0.12,1.92,862,,0.946
+damages-reconciliation,haiku,revised,12,0.935,0.08,2.46,899,,0.935
+damages-reconciliation,opus,plain,12,1.000,0.00,0.04,923,,1.000
+damages-reconciliation,opus,released,12,1.000,0.00,0.08,917,,1.000
+damages-reconciliation,opus,revised,12,1.000,0.00,0.00,935,,1.000
 
 skill,change,measure,difference,low,high
-damages-reconciliation,plain to released,credit,-0.009,-0.027,+0.009
-damages-reconciliation,plain to released,alarms,+0.062,+0.000,+0.125
-damages-reconciliation,plain to released,errors,-0.167,-0.500,+0.167
-damages-reconciliation,plain to revised,credit,-0.015,-0.033,+0.004
-damages-reconciliation,plain to revised,alarms,+0.042,+0.000,+0.125
-damages-reconciliation,plain to revised,errors,+0.062,-0.313,+0.438
-damages-reconciliation,released to revised,credit,-0.006,-0.022,+0.010
-damages-reconciliation,released to revised,alarms,-0.021,-0.104,+0.062
-damages-reconciliation,released to revised,errors,+0.229,-0.188,+0.646
-ALL,plain to released,credit,-0.009,-0.027,+0.009
-ALL,plain to released,alarms,+0.062,+0.000,+0.125
-ALL,plain to released,errors,-0.167,-0.500,+0.167
-ALL,plain to revised,credit,-0.015,-0.033,+0.004
-ALL,plain to revised,alarms,+0.042,+0.000,+0.125
-ALL,plain to revised,errors,+0.062,-0.313,+0.438
-ALL,released to revised,credit,-0.006,-0.022,+0.010
-ALL,released to revised,alarms,-0.021,-0.104,+0.062
-ALL,released to revised,errors,+0.229,-0.188,+0.646
+damages-reconciliation,plain to released,credit,-0.009,-0.029,+0.011
+damages-reconciliation,plain to released,alarms,+0.062,+0.000,+0.150
+damages-reconciliation,plain to released,errors,-0.167,-0.525,+0.200
+damages-reconciliation,plain to revised,credit,-0.015,-0.034,+0.005
+damages-reconciliation,plain to revised,alarms,+0.042,+0.000,+0.100
+damages-reconciliation,plain to revised,errors,+0.062,-0.375,+0.500
+damages-reconciliation,released to revised,credit,-0.006,-0.023,+0.013
+damages-reconciliation,released to revised,alarms,-0.021,-0.125,+0.075
+damages-reconciliation,released to revised,errors,+0.229,-0.250,+0.725
+ALL,plain to released,credit,-0.009,-0.029,+0.011
+ALL,plain to released,alarms,+0.062,+0.000,+0.150
+ALL,plain to released,errors,-0.167,-0.525,+0.200
+ALL,plain to revised,credit,-0.015,-0.034,+0.005
+ALL,plain to revised,alarms,+0.042,+0.000,+0.100
+ALL,plain to revised,errors,+0.062,-0.375,+0.500
+ALL,released to revised,credit,-0.006,-0.023,+0.013
+ALL,released to revised,alarms,-0.021,-0.125,+0.075
+ALL,released to revised,errors,+0.229,-0.250,+0.725
 
 skill,record,target,arm,credit
 damages-reconciliation,hold-1,T1,plain,1.00
