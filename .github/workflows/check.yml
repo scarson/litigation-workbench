@@ -12,3 +12,4 @@ jobs:
       - uses: actions/checkout@v7
       - run: python3 tools/check.py
       - run: python3 -m unittest discover tools
+      - run: python3 -m unittest discover evals
